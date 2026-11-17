@@ -724,6 +724,42 @@
       "name": "SP-ETC: published documentation and browser patcher",
       "kind": "http",
       "url": "https://tracelistener.github.io/SP-ETC/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/RG353V/comments/1bw41vq/microphone/",
+      "name": "RG353V PCB microphone discussion",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/RG353V/comments/1bw41vq/microphone/"
+    },
+    {
+      "id": "http:https://nuxnik.com/anbernic-rg353v-disassembly-and-modifications/",
+      "name": "Nuxnik RG353V disassembly",
+      "kind": "http",
+      "url": "https://nuxnik.com/anbernic-rg353v-disassembly-and-modifications/"
+    },
+    {
+      "id": "http:https://www.ifixit.com/Guide/Anbernic+RG353V+Speaker+Replacement/177236",
+      "name": "iFixit RG353V speaker replacement",
+      "kind": "http",
+      "url": "https://www.ifixit.com/Guide/Anbernic+RG353V+Speaker+Replacement/177236"
+    },
+    {
+      "id": "http:https://www.ifixit.com/Guide/Anbernic+RG353V+Circuit+Board+Replacement/177389",
+      "name": "iFixit RG353V circuit-board replacement",
+      "kind": "http",
+      "url": "https://www.ifixit.com/Guide/Anbernic+RG353V+Circuit+Board+Replacement/177389"
+    },
+    {
+      "id": "http:https://lists.infradead.org/pipermail/linux-rockchip/2022-October/035264.html",
+      "name": "Linux Rockchip RG353V/VS patch",
+      "kind": "http",
+      "url": "https://lists.infradead.org/pipermail/linux-rockchip/2022-October/035264.html"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/RG353V/comments/1w5h1ja/the_353v_can_make_music_portmaster_tracker/",
+      "name": "ChooChooTracker RG353V microphone hardware report",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/RG353V/comments/1w5h1ja/the_353v_can_make_music_portmaster_tracker/"
     }
   ]
 }

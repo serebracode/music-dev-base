@@ -1,39 +1,36 @@
-# MIC-RG353V-001: воспроизводимая проверка встроенного микрофона
+# MIC-RG353V-001: независимая проверка встроенного микрофона
 
-Статус: **open**. Выполнять только на физической RG353V; не передавать в базу серийный номер, пароли, MAC-адреса или закрытые system images.
+Статус: **частично закрыт внешним hardware report**. Разработчик ChooChooTracker сообщил об успешной записи голоса на RG353V / ArkOS-based / Rockchip 4.19.172 после включения Main Mic. Этот план нужен, чтобы независимо зафиксировать audio quality и воспроизводимость.
 
-## 0. Контроль Android
+## Read-only Linux discovery
 
-Без гарнитуры и USB-audio записать голос штатным recorder, сохранить результат и отметить реальный формат файла. Повторить отдельно с гарнитурой. Это различает контрольный Android path, но не подтверждает Linux.
-
-## 1. Read-only Linux discovery
-
-```bash
+~~~bash
 uname -a
 cat /etc/os-release
 cat /proc/asound/cards
 arecord -l
 arecord -L
 amixer -c <CARD> scontrols
-```
+amixer -c <CARD> cget name='Capture MIC Path'
+~~~
 
-Зафиксировать dmesg-ошибки RK817/I²S/ASoC, реальное имя ALSA card и наличие/отсутствие `Capture MIC Path`. Отсутствие этого имени не является диагнозом: driver может отличаться.
+Зафиксировать реальную ALSA card, kernel, image и наличие control. Отсутствие именно этого имени не является диагнозом: driver может отличаться.
 
-## 2. Capture только при найденном control
+## Capture при найденном control
 
-```bash
+~~~bash
 alsactl store -f "$HOME/rg353v-before.state"
 amixer -c <CARD> cset name='Capture MIC Path' 'Main Mic'
-arecord -D plughw:<CARD>,0 -f S16_LE -r 48000 -c 1 -d 10 mic-test.wav
+arecord -D plughw:<CARD>,0 -f S16_LE -r 48000 -c 2 -d 10 mic-test.wav
 alsactl restore -f "$HOME/rg353v-before.state"
-```
+~~~
 
-Это шаблон, не универсальная команда. Перед каждым шагом сверить card/PCM/control с фактическим выводом. Формат 48 kHz mono — запрос ALSA plug layer, не установленная аппаратная характеристика.
+Это шаблон, не универсальная команда. Report ChooChooTracker указывает полезный сигнал в левом канале, поэтому двухканальный capture помогает это проверить. Формат — запрос ALSA plug layer, не установленная характеристика ADC.
 
-## 3. Защита от ложного положительного результата
+## Критерий независимого результата
 
-Записать тишину, голос/щёлчки у корпуса и повтор без внешних устройств. Прослушать WAV на другом устройстве; проверить пики/спектр. Loopback, playback monitor, HDMI и USB-аудио не являются доказательством.
+Записать тишину, речь, тихую речь и транзиент при отключённых внешних устройствах; сохранить raw WAV, SHA-256, RMS/peak/noise floor, команду и logs. Прослушать запись вне устройства. Отдельно проверить reboot после alsactl store.
 
-## Результат
+Создать tests/MIC-RG353V-001.md с model, board revision, OS/build, kernel, ALSA card, PCM, mixer route, external connections, command, format, logs URL, WAV SHA-256 и result pass/fail/inconclusive.
 
-Создать `tests/MIC-RG353V-001.md` с model, board revision, OS/build, kernel, ALSA card, PCM, mixer route, external connections, command, recording format, log URL, SHA-256 WAV, result `pass|fail|inconclusive` и датой. Только `pass` с прослушанным голосом подтверждает встроенный mic для этой связки hardware/firmware.
+См. [hardware report](hardware-forensics.md). Не сверлить корпус и не менять плату ради поиска акустического порта до фото/измерений.

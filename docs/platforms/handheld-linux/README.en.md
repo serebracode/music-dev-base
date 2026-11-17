@@ -7,6 +7,7 @@ This is a **development-platform** section, not a game-console catalog. Its shar
 ## Material
 
 - [RG353V: profile and evidence boundary](rg353v.md)
+- [RG353V: microphone and PCB](hardware-forensics.md)
 - [Operating systems, SDKs and compatibility matrix](os-and-sdks.md)
 - [Audio input and firmware](audio-and-firmware.md)
 - [Built-in microphone validation protocol](mic-validation.md)
@@ -20,4 +21,4 @@ Toolchains, SDL/ALSA, 640×480 UI techniques and the deploy/test cycle may be sh
 
 ## RG353V status
 
-Kernel and OS sources establish an RK817/ALSA driver path and a microphone-path configuration choice. A reproducible Linux recording from the **built-in** RG353V microphone has not yet been demonstrated. This is an open task, not a negative result.
+Kernel and OS sources establish an RK817/ALSA driver path and a microphone-path configuration choice. The ChooChooTracker author reports successful voice recording on an RG353V / ArkOS-based 4.19.172 setup after enabling Main Mic. An independent WAV test, reboot persistence, quality and portability across images remain open.

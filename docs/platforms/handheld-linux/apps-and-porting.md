@@ -2,7 +2,7 @@
 
 | Проект | Подтверждено источником | Не переносить как факт |
 | --- | --- | --- |
-| ChooChooTracker | SDL capture, выбор input, WAV recording, alpha-проект | успешный built-in mic RG353V |
+| ChooChooTracker | SDL capture, выбор input, WAV recording, alpha-проект; автор сообщил успешный built-in capture на RG353V / ArkOS-based 4.19.172 | качество, persistence и переносимость built-in mic RG353V на другие images |
 | GrainBrick | Original TrimUI Brick + KNULLI, internal mic Brick, granular workflow | поддержка RG353V/RG40XX V; исходники закрыты |
 | ECHOFIELD | C/SDL2 granulator для R36S, diagnostics, MIT | работа и USB capture на RG353V |
 | TrackWerk | 8-track workflow, KNULLI/Android targets, GPL-3.0-or-later | готовая Linux-сборка RG353V |

@@ -6,7 +6,7 @@ A personal, structured knowledge base for music-software development: DSP, plugi
 
 ## Knowledge-base state
 
-**Current as of 17 November 2026.** The base covers DSP, MIDI/SysEx, audio frameworks, UI, devices and portable Linux platforms. **78 external sources** are in quarterly monitoring; it signals changes but never updates knowledge automatically.
+**Current as of 17 November 2026.** The base covers DSP, MIDI/SysEx, audio frameworks, UI, devices and portable Linux platforms. **84 external sources** are in quarterly monitoring; it signals changes but never updates knowledge automatically.
 
 | Area | What is here | Key status |
 | --- | --- | --- |
@@ -15,7 +15,7 @@ A personal, structured knowledge base for music-software development: DSP, plugi
 | [MPC One G2 / MPC OS](docs/devices/mpc-one-g2/README.en.md) | MIDI, projects, external VST2 plugin SDK | G2 compatibility needs hardware testing |
 | [SP-404MKII](docs/devices/sp-404mkii/README.en.md) | MIDI, projects and OS layers including DOOM OS | alternative firmware is experimental |
 | [MOTU M2](docs/devices/motu-m2/README.en.md) | USB audio and measurement layer | not a firmware section |
-| [Handheld Linux](docs/platforms/handheld-linux/README.en.md) | RG353V, Android/Linux OS boundaries, ALSA, UI and apps | RG353V built-in mic on Linux is **open** pending a reproducible WAV test |
+| [Handheld Linux](docs/platforms/handheld-linux/README.en.md) | RG353V, Android/Linux OS boundaries, ALSA, UI and apps | voice capture is author-reported on one ArkOS-based setup; independent WAV/quality test is **open** |
 
 “Documented” means the claim occurs in a source, not that code or hardware was tested. A hardware claim always needs model + OS/firmware + version + observed result.
 
@@ -31,7 +31,7 @@ A personal, structured knowledge base for music-software development: DSP, plugi
 
 | ID | What is missing | Next step | Section |
 | --- | --- | --- | --- |
-| `MIC-RG353V-001` | Confirmed built-in RG353V mic recording on Linux | Run the WAV test with OS build, ALSA route and logs | [protocol](docs/platforms/handheld-linux/mic-validation.md) |
+| `MIC-RG353V-001` | Independent WAV/quality test and reboot persistence for RG353V mic | Repeat the author report with raw WAV, OS build, ALSA route and logs | [protocol](docs/platforms/handheld-linux/mic-validation.md) |
 | `MPC-G2-VST` | Install and load-test result for an external VST2 on MPC One G2 | Build, scan and test on G2 | [profile](docs/devices/mpc-one-g2/plugin-development.md) |
 | `SOURCE-LICENSES` | Permission to reuse third-party code, firmware or assets | Check a concrete LICENSE/NOTICE before import | [rules](CONTRIBUTING.md) |
 

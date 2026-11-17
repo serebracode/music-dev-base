@@ -6,7 +6,7 @@
 
 ## Состояние базы
 
-**Актуально на 17 ноября 2026.** База содержит технические разделы по DSP, MIDI/SysEx, аудиофреймворкам, UI, устройствам и portable Linux platforms. В квартальном мониторинге — **78 внешних источников**; он сообщает об изменениях, но не обновляет знания автоматически.
+**Актуально на 17 ноября 2026.** База содержит технические разделы по DSP, MIDI/SysEx, аудиофреймворкам, UI, устройствам и portable Linux platforms. В квартальном мониторинге — **84 внешних источника**; он сообщает об изменениях, но не обновляет знания автоматически.
 
 | Область | Что уже есть | Ключевой статус |
 | --- | --- | --- |
@@ -15,7 +15,7 @@
 | [MPC One G2 / MPC OS](docs/devices/mpc-one-g2/README.md) | MIDI, проекты, SDK внешних VST2-плагинов | G2-совместимость требует hardware test |
 | [SP-404MKII](docs/devices/sp-404mkii/README.md) | MIDI, проекты, OS layers включая DOOM OS | альтернативные firmware экспериментальны |
 | [MOTU M2](docs/devices/motu-m2/README.md) | USB audio и измерительный слой | не firmware-раздел |
-| [Handheld Linux](docs/platforms/handheld-linux/README.md) | RG353V, Android/Linux/OS boundaries, ALSA, UI, приложения | built-in mic RG353V на Linux — **open** до воспроизводимого WAV-теста |
+| [Handheld Linux](docs/platforms/handheld-linux/README.md) | RG353V, Android/Linux/OS boundaries, ALSA, UI, приложения | voice capture подтверждён автором ChooChooTracker на одной ArkOS-based конфигурации; независимый WAV/quality test — **open** |
 
 «По документации» означает подтверждение источником, а не испытание кода или оборудования. Для hardware-утверждения всегда нужны модель + ОС/firmware + версия + фактический результат.
 
@@ -31,7 +31,7 @@
 
 | ID | Что отсутствует | Следующий шаг | Раздел |
 | --- | --- | --- | --- |
-| `MIC-RG353V-001` | Подтверждённая запись встроенного mic RG353V на Linux | Выполнить WAV-тест с OS build, ALSA route и логами | [протокол](docs/platforms/handheld-linux/mic-validation.md) |
+| `MIC-RG353V-001` | Независимый WAV/quality test и reboot persistence RG353V mic | Повторить report автора с raw WAV, OS build, ALSA route и логами | [протокол](docs/platforms/handheld-linux/mic-validation.md) |
 | `MPC-G2-VST` | Результат установки и нагрузки внешнего VST2 на MPC One G2 | Собрать, просканировать и проверить на G2 | [профиль](docs/devices/mpc-one-g2/plugin-development.md) |
 | `SOURCE-LICENSES` | Разрешение на перенос чужого кода, firmware и ассетов | Проверить конкретный LICENSE/NOTICE до импорта | [правила](CONTRIBUTING.md) |
 
