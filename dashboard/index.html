@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>music-dev-base — dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#11120f;--surface:#1b1d18;--line:#36392f;--text:#f3f1e8;--muted:#b8baaf;--accent:#d9ff75;--ok:#94d9aa;--warn:#ffd06e;--open:#ff9e7a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace}main{max-width:1080px;margin:auto;padding:28px 20px 48px}a{color:var(--accent)}h1,h2,p{margin:0}header{display:flex;justify-content:space-between;gap:24px;align-items:start;border-bottom:1px solid var(--line);padding-bottom:22px}.eyebrow{color:var(--accent);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}.stat,.card,.open{background:var(--surface);border:1px solid var(--line);padding:16px}.number{font-size:2rem;color:var(--accent)}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.toolbar button,.sound{background:transparent;color:var(--text);border:1px solid var(--line);padding:9px 12px;font:inherit;cursor:pointer}.toolbar button[aria-pressed=true],.sound{border-color:var(--accent);color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card h3,.open h3{font-size:1rem;margin:0 0 8px}.badge{display:inline-block;padding:3px 7px;font-size:.75rem;border:1px solid currentColor;margin-bottom:10px}.documented{color:var(--ok)}.needs-test{color:var(--warn)}.open{color:var(--open)}.card p,.open p{color:var(--muted);margin:0 0 12px}.open-list{display:grid;gap:10px}.open{color:var(--text);display:grid;grid-template-columns:160px 1fr;gap:14px}.open .kind{color:var(--open);font-size:.8rem}.empty{color:var(--muted);padding:16px 0}footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.85rem}@media(max-width:720px){header{display:block}.stats,.grid{grid-template-columns:1fr}.open{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="eyebrow">music-dev-base / status snapshot</div><h1>Состояние базы знаний</h1><p class="muted" id="updated"></p></div><button class="sound" type="button" id="sound" aria-pressed="false">▶ Play</button></header>
+<section class="stats" aria-label="Сводка"><div class="stat"><div class="number" id="sourceCount"></div><div class="muted">внешних источников в мониторинге</div></div><div class="stat"><div class="number" id="areaCount"></div><div class="muted">крупных направлений</div></div><div class="stat"><div class="number" id="openCount"></div><div class="muted">открытых пунктов</div></div></section>
+<section><h2>Покрытие</h2><div class="toolbar" role="group" aria-label="Фильтр покрытия"><button type="button" data-filter="all" aria-pressed="true">Все</button><button type="button" data-filter="documented" aria-pressed="false">Документировано</button><button type="button" data-filter="needs-test" aria-pressed="false">Нужен тест</button><button type="button" data-filter="open" aria-pressed="false">Открыто</button></div><div class="grid" id="areas" aria-live="polite"></div></section>
+<section style="margin-top:28px"><h2>Чего не хватает / что проверить</h2><div class="open-list" id="openItems"></div></section>
+<footer><span>Dashboard — навигационный снимок; источник истины — карточки и тест-планы.</span><a href="../README.md">README базы</a></footer>
+</main>
+<script src="status.js"></script>
+<script>
+const model=window.MUSIC_DEV_BASE_STATUS;
+const labels={documented:"Документировано", "needs-test":"Нужен тест", open:"Открыто"};
+let filter="all";
+const render=()=>{const rows=model.areas.filter(x=>filter==="all"||x.status===filter);document.getElementById("areas").innerHTML=rows.length?rows.map(x=>'<article class="card"><span class="badge '+x.status+'">'+labels[x.status]+'</span><h3>'+x.title+'</h3><p>'+x.note+'</p><a href="'+x.href+'">Открыть раздел →</a></article>').join(""):'<p class="empty">Нет разделов для выбранного фильтра.</p>';};
+document.getElementById("updated").textContent="Снимок: "+model.updated+" · обновляется при содержательных изменениях";
+document.getElementById("sourceCount").textContent=model.monitoredSources;
+document.getElementById("areaCount").textContent=model.areas.length;
+document.getElementById("openCount").textContent=model.openItems.length;
+document.getElementById("openItems").innerHTML=model.openItems.map(x=>'<article class="open"><div><strong>'+x.id+'</strong><div class="kind">'+x.kind+'</div></div><div><h3>'+x.title+'</h3><p>'+x.detail+'</p><a href="'+x.href+'">Перейти к проверке →</a></div></article>').join("");
+document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.filter;document.querySelectorAll("[data-filter]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));render();}));render();
+let audio=null,beatTimer=null,step=0;
+const kick=t=>{const o=audio.createOscillator(),g=audio.createGain();o.type="sine";o.frequency.setValueAtTime(105,t);o.frequency.exponentialRampToValueAtTime(42,t+.12);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.18,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+.16);o.connect(g).connect(audio.destination);o.start(t);o.stop(t+.18);};
+const hat=t=>{const b=audio.createBuffer(1,audio.sampleRate*.035,audio.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;const n=audio.createBufferSource(),g=audio.createGain();n.buffer=b;g.gain.setValueAtTime(.025,t);g.gain.exponentialRampToValueAtTime(.0001,t+.032);n.connect(g).connect(audio.destination);n.start(t);};
+const tick=()=>{const t=audio.currentTime+.015;if(step%4===0)kick(t);if(step%2===1)hat(t);step=(step+1)%16;};
+const button=document.getElementById("sound");
+button.addEventListener("click",async()=>{if(audio){clearInterval(beatTimer);await audio.close();audio=null;button.textContent="▶ Play";button.setAttribute("aria-pressed","false");return;}const C=window.AudioContext||window.webkitAudioContext;audio=new C();await audio.resume();step=0;tick();beatTimer=setInterval(tick,150);button.textContent="■ Stop";button.setAttribute("aria-pressed","true");});
+</script>
+</body>
+</html>
