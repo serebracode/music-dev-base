@@ -1,4 +1,4 @@
-name: Quarterly documentation updates
+name: Quarterly external source updates
 on:
   schedule:
     - cron: '0 6 17 2,5,8,11 *'
@@ -7,15 +7,15 @@ permissions:
   contents: read
   issues: write
 concurrency:
-  group: documentation-updates
+  group: external-source-updates
   cancel-in-progress: false
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Check documentation and update tracking issue
+      - name: Check external sources and update tracking issue
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}

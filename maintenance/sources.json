@@ -1,134 +1,370 @@
-[
-  {
-    "name": "Elektron Digitone II: Support & Downloads",
-    "url": "https://www.elektron.se/support-downloads/digitone-ii"
-  },
-  {
-    "name": "Elektron Digitone II: User Manual OS 1.10D (историческая ссылка)",
-    "url": "https://www.elektron.se/wp-content/uploads/2025/10/Digitone-2-User-Manual_ENG_OS1.10D_251022.pdf"
-  },
-  {
-    "name": "Akai MPC One G2 / MPC OS: MPC One G2",
-    "url": "https://www.akaipro.com/mpc-one-g2/"
-  },
-  {
-    "name": "Akai MPC One G2 / MPC OS: MPC One G2 FAQ",
-    "url": "https://support.akaipro.com/en/support/solutions/articles/69000879145-mpc-one-g2-frequently-asked-questions"
-  },
-  {
-    "name": "Akai MPC One G2 / MPC OS: MPC Manuals",
-    "url": "https://www.akaipro.com/mpc-manuals/"
-  },
-  {
-    "name": "Akai MPC One G2 / MPC OS: MPC firmware and User Guide",
-    "url": "https://www.akaipro.com/downloads-and-support/downloads/firmware/mpc/"
-  },
-  {
-    "name": "Akai MPC One G2 / MPC OS: MPC Standalone OS User Guide v3.9",
-    "url": "https://cdn.inmusicbrands.com/Software/15JM26PSBC/MPC%20Standalone%20OS%20-%20User%20Guide%20-%20v3.9.pdf"
-  },
-  {
-    "name": "Roland SP-404MKII: Owner’s Manuals",
-    "url": "https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/"
-  },
-  {
-    "name": "Roland SP-404MKII: Reference Manual 5.50 HTML",
-    "url": "https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/a418163c-182a-4b37-9d28-39fa04ee0d4b/"
-  },
-  {
-    "name": "Roland SP-404MKII: Reference Manual 5.50 PDF",
-    "url": "https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/4ad0cff5-c4bc-4411-80a4-60c85034395c/"
-  },
-  {
-    "name": "Roland SP-404MKII: Quick Start PDF",
-    "url": "https://static.roland.com/assets/media/pdf/SP-404MKII_eng01_W.pdf"
-  },
-  {
-    "name": "Roland SP-404MKII: Support Documents",
-    "url": "https://www.roland.com/global/support/by_product/sp-404mk2/support_documents/"
-  },
-  {
-    "name": "GitHub: xrcstrecords/syxgrid-digitone-ii",
-    "url": "https://raw.githubusercontent.com/xrcstrecords/syxgrid-digitone-ii/main/README.md"
-  },
-  {
-    "name": "GitHub: elekloader/elekloader",
-    "url": "https://raw.githubusercontent.com/elekloader/elekloader/main/README.md"
-  },
-  {
-    "name": "GitHub: nzimas/digirust",
-    "url": "https://raw.githubusercontent.com/nzimas/digirust/main/README.md"
-  },
-  {
-    "name": "GitHub: naturarum/dn2-cfw",
-    "url": "https://raw.githubusercontent.com/naturarum/dn2-cfw/main/README.md"
-  },
-  {
-    "name": "GitHub: complex-ping/overtone",
-    "url": "https://raw.githubusercontent.com/complex-ping/overtone/main/README.md"
-  },
-  {
-    "name": "GitHub: armio/dn2-dt2-firmware-research",
-    "url": "https://raw.githubusercontent.com/armio/dn2-dt2-firmware-research/main/README.md"
-  },
-  {
-    "name": "GitHub: prestonjames3/dn2-preset-manager",
-    "url": "https://raw.githubusercontent.com/prestonjames3/dn2-preset-manager/main/README.md"
-  },
-  {
-    "name": "GitHub: d-huck/libdigitone",
-    "url": "https://raw.githubusercontent.com/d-huck/libdigitone/production/README.md"
-  },
-  {
-    "name": "GitHub: inmusic-software/mpc-plugin-builder-sdk",
-    "url": "https://raw.githubusercontent.com/inmusic-software/mpc-plugin-builder-sdk/main/README.md"
-  },
-  {
-    "name": "GitHub: Fannon/mpc-one-g2-qfg-bitwig-controller",
-    "url": "https://raw.githubusercontent.com/Fannon/mpc-one-g2-qfg-bitwig-controller/main/README.md"
-  },
-  {
-    "name": "GitHub: TheKikGen/MPC-LiveXplore",
-    "url": "https://raw.githubusercontent.com/TheKikGen/MPC-LiveXplore/master/README.md"
-  },
-  {
-    "name": "GitHub: liotier/AkaiMPC",
-    "url": "https://raw.githubusercontent.com/liotier/AkaiMPC/main/README.md"
-  },
-  {
-    "name": "GitHub: littletools404/404busdriver",
-    "url": "https://raw.githubusercontent.com/littletools404/404busdriver/main/README.md"
-  },
-  {
-    "name": "GitHub: pauldavisf/sp404-pattern-exporter",
-    "url": "https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/main/README.md"
-  },
-  {
-    "name": "GitHub: sp404community/SP-404MK2-shortcuts",
-    "url": "https://raw.githubusercontent.com/sp404community/SP-404MK2-shortcuts/main/README.md"
-  },
-  {
-    "name": "GitHub: Mudb0y/tallfree",
-    "url": "https://raw.githubusercontent.com/Mudb0y/tallfree/master/README.md"
-  },
-  {
-    "name": "GitHub: irpina/Sampson-Sample-Manager",
-    "url": "https://raw.githubusercontent.com/irpina/Sampson-Sample-Manager/main/README.md"
-  },
-  {
-    "name": "GitHub: kurtjcu/MPC-project-file-definitions",
-    "url": "https://raw.githubusercontent.com/kurtjcu/MPC-project-file-definitions/main/README.md"
-  },
-  {
-    "name": "GitHub: TheKikGen/MPCLiveXplore-libs",
-    "url": "https://raw.githubusercontent.com/TheKikGen/MPCLiveXplore-libs/main/README.md"
-  },
-  {
-    "name": "GitHub: p3r7/mpc-tools",
-    "url": "https://raw.githubusercontent.com/p3r7/mpc-tools/main/README.md"
-  },
-  {
-    "name": "GitHub: Akai-Preservation-Society/open-akai-research",
-    "url": "https://raw.githubusercontent.com/Akai-Preservation-Society/open-akai-research/main/README.md"
-  }
-]
+{
+  "schema_version": 2,
+  "description": "External sources monitored quarterly. Internal repository changes are already tracked by Git.",
+  "sources": [
+    {
+      "id": "http:https://www.elektron.se/support-downloads/digitone-ii",
+      "name": "Elektron Digitone II: Support & Downloads",
+      "kind": "http",
+      "url": "https://www.elektron.se/support-downloads/digitone-ii"
+    },
+    {
+      "id": "http:https://www.elektron.se/wp-content/uploads/2025/10/Digitone-2-User-Manual_ENG_OS1.10D_251022.pdf",
+      "name": "Elektron Digitone II: User Manual OS 1.10D (историческая ссылка)",
+      "kind": "http",
+      "url": "https://www.elektron.se/wp-content/uploads/2025/10/Digitone-2-User-Manual_ENG_OS1.10D_251022.pdf"
+    },
+    {
+      "id": "http:https://www.akaipro.com/mpc-one-g2/",
+      "name": "Akai MPC One G2 / MPC OS: MPC One G2",
+      "kind": "http",
+      "url": "https://www.akaipro.com/mpc-one-g2/"
+    },
+    {
+      "id": "http:https://support.akaipro.com/en/support/solutions/articles/69000879145-mpc-one-g2-frequently-asked-questions",
+      "name": "Akai MPC One G2 / MPC OS: MPC One G2 FAQ",
+      "kind": "http",
+      "url": "https://support.akaipro.com/en/support/solutions/articles/69000879145-mpc-one-g2-frequently-asked-questions"
+    },
+    {
+      "id": "http:https://www.akaipro.com/mpc-manuals/",
+      "name": "Akai MPC One G2 / MPC OS: MPC Manuals",
+      "kind": "http",
+      "url": "https://www.akaipro.com/mpc-manuals/"
+    },
+    {
+      "id": "http:https://www.akaipro.com/downloads-and-support/downloads/firmware/mpc/",
+      "name": "Akai MPC One G2 / MPC OS: MPC firmware and User Guide",
+      "kind": "http",
+      "url": "https://www.akaipro.com/downloads-and-support/downloads/firmware/mpc/"
+    },
+    {
+      "id": "http:https://cdn.inmusicbrands.com/Software/15JM26PSBC/MPC%20Standalone%20OS%20-%20User%20Guide%20-%20v3.9.pdf",
+      "name": "Akai MPC One G2 / MPC OS: MPC Standalone OS User Guide v3.9",
+      "kind": "http",
+      "url": "https://cdn.inmusicbrands.com/Software/15JM26PSBC/MPC%20Standalone%20OS%20-%20User%20Guide%20-%20v3.9.pdf"
+    },
+    {
+      "id": "http:https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/",
+      "name": "Roland SP-404MKII: Owner’s Manuals",
+      "kind": "http",
+      "url": "https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/"
+    },
+    {
+      "id": "http:https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/a418163c-182a-4b37-9d28-39fa04ee0d4b/",
+      "name": "Roland SP-404MKII: Reference Manual 5.50 HTML",
+      "kind": "http",
+      "url": "https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/a418163c-182a-4b37-9d28-39fa04ee0d4b/"
+    },
+    {
+      "id": "http:https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/4ad0cff5-c4bc-4411-80a4-60c85034395c/",
+      "name": "Roland SP-404MKII: Reference Manual 5.50 PDF",
+      "kind": "http",
+      "url": "https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/4ad0cff5-c4bc-4411-80a4-60c85034395c/"
+    },
+    {
+      "id": "http:https://static.roland.com/assets/media/pdf/SP-404MKII_eng01_W.pdf",
+      "name": "Roland SP-404MKII: Quick Start PDF",
+      "kind": "http",
+      "url": "https://static.roland.com/assets/media/pdf/SP-404MKII_eng01_W.pdf"
+    },
+    {
+      "id": "http:https://www.roland.com/global/support/by_product/sp-404mk2/support_documents/",
+      "name": "Roland SP-404MKII: Support Documents",
+      "kind": "http",
+      "url": "https://www.roland.com/global/support/by_product/sp-404mk2/support_documents/"
+    },
+    {
+      "id": "http:https://freakierfirmware.com/sp-404mk2/",
+      "name": "Freakier Firmware: Side-Piece",
+      "kind": "http",
+      "url": "https://freakierfirmware.com/sp-404mk2/"
+    },
+    {
+      "id": "github:xrcstrecords/syxgrid-digitone-ii",
+      "name": "GitHub: xrcstrecords/syxgrid-digitone-ii",
+      "kind": "github",
+      "repo": "xrcstrecords/syxgrid-digitone-ii",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:elekloader/elekloader",
+      "name": "GitHub: elekloader/elekloader",
+      "kind": "github",
+      "repo": "elekloader/elekloader",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:nzimas/digirust",
+      "name": "GitHub: nzimas/digirust",
+      "kind": "github",
+      "repo": "nzimas/digirust",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:naturarum/dn2-cfw",
+      "name": "GitHub: naturarum/dn2-cfw",
+      "kind": "github",
+      "repo": "naturarum/dn2-cfw",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:complex-ping/overtone",
+      "name": "GitHub: complex-ping/overtone",
+      "kind": "github",
+      "repo": "complex-ping/overtone",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:armio/dn2-dt2-firmware-research",
+      "name": "GitHub: armio/dn2-dt2-firmware-research",
+      "kind": "github",
+      "repo": "armio/dn2-dt2-firmware-research",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:prestonjames3/dn2-preset-manager",
+      "name": "GitHub: prestonjames3/dn2-preset-manager",
+      "kind": "github",
+      "repo": "prestonjames3/dn2-preset-manager",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:d-huck/libdigitone",
+      "name": "GitHub: d-huck/libdigitone",
+      "kind": "github",
+      "repo": "d-huck/libdigitone",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:inmusic-software/mpc-plugin-builder-sdk",
+      "name": "GitHub: inmusic-software/mpc-plugin-builder-sdk",
+      "kind": "github",
+      "repo": "inmusic-software/mpc-plugin-builder-sdk",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:fannon/mpc-one-g2-qfg-bitwig-controller",
+      "name": "GitHub: Fannon/mpc-one-g2-qfg-bitwig-controller",
+      "kind": "github",
+      "repo": "Fannon/mpc-one-g2-qfg-bitwig-controller",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:thekikgen/mpc-livexplore",
+      "name": "GitHub: TheKikGen/MPC-LiveXplore",
+      "kind": "github",
+      "repo": "TheKikGen/MPC-LiveXplore",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:liotier/akaimpc",
+      "name": "GitHub: liotier/AkaiMPC",
+      "kind": "github",
+      "repo": "liotier/AkaiMPC",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:kurtjcu/mpc-project-file-definitions",
+      "name": "GitHub: kurtjcu/MPC-project-file-definitions",
+      "kind": "github",
+      "repo": "kurtjcu/MPC-project-file-definitions",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:thekikgen/mpclivexplore-libs",
+      "name": "GitHub: TheKikGen/MPCLiveXplore-libs",
+      "kind": "github",
+      "repo": "TheKikGen/MPCLiveXplore-libs",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:p3r7/mpc-tools",
+      "name": "GitHub: p3r7/mpc-tools",
+      "kind": "github",
+      "repo": "p3r7/mpc-tools",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:akai-preservation-society/open-akai-research",
+      "name": "GitHub: Akai-Preservation-Society/open-akai-research",
+      "kind": "github",
+      "repo": "Akai-Preservation-Society/open-akai-research",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:littletools404/404busdriver",
+      "name": "GitHub: littletools404/404busdriver",
+      "kind": "github",
+      "repo": "littletools404/404busdriver",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:pauldavisf/sp404-pattern-exporter",
+      "name": "GitHub: pauldavisf/sp404-pattern-exporter",
+      "kind": "github",
+      "repo": "pauldavisf/sp404-pattern-exporter",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:sp404community/sp-404mk2-shortcuts",
+      "name": "GitHub: sp404community/SP-404MK2-shortcuts",
+      "kind": "github",
+      "repo": "sp404community/SP-404MK2-shortcuts",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:mudb0y/tallfree",
+      "name": "GitHub: Mudb0y/tallfree",
+      "kind": "github",
+      "repo": "Mudb0y/tallfree",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:irpina/sampson-sample-manager",
+      "name": "GitHub: irpina/Sampson-Sample-Manager",
+      "kind": "github",
+      "repo": "irpina/Sampson-Sample-Manager",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:iare-digital/open404",
+      "name": "GitHub: iare-digital/open404",
+      "kind": "github",
+      "repo": "iare-digital/open404",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:nickpetty/dm-404",
+      "name": "GitHub: nickpetty/dm-404",
+      "kind": "github",
+      "repo": "nickpetty/dm-404",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:klangfeld-labs/doom-os",
+      "name": "GitHub: klangfeld-labs/doom-os",
+      "kind": "github",
+      "repo": "klangfeld-labs/doom-os",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:tracelistener/sp-etc",
+      "name": "GitHub: tracelistener/SP-ETC",
+      "kind": "github",
+      "repo": "tracelistener/SP-ETC",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:danielmcc123/doom-os-midi-conductor",
+      "name": "GitHub: danielmcc123/doom-os-midi-conductor",
+      "kind": "github",
+      "repo": "danielmcc123/doom-os-midi-conductor",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    }
+  ]
+}
