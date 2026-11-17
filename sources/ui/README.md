@@ -1,0 +1,34 @@
+# Интерфейсы музыкального ПО — источники
+
+[RU](README.md) | [EN](README.en.md)
+
+Первичные источники к разделу [интерфейсов](../../docs/ui/README.md). Карточки описывают стек и его границы; они не переносят код или ассеты в этот репозиторий.
+
+## Desktop / audio plug-ins
+
+- [JUCE](juce-framework--juce.md)
+- [iPlug2](iplug2--iplug2.md)
+- [VSTGUI](steinbergmedia--vstgui.md)
+
+## Apple
+
+- [AudioKitUI](audiokit--audiokit-ui.md)
+- [AudioKit Controls](audiokit--controls.md)
+
+## Firmware, immediate-mode и инженерные UI
+
+- [LVGL](lvgl--lvgl.md)
+- [Qt for MCUs](qt--qt-for-mcus.md)
+- [Dear ImGui](ocornut--imgui.md)
+- [Nuklear](immediate-mode-ui--nuklear.md)
+- [monome norns studies](monome--norns-studies.md)
+- [monome norns UI library](monome--norns-ui.md)
+
+## Web
+
+- [AudioUI](cutoff--audio-ui.md)
+- [audio/ui Agent Skill documentation](cutoff--audio-ui-agents.md)
+- [webaudio-controls](g200kg--webaudio-controls.md)
+- [Web Audio Modules API](webaudiomodules--api.md)
+
+Каждый GitHub-источник и важная документационная страница включены в квартальный мониторинг. Уведомление — сигнал к ручной сверке, не автоматическое обновление знаний.

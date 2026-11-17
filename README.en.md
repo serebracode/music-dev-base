@@ -8,6 +8,7 @@ We store links and original notes. External repositories are not vendored or add
 
 ## Navigation
 
+- [Music-software interfaces](docs/ui/README.en.md)
 - [Source catalog](sources/README.en.md)
 - [DSP](sources/dsp/README.en.md)
 - [MIDI / SysEx](sources/midi-sysex/README.en.md)

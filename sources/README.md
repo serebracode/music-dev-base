@@ -7,6 +7,7 @@
 | [DSP](dsp/README.md) | Основы обработки сигналов |
 | [MIDI / SysEx](midi-sysex/README.md) | Спецификации и MIDI I/O |
 | [Аудиофреймворки](audio-frameworks/README.md) | Приложения, аудио I/O, API плагинов |
+| [UI музыкального ПО](ui/README.md) | Desktop, plugin, web и firmware-интерфейсы |
 | [Elektron](devices/elektron/README.md) | Официальные документы и карточки моделей |
 | [Roland](devices/roland/README.md) | Руководства и MIDI implementation |
 | [Akai](devices/akai/README.md) | Документы и поддержка устройств |

@@ -365,6 +365,151 @@
         "CHANGELOG.md",
         "LICENSE"
       ]
+    },
+    {
+      "id": "github:juce-framework/juce",
+      "name": "GitHub: juce-framework/JUCE",
+      "kind": "github",
+      "repo": "juce-framework/JUCE",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:iplug2/iplug2",
+      "name": "GitHub: iPlug2/iPlug2",
+      "kind": "github",
+      "repo": "iPlug2/iPlug2",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:steinbergmedia/vstgui",
+      "name": "GitHub: steinbergmedia/vstgui",
+      "kind": "github",
+      "repo": "steinbergmedia/vstgui",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:audiokit/audiokitui",
+      "name": "GitHub: AudioKit/AudioKitUI",
+      "kind": "github",
+      "repo": "AudioKit/AudioKitUI",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:audiokit/controls",
+      "name": "GitHub: AudioKit/Controls",
+      "kind": "github",
+      "repo": "AudioKit/Controls",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:lvgl/lvgl",
+      "name": "GitHub: lvgl/lvgl",
+      "kind": "github",
+      "repo": "lvgl/lvgl",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:ocornut/imgui",
+      "name": "GitHub: ocornut/imgui",
+      "kind": "github",
+      "repo": "ocornut/imgui",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:immediate-mode-ui/nuklear",
+      "name": "GitHub: Immediate-Mode-UI/Nuklear",
+      "kind": "github",
+      "repo": "Immediate-Mode-UI/Nuklear",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:cutoff/audio-ui",
+      "name": "GitHub: cutoff/audio-ui",
+      "kind": "github",
+      "repo": "cutoff/audio-ui",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:g200kg/webaudio-controls",
+      "name": "GitHub: g200kg/webaudio-controls",
+      "kind": "github",
+      "repo": "g200kg/webaudio-controls",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:webaudiomodules/api",
+      "name": "GitHub: webaudiomodules/api",
+      "kind": "github",
+      "repo": "webaudiomodules/api",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "http:https://doc.qt.io/QtForMCUs-2.12/",
+      "name": "Qt for MCUs 2.12 documentation",
+      "kind": "http",
+      "url": "https://doc.qt.io/QtForMCUs-2.12/"
+    },
+    {
+      "id": "http:https://monome.org/docs/norns/studies/",
+      "name": "monome norns studies",
+      "kind": "http",
+      "url": "https://monome.org/docs/norns/studies/"
+    },
+    {
+      "id": "http:https://monome.org/docs/norns/reference/lib/ui",
+      "name": "monome norns UI library reference",
+      "kind": "http",
+      "url": "https://monome.org/docs/norns/reference/lib/ui"
+    },
+    {
+      "id": "http:https://www.audio-ui.dev/docs/agents",
+      "name": "audio/ui Agent Skill documentation",
+      "kind": "http",
+      "url": "https://www.audio-ui.dev/docs/agents"
     }
   ]
 }

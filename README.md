@@ -8,6 +8,7 @@
 
 ## Навигация
 
+- [Интерфейсы музыкального ПО](docs/ui/README.md)
 - [Документация устройств](docs/devices/README.md)
 - [Квартальная проверка обновлений](maintenance/README.md)
 - [Каталог источников](sources/README.md)
