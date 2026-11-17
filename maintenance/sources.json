@@ -718,6 +718,12 @@
       "name": "KNULLI supported devices",
       "kind": "http",
       "url": "https://knulli.org/devices/"
+    },
+    {
+      "id": "http:https://tracelistener.github.io/SP-ETC/",
+      "name": "SP-ETC: published documentation and browser patcher",
+      "kind": "http",
+      "url": "https://tracelistener.github.io/SP-ETC/"
     }
   ]
 }

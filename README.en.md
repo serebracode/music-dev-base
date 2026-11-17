@@ -6,7 +6,7 @@ A personal, structured knowledge base for music-software development: DSP, plugi
 
 ## Knowledge-base state
 
-**Current as of 17 November 2026.** The base covers DSP, MIDI/SysEx, audio frameworks, UI, devices and portable Linux platforms. **77 external sources** are in quarterly monitoring; it signals changes but never updates knowledge automatically.
+**Current as of 17 November 2026.** The base covers DSP, MIDI/SysEx, audio frameworks, UI, devices and portable Linux platforms. **78 external sources** are in quarterly monitoring; it signals changes but never updates knowledge automatically.
 
 | Area | What is here | Key status |
 | --- | --- | --- |
