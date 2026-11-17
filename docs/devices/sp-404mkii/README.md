@@ -8,6 +8,7 @@
 
 - [MIDI и управление в реальном времени](midi.md) — режимы A/B, каналы, notes, CC, program change и clock.
 - [USB, проекты и форматы](usb-projects.md) — граница между официальным MIDI и исследовательскими протоколами.
+- [Альтернативные firmware и OS layers](alternative-firmware.md) — DOOM OS, forks, experiment boundaries и rollback.
 - [Исследовательские инструменты и риск](research-tools.md) — полезные проекты GitHub с доказательным статусом и правилами безопасной работы.
 - [Официальные документы](official.md).
 - [Реестр исходников](../../../sources/devices/roland/README.md).

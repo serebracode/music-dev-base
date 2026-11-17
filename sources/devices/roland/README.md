@@ -4,6 +4,10 @@
 
 [Официальные инструкции](../../../docs/devices/sp-404mkii/README.md)
 
+- [klangfeld-labs/doom-os](klangfeld-labs--doom-os.md) — Ключевой custom firmware / OS layer на stock 5.52: sequencer, piano roll, instruments, parameter locks и automation.
+- [tracelistener/SP-ETC](tracelistener--sp-etc.md) — Fork DOOM OS с Sound Generator, kits, guitar synth и MIDI; базируется на старом DOOM OS 0.6.1.
+- [danielmcc123/doom-os-midi-conductor](danielmcc123--doom-os-midi-conductor.md) — Отдельная DOOM OS-based прошивка для DIN MIDI sequencing и CC/MIDI FX.
+- [Freakier Firmware / Side-Piece](freakier-firmware--side-piece.md) — Proprietary browser-patched OS layer: multi-bus FX, LFO, ducker и Euclidean lanes.
 - [littletools404/404busdriver](littletools404--404busdriver.md) — Web MIDI-контроллер FX buses; MANUAL.md, MIDI Mode A/B. Совместимость: SP-404MKII явно указан.
 - [pauldavisf/sp404-pattern-exporter](pauldavisf--sp404-pattern-exporter.md) — USB MULTIPAD export, структура проектов/банков, checkpoints и WAV export. Совместимость: SP-404MKII явно указан; аппаратный тест здесь не выполнялся.
 - [sp404community/SP-404MK2-shortcuts](sp404community--sp-404mk2-shortcuts.md) — Парсинг таблиц PDF, JSON, переводы и публикация; README_RU.md. Совместимость: SP-404MK2; версия PDF должна быть выбрана отдельно.

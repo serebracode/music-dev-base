@@ -9,6 +9,10 @@
 | dm-404 | эмуляция firmware и инструментированная среда | исследовательская среда; свой firmware пользователь получает сам |
 | DOOM OS / Tallfree | firmware-level исследования и альтернативные сценарии | экспериментальный software/firmware слой |
 
+## Альтернативные firmware
+
+[DOOM OS](../../../sources/devices/roland/klangfeld-labs--doom-os.md) — главный найденный OS layer; он патчит stock 5.52 и добавляет sequencer, mixer, instruments, parameter locks и automation. Отдельные проекты SP-ETC, MIDI Conductor и Side-Piece нельзя считать независимыми add-ons: они выпускают собственный patched APP1 и требуют выбора одного варианта. См. [сводку](alternative-firmware.md).
+
 ## Как использовать
 
 - MIDI-автоматизацию лучше строить на официальной таблице.
