@@ -1,0 +1,22 @@
+name: Quarterly documentation updates
+on:
+  schedule:
+    - cron: '0 6 17 2,5,8,11 *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: documentation-updates
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check documentation and update tracking issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 maintenance/check_docs.py

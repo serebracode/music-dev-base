@@ -1,0 +1,13 @@
+# roland: технические источники
+
+[RU](README.md) | [EN](README.en.md)
+
+[Официальные инструкции](../../../docs/devices/sp-404mkii/README.md)
+
+- [littletools404/404busdriver](littletools404--404busdriver.md) — Web MIDI-контроллер FX buses; MANUAL.md, MIDI Mode A/B. Совместимость: SP-404MKII явно указан.
+- [pauldavisf/sp404-pattern-exporter](pauldavisf--sp404-pattern-exporter.md) — USB MULTIPAD export, структура проектов/банков, checkpoints и WAV export. Совместимость: SP-404MKII явно указан; аппаратный тест здесь не выполнялся.
+- [sp404community/SP-404MK2-shortcuts](sp404community--sp-404mk2-shortcuts.md) — Парсинг таблиц PDF, JSON, переводы и публикация; README_RU.md. Совместимость: SP-404MK2; версия PDF должна быть выбрана отдельно.
+- [Mudb0y/tallfree](mudb0y--tallfree.md) — Screen reader, firmware hooks, engine build и QEMU checks. Совместимость: SP-404MKII; README привязан к system program 5.52.
+- [irpina/Sampson-Sample-Manager](irpina--sampson-sample-manager.md) — Менеджер сэмплов; профили файлов и форматов для SP-404MKII и MPC One. Совместимость: Профили по README, ограничения G2 не подтверждены.
+
+Дата проверки: 2026-11-17. Все описания основаны на README авторов; код и оборудование не тестировались. Лицензии отдельно не проверены. Сведения о старых моделях не доказывают совместимость с текущей.

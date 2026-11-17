@@ -1,0 +1,16 @@
+# elektron: technical sources
+
+[RU](README.md) | [EN](README.en.md)
+
+[Official documentation](../../../docs/devices/digitone-ii/README.en.md)
+
+- [xrcstrecords/syxgrid-digitone-ii](xrcstrecords--syxgrid-digitone-ii.md) — Digitone II project editor: .dn2prj/.syx files, Web MIDI, kits, patterns and presets. Author lists OS 1.10E/1.11/1.12.
+- [elekloader/elekloader](elekloader--elekloader.md) — Firmware mod format, device cores and SHARC DSP developer references; Digitone II OS 1.12 is experimental.
+- [nzimas/digirust](nzimas--digirust.md) — Experimental Digitone II OS 1.12 firmware patcher, feature documentation and limitations.
+- [naturarum/dn2-cfw](naturarum--dn2-cfw.md) — Digiwerk firmware research for Digitone II OS 1.12; includes docs/DEVELOPERS.md.
+- [complex-ping/overtone](complex-ping--overtone.md) — Digitone II OS 1.12 machine, DSP and modulation patches; author documents testing limitations.
+- [armio/dn2-dt2-firmware-research](armio--dn2-dt2-firmware-research.md) — Digitone II / Digitakt II firmware research, USB audio and sample storage; exact input OS images matter.
+- [prestonjames3/dn2-preset-manager](prestonjames3--dn2-preset-manager.md) — Digitone II preset manager; README contains only a short description, maturity unknown.
+- [d-huck/libdigitone](d-huck--libdigitone.md) — Python SysEx patch decoder for the original Digitone; Digitone II compatibility is unconfirmed.
+
+Reviewed on 2026-11-17 using author READMEs. No code or hardware was tested; licenses were not audited. Claims from older models do not establish compatibility with current devices. Firmware recovery and safety claims were not independently verified.

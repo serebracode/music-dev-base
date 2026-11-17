@@ -1,0 +1,16 @@
+# elektron: технические источники
+
+[RU](README.md) | [EN](README.en.md)
+
+[Официальные инструкции](../../../docs/devices/digitone-ii/README.md)
+
+- [xrcstrecords/syxgrid-digitone-ii](xrcstrecords--syxgrid-digitone-ii.md) — Проекты .dn2prj/.syx, Web MIDI, presets/kits/patterns; автор заявляет OS 1.10E/1.11/1.12. Совместимость: Digitone II явно указан.
+- [elekloader/elekloader](elekloader--elekloader.md) — Формат модов, ядра устройств, SHARC DSP и документация разработчика. Совместимость: Digitone II OS 1.12 обозначен experimental.
+- [nzimas/digirust](nzimas--digirust.md) — Исследование и патчер прошивки; feature guide и ограничения. Совместимость: Digitone II OS 1.12 по README.
+- [naturarum/dn2-cfw](naturarum--dn2-cfw.md) — Digiwerk; docs/DEVELOPERS.md, DSP и firmware patches. Совместимость: Digitone II OS 1.12 по README.
+- [complex-ping/overtone](complex-ping--overtone.md) — Новые machines, DSP, modulation, patcher и описание проверки. Совместимость: Digitone II OS 1.12 по README.
+- [armio/dn2-dt2-firmware-research](armio--dn2-dt2-firmware-research.md) — Исследование firmware, USB audio и sample storage; явные ограничения тестирования. Совместимость: Digitone II / Digitakt II; зависит от точного OS image.
+- [prestonjames3/dn2-preset-manager](prestonjames3--dn2-preset-manager.md) — Preset Manager; README пока содержит только название и назначение. Совместимость: Digitone II; зрелость не установлена.
+- [d-huck/libdigitone](d-huck--libdigitone.md) — Python-разбор SysEx patches, ссылки на notebook; ограничения декодирования. Совместимость: Первый Digitone; совместимость с II НЕ подтверждена.
+
+Дата проверки: 2026-11-17. Все описания основаны на README авторов; код и оборудование не тестировались. Лицензии отдельно не проверены. Сведения о старых моделях не доказывают совместимость с текущей.
