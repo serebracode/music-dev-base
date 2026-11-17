@@ -16,11 +16,13 @@ We store links and original notes. External repositories are not vendored or add
 - [Device documentation: Digitone II, MPC One G2 / MPC OS, SP-404MKII](docs/devices/README.en.md)
 - [Quarterly documentation monitoring](maintenance/README.en.md)
 - [Source template (Russian)](templates/source.md)
-- [Contribution and PR workflow (Russian)](CONTRIBUTING.md)
+- [Contribution workflow (Russian)](CONTRIBUTING.md)
 - [Agent instructions (Russian)](AGENTS.md)
 
 ## Usage
 
 Choose a section, review the original source and record useful findings in a separate source card. Always specify the exact model and firmware for hardware claims. Use official manufacturer catalogs when the model or version is unknown.
 
-The initial catalog was researched on 2026-11-17. Opening a page does not validate its code, license or hardware behavior. Availability and verification limits are recorded in source cards. All substantive changes use a branch and pull request; agents do not merge automatically. Keep both README languages synchronized.
+Routine changes may be committed directly to main while preserving commit history. Use a pull request for large, experimental or disputed changes. Keep both README languages synchronized.
+
+The initial catalog was researched on 2026-11-17. Opening a page does not validate its code, license or hardware behavior. Availability and verification limits are recorded in source cards.
