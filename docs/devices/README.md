@@ -8,3 +8,4 @@
 - [Akai MPC One G2 / MPC OS](mpc-one-g2/README.md) — MIDI, проекты и разработка внешних VST2-плагинов.
 - [Roland SP-404MKII](sp-404mkii/README.md) — MIDI, USB-протоколы, проекты и инструменты.
 - [MOTU M2](motu-m2/README.md) — аудиоинтерфейс; только релевантный разработчику слой USB-аудио и измерений.
+- [Портативные Linux-платформы](../platforms/handheld-linux/README.md) — общий слой разработки и профили устройств, не смешивающие доказательства.

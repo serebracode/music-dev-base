@@ -9,6 +9,7 @@
 - [Elektron development references](devices/elektron/README.en.md)
 - [Roland development references](devices/roland/README.en.md)
 - [Akai development references](devices/akai/README.en.md)
+- [Handheld Linux platforms](platforms/handheld-linux/README.en.md)
 - [Official device documentation](../docs/devices/README.en.md)
 - [GitHub search coverage (Russian)](github-research.md)
 

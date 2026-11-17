@@ -11,6 +11,7 @@
 | [Elektron](devices/elektron/README.md) | Официальные документы и карточки моделей |
 | [Roland](devices/roland/README.md) | Руководства и MIDI implementation |
 | [Akai](devices/akai/README.md) | Документы и поддержка устройств |
+| [Handheld Linux](platforms/handheld-linux/README.md) | ARM64 Linux, аудио, portable music apps и профили устройств |
 
 Карточки содержат сведения об источнике, а не сертификат совместимости. Добавление: [инструкция](../CONTRIBUTING.md), [шаблон](../templates/source.md).
 

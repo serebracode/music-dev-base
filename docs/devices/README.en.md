@@ -8,3 +8,4 @@ Device sections are organized around the hardware. They contain standalone techn
 - [Akai MPC One G2 / MPC OS](mpc-one-g2/README.en.md) — MIDI, projects, and external VST2 plugin development.
 - [Roland SP-404MKII](sp-404mkii/README.en.md) — MIDI, USB protocols, projects, and tools.
 - [MOTU M2](motu-m2/README.en.md) — an audio interface; only the USB-audio and measurement layer relevant to developers.
+- [Handheld Linux platforms](../platforms/handheld-linux/README.en.md) — shared development layer and device profiles without mixing evidence.

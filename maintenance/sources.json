@@ -510,6 +510,214 @@
       "name": "audio/ui Agent Skill documentation",
       "kind": "http",
       "url": "https://www.audio-ui.dev/docs/agents"
+    },
+    {
+      "id": "github:torvalds/linux",
+      "name": "GitHub: torvalds/linux",
+      "kind": "github",
+      "repo": "torvalds/linux",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:christianhaitian/darkos",
+      "name": "GitHub: christianhaitian/dArkOS",
+      "kind": "github",
+      "repo": "christianhaitian/dArkOS",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:christianhaitian/kernel_5_10_226",
+      "name": "GitHub: christianhaitian/kernel_5_10_226",
+      "kind": "github",
+      "repo": "christianhaitian/kernel_5_10_226",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:bomba5/turborelic-public",
+      "name": "GitHub: bomba5/turborelic-public",
+      "kind": "github",
+      "repo": "bomba5/turborelic-public",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:paiheulevrai/choochootracker",
+      "name": "GitHub: paiheulevrai/Choochootracker",
+      "kind": "github",
+      "repo": "paiheulevrai/Choochootracker",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:etrnliam/grainbrick",
+      "name": "GitHub: ETRNLIAM/GrainBrick",
+      "kind": "github",
+      "repo": "ETRNLIAM/GrainBrick",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:philip-bos/echofield-r36s",
+      "name": "GitHub: Philip-Bos/echofield-r36s",
+      "kind": "github",
+      "repo": "Philip-Bos/echofield-r36s",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:christianhaitian/arkos",
+      "name": "GitHub: christianhaitian/arkos",
+      "kind": "github",
+      "repo": "christianhaitian/arkos",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:kidbee85-beep/trackwerk",
+      "name": "GitHub: kidbee85-beep/TrackWerk",
+      "kind": "github",
+      "repo": "kidbee85-beep/TrackWerk",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:frostmiku/pocket-synth",
+      "name": "GitHub: FrostMiKu/pocket-synth",
+      "kind": "github",
+      "repo": "FrostMiKu/pocket-synth",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:ouestlabs/audio-ui",
+      "name": "GitHub: ouestlabs/audio-ui",
+      "kind": "github",
+      "repo": "ouestlabs/audio-ui",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:sydilaxe/trimui-brick-resources",
+      "name": "GitHub: sydilaxe/Trimui-Brick-Resources",
+      "kind": "github",
+      "repo": "sydilaxe/Trimui-Brick-Resources",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:kek/nerves_system_rg40xxv",
+      "name": "GitHub: kek/nerves_system_rg40xxv",
+      "kind": "github",
+      "repo": "kek/nerves_system_rg40xxv",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:knulli-cfw/knulli.org",
+      "name": "GitHub: knulli-cfw/knulli.org",
+      "kind": "github",
+      "repo": "knulli-cfw/knulli.org",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "http:https://anbernic.com/products/rg353v-rg353vs",
+      "name": "Anbernic RG353V/RG353VS specification",
+      "kind": "http",
+      "url": "https://anbernic.com/products/rg353v-rg353vs"
+    },
+    {
+      "id": "http:https://rocknix.org/devices/anbernic/rg353pmvvs/",
+      "name": "ROCKNIX RG353 P/M/V/VS",
+      "kind": "http",
+      "url": "https://rocknix.org/devices/anbernic/rg353pmvvs/"
+    },
+    {
+      "id": "http:https://github.com/ETRNLIAM/GrainBrick/issues/16",
+      "name": "GrainBrick USB-audio issue",
+      "kind": "http",
+      "url": "https://github.com/ETRNLIAM/GrainBrick/issues/16"
+    },
+    {
+      "id": "http:https://github.com/paiheulevrai/Choochootracker/issues/112",
+      "name": "ChooChooTracker Brick Pro capture issue",
+      "kind": "http",
+      "url": "https://github.com/paiheulevrai/Choochootracker/issues/112"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/RG353V/comments/1bc9ifg/",
+      "name": "RG353V Android microphone report",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/RG353V/comments/1bc9ifg/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/RG353V/comments/zsfx29/",
+      "name": "RG353V microphone report",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/RG353V/comments/zsfx29/"
+    },
+    {
+      "id": "http:https://developer.android.com/media/platform/sharing-audio-input",
+      "name": "Android shared audio input documentation",
+      "kind": "http",
+      "url": "https://developer.android.com/media/platform/sharing-audio-input"
+    },
+    {
+      "id": "http:https://docs.kernel.org/sound/kernel-api/writing-an-alsa-driver.html",
+      "name": "Linux ALSA PCM documentation",
+      "kind": "http",
+      "url": "https://docs.kernel.org/sound/kernel-api/writing-an-alsa-driver.html"
+    },
+    {
+      "id": "http:https://knulli.org/devices/",
+      "name": "KNULLI supported devices",
+      "kind": "http",
+      "url": "https://knulli.org/devices/"
     }
   ]
 }
