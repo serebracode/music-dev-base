@@ -19,7 +19,21 @@ A personal, structured knowledge base for music-software development: DSP, plugi
 
 “Documented” means the claim occurs in a source, not that code or hardware was tested. A hardware claim always needs model + OS/firmware + version + observed result.
 
-[Open the interactive status dashboard →](dashboard/index.html)
+## Starting point for people and agents
+
+1. Read the **knowledge-base state** and select a route below.
+2. Open a device or platform profile, then its primary sources.
+3. Treat `open`, “hypothesis” and “documented” as distinct statuses; do not promote them without a test.
+4. Add a new result as an original note or source card, with model, OS/firmware, version and verification method.
+5. After a material change, update this page: state, open checks and routes.
+
+## Open-check register
+
+| ID | What is missing | Next step | Section |
+| --- | --- | --- | --- |
+| `MIC-RG353V-001` | Confirmed built-in RG353V mic recording on Linux | Run the WAV test with OS build, ALSA route and logs | [protocol](docs/platforms/handheld-linux/mic-validation.md) |
+| `MPC-G2-VST` | Install and load-test result for an external VST2 on MPC One G2 | Build, scan and test on G2 | [profile](docs/devices/mpc-one-g2/plugin-development.md) |
+| `SOURCE-LICENSES` | Permission to reuse third-party code, firmware or assets | Check a concrete LICENSE/NOTICE before import | [rules](CONTRIBUTING.md) |
 
 ## Quick routes
 
