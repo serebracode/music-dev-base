@@ -2,18 +2,20 @@
 
 [RU](README.md) | [EN](README.en.md)
 
-Official manuals and technical references, researched on 2026-11-17.
+This section distinguishes the G2 model from general MPC-family material. Its main practical focus is external plugins: MPC OS 3.10.1+ can load third-party VST2-compatible Linux shared libraries through **External Plugin Support**. That does not mean that an arbitrary desktop VST2/VST3 can be copied across unchanged.
 
-- [MPC One G2](https://www.akaipro.com/mpc-one-g2/)
-- [MPC One G2 FAQ](https://support.akaipro.com/en/support/solutions/articles/69000879145-mpc-one-g2-frequently-asked-questions)
-- [MPC Manuals](https://www.akaipro.com/mpc-manuals/)
-- [MPC firmware and User Guide](https://www.akaipro.com/downloads-and-support/downloads/firmware/mpc/)
-- [MPC Standalone OS User Guide v3.9](https://cdn.inmusicbrands.com/Software/15JM26PSBC/MPC%20Standalone%20OS%20-%20User%20Guide%20-%20v3.9.pdf)
+## Knowledge map
 
-## Versions and limitations
+- [MPC plugin development](plugin-development.md) — ABI, two ARM architectures, manifest, UI, Q-Links, state, CPU, and a safe development loop.
+- [Plugin Builder SDK route](plugin-builder-sdk.md) — the minimal path from C++/DSP to an SD/USB package.
+- [MIDI, projects and formats](project-and-midi.md) — material separate from the SDK and facts not yet verified for G2.
+- [Official documents](official.md) — version and primary-source register.
+- [Sources and tools](../../../sources/devices/akai/README.en.md).
 
-MPC One G2 is a distinct model. Use its official FAQ and model manual, not a first-generation MPC One guide. The manuals page exposes limited HTML to automated readers. The v3.9 standalone manual is a historical version reference; extraction exceeded the tool size limit. It does not establish the latest OS or G2 compatibility. Standalone and Desktop documentation differ.
+## Compatibility boundary
 
-The user's installed firmware is unknown. No hardware was tested, and redistribution terms were not audited. We store links, not third-party PDF copies.
+The official [MPC Plugin SDK README](https://github.com/inmusic-software/mpc-plugin-builder-sdk) explicitly lists **MPC One** and **One+** as 32-bit targets, but does not name MPC One G2. G2 is therefore marked *hardware verification required*: build and run an example on the actual device before claiming support.
 
-[Community technical projects](../../../sources/devices/akai/README.en.md)
+## Safety
+
+An external plugin runs inside the MPC application process: a defect may freeze or restart the device. Save projects, use a copy of the drive, and begin with the host simulator and SDK examples. Do not install unknown binaries or present untested code as G2-compatible.

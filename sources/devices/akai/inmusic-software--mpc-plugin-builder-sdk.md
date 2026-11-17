@@ -1,25 +1,23 @@
 # inmusic-software/mpc-plugin-builder-sdk
 
 - **URL:** https://github.com/inmusic-software/mpc-plugin-builder-sdk
-- **Автор / организация:** inmusic-software
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/akai; development, protocols, tools
-- **Задача:** SDK: framework, DSP, cross-compilation, host simulator, UI и packaging; README требует OS >=3.10.1 и External Plugin Support.
-- **Краткое содержание:** SDK: framework, DSP, cross-compilation, host simulator, UI и packaging; README требует OS >=3.10.1 и External Plugin Support.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA c74c12db62f40afba69bb4cfb0b368893ef9635d. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** Семейство MPC, две архитектуры; MPC One G2 явно не перечислен в прочитанном README — сверить target
-- **Связанные записи:** [раздел](README.md)
+- **Автор / организация:** inmusic-software (GitHub Organization)
+- **Тип:** открытый MPC Plugin SDK; MIT по README.
+- **Раздел и теги:** devices/akai; MPC, VST2 ABI, C++, DSP, ARM cross-compilation, UI, packaging.
+- **Задача:** создавать instrument/effect plugins для MPC standalone.
+- **Статус знаний:** первичный источник от организации inMusic по признаку владельца GitHub-репозитория; всё равно сверять release/лицензию перед применением.
+- **Дата и способ проверки:** 2026-11-17; прочитаны README.md (`c74c12db62f40afba69bb4cfb0b368893ef9635d`), GETTING_STARTED.md (`3290e14a0cd308774c90a595ab2360ef79454204`) и docs/overview.md (`911cbdafaafdee4ac649d863f877aefcc42107eb`).
+- **Версия / условия:** MPC OS >= 3.10.1; включить Preferences → Enhancements (Beta) → Enable Enhancements и External Plugin Support.
+- **Совместимость:** SDK явно перечисляет MPC One и One+ в ARM32 group, но не называет MPC One G2. G2 — hardware verification required.
+- **Лицензия:** MIT, без кода Steinberg VST SDK по README; проверять LICENSE и лицензии переносимого DSP-кода.
+- **Риск:** plugin загружается внутри процесса MPC; баг может freeze/restart устройство, сторонние плагины не поддерживаются inMusic.
 
-## Полезные детали
+## Полезное
 
-SDK: framework, DSP, cross-compilation, host simulator, UI и packaging; README требует OS >=3.10.1 и External Plugin Support.
+SDK даёт C++ framework, DSP blocks, ARM32/ARM64 build, host simulator, JSON UI/Q-Links, validator и packager. Пакет устанавливается как каталог в `VST2 Plugins` на SD/USB.
 
-## Ограничения и следующий шаг
+## Связь
 
-Семейство MPC, две архитектуры; MPC One G2 явно не перечислен в прочитанном README — сверить target. Заявления авторов о восстановлении устройства или безопасности прошивки не проверялись. Это ссылка для изучения, не инструкция к установке. Сверить документацию, точную версию, лицензию и аппаратные проверки прежде чем применять результат.
+- [Разработка плагинов для MPC](../../../docs/devices/mpc-one-g2/plugin-development.md)
+- [Практический маршрут SDK](../../../docs/devices/mpc-one-g2/plugin-builder-sdk.md)
+- [индекс Akai](README.md)

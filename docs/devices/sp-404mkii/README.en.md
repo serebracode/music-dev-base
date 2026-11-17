@@ -2,18 +2,20 @@
 
 [RU](README.md) | [EN](README.en.md)
 
-Official manuals and technical references, researched on 2026-11-17.
+The SP-404MKII technical section separates three layers: Roland's published MIDI interface, project/storage formats, and unofficial USB/firmware research. They must not be conflated.
 
-- [Owner’s Manuals](https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/)
-- [Reference Manual 5.50 HTML](https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/a418163c-182a-4b37-9d28-39fa04ee0d4b/)
-- [Reference Manual 5.50 PDF](https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/4ad0cff5-c4bc-4411-80a4-60c85034395c/)
-- [Quick Start PDF](https://static.roland.com/assets/media/pdf/SP-404MKII_eng01_W.pdf)
-- [Support Documents](https://www.roland.com/global/support/by_product/sp-404mk2/support_documents/)
+## Knowledge map
 
-## Versions and limitations
+- [MIDI and real-time control](midi.md) — modes A/B, channels, notes, CC, program change, and clock.
+- [USB, projects and formats](usb-projects.md) — the boundary between official MIDI and research protocols.
+- [Research tools and risk](research-tools.md) — GitHub projects, their evidence status, and safe handling.
+- [Official documents](official.md).
+- [Source register](../../../sources/devices/roland/README.en.md).
 
-The official manuals index lists Reference Manual 5.50, Quick Start, App User’s Guide, shortcuts and integration guides. Version 5.50 describes the manual; the installed firmware has not been identified. Do not substitute the older 1.13 web manual.
+## Core rule
 
-The user's installed firmware is unknown. No hardware was tested, and redistribution terms were not audited. We store links, not third-party PDF copies.
+Roland's version-5 manual publishes a MIDI chart but marks System Exclusive unsupported. A desktop app or a reverse-engineered USB tool does not turn that USB protocol into an official SysEx API. Memory, firmware, and write experiments belong to an experimental, backup-first layer.
 
-[Community technical projects](../../../sources/devices/roland/README.en.md)
+## Version boundary
+
+As of 2026-11-17, the official MIDI chart found is dated 2025-07-01 and marked Version 5. Verify controls, effect numbers, and behaviour against the installed firmware rather than carrying values forward from v1–v4 manuals without qualification.

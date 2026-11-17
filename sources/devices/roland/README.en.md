@@ -8,6 +8,8 @@
 - [pauldavisf/sp404-pattern-exporter](pauldavisf--sp404-pattern-exporter.md) — SP-404MKII USB MULTIPAD export, project/bank structure, checkpoints and WAV workflows.
 - [sp404community/SP-404MK2-shortcuts](sp404community--sp-404mk2-shortcuts.md) — SP-404MK2 PDF shortcut extraction, JSON, translation and publishing; includes Russian README.
 - [Mudb0y/tallfree](mudb0y--tallfree.md) — SP-404MKII screen reader, firmware hooks, engine builds and QEMU checks; README targets system program 5.52.
+- [iare-digital/open404](iare-digital--open404.md) — USB CDC-ACM/protocol toolkit, backups and formats; community reverse engineering, with firmware 5.51 claimed in its README.
+- [nickpetty/dm-404](nickpetty--dm-404.md) — QEMU-based research environment and VST3 link; users supply their own System Program 5.52.
 - [irpina/Sampson-Sample-Manager](irpina--sampson-sample-manager.md) — Sample manager with SP-404MKII and MPC One profiles; G2 constraints unverified.
 
 Reviewed on 2026-11-17 using author READMEs. No code or hardware was tested; licenses were not audited. Claims from older models do not establish compatibility with current devices. Firmware recovery and safety claims were not independently verified.

@@ -4,7 +4,7 @@
 
 [Официальные инструкции](../../../docs/devices/mpc-one-g2/README.md)
 
-- [inmusic-software/mpc-plugin-builder-sdk](inmusic-software--mpc-plugin-builder-sdk.md) — SDK: framework, DSP, cross-compilation, host simulator, UI и packaging; README требует OS >=3.10.1 и External Plugin Support. Совместимость: Семейство MPC, две архитектуры; MPC One G2 явно не перечислен в прочитанном README — сверить target.
+- [inmusic-software/mpc-plugin-builder-sdk](inmusic-software--mpc-plugin-builder-sdk.md) — Plugin Builder SDK: C++/DSP, ARM32/ARM64 builds, host simulator, UI/Q-Links и packaging. Требует OS >=3.10.1 и External Plugin Support; MPC One G2 в списке целей не назван, нужна аппаратная проверка.
 - [Fannon/mpc-one-g2-qfg-bitwig-controller](fannon--mpc-one-g2-qfg-bitwig-controller.md) — JavaScript-контроллер Bitwig, MIDI pads, Q-Link, deduping. Совместимость: MPC One G2 явно указан.
 - [TheKikGen/MPC-LiveXplore](thekikgen--mpc-livexplore.md) — Wiki, Linux/firmware exploration, mpcimg и ссылки на библиотеки. Совместимость: Live/X/Force/One; перенос выводов на G2 не подтверждён.
 - [liotier/AkaiMPC](liotier--akaimpc.md) — Парсинг/генерация .progression и примеры MIDI .xpm. Совместимость: MPC family; G2 не проверен.

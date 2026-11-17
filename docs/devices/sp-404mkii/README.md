@@ -2,18 +2,20 @@
 
 [RU](README.md) | [EN](README.en.md)
 
-Официальные инструкции и технические документы. Дата поиска: 2026-11-17.
+Технический раздел по SP-404MKII строится вокруг трёх разных слоёв: опубликованный Roland MIDI-интерфейс, формат/хранилище проектов и неофициальные USB/firmware-исследования. Их нельзя смешивать.
 
-- [Owner’s Manuals](https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/) — Страница открыта: Reference Manual Version 5.50, Quick Start, App User’s Guide, Shortcut List и руководства интеграций.
-- [Reference Manual 5.50 HTML](https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/a418163c-182a-4b37-9d28-39fa04ee0d4b/) — Официальная ссылка со страницы руководств; открыта.
-- [Reference Manual 5.50 PDF](https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/4ad0cff5-c4bc-4411-80a4-60c85034395c/) — Официальная страница загрузки; открыта. Не путать версию руководства с установленной прошивкой.
-- [Quick Start PDF](https://static.roland.com/assets/media/pdf/SP-404MKII_eng01_W.pdf) — Найден официальный PDF для начальной настройки.
-- [Support Documents](https://www.roland.com/global/support/by_product/sp-404mk2/support_documents/) — Документы по установке и подключению приложения.
+## Карта знаний
 
-## Версии и ограничения
+- [MIDI и управление в реальном времени](midi.md) — режимы A/B, каналы, notes, CC, program change и clock.
+- [USB, проекты и форматы](usb-projects.md) — граница между официальным MIDI и исследовательскими протоколами.
+- [Исследовательские инструменты и риск](research-tools.md) — полезные проекты GitHub с доказательным статусом и правилами безопасной работы.
+- [Официальные документы](official.md).
+- [Реестр исходников](../../../sources/devices/roland/README.md).
 
-Использовать Reference Manual с учётом версии устройства. Старый HTML manual для OS 1.13 не считать текущим. Протокол обмена приложения и MIDI implementation — разные источники.
+## Главный принцип
 
-Язык источников: английский. Лицензии и право на распространение PDF не проверены; здесь хранятся ссылки и собственные описания. На оборудовании ничего не проверялось.
+Руководство Roland для firmware/manual version 5 публикует MIDI chart, но помечает System Exclusive как не поддерживаемый. Наличие desktop app либо reverse-engineered USB-инструмента не превращает USB-протокол в официальный SysEx API. Любое исследование памяти, firmware или записи в устройство — экспериментальный слой с backup first.
 
-[Технические проекты GitHub](../../../sources/devices/roland/README.md)
+## Версионная граница
+
+На 2026-11-17 найден официальный MIDI chart с датой 2025-07-01 и Version 5. Поля, номера effects и поведение надо сверять с установленной прошивкой, а не переносить из старых v1–v4 manual без пометки.
