@@ -1,0 +1,20 @@
+# akai: technical sources
+
+[RU](README.md) | [EN](README.en.md)
+
+[Official documentation](../../../docs/devices/mpc-one-g2/README.en.md)
+
+- [inmusic-software/mpc-plugin-builder-sdk](inmusic-software--mpc-plugin-builder-sdk.md) — Plugin SDK with DSP helpers, cross compilation, host simulator, UI and packaging. README requires OS 3.10.1+ and External Plugin Support; One G2 is not explicitly named in the reviewed list.
+- [Fannon/mpc-one-g2-qfg-bitwig-controller](fannon--mpc-one-g2-qfg-bitwig-controller.md) — Bitwig JavaScript controller specifically for MPC One G2: pads, Q-Link and MIDI deduping.
+- [TheKikGen/MPC-LiveXplore](thekikgen--mpc-livexplore.md) — Linux and firmware research for Live/X/Force/One, wiki and mpcimg tools; G2 applicability unconfirmed.
+- [liotier/AkaiMPC](liotier--akaimpc.md) — .progression parsing/generation and MIDI .xpm examples; One G2 compatibility unverified.
+
+Reviewed on 2026-11-17 using author READMEs. No code or hardware was tested; licenses were not audited. Claims from older models do not establish compatibility with current devices. Firmware recovery and safety claims were not independently verified.
+
+- [kurtjcu/MPC-project-file-definitions](kurtjcu--mpc-project-file-definitions.md) — XPJ format research for firmware 3.7+, based on 18 projects; explicitly incomplete, with unconfirmed fields.
+
+- [TheKikGen/MPCLiveXplore-libs](thekikgen--mpclivexplore-libs.md) — MIDI routing, ALSA public/private ports, controller protocol exploration and LD_PRELOAD libraries; G2 support unverified.
+
+- [p3r7/mpc-tools](p3r7--mpc-tools.md) — CLI tools and a Kaitai MPC2000XL PGM definition; legacy reference, not a One G2 format specification.
+
+- [Akai-Preservation-Society/open-akai-research](akai-preservation-society--open-akai-research.md) — Memory maps, boot paths and formats for vintage MPC/S-series hardware; background context, not G2 documentation.

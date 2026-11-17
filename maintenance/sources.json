@@ -1,0 +1,134 @@
+[
+  {
+    "name": "Elektron Digitone II: Support & Downloads",
+    "url": "https://www.elektron.se/support-downloads/digitone-ii"
+  },
+  {
+    "name": "Elektron Digitone II: User Manual OS 1.10D (историческая ссылка)",
+    "url": "https://www.elektron.se/wp-content/uploads/2025/10/Digitone-2-User-Manual_ENG_OS1.10D_251022.pdf"
+  },
+  {
+    "name": "Akai MPC One G2 / MPC OS: MPC One G2",
+    "url": "https://www.akaipro.com/mpc-one-g2/"
+  },
+  {
+    "name": "Akai MPC One G2 / MPC OS: MPC One G2 FAQ",
+    "url": "https://support.akaipro.com/en/support/solutions/articles/69000879145-mpc-one-g2-frequently-asked-questions"
+  },
+  {
+    "name": "Akai MPC One G2 / MPC OS: MPC Manuals",
+    "url": "https://www.akaipro.com/mpc-manuals/"
+  },
+  {
+    "name": "Akai MPC One G2 / MPC OS: MPC firmware and User Guide",
+    "url": "https://www.akaipro.com/downloads-and-support/downloads/firmware/mpc/"
+  },
+  {
+    "name": "Akai MPC One G2 / MPC OS: MPC Standalone OS User Guide v3.9",
+    "url": "https://cdn.inmusicbrands.com/Software/15JM26PSBC/MPC%20Standalone%20OS%20-%20User%20Guide%20-%20v3.9.pdf"
+  },
+  {
+    "name": "Roland SP-404MKII: Owner’s Manuals",
+    "url": "https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/"
+  },
+  {
+    "name": "Roland SP-404MKII: Reference Manual 5.50 HTML",
+    "url": "https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/a418163c-182a-4b37-9d28-39fa04ee0d4b/"
+  },
+  {
+    "name": "Roland SP-404MKII: Reference Manual 5.50 PDF",
+    "url": "https://www.roland.com/global/support/by_product/sp-404mk2/owners_manuals/4ad0cff5-c4bc-4411-80a4-60c85034395c/"
+  },
+  {
+    "name": "Roland SP-404MKII: Quick Start PDF",
+    "url": "https://static.roland.com/assets/media/pdf/SP-404MKII_eng01_W.pdf"
+  },
+  {
+    "name": "Roland SP-404MKII: Support Documents",
+    "url": "https://www.roland.com/global/support/by_product/sp-404mk2/support_documents/"
+  },
+  {
+    "name": "GitHub: xrcstrecords/syxgrid-digitone-ii",
+    "url": "https://raw.githubusercontent.com/xrcstrecords/syxgrid-digitone-ii/main/README.md"
+  },
+  {
+    "name": "GitHub: elekloader/elekloader",
+    "url": "https://raw.githubusercontent.com/elekloader/elekloader/main/README.md"
+  },
+  {
+    "name": "GitHub: nzimas/digirust",
+    "url": "https://raw.githubusercontent.com/nzimas/digirust/main/README.md"
+  },
+  {
+    "name": "GitHub: naturarum/dn2-cfw",
+    "url": "https://raw.githubusercontent.com/naturarum/dn2-cfw/main/README.md"
+  },
+  {
+    "name": "GitHub: complex-ping/overtone",
+    "url": "https://raw.githubusercontent.com/complex-ping/overtone/main/README.md"
+  },
+  {
+    "name": "GitHub: armio/dn2-dt2-firmware-research",
+    "url": "https://raw.githubusercontent.com/armio/dn2-dt2-firmware-research/main/README.md"
+  },
+  {
+    "name": "GitHub: prestonjames3/dn2-preset-manager",
+    "url": "https://raw.githubusercontent.com/prestonjames3/dn2-preset-manager/main/README.md"
+  },
+  {
+    "name": "GitHub: d-huck/libdigitone",
+    "url": "https://raw.githubusercontent.com/d-huck/libdigitone/production/README.md"
+  },
+  {
+    "name": "GitHub: inmusic-software/mpc-plugin-builder-sdk",
+    "url": "https://raw.githubusercontent.com/inmusic-software/mpc-plugin-builder-sdk/main/README.md"
+  },
+  {
+    "name": "GitHub: Fannon/mpc-one-g2-qfg-bitwig-controller",
+    "url": "https://raw.githubusercontent.com/Fannon/mpc-one-g2-qfg-bitwig-controller/main/README.md"
+  },
+  {
+    "name": "GitHub: TheKikGen/MPC-LiveXplore",
+    "url": "https://raw.githubusercontent.com/TheKikGen/MPC-LiveXplore/master/README.md"
+  },
+  {
+    "name": "GitHub: liotier/AkaiMPC",
+    "url": "https://raw.githubusercontent.com/liotier/AkaiMPC/main/README.md"
+  },
+  {
+    "name": "GitHub: littletools404/404busdriver",
+    "url": "https://raw.githubusercontent.com/littletools404/404busdriver/main/README.md"
+  },
+  {
+    "name": "GitHub: pauldavisf/sp404-pattern-exporter",
+    "url": "https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/main/README.md"
+  },
+  {
+    "name": "GitHub: sp404community/SP-404MK2-shortcuts",
+    "url": "https://raw.githubusercontent.com/sp404community/SP-404MK2-shortcuts/main/README.md"
+  },
+  {
+    "name": "GitHub: Mudb0y/tallfree",
+    "url": "https://raw.githubusercontent.com/Mudb0y/tallfree/master/README.md"
+  },
+  {
+    "name": "GitHub: irpina/Sampson-Sample-Manager",
+    "url": "https://raw.githubusercontent.com/irpina/Sampson-Sample-Manager/main/README.md"
+  },
+  {
+    "name": "GitHub: kurtjcu/MPC-project-file-definitions",
+    "url": "https://raw.githubusercontent.com/kurtjcu/MPC-project-file-definitions/main/README.md"
+  },
+  {
+    "name": "GitHub: TheKikGen/MPCLiveXplore-libs",
+    "url": "https://raw.githubusercontent.com/TheKikGen/MPCLiveXplore-libs/main/README.md"
+  },
+  {
+    "name": "GitHub: p3r7/mpc-tools",
+    "url": "https://raw.githubusercontent.com/p3r7/mpc-tools/main/README.md"
+  },
+  {
+    "name": "GitHub: Akai-Preservation-Society/open-akai-research",
+    "url": "https://raw.githubusercontent.com/Akai-Preservation-Society/open-akai-research/main/README.md"
+  }
+]
