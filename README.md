@@ -42,8 +42,8 @@
 | --- | --- | --- |
 | **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui | основной пул доноров; сохранить notices и проверить dependencies |
 | **Copyleft** | BrickWorld, TrackWerk | только GPL-compatible продукты |
-| **Conditional** | PolyBrik, JUCE modules | AGPLv3 либо commercial licence; examples — ISC |
-| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources | собственный код закрыт; реализацию не копировать |
+| **Conditional** | PolyBrik, JUCE modules | mixed/component-specific terms; сверить лицензионную карту |
+| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources | закрытый код или неподтверждённая лицензия; реализацию не копировать |
 
 > [!IMPORTANT]
 > Наличие исходников не означает разрешение на перенос. Проверяются LICENSE на pinned commit, file headers, dependencies, fonts, samples и assets.
