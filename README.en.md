@@ -6,10 +6,11 @@ A personal, structured knowledge base for music-software development: DSP, plugi
 
 ## Knowledge-base state
 
-**Current as of 17 November 2026.** The base covers DSP, MIDI/SysEx, audio frameworks, UI, devices and portable Linux platforms. **84 external sources** are in quarterly monitoring; it signals changes but never updates knowledge automatically.
+**Current as of 18 November 2026.** The base covers DSP, MIDI/SysEx, audio frameworks, UI, software examples by platform, devices and portable Linux platforms. **84 external sources** are in quarterly monitoring; it signals changes but never updates knowledge automatically.
 
 | Area | What is here | Key status |
 | --- | --- | --- |
+| [Software examples by platform](docs/software-examples/README.en.md) | desktop plug-ins, Apple, web, MPC, norns, SP-404MKII and handheld Linux | unified matrix; GrainBrick updated to Beta 2.0 |
 | [Interfaces](docs/ui/README.en.md) | desktop/plugin, web, firmware, norns and stack selection | principles and primary sources |
 | [Digitone II](docs/devices/digitone-ii/README.en.md) | documentation, SysEx, tools and research | firmware-version dependent |
 | [MPC One G2 / MPC OS](docs/devices/mpc-one-g2/README.en.md) | MIDI, projects, external VST2 plugin SDK | G2 compatibility needs hardware testing |
@@ -39,6 +40,7 @@ A personal, structured knowledge base for music-software development: DSP, plugi
 
 | Goal | Go to |
 | --- | --- |
+| Find a software or architecture example for a target platform | [Music-software examples by platform](docs/software-examples/README.en.md) |
 | Find DSP, MIDI/SysEx, a plugin API or an individual source | [Source catalog](sources/README.en.md) |
 | Design VST/AU/web/firmware UI | [Music-software interfaces](docs/ui/README.en.md) |
 | Develop for a portable ARM/Linux device | [Handheld Linux platforms](docs/platforms/handheld-linux/README.en.md) |
@@ -51,6 +53,7 @@ A personal, structured knowledge base for music-software development: DSP, plugi
 
 ### Topics and sources
 
+- [Music-software examples by platform](docs/software-examples/README.en.md)
 - [DSP](sources/dsp/README.en.md)
 - [MIDI / SysEx](sources/midi-sysex/README.en.md)
 - [Audio frameworks and plugin APIs](sources/audio-frameworks/README.en.md)

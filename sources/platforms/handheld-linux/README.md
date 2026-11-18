@@ -16,7 +16,7 @@
 ## Apps и device reports
 
 - [ChooChooTracker manual](choochootracker--manual.md), [SDL capture](choochootracker--sdl-capture.md), [Brick Pro issue](choochootracker--brick-pro-issue.md), [license](choochootracker--license.md)
-- [GrainBrick](grainbrick--readme.md), [USB-audio issue](grainbrick--usb-audio-issue.md)
+- [GrainBrick README](grainbrick--readme.md), [Beta 2.0 release](grainbrick--2.0-release.md), [USB-audio issue](grainbrick--usb-audio-issue.md)
 - [ECHOFIELD](echofield--readme.md), [license](echofield--license.md)
 - [TrackWerk](trackwerk--readme.md), [Pocket Synth](pocket-synth--readme.md)
 - [TrimUI Brick Resources](trimui--resources.md), [Nerves RG40XX V](nerves--rg40xxv.md)
@@ -27,4 +27,4 @@
 - [audio/ui](audio-ui--repo.md)
 - [norns UI library](norns--ui.md)
 
-Все устойчивые external sources добавлены в квартальный мониторинг. Мониторинг не доказывает работу приложения, аудиоввода или совместимость.
+Все устойчивые external sources добавлены в квартальный мониторинг. Для GrainBrick достаточно одной repository-записи: она отслеживает latest release/tag и ключевые файлы; immutable-карточка конкретного релиза не требует отдельного дублирующего monitor target. Мониторинг не доказывает работу приложения, аудиоввода или совместимость.

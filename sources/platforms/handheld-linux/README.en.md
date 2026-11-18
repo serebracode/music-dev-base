@@ -12,8 +12,8 @@ Primary sources for the [handheld Linux platform](../../../docs/platforms/handhe
 
 ## Apps, reports and UI
 
-- [ChooChooTracker](choochootracker--manual.md), [RG353V hardware report](reddit--choochootracker-mic-test.md), [GrainBrick](grainbrick--readme.md), [ECHOFIELD](echofield--readme.md), [TrackWerk](trackwerk--readme.md), [Pocket Synth](pocket-synth--readme.md)
+- [ChooChooTracker](choochootracker--manual.md), [RG353V hardware report](reddit--choochootracker-mic-test.md), [GrainBrick README](grainbrick--readme.md), [Beta 2.0 release](grainbrick--2.0-release.md), [ECHOFIELD](echofield--readme.md), [TrackWerk](trackwerk--readme.md), [Pocket Synth](pocket-synth--readme.md)
 - [TrimUI Brick Resources](trimui--resources.md), [Nerves RG40XX V](nerves--rg40xxv.md)
 - [audio/ui](audio-ui--repo.md), [norns UI](norns--ui.md)
 
-All durable external sources are in quarterly monitoring. Monitoring does not establish application, audio-input or compatibility behaviour.
+All durable external sources are in quarterly monitoring. One repository entry is sufficient for GrainBrick because it tracks the latest release/tag and key files; the immutable card for a specific release does not need a duplicate monitor target. Monitoring does not establish application, audio-input or compatibility behaviour.

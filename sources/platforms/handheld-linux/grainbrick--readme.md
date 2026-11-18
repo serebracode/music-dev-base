@@ -2,24 +2,24 @@
 
 - **URL:** https://github.com/ETRNLIAM/GrainBrick/blob/main/README.md
 - **Автор / организация:** ETRNLIAM
-- **Тип:** README
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** Internal mic для Original TrimUI Brick + KNULLI, Python/Pygame/NumPy; не RG353V, исходники закрыты.
+- **Тип:** README проекта
+- **Раздел и теги:** handheld Linux, KNULLI, granular synthesis, live audio, MIDI
+- **Задача:** фиксировать текущую область приложения, подтверждённые цели и границы переносимости.
+- **Краткое содержание:** GrainBrick Beta 2.0 — экспериментальный granular sound instrument для Linux-based handheld consoles. README перечисляет LIVE MODE, RHYTHM, расширенный ORBIX, wavetable oscillators, tempo и MIDI; tested devices — Original TrimUI Brick и Anbernic RG40XXV на KNULLI.
 - **Статус знаний:** по документации
 - **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
+- **Дата проверки:** 2026-11-18
+- **Способ и результат проверки:** README и метаданные репозитория прочитаны через GitHub; код, release asset, firmware и команды не запускались.
+- **Версия / tag / commit:** README указывает current release Beta 2.0; точный проверенный релиз вынесен в [отдельную карточку](grainbrick--2.0-release.md).
+- **Лицензия / условия:** приложение бесплатно для скачивания, но его original application code сейчас не лицензирован как open source; bundled third-party notices и required source materials находятся в release ZIP.
+- **Язык / платформы / зависимости:** Linux handheld consoles; подтверждены Original TrimUI Brick + KNULLI и Anbernic RG40XXV + KNULLI; hardware-specific USB audio и BLE MIDI зависят от ОС и периферии.
+- **Устройство / прошивка / транспорт:** KNULLI; другие handheld могут работать, но exact Beta 2.0 на них не валидирована.
+- **Связанные записи:** [релиз 2.0](grainbrick--2.0-release.md), [каталог handheld-источников](README.md), [примеры по платформам](../../../docs/software-examples/README.md)
 
 ## Полезные детали
 
-Источник используется только для утверждения, явно описанного в кратком содержании. Он не доказывает совместимость соседней модели, другой ОС или другой версии firmware.
+Beta 2.0 устанавливается отдельно от Beta 1.0.1. Перед удалением старой версии README требует сохранить пользовательские projects, samples, recordings и settings. Для установки нужен прикреплённый release ZIP, а не автоматически созданный GitHub source archive.
 
 ## Ограничения и следующий шаг
 
-Перед практическим применением сверить текущую версию/commit, лицензию и результат на конкретной модели + OS build. Не копировать чужие code, firmware, binary, assets или документацию целиком без отдельного разрешения.
+Не считать заявленную совместимость переносимой на RG353V или другую модель. Для новой цели отдельно проверить OS build, architecture/ABI, input mapping, display, audio input/output, latency, MIDI и сохранение данных. Не копировать закрытый код, binary или assets без разрешения.
