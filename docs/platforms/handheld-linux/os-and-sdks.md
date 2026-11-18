@@ -26,3 +26,14 @@ Android полезен как независимый контрольный пу
 ChooChooTracker, GrainBrick, ECHOFIELD, TrackWerk и Pocket Synth — не «совместимые приложения», а examples с разными доказательствами: исходники, заявленные targets, лицензии и hardware reports. Перед переносом создать matrix `device × OS build × app commit × audio input/output × result`.
 
 Источник: [Android audio input](../../../sources/platforms/handheld-linux/android--audio-input.md), [ALSA](../../../sources/platforms/handheld-linux/linux--alsa-pcm.md), [KNULLI devices](../../../sources/platforms/handheld-linux/knulli--supported-devices.md), [ArkOS wiki](../../../sources/platforms/handheld-linux/arkos--wiki.md).
+
+## SDK и системные пути
+
+| Путь | Подтверждено | Граница |
+| --- | --- | --- |
+| Handkit | MIT, reproducible ARM64 toolchain, SDL3, packaging; Brick Pro/NextUI tested | обычный Brick и Anbernic H700 targets в README помечены untested; ArkOS требует другой glibc baseline |
+| TortOS / Buildroot | реальный минимальный OS path и installer для Brick | installer и OS — разные артефакты; package licences и exact release проверять отдельно |
+| TurboRelic / Yocto | глубокая RG353V system work и public audio configs | Reddit report не заменяет pinned repository evidence |
+| stock/NextUI application | приложения могут поставляться без новой ОС | runtime, bundled libasound, ABI и launcher behaviour принадлежат exact firmware |
+
+Для первого музыкального прототипа предпочтителен application-level route с reproducible toolchain. Собственная OS оправдана только когда требуются контролируемые boot, drivers, scheduling или appliance behaviour.
