@@ -28,6 +28,13 @@
 | TrackWerk | GPL-3.0-or-later по README | B | multitrack workflow и handheld/Android architecture | перед переносом проверить LICENSE; derivative distribution должна выполнять GPL |
 | JUCE examples | ISC | A для examples | отдельные учебные examples | не переносить это разрешение на JUCE modules |
 | JUCE modules | AGPLv3 или commercial JUCE licence | C | full desktop/mobile/plugin framework | AGPL подходит только совместимому open-source сценарию; иначе нужна commercial licence |
+| Handkit | MIT на commit 75d0e6825005f86356afb581b178b69d17173098 | A | SDL3 handheld SDK, reproducible toolchain, controls и packaging | проверить licenses Conan/SDL/toolchain dependencies и target support |
+| TortOS Installer | GPL-3.0-or-later; версии до 2.0.0 были MIT | B | installer/update workflow и SD-card safety | не переносить лицензию installer на саму OS и её Buildroot packages |
+| PolyBrik | mixed: Tracker CE terms, proprietary synth/DSP archives, Apache presets, sample/dependency licences | C | platform layer, UI adaptation и patch isolation | whole-product clone restrictions; выбирать только конкретные компоненты после per-file audit |
+| EUCLIDTRACK | root LICENSE не найден | D | button-first synth UI, scenes/macros/modulation patterns | код и assets не копировать до явной лицензии |
+| M8Tape | root LICENSE не найден | D | multichannel-capture architecture и test cases | использовать как design reference; device capture ещё не подтверждён |
+| TrimUI Brick Resources / brickio | root LICENSE не найден | D | audio/MIDI enumeration, performance logging, hardware integration | перспективный reference, но не donor до выяснения прав |
+| trimui-fixes | root LICENSE не найден | D | маленький воспроизводимый USB routing workaround | идея/diagnostics допустимы; код не копировать без разрешения |
 | GrainBrick application | собственный код закрыт | D | продуктовые идеи, interaction и test cases | реализацию не копировать; bundled third-party source не открывает собственный код GrainBrick |
 
 ## Решение для агента

@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 18 November 2026.** Added the BrickWorld suite, updated GrainBrick to Beta 2.0, created the software and donor-licence matrices, and refined the RG353V microphone hardware path. Quarterly monitoring covers **86 external sources**.
+> **Updated 18 November 2026.** Reworked the handheld knowledge base with a TrimUI Brick/Brick Pro field guide, Handkit, EUCLIDTRACK, PolyBrik, M8Tape, TortOS, MinUI-Zero, NextUI/Brick Pro USB-MIDI failure cases, licence boundaries and a complete device-test programme. Quarterly monitoring covers **109 external sources**.
 
 ## Knowledge map
 
@@ -30,7 +30,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | [Akai MPC One G2](docs/devices/mpc-one-g2/README.en.md) | MPC OS, MIDI, projects and external VST2 SDK |
 | [Roland SP-404MKII](docs/devices/sp-404mkii/README.en.md) | MIDI, projects, DOOM OS and SP-ETC |
 | [Anbernic RG353V](docs/platforms/handheld-linux/rg353v.md) | Linux/Android, ALSA and microphone path |
-| [TrimUI Brick](docs/platforms/handheld-linux/apps-and-porting.md) | KNULLI, music apps and USB audio/MIDI |
+| [TrimUI Brick / Brick Pro](docs/platforms/handheld-linux/trimui-brick-development.md) | SDKs, audio/MIDI architecture, apps, known failures and test plan |
 | [MOTU M2](docs/devices/motu-m2/README.en.md) | USB audio and measurement layer |
 | [monome norns](docs/ui/norns-patterns.md) | Lua, scripts and UI patterns |
 
@@ -40,10 +40,10 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 | Reuse | Projects | Terms |
 | --- | --- | --- |
-| **Permissive** | ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui | primary donor pool; retain notices and inspect dependencies |
+| **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui | primary donor pool; retain notices and inspect dependencies |
 | **Copyleft** | BrickWorld, TrackWerk | GPL-compatible products only |
-| **Conditional** | JUCE modules | AGPLv3 or commercial licence; examples use ISC |
-| **Reference only** | GrainBrick | original code is closed; do not copy implementation |
+| **Conditional** | PolyBrik, JUCE modules | mixed or component-specific terms; inspect the licence map |
+| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources | closed code or unverified licence; do not copy implementation |
 
 > [!IMPORTANT]
 > Source availability is not permission to copy. Inspect the LICENSE at a pinned commit, file headers, dependencies, fonts, samples and assets.
@@ -55,6 +55,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | `MIC-RG353V-001` | source-backed path + external report | Needs validation | [WAV/quality and reboot test](docs/platforms/handheld-linux/mic-validation.md) |
 | `MPC-G2-VST` | documented SDK; no G2 result | Open | [build, scan and load test](docs/devices/mpc-one-g2/plugin-development.md) |
 | `SOURCE-LICENSES` | per-source review | Ongoing | inspect LICENSE/NOTICE before import |
+| `TRIMUI-AUDIO-001` | docs + issues; no local device result | Needs validation | [USB/MIDI/latency/stability matrix](docs/platforms/handheld-linux/trimui-brick-development.md) |
 
 Evidence: **Documented · External report · Locally verified · Device verified · Hypothesis**  
 Progress: **Open · Needs validation · Confirmed · Rejected · Closed · Ongoing**

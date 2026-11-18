@@ -12,7 +12,8 @@ GitHub Action [Quarterly external source updates](../.github/workflows/documenta
 
 - официальные страницы поддержки, manuals, firmware/download pages и PDF для Digitone II, MPC One G2 и SP-404MKII;
 - проекты GitHub из всех текущих карточек Elektron, Akai и Roland;
-- экспериментальные SP-404MKII firmware-проекты: DOOM OS, SP-ETC, MIDI Conductor и Side-Piece.
+- экспериментальные SP-404MKII firmware-проекты: DOOM OS, SP-ETC, MIDI Conductor и Side-Piece;
+- handheld Linux: OS/SDK, музыкальные приложения, source repositories, README/LICENSE, технические issues и датированные developer reports по Brick, Brick Pro и RG353V.
 
 Для HTTP-источников сравниваются нормализованный видимый текст и релевантные ссылки документации; PDF и остальные ответы хешируются. Для каждого GitHub-репозитория проверяются default-branch commit, latest release, latest tag и blob SHA файлов README.md, CHANGELOG.md, LICENSE — если они существуют. Скрипт не запускает код, не устанавливает firmware и не скачивает release assets.
 

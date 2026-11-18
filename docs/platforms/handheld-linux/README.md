@@ -6,6 +6,7 @@
 
 ## Материалы
 
+- [TrimUI Brick / Brick Pro: рабочая база для музыкального приложения](trimui-brick-development.md)
 - [RG353V: профиль и границы доказательств](rg353v.md)
 - [RG353V: микрофон и плата](hardware-forensics.md)
 - [ОС, SDK и матрица совместимости](os-and-sdks.md)
@@ -22,3 +23,7 @@
 ## Статус RG353V
 
 Исходники ядра и OS-проектов подтверждают драйверный путь RK817/ALSA и конфигурационный выбор microphone path. Автор ChooChooTracker сообщил об успешной записи голоса на RG353V / ArkOS-based 4.19.172 после включения Main Mic. Независимый WAV-тест, reboot persistence, quality и переносимость на другие images остаются открытыми.
+
+## Статус TrimUI Brick / Brick Pro
+
+Рабочая карта теперь разделяет приложение, SDK, OS и hardware evidence. Для нового проекта начните с [базы разработки TrimUI](trimui-brick-development.md): там собраны audio/MIDI enumeration, failure cases, доноры, UI-паттерны и программа device tests. Критические открытые вопросы — Brick Pro Wi-Fi stability, точная USB Audio matrix, live/MIDI latency и лицензии нескольких promising repositories.

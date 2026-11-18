@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 18 ноября 2026.** Добавлен BrickWorld suite, GrainBrick обновлён до Beta 2.0, созданы матрица софта и лицензионная карта доноров, уточнён аппаратный путь микрофона RG353V. Квартально отслеживаются **86 внешних источников**.
+> **Обновлено 18 ноября 2026.** Переработана handheld-база: добавлены рабочая карта TrimUI Brick/Brick Pro, Handkit, EUCLIDTRACK, PolyBrik, M8Tape, TortOS, MinUI-Zero, USB/MIDI failure cases NextUI и Brick Pro, лицензионные границы и полный device-test plan. Квартально отслеживаются **109 внешних источников**.
 
 ## Карта знаний
 
@@ -30,7 +30,7 @@
 | [Akai MPC One G2](docs/devices/mpc-one-g2/README.md) | MPC OS, MIDI, projects, external VST2 SDK |
 | [Roland SP-404MKII](docs/devices/sp-404mkii/README.md) | MIDI, projects, DOOM OS, SP-ETC |
 | [Anbernic RG353V](docs/platforms/handheld-linux/rg353v.md) | Linux/Android, ALSA, microphone path |
-| [TrimUI Brick](docs/platforms/handheld-linux/apps-and-porting.md) | KNULLI, music apps, USB audio/MIDI |
+| [TrimUI Brick / Brick Pro](docs/platforms/handheld-linux/trimui-brick-development.md) | SDK, audio/MIDI architecture, apps, известные отказы и test plan |
 | [MOTU M2](docs/devices/motu-m2/README.md) | USB audio и measurement layer |
 | [monome norns](docs/ui/norns-patterns.md) | Lua, scripts, UI patterns |
 
@@ -40,10 +40,10 @@
 
 | Reuse | Проекты | Условия |
 | --- | --- | --- |
-| **Permissive** | ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui | основной пул доноров; сохранить notices и проверить dependencies |
+| **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui | основной пул доноров; сохранить notices и проверить dependencies |
 | **Copyleft** | BrickWorld, TrackWerk | только GPL-compatible продукты |
-| **Conditional** | JUCE modules | AGPLv3 либо commercial licence; examples — ISC |
-| **Reference only** | GrainBrick | собственный код закрыт; реализацию не копировать |
+| **Conditional** | PolyBrik, JUCE modules | mixed/component-specific terms; сверить лицензионную карту |
+| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources | закрытый код или неподтверждённая лицензия; реализацию не копировать |
 
 > [!IMPORTANT]
 > Наличие исходников не означает разрешение на перенос. Проверяются LICENSE на pinned commit, file headers, dependencies, fonts, samples и assets.
@@ -55,6 +55,7 @@
 | `MIC-RG353V-001` | source-backed path + external report | Needs validation | [WAV/quality и reboot test](docs/platforms/handheld-linux/mic-validation.md) |
 | `MPC-G2-VST` | documented SDK; G2 result отсутствует | Open | [build, scan и load test](docs/devices/mpc-one-g2/plugin-development.md) |
 | `SOURCE-LICENSES` | per-source review | Ongoing | сверять LICENSE/NOTICE до импорта |
+| `TRIMUI-AUDIO-001` | docs + issues; local device result отсутствует | Needs validation | [USB/MIDI/latency/stability matrix](docs/platforms/handheld-linux/trimui-brick-development.md) |
 
 Evidence: **Documented · External report · Locally verified · Device verified · Hypothesis**  
 Progress: **Open · Needs validation · Confirmed · Rejected · Closed · Ongoing**
