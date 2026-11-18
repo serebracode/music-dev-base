@@ -14,7 +14,7 @@ This section answers a practical question: **which music applications, plug-ins,
 | MPC Standalone | [MPC Plugin Builder SDK](../devices/mpc-one-g2/plugin-development.md) | external instrument/effect examples and packaging | ARM DSP, parameter/state model, JSON UI, Q-Links | MPC One G2 still needs a dedicated hardware test |
 | monome norns | [studies and UI library](../ui/norns-patterns.md) | Lua scripts and device-native UI patterns | encoders, keys, redraw loop, small display | norns patterns are useful references, not drop-in ports |
 | Roland SP-404MKII | [DOOM OS, SP-ETC and related research](../devices/sp-404mkii/alternative-firmware.md) | alternative OS layers and tools | reverse engineering, recovery boundary, device workflow | experimental layer; backup and rollback are mandatory |
-| Handheld Linux / KNULLI / ArkOS | [GrainBrick 2.0, ChooChooTracker, ECHOFIELD, TrackWerk and Pocket Synth](../platforms/handheld-linux/apps-and-porting.md) | beta applications, prototypes and ports | SDL/ALSA, physical controls, 640×480 UI, deployment and audio I/O | model, OS image, ABI and input/audio routing require separate validation |
+| Handheld Linux / KNULLI / ArkOS | [BrickWorld suite, GrainBrick 2.0, ChooChooTracker, ECHOFIELD, TrackWerk and Pocket Synth](../platforms/handheld-linux/apps-and-porting.md) | beta applications, prototypes and ports | SDL/ALSA, physical controls, 640×480 UI, deployment and audio I/O | model, OS image, ABI and input/audio routing require separate validation |
 
 ## Using the examples
 
@@ -23,6 +23,12 @@ This section answers a practical question: **which music applications, plug-ins,
 3. Reuse an architectural pattern, not an unverified compatibility claim.
 4. Check the exact LICENSE/NOTICE before copying code or assets; a source card grants no permission by itself.
 5. For hardware targets, record model, OS/firmware, architecture, build, audio route and observed result.
+
+## BrickWorld
+
+[BrickWorld](../../sources/platforms/handheld-linux/brickworld--github.md) is a separate GPL-3.0 suite for the original TrimUI Brick and KNULLI, not a continuation of GrainBrick. As of 18 November 2026 it publishes BrickSampler 2.0.0, BrickLooper 1.5.0, BrickTape 1.1.0, BrickFX 1.0.0 and BrickAmbientFX 1.0.0; BrickCompanion is only announced.
+
+It is a particularly useful implementation set: Python/Pygame/NumPy provide the UI and control layer, while native C/ALSA engines handle real-time audio. The sources include USB clock-drift correction, MIDI, built-in-mic/USB capture, project/state handling and desktop test paths. Claimed latency and hardware results remain “documented”, not independently tested.
 
 ## GrainBrick 2.0
 

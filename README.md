@@ -6,11 +6,11 @@
 
 ## Состояние базы
 
-**Актуально на 18 ноября 2026.** База содержит технические разделы по DSP, MIDI/SysEx, аудиофреймворкам, UI, примерам софта по платформам, устройствам и portable Linux platforms. В квартальном мониторинге — **84 внешних источника**; он сообщает об изменениях, но не обновляет знания автоматически.
+**Актуально на 18 ноября 2026.** База содержит технические разделы по DSP, MIDI/SysEx, аудиофреймворкам, UI, примерам софта по платформам, устройствам и portable Linux platforms. В квартальном мониторинге — **86 внешних источников**; он сообщает об изменениях, но не обновляет знания автоматически.
 
 | Область | Что уже есть | Ключевой статус |
 | --- | --- | --- |
-| [Примеры софта по платформам](docs/software-examples/README.md) | desktop plug-ins, Apple, web, MPC, norns, SP-404MKII, handheld Linux | единая матрица; GrainBrick обновлён до Beta 2.0 |
+| [Примеры софта по платформам](docs/software-examples/README.md) | desktop plug-ins, Apple, web, MPC, norns, SP-404MKII, handheld Linux | единая матрица; GrainBrick Beta 2.0 и BrickWorld suite проверены |
 | [Интерфейсы](docs/ui/README.md) | desktop/plugin, web, firmware, norns, выбор UI-стека | принципы и первоисточники |
 | [Digitone II](docs/devices/digitone-ii/README.md) | документация, SysEx, инструменты и исследования | зависит от версии firmware |
 | [MPC One G2 / MPC OS](docs/devices/mpc-one-g2/README.md) | MIDI, проекты, SDK внешних VST2-плагинов | G2-совместимость требует hardware test |

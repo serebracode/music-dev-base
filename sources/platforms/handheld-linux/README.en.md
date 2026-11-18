@@ -12,6 +12,7 @@ Primary sources for the [handheld Linux platform](../../../docs/platforms/handhe
 
 ## Apps, reports and UI
 
+- [BrickWorld site](brickworld--site.md), [GitHub/source](brickworld--github.md)
 - [ChooChooTracker](choochootracker--manual.md), [RG353V hardware report](reddit--choochootracker-mic-test.md), [GrainBrick README](grainbrick--readme.md), [Beta 2.0 release](grainbrick--2.0-release.md), [ECHOFIELD](echofield--readme.md), [TrackWerk](trackwerk--readme.md), [Pocket Synth](pocket-synth--readme.md)
 - [TrimUI Brick Resources](trimui--resources.md), [Nerves RG40XX V](nerves--rg40xxv.md)
 - [audio/ui](audio-ui--repo.md), [norns UI](norns--ui.md)

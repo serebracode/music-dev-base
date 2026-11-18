@@ -16,6 +16,7 @@
 ## Apps и device reports
 
 - [ChooChooTracker manual](choochootracker--manual.md), [SDL capture](choochootracker--sdl-capture.md), [Brick Pro issue](choochootracker--brick-pro-issue.md), [license](choochootracker--license.md)
+- [BrickWorld site](brickworld--site.md), [GitHub/source](brickworld--github.md)
 - [GrainBrick README](grainbrick--readme.md), [Beta 2.0 release](grainbrick--2.0-release.md), [USB-audio issue](grainbrick--usb-audio-issue.md)
 - [ECHOFIELD](echofield--readme.md), [license](echofield--license.md)
 - [TrackWerk](trackwerk--readme.md), [Pocket Synth](pocket-synth--readme.md)

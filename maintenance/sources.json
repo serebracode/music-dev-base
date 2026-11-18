@@ -760,6 +760,25 @@
       "name": "ChooChooTracker RG353V microphone hardware report",
       "kind": "http",
       "url": "https://www.reddit.com/r/RG353V/comments/1w5h1ja/the_353v_can_make_music_portmaster_tracker/"
+    },
+    {
+      "id": "github:brickworldhub/brickworldhub.github.io",
+      "name": "GitHub: brickworldhub/brickworldhub.github.io",
+      "kind": "github",
+      "repo": "brickworldhub/brickworldhub.github.io",
+      "files": [
+        "README.md",
+        "src/README.md",
+        "LICENSE",
+        "src/bricksampler/CHANGELOG.md",
+        "src/brickambientfx/CHANGELOG.md"
+      ]
+    },
+    {
+      "id": "http:https://brickworldhub.com/",
+      "name": "BrickWorld Hub: music apps for TrimUI Brick",
+      "kind": "http",
+      "url": "https://brickworldhub.com/"
     }
   ]
 }

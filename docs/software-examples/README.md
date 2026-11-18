@@ -14,7 +14,7 @@
 | MPC Standalone | [MPC Plugin Builder SDK](../devices/mpc-one-g2/plugin-development.md) | внешние instrument/effect examples и packaging | ARM DSP, parameter/state model, JSON UI, Q-Links | MPC One G2 ещё требует отдельного hardware test |
 | monome norns | [studies и UI library](../ui/norns-patterns.md) | Lua scripts и device-native UI patterns | encoders, keys, redraw loop, малый экран | norns patterns полезны как reference, но не переносятся один к одному |
 | Roland SP-404MKII | [DOOM OS, SP-ETC и другие исследования](../devices/sp-404mkii/alternative-firmware.md) | alternative OS layers и tools | reverse engineering, recovery boundary, device workflow | экспериментальный слой; backup/rollback обязательны |
-| Handheld Linux / KNULLI / ArkOS | [GrainBrick 2.0, ChooChooTracker, ECHOFIELD, TrackWerk, Pocket Synth](../platforms/handheld-linux/apps-and-porting.md) | готовые beta-приложения, prototypes и ports | SDL/ALSA, physical controls, 640×480 UI, deploy и audio I/O | модель, OS image, ABI и input/audio routing проверяются отдельно |
+| Handheld Linux / KNULLI / ArkOS | [BrickWorld suite, GrainBrick 2.0, ChooChooTracker, ECHOFIELD, TrackWerk, Pocket Synth](../platforms/handheld-linux/apps-and-porting.md) | готовые beta-приложения, prototypes и ports | SDL/ALSA, physical controls, 640×480 UI, deploy и audio I/O | модель, OS image, ABI и input/audio routing проверяются отдельно |
 
 ## Как пользоваться примерами
 
@@ -23,6 +23,12 @@
 3. Переносить архитектурный приём, а не неподтверждённое обещание совместимости.
 4. Перед копированием кода или ассетов проверить конкретный LICENSE/NOTICE; карточка источника не даёт разрешение автоматически.
 5. Для hardware-цели записать модель, OS/firmware, architecture, build, audio route и результат теста.
+
+## BrickWorld
+
+[BrickWorld](../../sources/platforms/handheld-linux/brickworld--github.md) — отдельный GPL-3.0 suite для Original TrimUI Brick + KNULLI, а не продолжение GrainBrick. На 18 ноября 2026 опубликованы BrickSampler 2.0.0, BrickLooper 1.5.0, BrickTape 1.1.0, BrickFX 1.0.0 и BrickAmbientFX 1.0.0; BrickCompanion пока только анонсирован.
+
+Это особенно полезный набор implementation examples: Python/Pygame/NumPy отвечают за UI и control layer, native C/ALSA engines — за real-time audio. В исходниках есть USB clock-drift correction, MIDI, built-in mic/USB capture, projects/state и desktop test paths. Заявленные latency и hardware results пока имеют статус «по документации».
 
 ## GrainBrick 2.0
 

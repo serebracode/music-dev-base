@@ -6,11 +6,11 @@ A personal, structured knowledge base for music-software development: DSP, plugi
 
 ## Knowledge-base state
 
-**Current as of 18 November 2026.** The base covers DSP, MIDI/SysEx, audio frameworks, UI, software examples by platform, devices and portable Linux platforms. **84 external sources** are in quarterly monitoring; it signals changes but never updates knowledge automatically.
+**Current as of 18 November 2026.** The base covers DSP, MIDI/SysEx, audio frameworks, UI, software examples by platform, devices and portable Linux platforms. **86 external sources** are in quarterly monitoring; it signals changes but never updates knowledge automatically.
 
 | Area | What is here | Key status |
 | --- | --- | --- |
-| [Software examples by platform](docs/software-examples/README.en.md) | desktop plug-ins, Apple, web, MPC, norns, SP-404MKII and handheld Linux | unified matrix; GrainBrick updated to Beta 2.0 |
+| [Software examples by platform](docs/software-examples/README.en.md) | desktop plug-ins, Apple, web, MPC, norns, SP-404MKII and handheld Linux | unified matrix; GrainBrick Beta 2.0 and the BrickWorld suite verified |
 | [Interfaces](docs/ui/README.en.md) | desktop/plugin, web, firmware, norns and stack selection | principles and primary sources |
 | [Digitone II](docs/devices/digitone-ii/README.en.md) | documentation, SysEx, tools and research | firmware-version dependent |
 | [MPC One G2 / MPC OS](docs/devices/mpc-one-g2/README.en.md) | MIDI, projects, external VST2 plugin SDK | G2 compatibility needs hardware testing |
