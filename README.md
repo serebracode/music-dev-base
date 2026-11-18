@@ -2,84 +2,111 @@
 
 [Русский](README.md) | [English](README.en.md)
 
-Личная, структурированная база знаний по разработке музыкального ПО: DSP, плагины, MIDI, интерфейсы, протоколы и программируемые устройства. Здесь хранятся собственные конспекты и проверяемые карточки источников — не зеркала чужого кода, firmware или документации.
+## 0. Последнее обновление
 
-## Состояние базы
+**18 ноября 2026**
 
-**Актуально на 18 ноября 2026.** База содержит технические разделы по DSP, MIDI/SysEx, аудиофреймворкам, UI, примерам софта по платформам, устройствам и portable Linux platforms. В квартальном мониторинге — **86 внешних источников**; он сообщает об изменениях, но не обновляет знания автоматически.
+- добавлен и проверен [BrickWorld suite](sources/platforms/handheld-linux/brickworld--github.md): BrickSampler, BrickLooper, BrickTape, BrickFX и BrickAmbientFX;
+- GrainBrick актуализирован до [Beta 2.0](sources/platforms/handheld-linux/grainbrick--2.0-release.md);
+- создана единая [матрица музыкального софта по платформам](docs/software-examples/README.md) и [лицензионная карта доноров](docs/software-examples/licensing-and-donors.md);
+- подтверждён аппаратный путь встроенного микрофона RG353V и сохранён отдельный протокол проверки;
+- в квартальном мониторинге теперь **86 внешних источников**.
 
-| Область | Что уже есть | Ключевой статус |
+Этот блок обновляется после каждого содержательного изменения: дата показывает состояние базы, а список — что именно появилось или было пересмотрено.
+
+## 1. База знаний: платформы и интерфейсы
+
+Личная структурированная база знаний по разработке музыкального ПО: DSP, плагины, MIDI, интерфейсы, протоколы и программируемые устройства. Здесь хранятся собственные конспекты и проверяемые карточки источников — не зеркала чужого кода, firmware или документации.
+
+| Платформа / среда | Что описано | Интерфейс и ограничения |
 | --- | --- | --- |
-| [Примеры софта по платформам](docs/software-examples/README.md) | desktop plug-ins, Apple, web, MPC, norns, SP-404MKII, handheld Linux | единая матрица; GrainBrick Beta 2.0 и BrickWorld suite проверены |
-| [Интерфейсы](docs/ui/README.md) | desktop/plugin, web, firmware, norns, выбор UI-стека | принципы и первоисточники |
-| [Digitone II](docs/devices/digitone-ii/README.md) | документация, SysEx, инструменты и исследования | зависит от версии firmware |
-| [MPC One G2 / MPC OS](docs/devices/mpc-one-g2/README.md) | MIDI, проекты, SDK внешних VST2-плагинов | G2-совместимость требует hardware test |
-| [SP-404MKII](docs/devices/sp-404mkii/README.md) | MIDI, проекты, OS layers включая DOOM OS | альтернативные firmware экспериментальны |
-| [MOTU M2](docs/devices/motu-m2/README.md) | USB audio и измерительный слой | не firmware-раздел |
-| [Handheld Linux](docs/platforms/handheld-linux/README.md) | RG353V, Android/Linux/OS boundaries, ALSA, UI, приложения | voice capture подтверждён автором ChooChooTracker на одной ArkOS-based конфигурации; независимый WAV/quality test — **open** |
+| Desktop и plug-in hosts: Windows, macOS, Linux | JUCE, iPlug2, VSTGUI, DSP и plugin APIs | mouse/keyboard, системные окна, плотная визуализация, accessibility |
+| Apple native: iOS и macOS | AudioKitUI, AudioKit Controls | touch, SwiftUI controls, native state/data flow |
+| Browser / Web Audio | audio/ui, webaudio-controls, WAM API | browser lifecycle, permissions, accessible web controls |
+| [MPC Standalone](docs/devices/mpc-one-g2/README.md) | MPC OS, проекты, MIDI, SDK внешних VST2-плагинов | touchscreen, pages, 16 Q-Links; G2 требует hardware test |
+| [monome norns](docs/ui/norns-patterns.md) | studies, Lua scripts и UI library | encoders, keys, redraw loop, малый экран |
+| [Roland SP-404MKII](docs/devices/sp-404mkii/README.md) | MIDI, проекты, DOOM OS, SP-ETC и другие OS layers | pads, fixed workflow, experimental firmware boundary |
+| [Handheld Linux](docs/platforms/handheld-linux/README.md) | TrimUI Brick, RG353V, RG40XXV, R36S, KNULLI, ArkOS, ALSA/SDL | physical controls, 640×480/малые экраны, ARM64, audio routing |
+| [Elektron Digitone II](docs/devices/digitone-ii/README.md) | документация, SysEx, инструменты и firmware research | аппаратные controls; поведение зависит от firmware |
+| [MOTU M2](docs/devices/motu-m2/README.md) | USB audio и измерительный слой | не firmware-платформа |
 
-«По документации» означает подтверждение источником, а не испытание кода или оборудования. Для hardware-утверждения всегда нужны модель + ОС/firmware + версия + фактический результат.
+Главный раздел по проектированию: [Интерфейсы музыкального ПО](docs/ui/README.md). Сначала выбирается среда взаимодействия и способ ввода, затем UI-стек и визуальная эстетика.
 
-## Старт для человека и агента
+## 2. Софт по применению, платформе и лицензии
 
-1. Прочитать **состояние базы** и выбрать маршрут ниже.
-2. Открыть профиль устройства или платформы, а затем его первичные источники.
-3. Считать `open`, «гипотезу» и «по документации» разными статусами; не повышать их без теста.
-4. Новый результат добавить как собственную заметку или карточку источника, с моделью, ОС/firmware, версией и способом проверки.
-5. После содержательного изменения обновить эту страницу: состояние, открытые вопросы и маршруты.
+В первую очередь база выделяет **открытые проекты, пригодные как доноры**. Подробные условия и обязательства: [Лицензии и пригодность софта как донора](docs/software-examples/licensing-and-donors.md).
 
-## Реестр открытых проверок
+| Приоритет | Проекты | Что это значит |
+| --- | --- | --- |
+| A — permissive | ECHOFIELD, Pocket Synth, LVGL, Dear ImGui, Nuklear, audio/ui, AudioKit Controls, iPlug2, VSTGUI | основной пул доноров; обычно достаточно notices, но проверяются точный LICENSE, file headers и dependencies |
+| B — copyleft | BrickWorld suite, TrackWerk | доноры только для GPL-compatible продукта с выполнением source-distribution obligations |
+| C — conditional | JUCE modules | AGPLv3 либо commercial licence; JUCE examples отдельно имеют ISC |
+| D — reference only | GrainBrick | собственный код закрыт: можно изучать продуктовые идеи, но не копировать реализацию |
+
+Полная таблица по назначению, платформе и совместимости: [Примеры музыкального софта по платформам](docs/software-examples/README.md).
+
+| Назначение | Примеры | Целевая платформа |
+| --- | --- | --- |
+| Granular synthesis и sampler | GrainBrick 2.0, BrickSampler | TrimUI Brick / KNULLI; GrainBrick также подтверждён на RG40XXV |
+| Loop station | BrickLooper | TrimUI Brick / KNULLI |
+| Multitrack / tape recorder | BrickTape | TrimUI Brick / KNULLI |
+| Stereo и ambient effects | BrickFX, BrickAmbientFX | TrimUI Brick / KNULLI, USB audio input |
+| Tracker и portable music apps | ChooChooTracker, ECHOFIELD, TrackWerk, Pocket Synth | handheld Linux; совместимость проверяется по модели и OS image |
+| Desktop plug-ins и приложения | JUCE, iPlug2, VSTGUI examples | Windows, macOS, Linux и plugin hosts |
+| Apple-native audio UI | AudioKitUI, AudioKit Controls | iOS / macOS |
+| Web Audio | audio/ui, webaudio-controls, WAM | браузер |
+| Standalone external plug-ins | MPC Plugin Builder examples | MPC Standalone; MPC One G2 пока требует теста |
+| Device scripts / OS layers | norns studies, DOOM OS, SP-ETC | norns и SP-404MKII; experimental boundary |
+
+Framework, SDK example, готовое приложение и экспериментальная firmware — разные статусы. Наличие исходников не доказывает работу на соседнем устройстве.
+
+## 3. Проверки, источники и работа с базой
+
+### Что проверяется квартально
+
+**Софт и документация проверяются раз в квартал** — 17 февраля, мая, августа и ноября. [Автоматический мониторинг](maintenance/README.md) отслеживает:
+
+- GitHub repositories: default-branch commit, latest release, latest tag и ключевые README/CHANGELOG/LICENSE;
+- официальные manuals, support pages, firmware/download pages и PDF;
+- сайты приложений и опубликованные версии, если релизы распространяются вне GitHub Releases.
+
+Мониторинг сообщает об изменении, исчезновении или ошибке доступа, но не устанавливает софт, не запускает firmware и не обновляет знания автоматически. После сигнала нужна ручная сверка версии, лицензии, модели и совместимости.
+
+### Реестр открытых проверок
 
 | ID | Что отсутствует | Следующий шаг | Раздел |
 | --- | --- | --- | --- |
-| `MIC-RG353V-001` | Независимый WAV/quality test и reboot persistence RG353V mic | Повторить report автора с raw WAV, OS build, ALSA route и логами | [протокол](docs/platforms/handheld-linux/mic-validation.md) |
-| `MPC-G2-VST` | Результат установки и нагрузки внешнего VST2 на MPC One G2 | Собрать, просканировать и проверить на G2 | [профиль](docs/devices/mpc-one-g2/plugin-development.md) |
-| `SOURCE-LICENSES` | Разрешение на перенос чужого кода, firmware и ассетов | Проверить конкретный LICENSE/NOTICE до импорта | [правила](CONTRIBUTING.md) |
+| MIC-RG353V-001 | Независимый WAV/quality test и reboot persistence RG353V mic | Повторить report автора с raw WAV, OS build, ALSA route и логами | [протокол](docs/platforms/handheld-linux/mic-validation.md) |
+| MPC-G2-VST | Результат установки и нагрузки внешнего VST2 на MPC One G2 | Собрать, просканировать и проверить на G2 | [профиль](docs/devices/mpc-one-g2/plugin-development.md) |
+| SOURCE-LICENSES | Разрешение на перенос чужого кода, firmware и ассетов | Проверить конкретный LICENSE/NOTICE до импорта | [правила](CONTRIBUTING.md) |
 
-## Быстрый переход
+### Быстрый переход
 
 | Нужно сделать | Куда идти |
 | --- | --- |
-| Найти пример софта или архитектуры для конкретной платформы | [Примеры музыкального софта по платформам](docs/software-examples/README.md) |
+| Выбрать платформу или модель интерфейса | [Платформы выше](#1-база-знаний-платформы-и-интерфейсы) · [Интерфейсы](docs/ui/README.md) |
+| Найти софт по назначению и платформе | [Матрица примеров](docs/software-examples/README.md) |
 | Найти DSP, MIDI/SysEx, plugin API или конкретный источник | [Каталог источников](sources/README.md) |
-| Спроектировать VST/AU/web/firmware UI | [Интерфейсы музыкального ПО](docs/ui/README.md) |
-| Разрабатывать для портативного ARM/Linux устройства | [Handheld Linux platforms](docs/platforms/handheld-linux/README.md) |
-| Проверить источник, лицензию, доступность или версию | [Карточки источников](sources/README.md) → [квартальный мониторинг](maintenance/README.md) |
+| Работать с портативным ARM/Linux устройством | [Handheld Linux](docs/platforms/handheld-linux/README.md) |
 | Работать с конкретным прибором | [Документация устройств](docs/devices/README.md) |
-| Добавить новую тему или результат исследования | [Как добавлять источники](CONTRIBUTING.md) и [шаблон карточки](templates/source.md) |
-| Работать с устройством безопасно | сначала прочитать его профиль, затем test plan и ограничения |
+| Проверить обновления | [Квартальный мониторинг](maintenance/README.md) |
+| Добавить новое исследование | [Инструкция](CONTRIBUTING.md) · [шаблон карточки](templates/source.md) |
+| Узнать правила для агента | [AGENTS.md](AGENTS.md) |
 
-## Карта базы
+### Карта источников
 
-### Знания и исходники
-
-- [Примеры музыкального софта по платформам](docs/software-examples/README.md)
 - [DSP](sources/dsp/README.md)
 - [MIDI и SysEx](sources/midi-sysex/README.md)
 - [Аудиофреймворки и API плагинов](sources/audio-frameworks/README.md)
-- [Интерфейсы музыкального ПО](docs/ui/README.md) · [их источники](sources/ui/README.md)
-- [Handheld Linux platforms](docs/platforms/handheld-linux/README.md) · [их источники](sources/platforms/handheld-linux/README.md)
+- [Интерфейсы](sources/ui/README.md)
+- [Handheld Linux](sources/platforms/handheld-linux/README.md)
+- [Elektron](sources/devices/elektron/README.md)
+- [Akai](sources/devices/akai/README.md)
+- [Roland](sources/devices/roland/README.md)
 
-### Устройства
-
-- [Elektron Digitone II](docs/devices/digitone-ii/README.md) · [источники Elektron](sources/devices/elektron/README.md)
-- [Akai MPC One G2 / MPC OS](docs/devices/mpc-one-g2/README.md) · [источники Akai](sources/devices/akai/README.md)
-- [Roland SP-404MKII](docs/devices/sp-404mkii/README.md) · [источники Roland](sources/devices/roland/README.md)
-- [MOTU M2](docs/devices/motu-m2/README.md)
-
-### Поддержка базы
-
-- [Полный каталог](sources/README.md)
-- [Квартальная проверка внешних источников](maintenance/README.md)
-- [Шаблон записи](templates/source.md)
-- [Инструкция добавления](CONTRIBUTING.md)
-- [Правила работы](AGENTS.md)
-
-## Как читать статусы
+### Как читать статусы
 
 - **по документации** — утверждение есть в первичном источнике;
-- **проверено локально** — воспроизведено вне устройства;
-- **проверено на устройстве** — есть конкретная модель, ОС/firmware, процедура и результат;
-- **гипотеза / open** — вопрос не закрыт; не использовать как факт.
-
-При каждом существенном дополнении обновляются оба корневых README: состояние, быстрый маршрут и затронутые разделы. Полный перечень отдельных источников остаётся в каталогах: это сохраняет стартовую страницу читаемой и не скрывает ни одной карточки.
+- **проверено локально** — воспроизведено вне целевого устройства;
+- **проверено на устройстве** — записаны модель, OS/firmware, процедура и результат;
+- **гипотеза / open** — вопрос не закрыт и не должен использоваться как факт.

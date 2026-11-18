@@ -6,6 +6,8 @@ The [Quarterly external source updates](../.github/workflows/documentation-updat
 
 ## What is checked
 
+The quarterly cycle covers **both software and documentation**: application repositories and releases, LICENSE/README/CHANGELOG files, official manuals, support/firmware/download pages and related project sites.
+
 [sources.json](sources.json) contains every external source currently used by the knowledge base:
 
 - official support pages, manuals, firmware/download pages, and PDFs for Digitone II, MPC One G2, and SP-404MKII;

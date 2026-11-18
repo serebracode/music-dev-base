@@ -4,6 +4,8 @@
 
 This section answers a practical question: **which music applications, plug-ins, scripts and experimental system layers already exist for different runtime platforms, and what can be learned from them**. It is not a ranking and does not imply compatibility with a neighbouring device.
 
+The primary code-reuse filter is [licences and donor suitability](licensing-and-donors.en.md). Consider permissive projects first, then copyleft/conditional sources; closed projects remain reference-only.
+
 ## Matrix
 
 | Platform / runtime | Examples in this base | Type | What to study | Boundary |

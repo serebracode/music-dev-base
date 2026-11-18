@@ -1,0 +1,43 @@
+# Лицензии и пригодность софта как донора
+
+Проверено: 18 ноября 2026. Это инженерная классификация, а не юридическая консультация. Перед фактическим переносом кода всегда проверяются LICENSE конкретного commit/tag, заголовок каждого файла, зависимости, fonts, samples и assets.
+
+## Приоритеты
+
+| Класс | Что означает |
+| --- | --- |
+| A — permissive donor | Код обычно можно встраивать и изменять в open-source или proprietary проекте при сохранении требуемых notices |
+| B — copyleft donor | Код можно изучать и переносить только в совместимый copyleft-проект с выполнением требований о source distribution |
+| C — conditional / mixed | Разные части имеют разные лицензии либо требуется выбор open/commercial режима |
+| D — reference only | Закрытый код или лицензия не подтверждена; можно изучать идеи и поведение, но не копировать реализацию |
+
+## Кандидаты
+
+| Проект | Подтверждённая лицензия | Класс | Что полезно как донор | Основное обязательство / риск |
+| --- | --- | --- | --- | --- |
+| ECHOFIELD | MIT | A | C/SDL2/ALSA granulator, diagnostics, handheld deployment | сохранить copyright и MIT notice; отдельно соблюдать licenses fonts |
+| Pocket Synth | MIT по metadata репозитория | A | C++/SDL2 synth и small-screen controls | перед копированием сверить точный LICENSE и file headers на pinned commit |
+| LVGL | MIT | A | embedded widgets, rendering, input abstraction | сохранить MIT notice; проверить licenses bundled examples/assets |
+| Dear ImGui | MIT | A | immediate-mode engineering UI и diagnostics | сохранить MIT notice |
+| Nuklear | MIT или Public Domain на выбор | A | single-header immediate-mode UI для constrained C projects | для предсказуемого compliance использовать MIT path и сохранить notice |
+| audio/ui (Ouest Labs) | MIT | A | accessible web audio controls | сохранить MIT notice; проверить package dependencies |
+| AudioKit Controls | MIT | A | SwiftUI knobs, sliders, pads | сохранить MIT notice; проверить совместимость Swift/package versions |
+| iPlug2 | permissive zlib-like license; WebView part MIT | A | cross-platform plug-in/app framework и examples | не искажать origin, отметить изменённые sources, сохранить notice; проверить third-party libraries |
+| VSTGUI | BSD-style 3-clause terms | A | plug-in GUI toolkit | сохранить notices, disclaimer и не использовать имя Steinberg для endorsement |
+| BrickWorld suite | GPL-3.0 | B | Python/Pygame UI, native C/ALSA engines, USB drift correction, MIDI и project state | производная работа и distribution должны быть GPL-compatible; предоставить соответствующий source и notices |
+| TrackWerk | GPL-3.0-or-later по README | B | multitrack workflow и handheld/Android architecture | перед переносом проверить LICENSE; derivative distribution должна выполнять GPL |
+| JUCE examples | ISC | A для examples | отдельные учебные examples | не переносить это разрешение на JUCE modules |
+| JUCE modules | AGPLv3 или commercial JUCE licence | C | full desktop/mobile/plugin framework | AGPL подходит только совместимому open-source сценарию; иначе нужна commercial licence |
+| GrainBrick application | собственный код закрыт | D | продуктовые идеи, interaction и test cases | реализацию не копировать; bundled third-party source не открывает собственный код GrainBrick |
+
+## Решение для агента
+
+1. Сначала искать класс A и проверять точный файл LICENSE на pinned commit.
+2. Если подходящий код только класса B, остановиться и проверить, совместима ли лицензия всего будущего продукта.
+3. Для класса C отделить permissive examples от framework modules и commercial terms.
+4. Для класса D использовать только публичные спецификации, наблюдаемое поведение и собственную независимую реализацию.
+5. Никогда не считать screenshots, manuals, samples, fonts или presets автоматически покрытыми лицензией исходного кода.
+
+## Что отслеживать
+
+Квартальный мониторинг должен обнаруживать изменение repository commit, release/tag, LICENSE и ключевых README/CHANGELOG. После сигнала класс донора пересматривается вручную: автоматический монитор не принимает лицензионных решений.

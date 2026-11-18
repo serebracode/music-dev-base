@@ -6,6 +6,8 @@ GitHub Action [Quarterly external source updates](../.github/workflows/documenta
 
 ## Что проверяется
 
+Квартальный цикл охватывает **и софт, и документацию**: репозитории и releases приложений, LICENSE/README/CHANGELOG, официальные manuals, support/firmware/download pages и связанные сайты проектов.
+
 [Список источников](sources.json) содержит все внешние источники, на которые сейчас опирается база знаний:
 
 - официальные страницы поддержки, manuals, firmware/download pages и PDF для Digitone II, MPC One G2 и SP-404MKII;
