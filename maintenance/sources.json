@@ -99,7 +99,10 @@
       "files": [
         "README.md",
         "CHANGELOG.md",
-        "LICENSE"
+        "LICENSE",
+        ".claude/skills/doc-hygiene/SKILL.md",
+        ".claude/skills/doc-hygiene/scripts/doc_audit.py",
+        "AGENTS.md"
       ]
     },
     {

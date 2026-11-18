@@ -12,13 +12,16 @@
 | [web-audio](../../sources/agent-skills/web-audio--skill.md) | ПО / audio runtime | AudioContext, ramps, audio-clock scheduling, live data, meters, MIDI | найден, v1.2.1 |
 | [design](../../sources/agent-skills/design--skill.md) | UI | visual direction, hierarchy, state feedback, skins без generic AI look | найден, v1.3.0 |
 | [vcv-panel](../../sources/agent-skills/vcv-panel--skill.md) | UI + tooling | reproducible VCV/MetaModule panels from spec | найден на commit 1d6632d8812d |
+| [doc-hygiene](../../sources/agent-skills/elekloader--doc-hygiene.md) | документация / software project | single source of truth, link audit и контроль разрастания Markdown | найден, project-specific |
 | `core` | заявлен сайтом | framework-free core | **не найден** в актуальном каталоге skills |
 
 Сайт audio/ui ещё описывает четыре skills и `core`, но актуальный репозиторий и README содержат три пользовательских skills. До появления файла `skills/core/SKILL.md` считать его недоступным.
 
 ## Проектные workflow skills
 
-Они полезны только при изменении самого audio/ui и не должны автоматически переноситься в другой проект:
+Они привязаны к структуре конкретного проекта и не должны автоматически переноситься в другой проект:
+
+- [doc-hygiene](../../sources/agent-skills/elekloader--doc-hygiene.md) — документационная архитектура и audit elekloader;
 
 - [add-registry-item](../../sources/agent-skills/audio-ui--workflow-skills.md) — registry, manifests и docs;
 - `change-primitive` — primitive, adapters, audio logic и generated docs;
