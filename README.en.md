@@ -42,8 +42,8 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | --- | --- | --- |
 | **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui | primary donor pool; retain notices and inspect dependencies |
 | **Copyleft** | BrickWorld, TrackWerk | GPL-compatible products only |
-| **Conditional** | PolyBrik, JUCE modules | AGPLv3 or commercial licence; examples use ISC |
-| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources | original code is closed; do not copy implementation |
+| **Conditional** | PolyBrik, JUCE modules | mixed or component-specific terms; inspect the licence map |
+| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources | closed code or unverified licence; do not copy implementation |
 
 > [!IMPORTANT]
 > Source availability is not permission to copy. Inspect the LICENSE at a pinned commit, file headers, dependencies, fonts, samples and assets.
