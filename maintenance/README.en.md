@@ -12,7 +12,8 @@ The quarterly cycle covers **both software and documentation**: application repo
 
 - official support pages, manuals, firmware/download pages, and PDFs for Digitone II, MPC One G2, and SP-404MKII;
 - GitHub projects from all current Elektron, Akai, and Roland source cards;
-- experimental SP-404MKII firmware projects: DOOM OS, SP-ETC, MIDI Conductor, and Side-Piece.
+- experimental SP-404MKII firmware projects: DOOM OS, SP-ETC, MIDI Conductor, and Side-Piece;
+- handheld Linux: OS/SDK projects, music applications, source repositories, README/LICENSE files, technical issues, and dated developer reports for Brick, Brick Pro, and RG353V.
 
 For HTTP sources, visible text and relevant documentation links are normalized and compared; PDFs and other responses are hashed. For each GitHub repository, the workflow checks its default-branch commit, latest release, latest tag, and the blob SHAs of README.md, CHANGELOG.md, and LICENSE when present. It never runs code, installs firmware, or downloads release assets.
 
