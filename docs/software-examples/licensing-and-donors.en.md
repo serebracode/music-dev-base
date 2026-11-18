@@ -28,6 +28,13 @@ Checked: 18 November 2026. This is an engineering classification, not legal advi
 | TrackWerk | GPL-3.0-or-later in README | B | multitrack workflow and handheld/Android architecture | verify LICENSE before copying; derived distribution must comply with GPL |
 | JUCE examples | ISC | A for examples | individual educational examples | do not extend this permission to JUCE modules |
 | JUCE modules | AGPLv3 or commercial JUCE licence | C | full desktop/mobile/plug-in framework | AGPL only fits a compatible open-source scenario; otherwise obtain a commercial licence |
+| Handkit | MIT at commit 75d0e6825005f86356afb581b178b69d17173098 | A | SDL3 handheld SDK, reproducible toolchain, controls and packaging | inspect Conan/SDL/toolchain dependency licences and target support |
+| TortOS Installer | GPL-3.0-or-later; versions through 2.0.0 were MIT | B | installer/update workflow and SD-card safety | do not extend the installer licence to the OS and its Buildroot packages |
+| PolyBrik | mixed: Tracker CE terms, proprietary synth/DSP archives, Apache presets and separate sample/dependency licences | C | platform layer, UI adaptation and patch isolation | whole-product clone restrictions; select components only after a per-file audit |
+| EUCLIDTRACK | no root LICENSE found | D | button-first synth UI, scenes/macros/modulation patterns | do not copy code or assets without explicit terms |
+| M8Tape | no root LICENSE found | D | multichannel-capture architecture and test cases | design reference only; device capture is not yet confirmed |
+| TrimUI Brick Resources / brickio | no root LICENSE found | D | audio/MIDI enumeration, performance logging and hardware integration | promising reference, not a donor until rights are clear |
+| trimui-fixes | no root LICENSE found | D | small reproducible USB-routing workaround | use the idea/diagnostics; do not copy code without permission |
 | GrainBrick application | original code is closed | D | product ideas, interaction and test cases | do not copy implementation; bundled third-party source does not open GrainBrick's own code |
 
 ## Agent decision rule
