@@ -1,7 +1,5 @@
 # music-dev-base
 
-![Music Dev Base — технический путь от источников к разработке](assets/music-dev-base-header.svg)
-
 [Русский](README.md) · [English](README.en.md)  
 **Владелец и maintainer:** [Denis Serebryakov (@serebracode)](https://github.com/serebracode)
 
