@@ -23,6 +23,25 @@
 - [TrimUI Brick Resources](trimui--resources.md), [Nerves RG40XX V](nerves--rg40xxv.md)
 - [Android report](reddit--rg353v-android-mic.md), [mic mention](reddit--rg353v-mic-mention.md), [ChooChooTracker hardware report](reddit--choochootracker-mic-test.md)
 
+## TrimUI: SDK, приложения и архитектура
+
+- [Handkit](handkit--repo.md), [EUCLIDTRACK](euclidtrack--repo.md), [PolyBrik](polybrik--repo.md), [M8Tape](m8tape--repo.md)
+- [TortOS Installer](tortos--installer.md), [TortOS/Buildroot report](reddit--tortos-cold-boot.md), [cross-compilation discussion](reddit--brick-cross-compilation.md)
+- [Music Application Development thread](reddit--music-app-development-linux-boxes.md), [OZMA](reddit--ozma-groovebox.md), [RetroHub](reddit--retrohub-brick.md), [Rust UI](reddit--brick-rust-ui.md)
+- [GrainBrick FAQ](reddit--grainbrick-faq-2026-11.md), [TruePOD USB DAC report](reddit--truepod-brick-pro-usb-dac.md), [Brick Pro USB-C failure report](reddit--brick-pro-usb-c-audio.md)
+
+## TrimUI: известные отказы и измерения
+
+- [NextUI #891: MIDI-only device as DAC](nextui--issue-891-midi-as-dac.md)
+- [Brick Pro firmware #4: Wi-Fi freezes/reboots](brickpro--firmware-issue-4.md)
+- [spruceOS #1616: idle speaker noise](spruceos--issue-1616-audio-noise.md)
+- [trimui-fixes: explicit USB DAC routing](trimui-fixes--usb-dac.md)
+- [MinUI-Zero playback-latency decisions](minui-zero--audio-latency.md)
+
+## RG353V: системная разработка
+
+- [TurboRelic Yocto developer report](reddit--turborelic-yocto.md)
+
 ## UI
 
 - [audio/ui](audio-ui--repo.md)
