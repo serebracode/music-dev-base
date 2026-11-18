@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">Music Dev Base</title>
+  <desc id="desc">Technical knowledge pipeline from sources through verification and synthesis to music-software development.</desc>
+  <rect width="1200" height="250" rx="12" fill="#0d1117"/>
+  <g stroke="#21262d" stroke-width="1">
+    <path d="M0 50H1200M0 100H1200M0 150H1200M0 200H1200"/>
+    <path d="M50 0V250M100 0V250M150 0V250M200 0V250M250 0V250M300 0V250M350 0V250M400 0V250M450 0V250M500 0V250M550 0V250M600 0V250M650 0V250M700 0V250M750 0V250M800 0V250M850 0V250M900 0V250M950 0V250M1000 0V250M1050 0V250M1100 0V250M1150 0V250"/>
+  </g>
+  <rect x="38" y="30" width="6" height="158" rx="3" fill="#2f81f7"/>
+  <text x="65" y="52" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="2">SEREBRACODE / KNOWLEDGE SYSTEM</text>
+  <text x="62" y="112" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="46" font-weight="700" letter-spacing="1">MUSIC DEV BASE</text>
+  <text x="64" y="148" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">DSP / MIDI / PLUGINS / HARDWARE / EMBEDDED AUDIO</text>
+  <text x="64" y="190" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">86 SOURCES · QUARTERLY VERIFICATION · RU / EN</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <g>
+      <rect x="650" y="58" width="112" height="54" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="706" y="81" text-anchor="middle" fill="#f0f6fc" font-size="13" font-weight="700">SOURCES</text>
+      <text x="706" y="99" text-anchor="middle" fill="#8c959f" font-size="10">docs · code</text>
+    </g>
+    <path d="M770 85H800" stroke="#2f81f7" stroke-width="2"/>
+    <path d="M794 80L800 85L794 90" fill="none" stroke="#2f81f7" stroke-width="2"/>
+    <g>
+      <rect x="808" y="58" width="112" height="54" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="864" y="81" text-anchor="middle" fill="#f0f6fc" font-size="13" font-weight="700">VERIFY</text>
+      <text x="864" y="99" text-anchor="middle" fill="#8c959f" font-size="10">evidence · test</text>
+    </g>
+    <path d="M928 85H958" stroke="#2f81f7" stroke-width="2"/>
+    <path d="M952 80L958 85L952 90" fill="none" stroke="#2f81f7" stroke-width="2"/>
+    <g>
+      <rect x="966" y="58" width="158" height="54" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="1045" y="81" text-anchor="middle" fill="#f0f6fc" font-size="13" font-weight="700">SYNTHESIZE</text>
+      <text x="1045" y="99" text-anchor="middle" fill="#8c959f" font-size="10">notes · patterns</text>
+    </g>
+    <path d="M864 120V147H946" fill="none" stroke="#3fb950" stroke-width="2"/>
+    <path d="M940 142L946 147L940 152" fill="none" stroke="#3fb950" stroke-width="2"/>
+    <g>
+      <rect x="954" y="126" width="170" height="54" rx="6" fill="#0f2d1a" stroke="#238636"/>
+      <text x="1039" y="149" text-anchor="middle" fill="#f0f6fc" font-size="13" font-weight="700">BUILD</text>
+      <text x="1039" y="167" text-anchor="middle" fill="#7ee787" font-size="10">software · firmware</text>
+    </g>
+    <text x="1124" y="216" text-anchor="end" fill="#6e7681" font-size="11">UPDATED 2026-11-18</text>
+  </g>
+</svg>
