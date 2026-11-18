@@ -6,6 +6,7 @@ This is a **development-platform** section, not a game-console catalog. Its shar
 
 ## Material
 
+- [TrimUI Brick / Brick Pro development field guide](trimui-brick-development.md) (Russian; technical identifiers are preserved)
 - [RG353V: profile and evidence boundary](rg353v.md)
 - [RG353V: microphone and PCB](hardware-forensics.md)
 - [Operating systems, SDKs and compatibility matrix](os-and-sdks.md)
@@ -22,3 +23,7 @@ Toolchains, SDL/ALSA, 640×480 UI techniques and the deploy/test cycle may be sh
 ## RG353V status
 
 Kernel and OS sources establish an RK817/ALSA driver path and a microphone-path configuration choice. The ChooChooTracker author reports successful voice recording on an RG353V / ArkOS-based 4.19.172 setup after enabling Main Mic. An independent WAV test, reboot persistence, quality and portability across images remain open.
+
+## TrimUI Brick / Brick Pro status
+
+The platform map now separates application, SDK, OS and hardware evidence. Start a new project with the [TrimUI development field guide](trimui-brick-development.md): it covers audio/MIDI enumeration, failure cases, donors, UI patterns and the device-test programme. Critical open questions remain Brick Pro Wi-Fi stability, the exact USB Audio matrix, live/MIDI latency and licences for several promising repositories.
