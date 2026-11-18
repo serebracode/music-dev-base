@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 18 ноября 2026.** Переработана handheld-база: добавлены рабочая карта TrimUI Brick/Brick Pro, Handkit, EUCLIDTRACK, PolyBrik, M8Tape, TortOS, MinUI-Zero, USB/MIDI failure cases NextUI и Brick Pro, лицензионные границы и полный device-test plan. Квартально отслеживаются **109 внешних источников**.
+> **Обновлено 18 ноября 2026.** Добавлены modular UI и spatial-audio база (SP4T, VCV Rack components, SAF, panel generators, Faceplate status), лицензионная карта и отдельный каталог AI-agent skills для разработки ПО и интерфейсов. Квартально отслеживаются **124 внешних источника**.
 
 ## Карта знаний
 
@@ -19,7 +19,8 @@
 | Frameworks | [каталог](sources/audio-frameworks/README.md) | plug-in APIs, app frameworks, audio backends |
 | Hardware | [устройства](docs/devices/README.md) | firmware, specifications, protocols |
 | Platforms | [handheld Linux](docs/platforms/handheld-linux/README.md) | OS, runtime, ARM64, ALSA/SDL |
-| Interfaces | [UI research](docs/ui/README.md) | desktop, touch, web, firmware UI |
+| Interfaces | [UI research](docs/ui/README.md) | desktop, touch, web, firmware и modular UI |
+| Agent skills | [каталог](docs/agent-skills/README.md) | навыки разработки ПО, Web Audio и интерфейсов |
 | Software | [матрица](docs/software-examples/README.md) | applications, examples, licensing |
 
 ## Устройства и среды
@@ -40,10 +41,10 @@
 
 | Reuse | Проекты | Условия |
 | --- | --- | --- |
-| **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui | основной пул доноров; сохранить notices и проверить dependencies |
-| **Copyleft** | BrickWorld, TrackWerk | только GPL-compatible продукты |
-| **Conditional** | PolyBrik, JUCE modules | mixed/component-specific terms; сверить лицензионную карту |
-| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources | закрытый код или неподтверждённая лицензия; реализацию не копировать |
+| **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | основной пул доноров; сохранить notices и проверить dependencies |
+| **Copyleft** | BrickWorld, TrackWerk, SP4T | только GPL-compatible продукты |
+| **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed/component-specific terms; сверить лицензионную карту |
+| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | закрытый код или неподтверждённая лицензия; реализацию не копировать |
 
 > [!IMPORTANT]
 > Наличие исходников не означает разрешение на перенос. Проверяются LICENSE на pinned commit, file headers, dependencies, fonts, samples и assets.

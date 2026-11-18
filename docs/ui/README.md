@@ -10,6 +10,8 @@
 - [Паттерны firmware-интерфейсов](firmware-patterns.md)
 - [Norns: изучаемые interaction patterns](norns-patterns.md)
 - [Выбор UI-стека](stack-selection.md)
+- [Модульные панели и spatial audio](modular-panels-and-spatial-audio.md)
+- [Навыки AI-агентов для ПО и UI](../agent-skills/README.md)
 - [Каталог первичных источников](../../sources/ui/README.md)
 
 ## Правило выбора

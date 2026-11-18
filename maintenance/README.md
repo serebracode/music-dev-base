@@ -13,7 +13,9 @@ GitHub Action [Quarterly external source updates](../.github/workflows/documenta
 - официальные страницы поддержки, manuals, firmware/download pages и PDF для Digitone II, MPC One G2 и SP-404MKII;
 - проекты GitHub из всех текущих карточек Elektron, Akai и Roland;
 - экспериментальные SP-404MKII firmware-проекты: DOOM OS, SP-ETC, MIDI Conductor и Side-Piece;
-- handheld Linux: OS/SDK, музыкальные приложения, source repositories, README/LICENSE, технические issues и датированные developer reports по Brick, Brick Pro и RG353V.
+- handheld Linux: OS/SDK, музыкальные приложения, source repositories, README/LICENSE, технические issues и датированные developer reports по Brick, Brick Pro и RG353V;
+- UI и spatial audio: VCV Rack, SP4T, SAF, panel generators и связанные licence pages;
+- agent skills для разработки ПО и интерфейсов: repository head, AGENTS.md и выбранные SKILL.md.
 
 Для HTTP-источников сравниваются нормализованный видимый текст и релевантные ссылки документации; PDF и остальные ответы хешируются. Для каждого GitHub-репозитория проверяются default-branch commit, latest release, latest tag и blob SHA файлов README.md, CHANGELOG.md, LICENSE — если они существуют. Скрипт не запускает код, не устанавливает firmware и не скачивает release assets.
 
@@ -29,4 +31,4 @@ GitHub Action [Quarterly external source updates](../.github/workflows/documenta
 
 ## Поддержка списка
 
-При добавлении новой карточки внешнего источника добавляй соответствующую запись в sources.json: http для страниц/документов либо github для репозитория. Для GitHub указываются ключевые файлы, нужные для базы знаний. Большие PDF, прошивки, binaries и приватные источники не добавляются без отдельной политики доступа и хранения.
+При добавлении новой карточки внешнего источника добавляй соответствующую запись в sources.json: http для страниц/документов либо github для репозитория. Для GitHub указываются ключевые файлы, нужные для базы знаний, включая SKILL.md, когда источник содержит инструкции агента. Большие PDF, прошивки, binaries и приватные источники не добавляются без отдельной политики доступа и хранения.

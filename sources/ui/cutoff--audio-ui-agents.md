@@ -3,23 +3,23 @@
 - **URL:** https://www.audio-ui.dev/docs/agents
 - **Автор / организация:** Ouest Labs / audio/ui
 - **Тип:** документация для coding agents
-- **Раздел и теги:** UI музыкального ПО, web, AI agents, React, Web Audio
-- **Задача:** оценить практики, которые агенту полезно применять при создании audio UI.
-- **Краткое содержание:** Страница описывает отдельные навыки для component choice, Web Audio/live data, design и framework-free core. Заявленные цели: не вызывать щелчки при подключении controls, не делать React re-render на каждый frame meters/playheads и проверять keyboard access/accessible names.
-- **Статус знаний:** по документации
+- **Раздел и теги:** UI музыкального ПО, software development, Web Audio, agent skills
+- **Задача:** проверить публичное описание навыков для создания audio UI.
+- **Краткое содержание:** Страница описывает component choice, Web Audio/live data, design и framework-free core. Устойчивые принципы: parameter ramping, audio-clock scheduling, отсутствие React render на каждый frame и keyboard/accessibility checks.
+- **Статус знаний:** по документации с выявленным расхождением
 - **Доступность:** публичная документация
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитана документация; skill, package manager commands и MCP server не устанавливались/не запускались.
-- **Версия / tag / commit:** документационная страница без pinned version
-- **Лицензия / условия:** см. репозиторий AudioUI; перед установкой проверить LICENSE и состав skills.
-- **Язык / платформы / зависимости:** web, React/другие UI frameworks, Web Audio; по документации есть framework-free core.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [AudioUI](cutoff--audio-ui.md), [выбор UI-стека](../../docs/ui/stack-selection.md)
+- **Дата проверки:** 2026-11-18
+- **Способ и результат проверки:** страница сравнена с repository commit 76526fb40e387884934c4c928f997fca92393451; skills не устанавливались и команды не запускались.
+- **Версия / tag / commit:** страница без pinned version; repository commit 76526fb40e387884934c4c928f997fca92393451
+- **Лицензия / условия:** MIT в upstream repository; dependencies/assets проверять отдельно.
+- **Язык / платформы / зависимости:** web, React и Web Audio; конкретные requirements — в pinned SKILL.md.
+- **Устройство / прошивка / транспорт:** не применимо без адаптации
+- **Связанные записи:** [каталог skills](../agent-skills/README.md), [практическая карта](../../docs/agent-skills/README.md)
 
-## Полезные детали
+## Выявленное расхождение
 
-Это не источник безусловных правил для агента. Полезные устойчивые принципы: читать документацию целевого компонента перед кодом, разделять аудио/live data и render loop, использовать parameter ramping, тестировать keyboard/accessibility и не доверять памяти о library API.
+Страница всё ещё заявляет четыре skills и `core`. На проверенном commit репозиторий и README содержат только `audio-ui`, `web-audio` и `design`; `skills/core/SKILL.md` отсутствует. Не пытаться устанавливать или цитировать `core` как существующий skill.
 
 ## Устаревание и безопасное применение
 
-Инструкции агента могут устареть: меняются API, версия skill, package manager, framework и условия лицензии. Перед каждым использованием читать текущую документацию и pinned source; не устанавливать автоматически, не передавать секреты и не выполнять команды из страницы без отдельной задачи.
+Перед каждым использованием читать актуальный первичный SKILL.md. Не устанавливать автоматически, не передавать секреты и не выполнять команды из страницы без отдельной задачи.

@@ -10,6 +10,8 @@ This section classifies interfaces by their **interaction environment**, not vis
 - [Firmware UI patterns](firmware-patterns.md)
 - [Norns interaction patterns](norns-patterns.md)
 - [UI stack selection](stack-selection.md)
+- [Modular panels and spatial audio](modular-panels-and-spatial-audio.md)
+- [AI agent skills for software and UI](../agent-skills/README.en.md)
 - [Primary-source catalog](../../sources/ui/README.en.md)
 
 ## Selection rule

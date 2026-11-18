@@ -48,3 +48,17 @@ Checked: 18 November 2026. This is an engineering classification, not legal advi
 ## Monitoring
 
 Quarterly monitoring detects repository commit, release/tag, LICENSE and key README/CHANGELOG changes. A donor class is then reviewed manually; automation never makes licensing decisions.
+
+
+## Modular UI, spatial audio and agent skills
+
+| Project | Class | Practical decision |
+| --- | --- | --- |
+| Spatial Audio Framework core / SOFA reader | Permissive (ISC) | strong DSP donor; audit optional GPL modules and performance libraries separately |
+| vcv-panel-gen / Eurorack Panel Designer | Permissive (MIT) | tooling and spec-driven layout donors; audit bundled assets/fonts separately |
+| audio/ui skills | Permissive (MIT) | guidance may be studied and adapted, but APIs and commands must be version-checked |
+| SP4T | Copyleft (GPL-3.0-only) | architecture is useful as reference; code reuse only in a GPL-compatible product |
+| VCV Rack code | Conditional | GPLv3-or-later plus Non-Commercial Plugin License Exception and separate commercial policy |
+| VCV Component Library graphics | Reference / non-commercial | CC BY-NC 4.0; do not ship commercially without separate permission |
+| AriaModules | Mixed | GPL-3.0 code, while graphics/fonts carry separate CC/OFL/custom terms |
+| Faceplate | Reference only | primary repository unavailable and marketplace terms conflict; no reuse before a new audit |

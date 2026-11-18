@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 18 November 2026.** Reworked the handheld knowledge base with a TrimUI Brick/Brick Pro field guide, Handkit, EUCLIDTRACK, PolyBrik, M8Tape, TortOS, MinUI-Zero, NextUI/Brick Pro USB-MIDI failure cases, licence boundaries and a complete device-test programme. Quarterly monitoring covers **109 external sources**.
+> **Updated 18 November 2026.** Added a modular-UI and spatial-audio base (SP4T, VCV Rack components, SAF, panel generators and Faceplate status), an expanded licensing map, and a dedicated AI-agent skill catalogue for software and interface development. Quarterly monitoring covers **124 external sources**.
 
 ## Knowledge map
 
@@ -19,7 +19,8 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | Frameworks | [catalog](sources/audio-frameworks/README.en.md) | plug-in APIs, app frameworks and audio backends |
 | Hardware | [devices](docs/devices/README.en.md) | firmware, specifications and protocols |
 | Platforms | [handheld Linux](docs/platforms/handheld-linux/README.en.md) | OS, runtime, ARM64 and ALSA/SDL |
-| Interfaces | [UI research](docs/ui/README.en.md) | desktop, touch, web and firmware UI |
+| Interfaces | [UI research](docs/ui/README.en.md) | desktop, touch, web, firmware and modular UI |
+| Agent skills | [catalogue](docs/agent-skills/README.en.md) | software, Web Audio and interface-development skills |
 | Software | [matrix](docs/software-examples/README.en.md) | applications, examples and licensing |
 
 ## Hardware and runtimes
@@ -40,10 +41,10 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 | Reuse | Projects | Terms |
 | --- | --- | --- |
-| **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui | primary donor pool; retain notices and inspect dependencies |
-| **Copyleft** | BrickWorld, TrackWerk | GPL-compatible products only |
-| **Conditional** | PolyBrik, JUCE modules | mixed or component-specific terms; inspect the licence map |
-| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources | closed code or unverified licence; do not copy implementation |
+| **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | primary donor pool; retain notices and inspect dependencies |
+| **Copyleft** | BrickWorld, TrackWerk, SP4T | GPL-compatible products only |
+| **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed or component-specific terms; inspect the licence map |
+| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | closed code or unverified licence; do not copy implementation |
 
 > [!IMPORTANT]
 > Source availability is not permission to copy. Inspect the LICENSE at a pinned commit, file headers, dependencies, fonts, samples and assets.

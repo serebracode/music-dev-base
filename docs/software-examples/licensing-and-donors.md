@@ -48,3 +48,17 @@
 ## Что отслеживать
 
 Квартальный мониторинг должен обнаруживать изменение repository commit, release/tag, LICENSE и ключевых README/CHANGELOG. После сигнала класс донора пересматривается вручную: автоматический монитор не принимает лицензионных решений.
+
+
+## Модульные UI, spatial audio и agent skills
+
+| Проект | Класс | Практическое решение |
+| --- | --- | --- |
+| Spatial Audio Framework core / SOFA reader | Permissive (ISC) | сильный DSP-донор; optional GPL modules и performance libraries проверять отдельно |
+| vcv-panel-gen / Eurorack Panel Designer | Permissive (MIT) | доноры tooling и spec-driven layout; bundled assets/fonts проверять отдельно |
+| audio/ui skills | Permissive (MIT) | инструкции можно изучать и адаптировать, но API/commands перепроверять по версии |
+| SP4T | Copyleft (GPL-3.0-only) | алгоритмы и архитектура полезны как reference; code reuse только в GPL-compatible продукте |
+| VCV Rack code | Conditional | GPLv3-or-later с Non-Commercial Plugin License Exception и отдельной commercial policy |
+| VCV Component Library graphics | Reference / non-commercial | CC BY-NC 4.0; не включать в коммерческий продукт без отдельного разрешения |
+| AriaModules | Mixed | code GPL-3.0, graphics/fonts имеют отдельные CC/OFL/custom terms |
+| Faceplate | Reference only | primary repository недоступен, marketplace terms противоречивы; reuse запрещён до нового audit |

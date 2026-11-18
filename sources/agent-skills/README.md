@@ -1,0 +1,15 @@
+# Навыки AI-агентов — источники
+
+[RU](README.md) | [EN](README.en.md)
+
+- [audio/ui repository](audio-ui--repository.md)
+- [audio-ui skill](audio-ui--skill.md)
+- [web-audio skill](web-audio--skill.md)
+- [design skill](design--skill.md)
+- [audio/ui workflow skills](audio-ui--workflow-skills.md)
+- [vcv-panel skill](vcv-panel--skill.md)
+- [audio/ui agents documentation](../ui/cutoff--audio-ui-agents.md)
+
+[Практическая карта](../../docs/agent-skills/README.md)
+
+Сохраняется описание, версия и stable permalink, а не автоматически исполняемая копия. Перед запуском всегда читать первичный `SKILL.md`.

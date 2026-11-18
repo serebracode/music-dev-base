@@ -628,8 +628,14 @@
       "repo": "ouestlabs/audio-ui",
       "files": [
         "README.md",
-        "CHANGELOG.md",
-        "LICENSE"
+        "AGENTS.md",
+        "LICENSE",
+        "skills/audio-ui/SKILL.md",
+        "skills/web-audio/SKILL.md",
+        "skills/design/SKILL.md",
+        ".claude/skills/add-registry-item/SKILL.md",
+        ".claude/skills/change-primitive/SKILL.md",
+        ".claude/skills/film-component/SKILL.md"
       ]
     },
     {
@@ -970,6 +976,127 @@
       "name": "Reddit: TurboRelic Yocto distro for RG353V",
       "kind": "http",
       "url": "https://www.reddit.com/r/yocto/comments/1ssgx9q/built_a_fromscratch_yocto_distro_for_the_anbernic/"
+    },
+    {
+      "id": "github:nun4tak/sp4t-vcv-plugin",
+      "name": "GitHub: nun4tak/sp4t-vcv-plugin",
+      "kind": "github",
+      "repo": "nun4tak/sp4t-vcv-plugin",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "plugin.json",
+        "docs/README.md"
+      ]
+    },
+    {
+      "id": "github:leomccormack/spatial_audio_framework",
+      "name": "GitHub: leomccormack/Spatial_Audio_Framework",
+      "kind": "github",
+      "repo": "leomccormack/Spatial_Audio_Framework",
+      "files": [
+        "README.md",
+        "LICENSE.md",
+        "CMakeLists.txt"
+      ]
+    },
+    {
+      "id": "github:vcvrack/rack",
+      "name": "GitHub: VCVRack/Rack",
+      "kind": "github",
+      "repo": "VCVRack/Rack",
+      "files": [
+        "README.md",
+        "LICENSE.md",
+        "res/ComponentLibrary"
+      ]
+    },
+    {
+      "id": "github:gabriel-roth/vcv-panel-gen",
+      "name": "GitHub: gabriel-roth/vcv-panel-gen",
+      "kind": "github",
+      "repo": "gabriel-roth/vcv-panel-gen",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "skills/vcv-panel/SKILL.md"
+      ]
+    },
+    {
+      "id": "github:ariasalvatrice/ariamodules",
+      "name": "GitHub: AriaSalvatrice/AriaModules",
+      "kind": "github",
+      "repo": "AriaSalvatrice/AriaModules",
+      "files": [
+        "README.md",
+        "LICENSE.txt",
+        "plugin.json"
+      ]
+    },
+    {
+      "id": "github:ratpi-studio/eurorack-panel-designer",
+      "name": "GitHub: ratpi-studio/Eurorack-Panel-Designer",
+      "kind": "github",
+      "repo": "ratpi-studio/Eurorack-Panel-Designer",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "package.json"
+      ]
+    },
+    {
+      "id": "http:https://library.vcvrack.com/Nun4tak-SP4T",
+      "name": "VCV Library: Nun4tak SP4T",
+      "kind": "http",
+      "url": "https://library.vcvrack.com/Nun4tak-SP4T"
+    },
+    {
+      "id": "http:https://nun4tak.github.io/sp4t-docs/",
+      "name": "SP4T manual",
+      "kind": "http",
+      "url": "https://nun4tak.github.io/sp4t-docs/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/vcvrack/comments/1xxti1z/",
+      "name": "SP4T author announcement",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/vcvrack/comments/1xxti1z/"
+    },
+    {
+      "id": "http:https://vcvrack.com/manual/Panel",
+      "name": "VCV Rack Panel guide",
+      "kind": "http",
+      "url": "https://vcvrack.com/manual/Panel"
+    },
+    {
+      "id": "http:https://community.vcvrack.com/t/gui-libraries-knobs-sliders-jacks-and-more/24469",
+      "name": "VCV Community GUI libraries discussion",
+      "kind": "http",
+      "url": "https://community.vcvrack.com/t/gui-libraries-knobs-sliders-jacks-and-more/24469"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/synthdiy/comments/1t96vhl/",
+      "name": "Eurorack Panel Designer SVG announcement",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/synthdiy/comments/1t96vhl/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/musicprogramming/comments/1qv0mey/",
+      "name": "Faceplate announcement",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/musicprogramming/comments/1qv0mey/"
+    },
+    {
+      "id": "http:https://forum.juce.com/t/faceplate-a-visual-ui-designer-for-juce-webview2-plugins/68135",
+      "name": "Faceplate JUCE forum thread",
+      "kind": "http",
+      "url": "https://forum.juce.com/t/faceplate-a-visual-ui-designer-for-juce-webview2-plugins/68135"
+    },
+    {
+      "id": "http:https://marketplace.juce.com/products/faceplate_ui_designer",
+      "name": "Faceplate JUCE Marketplace",
+      "kind": "http",
+      "url": "https://marketplace.juce.com/products/faceplate_ui_designer"
     }
   ]
 }
