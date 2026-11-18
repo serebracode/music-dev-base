@@ -779,6 +779,197 @@
       "name": "BrickWorld Hub: music apps for TrimUI Brick",
       "kind": "http",
       "url": "https://brickworldhub.com/"
+    },
+    {
+      "id": "github:code-beans/handkit",
+      "name": "GitHub: code-beans/handkit",
+      "kind": "github",
+      "repo": "code-beans/handkit",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE",
+        "docs/platforms.md"
+      ]
+    },
+    {
+      "id": "github:boorch/euclidtrack-pak",
+      "name": "GitHub: boorch/euclidtrack-pak",
+      "kind": "github",
+      "repo": "boorch/euclidtrack-pak",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:boorch/polybrik-public",
+      "name": "GitHub: boorch/polybrik-public",
+      "kind": "github",
+      "repo": "boorch/polybrik-public",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:romainguerif/m8tape",
+      "name": "GitHub: romainguerif/M8Tape",
+      "kind": "github",
+      "repo": "romainguerif/M8Tape",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:jaezdev/trimui-fixes",
+      "name": "GitHub: jaezdev/trimui-fixes",
+      "kind": "github",
+      "repo": "jaezdev/trimui-fixes",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:zero-labs-cfw/minui-zero",
+      "name": "GitHub: Zero-Labs-CFW/MinUI-Zero",
+      "kind": "github",
+      "repo": "Zero-Labs-CFW/MinUI-Zero",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE",
+        "docs/DECISIONS.md"
+      ]
+    },
+    {
+      "id": "github:ericreinsmidt/tortos-installer",
+      "name": "GitHub: ericreinsmidt/TortOS-Installer",
+      "kind": "github",
+      "repo": "ericreinsmidt/TortOS-Installer",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE",
+        "THIRD-PARTY.md"
+      ]
+    },
+    {
+      "id": "github:loveretro/nextui",
+      "name": "GitHub: LoveRetro/NextUI",
+      "kind": "github",
+      "repo": "LoveRetro/NextUI",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:trimui/firmware_brickpro",
+      "name": "GitHub: trimui/firmware_brickpro",
+      "kind": "github",
+      "repo": "trimui/firmware_brickpro",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:spruceui/spruceos",
+      "name": "GitHub: spruceUI/spruceOS",
+      "kind": "github",
+      "repo": "spruceUI/spruceOS",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "http:https://github.com/LoveRetro/NextUI/issues/891",
+      "name": "NextUI issue #891: MIDI-only device detected as DAC",
+      "kind": "http",
+      "url": "https://github.com/LoveRetro/NextUI/issues/891"
+    },
+    {
+      "id": "http:https://github.com/trimui/firmware_brickpro/issues/4",
+      "name": "Brick Pro firmware issue #4: Wi-Fi freezes/reboots",
+      "kind": "http",
+      "url": "https://github.com/trimui/firmware_brickpro/issues/4"
+    },
+    {
+      "id": "http:https://github.com/spruceUI/spruceOS/issues/1616",
+      "name": "spruceOS issue #1616: Brick Pro idle speaker noise",
+      "kind": "http",
+      "url": "https://github.com/spruceUI/spruceOS/issues/1616"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/trimui/comments/1xhqnry/music_application_development_on_linux_boxes/",
+      "name": "Reddit: Music Application Development on Linux Boxes",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/trimui/comments/1xhqnry/music_application_development_on_linux_boxes/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/trimui/comments/1xq2z3j/ozma_a_pocket_groovebox_for_the_trimui_brick_wip/",
+      "name": "Reddit: OZMA pocket groovebox WIP",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/trimui/comments/1xq2z3j/ozma_a_pocket_groovebox_for_the_trimui_brick_wip/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/u_GrainBrick/comments/1xv47ev/grainbrick_faq_installation_supported_devices_usb/",
+      "name": "Reddit: GrainBrick FAQ November 2026",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/u_GrainBrick/comments/1xv47ev/grainbrick_faq_installation_supported_devices_usb/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/trimui/comments/1x8e7cx/usb_c_audio_not_working_on_brick_pro/",
+      "name": "Reddit: Brick Pro USB-C audio failure report",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/trimui/comments/1x8e7cx/usb_c_audio_not_working_on_brick_pro/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/trimui/comments/1wwo0ri/truepod_a_music_player_support_dac_with_high/",
+      "name": "Reddit: TruePOD USB DAC on Brick Pro",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/trimui/comments/1wwo0ri/truepod_a_music_player_support_dac_with_high/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/trimui/comments/1x54vs6/improved_brick_cold_boot_times/",
+      "name": "Reddit: TortOS improved Brick cold boot times",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/trimui/comments/1x54vs6/improved_brick_cold_boot_times/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/trimui/comments/1i7o8l1/",
+      "name": "Reddit: Brick cross-compilation discussion",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/trimui/comments/1i7o8l1/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/trimui/comments/1w0d2f2/retrohub_a_game_browser_and_toolbox_for_the/",
+      "name": "Reddit: RetroHub on TrimUI Brick",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/trimui/comments/1w0d2f2/retrohub_a_game_browser_and_toolbox_for_the/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/SBCGaming/comments/1xdcz9e/i_couldnt_stop_tinkering_with_the_socket_ui_on_my/",
+      "name": "Reddit: custom Rust UI on TrimUI Brick",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/SBCGaming/comments/1xdcz9e/i_couldnt_stop_tinkering_with_the_socket_ui_on_my/"
+    },
+    {
+      "id": "http:https://www.reddit.com/r/yocto/comments/1ssgx9q/built_a_fromscratch_yocto_distro_for_the_anbernic/",
+      "name": "Reddit: TurboRelic Yocto distro for RG353V",
+      "kind": "http",
+      "url": "https://www.reddit.com/r/yocto/comments/1ssgx9q/built_a_fromscratch_yocto_distro_for_the_anbernic/"
     }
   ]
 }
