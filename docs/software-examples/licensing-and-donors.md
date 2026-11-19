@@ -62,3 +62,12 @@
 | VCV Component Library graphics | Reference / non-commercial | CC BY-NC 4.0; не включать в коммерческий продукт без отдельного разрешения |
 | AriaModules | Mixed | code GPL-3.0, graphics/fonts имеют отдельные CC/OFL/custom terms |
 | Faceplate | Reference only | primary repository недоступен, marketplace terms противоречивы; reuse запрещён до нового audit |
+
+
+## Digitone firmware research
+
+| Проект | Лицензия | Класс | Решение |
+| --- | --- | --- | --- |
+| dn2_firmware_explore / dnfw | AGPL-3.0-or-later | B — copyleft | сильный reference/toolchain donor для open AGPL-compatible проекта; не переносить код в закрытый продукт |
+
+Полезные переносимые на уровне подхода идеи: expected-byte guards, generated mod matrix, CLI/browser byte parity, layered emulator/hardware evidence и recovery-first workflow. Firmware Elektron и patched images не архивируются.

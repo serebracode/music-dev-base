@@ -2,10 +2,15 @@
 
 [RU](README.md) | [EN](README.en.md)
 
-Официальные инструкции и технические документы. Дата поиска: 2026-11-17.
+Официальные инструкции и технические документы. Дата проверки: 2026-11-19.
 
 - [Support & Downloads](https://www.elektron.se/support-downloads/digitone-ii) — Официальная точка входа; автоматическое открытие вернуло 403.
 - [User Manual OS 1.10D (историческая ссылка)](https://www.elektron.se/wp-content/uploads/2025/10/Digitone-2-User-Manual_ENG_OS1.10D_251022.pdf) — Есть в поисковом индексе официального домена, прямое открытие вернуло 404. Не считать доступным или актуальным.
+
+## Карта разработки
+
+- [Firmware development и mods](firmware-development.md) — ELE3, ColdFire/SHARC, dnfw, browser tools, compatibility matrix, Waverider, +Drive и recovery.
+- [Технические community-проекты](../../../sources/devices/elektron/README.md).
 
 ## Версии и ограничения
 

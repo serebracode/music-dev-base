@@ -4,6 +4,9 @@
 
 [Официальные инструкции](../../../docs/devices/digitone-ii/README.md)
 
+- [angellinares/dn2_firmware_explore](angellinares--dn2-firmware-explore.md) — ключевой DN2 OS 1.11 toolchain: ELE3, ColdFire/SHARC, guarded mods, compatibility matrix, Waverider, emulator и recovery evidence.
+- [Digitone II Mods browser tools](angellinares--dn2-firmware-explore-site.md) — static Mod Composer, Firmware Check, LFO/glyph tools; processing локально.
+
 - [xrcstrecords/syxgrid-digitone-ii](xrcstrecords--syxgrid-digitone-ii.md) — Проекты .dn2prj/.syx, Web MIDI, presets/kits/patterns; автор заявляет OS 1.10E/1.11/1.12. Совместимость: Digitone II явно указан.
 - [elekloader/elekloader](elekloader--elekloader.md) — Формат модов, ядра устройств, SHARC DSP и документация разработчика. Совместимость: Digitone II OS 1.12 обозначен experimental.
 - [nzimas/digirust](nzimas--digirust.md) — Исследование и патчер прошивки; feature guide и ограничения. Совместимость: Digitone II OS 1.12 по README.
@@ -13,4 +16,4 @@
 - [prestonjames3/dn2-preset-manager](prestonjames3--dn2-preset-manager.md) — Preset Manager; README пока содержит только название и назначение. Совместимость: Digitone II; зрелость не установлена.
 - [d-huck/libdigitone](d-huck--libdigitone.md) — Python-разбор SysEx patches, ссылки на notebook; ограничения декодирования. Совместимость: Первый Digitone; совместимость с II НЕ подтверждена.
 
-Дата проверки: 2026-11-17. Все описания основаны на README авторов; код и оборудование не тестировались. Лицензии отдельно не проверены. Сведения о старых моделях не доказывают совместимость с текущей.
+Дата проверки: 2026-11-19. Все описания основаны на README авторов; код и оборудование не тестировались. Лицензии отдельно не проверены. Сведения о старых моделях не доказывают совместимость с текущей.

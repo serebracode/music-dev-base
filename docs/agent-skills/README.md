@@ -22,6 +22,7 @@
 Они привязаны к структуре конкретного проекта и не должны автоматически переноситься в другой проект:
 
 - [doc-hygiene](../../sources/agent-skills/elekloader--doc-hygiene.md) — документационная архитектура и audit elekloader;
+- [dn2 firmware agent workflow](../../sources/agent-skills/dn2-firmware-explore--agent-workflow.md) — PR/test discipline и запрет agent-driven flashing;
 
 - [add-registry-item](../../sources/agent-skills/audio-ui--workflow-skills.md) — registry, manifests и docs;
 - `change-primitive` — primitive, adapters, audio logic и generated docs;

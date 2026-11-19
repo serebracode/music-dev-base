@@ -22,6 +22,7 @@ The audio/ui website still describes four skills including `core`, while the cur
 These are bound to a particular project structure:
 
 - [doc-hygiene](../../sources/agent-skills/elekloader--doc-hygiene.md), the elekloader documentation architecture and audit;
+- [dn2 firmware agent workflow](../../sources/agent-skills/dn2-firmware-explore--agent-workflow.md), PR/test discipline and a ban on agent-driven flashing;
 
 - [add-registry-item](../../sources/agent-skills/audio-ui--workflow-skills.md);
 - `change-primitive`;

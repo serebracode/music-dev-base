@@ -9,6 +9,7 @@
 - [audio/ui workflow skills](audio-ui--workflow-skills.md)
 - [vcv-panel skill](vcv-panel--skill.md)
 - [elekloader doc-hygiene skill](elekloader--doc-hygiene.md)
+- [dn2 firmware agent workflow](dn2-firmware-explore--agent-workflow.md)
 - [audio/ui agents documentation](../ui/cutoff--audio-ui-agents.md)
 
 [Практическая карта](../../docs/agent-skills/README.md)

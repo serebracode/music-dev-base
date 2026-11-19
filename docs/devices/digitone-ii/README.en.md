@@ -2,10 +2,15 @@
 
 [RU](README.md) | [EN](README.en.md)
 
-Official manuals and technical references, researched on 2026-11-17.
+Official manuals and technical references, reviewed on 2026-11-19.
 
 - [Support & Downloads](https://www.elektron.se/support-downloads/digitone-ii)
 - [User Manual OS 1.10D (историческая ссылка)](https://www.elektron.se/wp-content/uploads/2025/10/Digitone-2-User-Manual_ENG_OS1.10D_251022.pdf)
+
+## Development map
+
+- [Firmware development and mods](firmware-development.en.md) — ELE3, ColdFire/SHARC, dnfw, browser tools, compatibility matrix, Waverider, +Drive and recovery.
+- [Community technical projects](../../../sources/devices/elektron/README.en.md).
 
 ## Versions and limitations
 

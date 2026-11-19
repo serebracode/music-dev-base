@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 19 November 2026.** Rechecked current SP-ETC v9.53 and added a technical snapshot covering the Sound Generator, 13 kits, guitar synth, MIDI mapping, installation/rollback and exact verification status. No release newer than v9.53 was found. Quarterly monitoring covers **124 external sources**.
+> **Updated 19 November 2026.** Added the complete dn2_firmware_explore layer: ELE3/ColdFire/SHARC, the dnfw toolchain, DN2 1.11 mods, Waverider, browser tools, compatibility matrix, +Drive research, recovery and agent safety. Quarterly monitoring covers **126 external sources**.
 
 ## Knowledge map
 
@@ -42,7 +42,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | Reuse | Projects | Terms |
 | --- | --- | --- |
 | **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | primary donor pool; retain notices and inspect dependencies |
-| **Copyleft** | BrickWorld, TrackWerk, SP4T | GPL-compatible products only |
+| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore | GPL-compatible products only |
 | **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed or component-specific terms; inspect the licence map |
 | **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | closed code or unverified licence; do not copy implementation |
 

@@ -62,3 +62,12 @@ Quarterly monitoring detects repository commit, release/tag, LICENSE and key REA
 | VCV Component Library graphics | Reference / non-commercial | CC BY-NC 4.0; do not ship commercially without separate permission |
 | AriaModules | Mixed | GPL-3.0 code, while graphics/fonts carry separate CC/OFL/custom terms |
 | Faceplate | Reference only | primary repository unavailable and marketplace terms conflict; no reuse before a new audit |
+
+
+## Digitone firmware research
+
+| Project | Licence | Class | Decision |
+| --- | --- | --- | --- |
+| dn2_firmware_explore / dnfw | AGPL-3.0-or-later | B — copyleft | strong reference/toolchain donor for an open AGPL-compatible project; do not copy code into a closed product |
+
+Reusable design-level ideas include expected-byte guards, a generated mod matrix, CLI/browser byte parity, layered emulator/hardware evidence and a recovery-first workflow. Elektron firmware and patched images are not archived.

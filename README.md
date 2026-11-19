@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 19 ноября 2026.** Проверен актуальный SP-ETC v9.53: добавлены технический срез Sound Generator, 13 kits, guitar synth, MIDI mapping, install/rollback и точный verification status. Нового релиза после v9.53 нет. Квартально отслеживаются **124 внешних источника**.
+> **Обновлено 19 ноября 2026.** Добавлен полный слой dn2_firmware_explore: ELE3/ColdFire/SHARC, dnfw toolchain, DN2 1.11 mods, Waverider, browser tools, compatibility matrix, +Drive research, recovery и agent safety. Квартально отслеживаются **126 внешних источников**.
 
 ## Карта знаний
 
@@ -42,7 +42,7 @@
 | Reuse | Проекты | Условия |
 | --- | --- | --- |
 | **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | основной пул доноров; сохранить notices и проверить dependencies |
-| **Copyleft** | BrickWorld, TrackWerk, SP4T | только GPL-compatible продукты |
+| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore | только GPL-compatible продукты |
 | **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed/component-specific terms; сверить лицензионную карту |
 | **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | закрытый код или неподтверждённая лицензия; реализацию не копировать |
 

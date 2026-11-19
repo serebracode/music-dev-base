@@ -1104,6 +1104,37 @@
       "name": "Faceplate JUCE Marketplace",
       "kind": "http",
       "url": "https://marketplace.juce.com/products/faceplate_ui_designer"
+    },
+    {
+      "id": "github:angellinares/dn2_firmware_explore",
+      "name": "GitHub: angellinares/dn2_firmware_explore",
+      "kind": "github",
+      "repo": "angellinares/dn2_firmware_explore",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "AGENTS.md",
+        "CONTRIBUTING.md",
+        "THIRD-PARTY.md",
+        "pyproject.toml",
+        "docs/mods.md",
+        "docs/mods-compatibility.md",
+        "docs/flashing.md",
+        "docs/emulator.md",
+        "docs/ele3-format.md",
+        "docs/mainos-image.md",
+        "docs/drive-storage-research.md",
+        "docs/waverider-manual.md",
+        "docs/waverider-performance.md",
+        "docs/references.md",
+        "site/index.html"
+      ]
+    },
+    {
+      "id": "http:https://angellinares.github.io/dn2_firmware_explore/",
+      "name": "Digitone II Mods browser tools",
+      "kind": "http",
+      "url": "https://angellinares.github.io/dn2_firmware_explore/"
     }
   ]
 }
