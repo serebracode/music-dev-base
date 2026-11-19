@@ -355,7 +355,11 @@
       "files": [
         "README.md",
         "CHANGELOG.md",
-        "LICENSE"
+        "LICENSE",
+        "THIRD-PARTY-NOTICES.md",
+        "synth/GUITAR_SYNTH.md",
+        "synth/KITS_MIDI.md",
+        "synth/FX_DEEP_EDIT.md"
       ]
     },
     {

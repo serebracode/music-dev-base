@@ -5,7 +5,8 @@
 [Официальные инструкции](../../../docs/devices/sp-404mkii/README.md)
 
 - [klangfeld-labs/doom-os](klangfeld-labs--doom-os.md) — Ключевой custom firmware / OS layer на stock 5.52: sequencer, piano roll, instruments, parameter locks и automation.
-- [tracelistener/SP-ETC](tracelistener--sp-etc.md) — Fork DOOM OS с Sound Generator, kits, guitar synth и MIDI; базируется на старом DOOM OS 0.6.1.
+- [tracelistener/SP-ETC](tracelistener--sp-etc.md) — Repository v9.53: Sound Generator, 13 kits, guitar synth и MIDI; базируется на DOOM OS 0.6.1.
+- [SP-ETC documentation/patcher](tracelistener--sp-etc-site.md) — пользовательская инструкция, MIDI/controls, установка и rollback.
 - [danielmcc123/doom-os-midi-conductor](danielmcc123--doom-os-midi-conductor.md) — Отдельная DOOM OS-based прошивка для DIN MIDI sequencing и CC/MIDI FX.
 - [Freakier Firmware / Side-Piece](freakier-firmware--side-piece.md) — Proprietary browser-patched OS layer: multi-bus FX, LFO, ducker и Euclidean lanes.
 - [littletools404/404busdriver](littletools404--404busdriver.md) — Web MIDI-контроллер FX buses; MANUAL.md, MIDI Mode A/B. Совместимость: SP-404MKII явно указан.
@@ -16,4 +17,4 @@
 - [nickpetty/dm-404](nickpetty--dm-404.md) — QEMU-based исследовательская среда и VST3 link; System Program 5.52 пользователь предоставляет самостоятельно.
 - [irpina/Sampson-Sample-Manager](irpina--sampson-sample-manager.md) — Менеджер сэмплов; профили файлов и форматов для SP-404MKII и MPC One. Совместимость: Профили по README, ограничения G2 не подтверждены.
 
-Дата проверки: 2026-11-17. Все описания основаны на README авторов; код и оборудование не тестировались. Лицензии отдельно не проверены. Сведения о старых моделях не доказывают совместимость с текущей.
+Дата проверки: 2026-11-19. Все описания основаны на README авторов; код и оборудование не тестировались. Лицензии отдельно не проверены. Сведения о старых моделях не доказывают совместимость с текущей.

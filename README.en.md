@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 18 November 2026.** Added a modular-UI and spatial-audio base (SP4T, VCV Rack components, SAF, panel generators and Faceplate status), an expanded licensing map, and a dedicated AI-agent skill catalogue for software and interface development, including project-specific doc-hygiene. Quarterly monitoring covers **124 external sources**.
+> **Updated 19 November 2026.** Rechecked current SP-ETC v9.53 and added a technical snapshot covering the Sound Generator, 13 kits, guitar synth, MIDI mapping, installation/rollback and exact verification status. No release newer than v9.53 was found. Quarterly monitoring covers **124 external sources**.
 
 ## Knowledge map
 

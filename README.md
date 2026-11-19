@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 18 ноября 2026.** Добавлены modular UI и spatial-audio база (SP4T, VCV Rack components, SAF, panel generators, Faceplate status), лицензионная карта и отдельный каталог AI-agent skills для разработки ПО и интерфейсов, включая project-specific doc-hygiene. Квартально отслеживаются **124 внешних источника**.
+> **Обновлено 19 ноября 2026.** Проверен актуальный SP-ETC v9.53: добавлены технический срез Sound Generator, 13 kits, guitar synth, MIDI mapping, install/rollback и точный verification status. Нового релиза после v9.53 нет. Квартально отслеживаются **124 внешних источника**.
 
 ## Карта знаний
 

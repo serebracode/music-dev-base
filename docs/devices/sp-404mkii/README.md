@@ -9,6 +9,7 @@
 - [MIDI и управление в реальном времени](midi.md) — режимы A/B, каналы, notes, CC, program change и clock.
 - [USB, проекты и форматы](usb-projects.md) — граница между официальным MIDI и исследовательскими протоколами.
 - [Альтернативные firmware и OS layers](alternative-firmware.md) — DOOM OS, forks, experiment boundaries и rollback.
+- [SP-ETC v9.53](sp-etc-v9-53.md) — Sound Generator, kits, guitar synth, MIDI, install boundaries и verification status.
 - [Исследовательские инструменты и риск](research-tools.md) — полезные проекты GitHub с доказательным статусом и правилами безопасной работы.
 - [Официальные документы](official.md).
 - [Реестр исходников](../../../sources/devices/roland/README.md).
@@ -19,4 +20,4 @@
 
 ## Версионная граница
 
-На 2026-11-17 найден официальный MIDI chart с датой 2025-07-01 и Version 5. Поля, номера effects и поведение надо сверять с установленной прошивкой, а не переносить из старых v1–v4 manual без пометки.
+На 2026-11-19 найден официальный MIDI chart с датой 2025-07-01 и Version 5. Поля, номера effects и поведение надо сверять с установленной прошивкой, а не переносить из старых v1–v4 manual без пометки.

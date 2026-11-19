@@ -7,7 +7,7 @@
 | Проект | Основа | Для чего интересен | Статус |
 | --- | --- | --- | --- |
 | [DOOM OS](../../../sources/devices/roland/klangfeld-labs--doom-os.md) | stock 5.52 | графический sequencer, piano roll, mixer, instruments, parameter locks, automation | основной OS layer |
-| [SP-ETC](../../../sources/devices/roland/tracelistener--sp-etc.md) | DOOM OS 0.6.1 + stock 5.52 | sound generator, kits, guitar synth, per-pad envelopes, скрытые FX-параметры | fork; своя ветка и свой baseline |
+| [SP-ETC v9.53](sp-etc-v9-53.md) | DOOM OS 0.6.1 ED5E + stock 5.52 | 4-voice generator, 13 kits, 32-sound guitar synth, MIDI in/out, pad tools и hidden FX | exact v9.53 upstream ещё не hardware-verified |
 | [DOOM OS MIDI Conductor](../../../sources/devices/roland/danielmcc123--doom-os-midi-conductor.md) | DOOM OS 0.7.4 + stock 5.52 | DIN MIDI sequencing внешних synths, CC pages, MIDI FX и project-level routing | отдельная прошивка, не addon поверх уже установленного DOOM OS |
 | [Side-Piece](../../../sources/devices/roland/freakier-firmware--side-piece.md) | stock 5.52 | multi-bus FX, LFO, ducker, Euclidean lanes, frequency chop | закрытый patcher, open beta |
 | [Tallfree](../../../sources/devices/roland/mudb0y--tallfree.md) | stock 5.52 | screen reader и accessibility | не OS layer в обычном смысле |
