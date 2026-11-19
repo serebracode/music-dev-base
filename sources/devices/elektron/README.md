@@ -11,7 +11,8 @@
 - [elekloader/elekloader](elekloader--elekloader.md) — Формат модов, ядра устройств, SHARC DSP и документация разработчика. Совместимость: Digitone II OS 1.12 обозначен experimental.
 - [nzimas/digirust](nzimas--digirust.md) — Исследование и патчер прошивки; feature guide и ограничения. Совместимость: Digitone II OS 1.12 по README.
 - [naturarum/dn2-cfw](naturarum--dn2-cfw.md) — Digiwerk; docs/DEVELOPERS.md, DSP и firmware patches. Совместимость: Digitone II OS 1.12 по README.
-- [complex-ping/overtone](complex-ping--overtone.md) — Новые machines, DSP, modulation, patcher и описание проверки. Совместимость: Digitone II OS 1.12 по README.
+- [complex-ping/overtone 1.6](complex-ping--overtone.md) — OS 1.12: SOPHIE, MACHINEDRUM, LOOP, THRU, inserts, followers, dual arps, GROOVE, slides и DSP-load UI.
+- [Overtone Builder](complex-ping--overtone-site.md) — local browser build с exact stock/output hash.
 - [armio/dn2-dt2-firmware-research](armio--dn2-dt2-firmware-research.md) — Исследование firmware, USB audio и sample storage; явные ограничения тестирования. Совместимость: Digitone II / Digitakt II; зависит от точного OS image.
 - [prestonjames3/dn2-preset-manager](prestonjames3--dn2-preset-manager.md) — Preset Manager; README пока содержит только название и назначение. Совместимость: Digitone II; зрелость не установлена.
 - [d-huck/libdigitone](d-huck--libdigitone.md) — Python-разбор SysEx patches, ссылки на notebook; ограничения декодирования. Совместимость: Первый Digitone; совместимость с II НЕ подтверждена.

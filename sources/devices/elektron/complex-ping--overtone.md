@@ -2,24 +2,24 @@
 
 - **URL:** https://github.com/complex-ping/overtone
 - **Автор / организация:** complex-ping
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/elektron; development, protocols, tools
-- **Задача:** Новые machines, DSP, modulation, patcher и описание проверки.
-- **Краткое содержание:** Новые machines, DSP, modulation, patcher и описание проверки.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA be208614d9d051aa72a47d6b71bc17bed27c5eb7. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** Digitone II OS 1.12 по README
-- **Связанные записи:** [раздел](README.md)
+- **Тип:** custom firmware and verified patcher
+- **Раздел и теги:** Digitone II, OS 1.12, machines, inserts, modulation, sequencing
+- **Задача:** собрать Overtone из пользовательской копии stock OS 1.12 и документировать новые musical/UI systems.
+- **Краткое содержание:** SOPHIE, MACHINEDRUM, LOOP, THRU, per-track inserts, followers, dual arps, MIDI modulation, GROOVE, slides и DSP-load UI.
+- **Статус знаний:** первичный README, release metadata, pack manifest и source
+- **Доступность:** публичный repository, проверен 2026-11-19
+- **Дата проверки:** 2026-11-19
+- **Способ и результат проверки:** прочитаны README, LICENSE, pack index/manifest, releases и builder source; код и hardware не запускались.
+- **Версия / tag / commit:** release 1.6 (2026-11-16), commit `8e56e1b1db1f32a8a69d4a8055e0d57ea4296035`
+- **Лицензия / условия:** AGPL-3.0-or-later; credits/ports проверять отдельно; firmware Elektron не распространяется
+- **Язык / платформы / зависимости:** browser builder либо Python 3.11 patcher; Elektron Transfer для установки
+- **Устройство / прошивка / транспорт:** только Digitone II OS 1.12; USB normal install, DIN MIDI recovery
+- **Связанные записи:** [техническая карта Overtone](../../../docs/devices/digitone-ii/overtone.md), [builder](complex-ping--overtone-site.md)
 
-## Полезные детали
+## Evidence
 
-Новые machines, DSP, modulation, patcher и описание проверки.
+Pack 1.6 фиксирует stock и output SHA-256. Upstream заявляет emulator suites на real MAIN OS и SHARC DSP. README отдельно подтверждает full device checks для 1.4; exact 1.6 нельзя автоматически считать столь же hardware-verified.
 
-## Ограничения и следующий шаг
+## Ограничения
 
-Digitone II OS 1.12 по README. Заявления авторов о восстановлении устройства или безопасности прошивки не проверялись. Это ссылка для изучения, не инструкция к установке. Сверить документацию, точную версию, лицензию и аппаратные проверки прежде чем применять результат.
+Overbridge не знает новых names/ranges; stock project round-trip не проверен; GROOVE заменяет swing; heavy machines и inserts могут перегрузить DSP.

@@ -10,6 +10,7 @@
 - [vcv-panel skill](vcv-panel--skill.md)
 - [elekloader doc-hygiene skill](elekloader--doc-hygiene.md)
 - [dn2 firmware agent workflow](dn2-firmware-explore--agent-workflow.md)
+- [digitone-2-modding-skill](complex-ping--digitone-2-modding-skill.md)
 - [audio/ui agents documentation](../ui/cutoff--audio-ui-agents.md)
 
 [Практическая карта](../../docs/agent-skills/README.md)

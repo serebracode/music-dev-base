@@ -71,3 +71,11 @@ Quarterly monitoring detects repository commit, release/tag, LICENSE and key REA
 | dn2_firmware_explore / dnfw | AGPL-3.0-or-later | B — copyleft | strong reference/toolchain donor for an open AGPL-compatible project; do not copy code into a closed product |
 
 Reusable design-level ideas include expected-byte guards, a generated mod matrix, CLI/browser byte parity, layered emulator/hardware evidence and a recovery-first workflow. Elektron firmware and patched images are not archived.
+
+
+## Overtone and the Digitone modding skill
+
+| Project | Licence | Class | Decision |
+| --- | --- | --- | --- |
+| Overtone 1.6 | AGPL-3.0-or-later | B — copyleft | use as reference or in an AGPL-compatible product; do not copy Elektron firmware/artifacts |
+| digitone-2-modding-skill | MIT core + GPL-2.0 derived files | C — mixed | audit instructions/tools per file; do not treat GPL-derived emulator material as MIT |

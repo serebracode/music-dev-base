@@ -134,8 +134,11 @@
       "repo": "complex-ping/overtone",
       "files": [
         "README.md",
-        "CHANGELOG.md",
-        "LICENSE"
+        "LICENSE",
+        "index.html",
+        "patcher/patch.py",
+        "patcher/packs/index.json",
+        "patcher/packs/Overtone-1.6.json"
       ]
     },
     {
@@ -1135,6 +1138,30 @@
       "name": "Digitone II Mods browser tools",
       "kind": "http",
       "url": "https://angellinares.github.io/dn2_firmware_explore/"
+    },
+    {
+      "id": "http:https://complex-ping.github.io/overtone/",
+      "name": "Overtone Builder",
+      "kind": "http",
+      "url": "https://complex-ping.github.io/overtone/"
+    },
+    {
+      "id": "github:complex-ping/digitone-2-modding-skill",
+      "name": "GitHub: complex-ping/digitone-2-modding-skill",
+      "kind": "github",
+      "repo": "complex-ping/digitone-2-modding-skill",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "THIRD-PARTY.md",
+        "skills/digitone-2-modding-skill/SKILL.md",
+        "skills/digitone-2-modding-skill/references/setup.md",
+        "skills/digitone-2-modding-skill/references/firmware.md",
+        "skills/digitone-2-modding-skill/references/coldfire.md",
+        "skills/digitone-2-modding-skill/references/sharc.md",
+        "skills/digitone-2-modding-skill/references/emulators.md",
+        "skills/digitone-2-modding-skill/references/workflow.md"
+      ]
     }
   ]
 }

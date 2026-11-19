@@ -13,6 +13,7 @@ This catalogue covers both **software development** and **interface design**. A 
 | [design](../../sources/agent-skills/design--skill.md) | UI | visual direction, hierarchy, state feedback and non-generic skins | found, v1.3.0 |
 | [vcv-panel](../../sources/agent-skills/vcv-panel--skill.md) | UI + tooling | reproducible VCV/MetaModule panels from a spec | found at commit 1d6632d8812d |
 | [doc-hygiene](../../sources/agent-skills/elekloader--doc-hygiene.md) | documentation / software project | single source of truth, link audit and Markdown growth control | found, project-specific |
+| [digitone-2-modding-skill](../../sources/agent-skills/complex-ping--digitone-2-modding-skill.md) | firmware development | ColdFire/SHARC mods, emulators, tests and recovery | found; OS 1.11, mixed licence |
 | `core` | claimed by website | framework-free core | **not found** in the current skills tree |
 
 The audio/ui website still describes four skills including `core`, while the current repository and README ship three user-facing skills. Treat `core` as unavailable until `skills/core/SKILL.md` exists.

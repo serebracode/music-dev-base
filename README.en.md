@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 19 November 2026.** Added the complete dn2_firmware_explore layer: ELE3/ColdFire/SHARC, the dnfw toolchain, DN2 1.11 mods, Waverider, browser tools, compatibility matrix, +Drive research, recovery and agent safety. Quarterly monitoring covers **126 external sources**.
+> **Updated 19 November 2026.** Expanded Overtone coverage: release 1.6, four machines, inserts, modulation/MIDI, GROOVE, slides, builder, DSP/recovery limits and the separate digitone-2-modding-skill. Quarterly monitoring covers **128 external sources**.
 
 ## Knowledge map
 

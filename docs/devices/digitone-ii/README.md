@@ -10,6 +10,7 @@
 ## Карта разработки
 
 - [Firmware development и mods](firmware-development.md) — ELE3, ColdFire/SHARC, dnfw, browser tools, compatibility matrix, Waverider, +Drive и recovery.
+- [Overtone 1.6](overtone.md) — OS 1.12, four machines, per-track inserts, modulation, GROOVE, builder и recovery.
 - [Технические community-проекты](../../../sources/devices/elektron/README.md).
 
 ## Версии и ограничения

@@ -71,3 +71,11 @@
 | dn2_firmware_explore / dnfw | AGPL-3.0-or-later | B — copyleft | сильный reference/toolchain donor для open AGPL-compatible проекта; не переносить код в закрытый продукт |
 
 Полезные переносимые на уровне подхода идеи: expected-byte guards, generated mod matrix, CLI/browser byte parity, layered emulator/hardware evidence и recovery-first workflow. Firmware Elektron и patched images не архивируются.
+
+
+## Overtone и Digitone modding skill
+
+| Проект | Лицензия | Класс | Решение |
+| --- | --- | --- | --- |
+| Overtone 1.6 | AGPL-3.0-or-later | B — copyleft | использовать как reference или в AGPL-compatible продукте; firmware/artifacts Elektron не копировать |
+| digitone-2-modding-skill | MIT core + GPL-2.0 derived files | C — mixed | instructions/tools проверять per-file; GPL-derived emulator material не считать MIT |

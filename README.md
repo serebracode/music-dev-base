@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 19 ноября 2026.** Добавлен полный слой dn2_firmware_explore: ELE3/ColdFire/SHARC, dnfw toolchain, DN2 1.11 mods, Waverider, browser tools, compatibility matrix, +Drive research, recovery и agent safety. Квартально отслеживаются **126 внешних источников**.
+> **Обновлено 19 ноября 2026.** Переработан Overtone: release 1.6, четыре machines, inserts, modulation/MIDI, GROOVE, slides, builder, DSP/recovery limits и отдельный digitone-2-modding-skill. Квартально отслеживаются **128 внешних источников**.
 
 ## Карта знаний
 

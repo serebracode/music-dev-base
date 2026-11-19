@@ -130,6 +130,10 @@ Python 3.11+, runtime dependencies отсутствуют. Опциональн�
 
 Агент не прошивает устройство. Это отдельно закреплено в upstream `AGENTS.md`.
 
+## Связанный OS 1.12 проект
+
+[Overtone 1.6](overtone.md) использует dnfw container/build/signing, но является отдельной custom firmware для OS 1.12. Его machines, per-track inserts, GROOVE и modulation system нельзя считать совместимыми с OS 1.11 mods без port audit.
+
 ## Лицензия
 
 Код проекта — AGPL-3.0-or-later. Это copyleft/reference source, не permissive donor для закрытого продукта. MIT/GPL third-party components перечислены в `THIRD-PARTY.md`; при переносе кода нужны совместимость лицензий, notices и публикация source по условиям AGPL.

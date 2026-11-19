@@ -13,6 +13,7 @@
 | [design](../../sources/agent-skills/design--skill.md) | UI | visual direction, hierarchy, state feedback, skins без generic AI look | найден, v1.3.0 |
 | [vcv-panel](../../sources/agent-skills/vcv-panel--skill.md) | UI + tooling | reproducible VCV/MetaModule panels from spec | найден на commit 1d6632d8812d |
 | [doc-hygiene](../../sources/agent-skills/elekloader--doc-hygiene.md) | документация / software project | single source of truth, link audit и контроль разрастания Markdown | найден, project-specific |
+| [digitone-2-modding-skill](../../sources/agent-skills/complex-ping--digitone-2-modding-skill.md) | firmware development | ColdFire/SHARC mods, emulators, tests и recovery | найден; OS 1.11, mixed licence |
 | `core` | заявлен сайтом | framework-free core | **не найден** в актуальном каталоге skills |
 
 Сайт audio/ui ещё описывает четыре skills и `core`, но актуальный репозиторий и README содержат три пользовательских skills. До появления файла `skills/core/SKILL.md` считать его недоступным.
