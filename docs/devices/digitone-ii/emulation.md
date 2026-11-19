@@ -39,3 +39,7 @@ digiemu — полноценный emulator для:
 Код заявлен как GPL-2.0-or-later; это copyleft donor только для совместимого открытого продукта. Firmware пользователя остаётся собственностью Elektron и не должна попадать в базу, CI artifacts или публичные fixtures.
 
 [Карточка источника](../../../sources/devices/elektron/elekloader--digiemu.md)
+
+## Уточнение: отдельный digikit доступен
+
+2026-11-19: прежний m-dwyer/digikit перенаправляет в [ElekLabs/digikit](../../../sources/devices/elektron/eleklabs--digikit.md). На проверенной ревизии документация явно включает DN2 1.12. Хеш официального SYX совпал с указанным в проекте. Локальный boot/render ещё не проверен. Ограничения digiemu выше не означают отсутствия пути эмуляции DN2. [Доказательства и границы проверки](display-grammar.md).

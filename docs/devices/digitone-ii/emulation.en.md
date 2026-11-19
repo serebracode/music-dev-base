@@ -17,3 +17,7 @@ Use [dn2_firmware_explore](firmware-development.en.md) for DN2 containers, modif
 The code is GPL-2.0-or-later. User-supplied Elektron firmware must not enter this knowledge base, CI artifacts or public fixtures.
 
 [Source card](../../../sources/devices/elektron/elekloader--digiemu.md)
+
+## Correction: a separate digikit route is available
+
+2026-11-19: m-dwyer/digikit redirects to [ElekLabs/digikit](../../../sources/devices/elektron/eleklabs--digikit.md). Its reviewed documentation explicitly includes DN2 1.12. The independently downloaded official SYX matches its documented hash. Local boot/render remains untested. The digiemu limitation above does not rule out DN2 emulation. [Evidence and limits](display-grammar.md).

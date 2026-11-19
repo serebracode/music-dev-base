@@ -21,3 +21,5 @@
 - [d-huck/libdigitone](d-huck--libdigitone.md) — Python SysEx patch decoder for the original Digitone; Digitone II compatibility is unconfirmed.
 
 Reviewed on 2026-11-19 using author READMEs. No code or hardware was tested; licenses were not audited. Claims from older models do not establish compatibility with current devices. Firmware recovery and safety claims were not independently verified.
+
+- [ElekLabs/digikit](eleklabs--digikit.md) — DN2 1.12 stock-image emulator route; official SYX hash matched, local execution pending.

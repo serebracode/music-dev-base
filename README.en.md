@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 19 November 2026.** Added the [Digitone II display grammar](docs/devices/digitone-ii/display-grammar.md): stock/custom boundaries and the DN2-DISPLAY-001 atlas plan. Added Rhythmer OS for MPC Sample and sound-visualization research covering signal, descriptors, performance state and semantic geometry. Quarterly monitoring covers **143 external sources**.
+> **Updated 19 November 2026.** Added the [Digitone II display grammar](docs/devices/digitone-ii/display-grammar.md): stock/custom boundaries and the DN2-DISPLAY-001 atlas plan. Downloaded official OS 1.12, verified SHA-256 and inspected manual AMP/FX illustrations; added the ElekLabs/digikit emulator route (execution still untested). Added Rhythmer OS for MPC Sample and sound-visualization research covering signal, descriptors, performance state and semantic geometry. Quarterly monitoring covers **143 external sources**.
 
 ## Knowledge map
 
