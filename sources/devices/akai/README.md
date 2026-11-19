@@ -4,6 +4,7 @@
 
 [Официальные инструкции](../../../docs/devices/mpc-one-g2/README.md)
 
+- [jazzyrhythmer/mpc-sample-rhythmer-os](jazzyrhythmer--mpc-sample-rhythmer-os.md) — MPC Sample beta groovebox layer, 22 engines/entries, GEN/Break и engine-specific sound visualization; отдельное устройство, не MPC One G2.
 - [inmusic-software/mpc-plugin-builder-sdk](inmusic-software--mpc-plugin-builder-sdk.md) — Plugin Builder SDK: C++/DSP, ARM32/ARM64 builds, host simulator, UI/Q-Links и packaging. Требует OS >=3.10.1 и External Plugin Support; MPC One G2 в списке целей не назван, нужна аппаратная проверка.
 - [Fannon/mpc-one-g2-qfg-bitwig-controller](fannon--mpc-one-g2-qfg-bitwig-controller.md) — JavaScript-контроллер Bitwig, MIDI pads, Q-Link, deduping. Совместимость: MPC One G2 явно указан.
 - [TheKikGen/MPC-LiveXplore](thekikgen--mpc-livexplore.md) — Wiki, Linux/firmware exploration, mpcimg и ссылки на библиотеки. Совместимость: Live/X/Force/One; перенос выводов на G2 не подтверждён.

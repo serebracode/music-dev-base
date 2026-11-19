@@ -6,6 +6,7 @@
 
 ## Карта
 
+- [Визуализация звучания: измерение, семантика и состояние](../research/sound-visualization.md)
 - [Модель сред и выбор архитектуры](interaction-model.md)
 - [Паттерны firmware-интерфейсов](firmware-patterns.md)
 - [Norns: изучаемые interaction patterns](norns-patterns.md)

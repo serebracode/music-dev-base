@@ -86,3 +86,10 @@
 | Проект | Лицензия | Класс | Решение |
 | --- | --- | --- | --- |
 | digiemu | GPL-2.0-or-later; vendored Unicorn/QEMU patches требуют отдельного учёта | B — copyleft | сильный reference для firmware CI, ColdFire/SHARC, timing и evidence model; код только для GPL-compatible продукта, firmware Elektron не копировать |
+
+
+## MPC Sample
+
+| Проект | Лицензия | Класс | Решение |
+| --- | --- | --- | --- |
+| Rhythmer OS 0.2.0 | root AGPL-3.0; AGPL/GPL/MIT/OFL и asset-specific terms внутри | C — mixed/copyleft | сильный architecture/UI/research reference; переносить только выбранный компонент после SPDX, source-pin, dependency и asset audit; closed product несовместим с AGPL/GPL кодом |

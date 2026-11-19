@@ -86,3 +86,10 @@ Reusable design-level ideas include expected-byte guards, a generated mod matrix
 | Project | Licence | Class | Decision |
 | --- | --- | --- | --- |
 | digiemu | GPL-2.0-or-later; vendored Unicorn/QEMU patches require separate accounting | B — copyleft | strong firmware-CI, ColdFire/SHARC, timing and evidence-model reference; code only for GPL-compatible products, never copy Elektron firmware |
+
+
+## MPC Sample
+
+| Project | Licence | Class | Decision |
+| --- | --- | --- | --- |
+| Rhythmer OS 0.2.0 | root AGPL-3.0 with AGPL/GPL/MIT/OFL and asset-specific terms | C — mixed/copyleft | strong architecture, UI and research reference; reuse only a selected component after SPDX, source-pin, dependency and asset audit; AGPL/GPL code is not a closed-product donor |

@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 19 ноября 2026.** Добавлен digiemu: firmware emulator и headless checker для Digitakt/Digitone mk1 и Model-серии, с явной границей применимости к Digitone II. Квартально отслеживаются **142 внешних источника**.
+> **Обновлено 19 ноября 2026.** Добавлен Rhythmer OS для MPC Sample и исследование sound visualization: signal, descriptors, performance state и semantic geometry. Квартально отслеживаются **143 внешних источника**.
 
 ## Карта знаний
 
@@ -29,6 +29,7 @@
 | Профиль | Что находится внутри |
 | --- | --- |
 | [Elektron Digitone II](docs/devices/digitone-ii/README.md) | manuals, MIDI/SysEx, tools, firmware research |
+| [Akai MPC Sample / Rhythmer OS](docs/devices/mpc-sample/README.md) | open beta groovebox layer, engines, GEN/Break и визуализация звучания |
 | [Akai MPC One G2](docs/devices/mpc-one-g2/README.md) | MPC OS, MIDI, projects, external VST2 SDK |
 | [Roland SP-404MKII](docs/devices/sp-404mkii/README.md) | MIDI, projects, DOOM OS, SP-ETC |
 | [Anbernic RG353V](docs/platforms/handheld-linux/rg353v.md) | Linux/Android, ALSA, microphone path |
@@ -43,7 +44,7 @@
 | Reuse | Проекты | Условия |
 | --- | --- | --- |
 | **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | основной пул доноров; сохранить notices и проверить dependencies |
-| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu | только GPL-compatible продукты |
+| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu, Rhythmer OS | только GPL-compatible продукты |
 | **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed/component-specific terms; сверить лицензионную карту |
 | **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | закрытый код или неподтверждённая лицензия; реализацию не копировать |
 

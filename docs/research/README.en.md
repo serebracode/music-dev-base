@@ -17,6 +17,10 @@ This section turns selected material around DigiTool into an operating model for
 
 Do not collapse these layers. An embedding score or spectral-centroid correlation does not prove that a listener experiences a parameter as “brightness”.
 
+## Related directions
+
+- [Sound visualization](sound-visualization.en.md) — signal, descriptor, performance-state and semantic/symbolic layers.
+
 ## Minimum record
 
 Store audio checksum and capture settings; device, firmware and machine; synthesis parameters and mapping version; extractor commit and configuration; text, language and annotation instructions; human-test results separately from predictions; and provenance/licence for every asset.

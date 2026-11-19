@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 19 November 2026.** Added digiemu: a firmware emulator and headless checker for Digitakt/Digitone mk1 and Model devices, with an explicit Digitone II applicability boundary. Quarterly monitoring covers **142 external sources**.
+> **Updated 19 November 2026.** Added Rhythmer OS for MPC Sample and sound-visualization research covering signal, descriptors, performance state and semantic geometry. Quarterly monitoring covers **143 external sources**.
 
 ## Knowledge map
 
@@ -29,6 +29,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | Profile | What it contains |
 | --- | --- |
 | [Elektron Digitone II](docs/devices/digitone-ii/README.en.md) | manuals, MIDI/SysEx, tools and firmware research |
+| [Akai MPC Sample / Rhythmer OS](docs/devices/mpc-sample/README.en.md) | open beta groovebox layer, engines, GEN/Break and sound visualization |
 | [Akai MPC One G2](docs/devices/mpc-one-g2/README.en.md) | MPC OS, MIDI, projects and external VST2 SDK |
 | [Roland SP-404MKII](docs/devices/sp-404mkii/README.en.md) | MIDI, projects, DOOM OS and SP-ETC |
 | [Anbernic RG353V](docs/platforms/handheld-linux/rg353v.md) | Linux/Android, ALSA and microphone path |
@@ -43,7 +44,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | Reuse | Projects | Terms |
 | --- | --- | --- |
 | **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | primary donor pool; retain notices and inspect dependencies |
-| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu | GPL-compatible products only |
+| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu, Rhythmer OS | GPL-compatible products only |
 | **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed or component-specific terms; inspect the licence map |
 | **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | closed code or unverified licence; do not copy implementation |
 

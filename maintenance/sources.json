@@ -1278,6 +1278,26 @@
         "docs/TOOLS.md",
         "pyproject.toml"
       ]
+    },
+    {
+      "id": "github:jazzyrhythmer/mpc-sample-rhythmer-os",
+      "name": "GitHub: jazzyrhythmer/mpc-sample-rhythmer-os",
+      "kind": "github",
+      "repo": "jazzyrhythmer/mpc-sample-rhythmer-os",
+      "files": [
+        "README.md",
+        "VERSION",
+        "LICENSE",
+        "THIRD_PARTY_NOTICES.md",
+        "docs/SOURCE_LICENSES.md",
+        "docs/ARCHITECTURE.md",
+        "docs/DESIGN.md",
+        "docs/UI_UX_SPEC.md",
+        "docs/FINAL_UI_AUDIT.md",
+        "docs/SOURCE_SOUND_CHARACTER_KO.md",
+        "docs/VERIFICATION.md",
+        "docs/BETA_READINESS.md"
+      ]
     }
   ]
 }

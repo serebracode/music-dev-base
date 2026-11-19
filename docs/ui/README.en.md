@@ -6,6 +6,7 @@ This section classifies interfaces by their **interaction environment**, not vis
 
 ## Map
 
+- [Sound visualization: measurement, semantics and state](../research/sound-visualization.en.md)
 - [Environment model and architecture choice](interaction-model.md)
 - [Firmware UI patterns](firmware-patterns.md)
 - [Norns interaction patterns](norns-patterns.md)
