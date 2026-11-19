@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 19 ноября 2026.** Добавлена исследовательская основа DigiTool: семантика и восприятие тембра, audio-language модели, датасеты, feature extraction и DN2 pattern/SysEx evidence. Квартально отслеживается **141 внешний источник**.
+> **Обновлено 19 ноября 2026.** Добавлен digiemu: firmware emulator и headless checker для Digitakt/Digitone mk1 и Model-серии, с явной границей применимости к Digitone II. Квартально отслеживаются **142 внешних источника**.
 
 ## Карта знаний
 
@@ -43,7 +43,7 @@
 | Reuse | Проекты | Условия |
 | --- | --- | --- |
 | **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | основной пул доноров; сохранить notices и проверить dependencies |
-| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore | только GPL-compatible продукты |
+| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu | только GPL-compatible продукты |
 | **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed/component-specific terms; сверить лицензионную карту |
 | **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | закрытый код или неподтверждённая лицензия; реализацию не копировать |
 

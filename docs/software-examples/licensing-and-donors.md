@@ -79,3 +79,10 @@
 | --- | --- | --- | --- |
 | Overtone 1.6 | AGPL-3.0-or-later | B — copyleft | использовать как reference или в AGPL-compatible продукте; firmware/artifacts Elektron не копировать |
 | digitone-2-modding-skill | MIT core + GPL-2.0 derived files | C — mixed | instructions/tools проверять per-file; GPL-derived emulator material не считать MIT |
+
+
+## Эмуляция Elektron
+
+| Проект | Лицензия | Класс | Решение |
+| --- | --- | --- | --- |
+| digiemu | GPL-2.0-or-later; vendored Unicorn/QEMU patches требуют отдельного учёта | B — copyleft | сильный reference для firmware CI, ColdFire/SHARC, timing и evidence model; код только для GPL-compatible продукта, firmware Elektron не копировать |

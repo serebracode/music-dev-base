@@ -22,6 +22,10 @@ The documented OS 1.11 set includes LFO4, extra arp modes, FX modulation destina
 
 Evidence varies: many core mods are marked hardware-confirmed; some rely on external reports or emulator checks; Waverider remains alpha/beta. A generated matrix tests every mod pair in both orders and records whether it is compatible, order-dependent or conflicting.
 
+## Related emulator reference
+
+[digiemu](emulation.en.md) is a full firmware emulator and headless checker for Digitakt/Digitone mk1 and Model:Cycles/Samples. Its CI, timing and evidence methodology is useful, but it is not a confirmed DN2 target; never transfer mk1 symbols, addresses or results to Digitone II.
+
 ## Verification and recovery
 
 Checks are layered: integrity, emulator boot from reset, audio-engine save/load, ColdFire encoding validation, per-mod harnesses, SHARC-vs-Python reference tests, frame-word census, a written device test plan and owner-run hardware validation. Emulator storage is incomplete, so it cannot validate +Drive behaviour.

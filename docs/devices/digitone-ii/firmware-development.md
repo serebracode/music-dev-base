@@ -118,6 +118,10 @@ Python 3.11+, runtime dependencies отсутствуют. Опциональн�
 
 Это хороший UI-reference для firmware tooling: browser и CLI имеют один build model, output versioned, incompatible combinations disabled, а flashing остаётся отдельным ручным действием.
 
+## Связанный emulator reference
+
+[digiemu](emulation.md) даёт полноценный firmware emulator и headless checker для Digitakt/Digitone mk1 и Model:Cycles/Samples. Он полезен как методология CI, timing и evidence labels, но не является подтверждённым DN2 target; его mk1 symbols, addresses и results нельзя переносить на Digitone II.
+
 ## Recovery-first flashing
 
 1. Сделать полный +Drive backup через DNX.

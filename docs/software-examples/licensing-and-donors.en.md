@@ -79,3 +79,10 @@ Reusable design-level ideas include expected-byte guards, a generated mod matrix
 | --- | --- | --- | --- |
 | Overtone 1.6 | AGPL-3.0-or-later | B — copyleft | use as reference or in an AGPL-compatible product; do not copy Elektron firmware/artifacts |
 | digitone-2-modding-skill | MIT core + GPL-2.0 derived files | C — mixed | audit instructions/tools per file; do not treat GPL-derived emulator material as MIT |
+
+
+## Elektron emulation
+
+| Project | Licence | Class | Decision |
+| --- | --- | --- | --- |
+| digiemu | GPL-2.0-or-later; vendored Unicorn/QEMU patches require separate accounting | B — copyleft | strong firmware-CI, ColdFire/SHARC, timing and evidence-model reference; code only for GPL-compatible products, never copy Elektron firmware |

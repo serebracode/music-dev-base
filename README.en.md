@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 19 November 2026.** Added DigiTool research foundations: timbre semantics and perception, audio-language models, datasets, feature extraction and DN2 pattern/SysEx evidence. Quarterly monitoring covers **141 external sources**.
+> **Updated 19 November 2026.** Added digiemu: a firmware emulator and headless checker for Digitakt/Digitone mk1 and Model devices, with an explicit Digitone II applicability boundary. Quarterly monitoring covers **142 external sources**.
 
 ## Knowledge map
 
@@ -43,7 +43,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | Reuse | Projects | Terms |
 | --- | --- | --- |
 | **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | primary donor pool; retain notices and inspect dependencies |
-| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore | GPL-compatible products only |
+| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu | GPL-compatible products only |
 | **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed or component-specific terms; inspect the licence map |
 | **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | closed code or unverified licence; do not copy implementation |
 

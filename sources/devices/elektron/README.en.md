@@ -7,6 +7,7 @@
 - [angellinares/dn2_firmware_explore](angellinares--dn2-firmware-explore.md) — primary DN2 OS 1.11 toolchain: ELE3, ColdFire/SHARC, guarded mods, compatibility matrix, Waverider, emulator and recovery evidence.
 - [Digitone II Mods browser tools](angellinares--dn2-firmware-explore-site.md) — static Mod Composer, Firmware Check, LFO/glyph tools with local processing.
 
+- [elekloader/digiemu](elekloader--digiemu.md) — firmware emulator and headless checker for Digitakt/Digitone mk1 and Models; DN2 is not a supported release target.
 - [zooloo303/digi-roll](zooloo303--digi-roll.md) — hardware-graded DN2 OS 1.10D pattern/SysEx research; rejects unknown struct versions.
 - [pencilresearch/midi](pencilresearch--midi.md) — importable CC/NRPN CSV; firmware coverage and device verification are unknown.
 - [KnobKraft Orm](christofmuc--knobkraft-orm.md) — mature SysEx-librarian architecture; AGPL-3.0, DN2 support unconfirmed.

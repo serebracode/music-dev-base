@@ -1260,6 +1260,24 @@
         "CHANGELOG.md",
         "LICENSE"
       ]
+    },
+    {
+      "id": "github:elekloader/digiemu",
+      "name": "GitHub: elekloader/digiemu",
+      "kind": "github",
+      "repo": "elekloader/digiemu",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "docs/STATUS.md",
+        "docs/FIRMWARE-CHECK.md",
+        "DIGITONE-MK1.md",
+        "MODELS.md",
+        "docs/UPSTREAM-README.md",
+        "docs/FINDINGS.md",
+        "docs/TOOLS.md",
+        "pyproject.toml"
+      ]
     }
   ]
 }

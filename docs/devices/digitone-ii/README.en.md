@@ -9,6 +9,7 @@ Official manuals and technical references, reviewed on 2026-11-19.
 
 ## Development map
 
+- [Firmware emulation and the DN2 boundary](emulation.en.md) — digiemu for mk1/Models, firmware-CI patterns and strict compatibility boundaries.
 - [Firmware development and mods](firmware-development.en.md) — ELE3, ColdFire/SHARC, dnfw, browser tools, compatibility matrix, Waverider, +Drive and recovery.
 - [Overtone 1.6](overtone.en.md) — OS 1.12, four machines, per-track inserts, modulation, GROOVE, builder and recovery.
 - [Pattern/SysEx and parameter maps](../../../sources/devices/elektron/README.en.md) — digi-roll, Pencil Research, librarians and editors.
