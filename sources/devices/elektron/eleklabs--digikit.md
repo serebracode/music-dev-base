@@ -6,8 +6,8 @@
 - **Задача в базе:** изучение штатного дисплея Digitone II без установки custom firmware на устройство.
 - **Дата и способ проверки:** 2026-11-19; GitHub API redirect, README, docs/DEVELOPMENT.md, LICENSE, NOTICE; официальный SYX скачан отдельно и хеширован.
 - **Commit:** `937991708c92ffc958b46a248c4b25f6667af210`.
-- **Статус:** Documented; исполнение эмулятора локально не проверено.
-- **Платформы / зависимости:** desktop/web workbench; по документации mise, uv/Python 3.12, Rust, pnpm; macOS build в этой проверке не выполнялся.
+- **Статус:** Documented; дополнительно выполнен локальный stock DN2 1.12 UI-only запуск и 18 кадров (Measured in emulator).
+- **Платформы / зависимости:** desktop/web workbench; по документации mise, uv/Python 3.12, Rust, pnpm; headless release build Rust 1.98.1 проверен на macOS arm64; полный workbench не собирался.
 - **Совместимость:** документация заявляет DN2 OS 1.12 и DT2 1.17; также сохранены ранние версии. DN2 hardware testing автор README не заявляет.
 - **Лицензия:** AGPL-3.0-or-later с дополнительными условиями NOTICE (attribution, origin, names); не permissive donor для закрытого DigiTool. Полный аудит транзитивных зависимостей и file headers не выполнен.
 - **Данные:** firmware предоставляет пользователь; права Elektron не покрываются лицензией кода.
@@ -24,3 +24,5 @@ Stock-image emulator — возможный внешний исследоват�
 Custom runtime, modules, USB PEEK и remote screen требуют отдельного контекста; их наличие не означает штатный MIDI API или возможность получить экран от официального устройства. Firmware patch/flash workflow не входит в задачу DigiTool.
 
 [Результаты сверки дисплея](../../../docs/devices/digitone-ii/display-grammar.md) · [Различие digiemu и digikit](../../../docs/devices/digitone-ii/emulation.md).
+
+[Локальный эксперимент, 18 кадров](../../../docs/devices/digitone-ii/display-atlas-1.12.md). Это не аппаратная или аудиопроверка.

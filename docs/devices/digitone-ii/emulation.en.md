@@ -20,4 +20,4 @@ The code is GPL-2.0-or-later. User-supplied Elektron firmware must not enter thi
 
 ## Correction: a separate digikit route is available
 
-2026-11-19: m-dwyer/digikit redirects to [ElekLabs/digikit](../../../sources/devices/elektron/eleklabs--digikit.md). Its reviewed documentation explicitly includes DN2 1.12. The independently downloaded official SYX matches its documented hash. Local boot/render remains untested. The digiemu limitation above does not rule out DN2 emulation. [Evidence and limits](display-grammar.md).
+2026-11-19: m-dwyer/digikit redirects to [ElekLabs/digikit](../../../sources/devices/elektron/eleklabs--digikit.md). Its reviewed documentation explicitly includes DN2 1.12. The independently downloaded official SYX matches its documented hash. Local stock 1.12 boot/render now passed: [18 captures across six series](display-atlas-1.12.md); audio and hardware remain untested. The digiemu limitation above does not rule out DN2 emulation. [Evidence and limits](display-grammar.md).

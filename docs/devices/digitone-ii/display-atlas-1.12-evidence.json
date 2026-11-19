@@ -1,0 +1,118 @@
+{
+  "boot": null,
+  "captures": [],
+  "fault": null,
+  "icount": 9128000000,
+  "outcome": "done",
+  "position": {
+    "icount": 9128000000,
+    "idle_fast_forwarded_instructions": 7867210267,
+    "interpreted_instructions": 1234646482,
+    "oracle_ticks": 9128000000,
+    "pc": 1074590278,
+    "ram_clear_fast_forwarded_instructions": 26143244
+  },
+  "regs": [],
+  "regs_dropped": 0,
+  "results": [
+    {
+      "frame": "confirmed-fmdrum.pbm",
+      "icount": 1128000000,
+      "sha256": "ca7670f1b71d9c561b07ae0102e868d5d55c03c8f042aa97f25e8313abe5c9b7"
+    },
+    {
+      "frame": "fold-min.pbm",
+      "icount": 1668000000,
+      "sha256": "340ff06f9f4c223db6e7dc2b08c1757e86dc518a28389f607b80c20c681bc704"
+    },
+    {
+      "frame": "fold-intermediate.pbm",
+      "icount": 1808000000,
+      "sha256": "b4cd93c159f0b25985ef6bd70a246d73c60bb8aeb4b55150f44ef7781e123eca"
+    },
+    {
+      "frame": "fold-max.pbm",
+      "icount": 2348000000,
+      "sha256": "a3a0f078e90b9a854897d14251f5c1216d2696cd96c93bd989296bcd711b120d"
+    },
+    {
+      "frame": "attack-min.pbm",
+      "icount": 2948000000,
+      "sha256": "291a5bc6791c7007ed7d034f4187aed485c7bf5968a75a51fabf52191b983de6"
+    },
+    {
+      "frame": "attack-intermediate.pbm",
+      "icount": 3088000000,
+      "sha256": "9e204adcdab7313f0ba7d843243f6556d7a198865ff5fdf7ff6555b721e3591b"
+    },
+    {
+      "frame": "attack-max.pbm",
+      "icount": 3628000000,
+      "sha256": "cc9b8b4ddd4773abcb4b032f76533559c78dbfdd9609712854ebf7622338f4d6"
+    },
+    {
+      "frame": "decay-min.pbm",
+      "icount": 4668000000,
+      "sha256": "efb0b51366dd602f23d9cee3e6e13f439731be1c53e4a15e2c6df26aa7a473b6"
+    },
+    {
+      "frame": "decay-intermediate.pbm",
+      "icount": 4808000000,
+      "sha256": "3aabce76d387acb6fee796e2cb77de81454d645adaaae682e5ef7815d321c270"
+    },
+    {
+      "frame": "decay-max.pbm",
+      "icount": 5348000000,
+      "sha256": "b5c80a08381a8122579f3e2e5dc2b60d7dfbda37cd37a162cb83897a7ac7b641"
+    },
+    {
+      "frame": "bits-min.pbm",
+      "icount": 5948000000,
+      "sha256": "7158b6b50f147a89a30657cc01c63f36c2755e6eefcb17f939a01f38cfba7e0f"
+    },
+    {
+      "frame": "bits-intermediate.pbm",
+      "icount": 6088000000,
+      "sha256": "6ec4caea808488cded652baeac7f1a7064cdcf24cb96937badb25c087789f24a"
+    },
+    {
+      "frame": "bits-max.pbm",
+      "icount": 6628000000,
+      "sha256": "624e8786acb11f8a82776414dbec18fd2e1f79f966234f41f525e04db4bc933f"
+    },
+    {
+      "frame": "reverb-min.pbm",
+      "icount": 7168000000,
+      "sha256": "8cdb6d852eb238b44a63a8faf6f8573919f5c1d5b577688d3d86006b1032f387"
+    },
+    {
+      "frame": "reverb-intermediate.pbm",
+      "icount": 7308000000,
+      "sha256": "1a801747bbd538c37cf253ad3728be13d93586e259aceac9170dbaa6a08c452c"
+    },
+    {
+      "frame": "reverb-max.pbm",
+      "icount": 7848000000,
+      "sha256": "b8046e70e0ec8eccc230c192bf549e847402bb3f94497ddba86914ae2edcaf28"
+    },
+    {
+      "frame": "frequency-min.pbm",
+      "icount": 8448000000,
+      "sha256": "be372363f1c8422e797d0b4b72bf66e313bb2ce65dae44f78ec4d426b324a3d6"
+    },
+    {
+      "frame": "frequency-intermediate.pbm",
+      "icount": 8588000000,
+      "sha256": "e3c4a9263ead94a60412dc2756042eee6a46859797d7681e76748da63230bf7b"
+    },
+    {
+      "frame": "frequency-max.pbm",
+      "icount": 9128000000,
+      "sha256": "848416499421b500fe137ad4cded20425426a6191eb0f99cb313bb23a44f9751"
+    }
+  ],
+  "wall_seconds": 16.295852875,
+  "watched": [],
+  "firmware_sha256": "7e5b8a733d4ab1fdf7e5d22757f7d8eddaa3cbf71d0858874a791844c02ceb35",
+  "emulator_commit": "937991708c92ffc958b46a248c4b25f6667af210"
+}
