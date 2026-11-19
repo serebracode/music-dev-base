@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 19 ноября 2026.** Добавлен Rhythmer OS для MPC Sample и исследование sound visualization: signal, descriptors, performance state и semantic geometry. Квартально отслеживаются **143 внешних источника**.
+> **Обновлено 19 ноября 2026.** Добавлена [карта экранных параметров Digitone II](docs/devices/digitone-ii/display-grammar.md): stock/custom границы и план атласа DN2-DISPLAY-001. Добавлен Rhythmer OS для MPC Sample и исследование sound visualization: signal, descriptors, performance state и semantic geometry. Квартально отслеживаются **143 внешних источника**.
 
 ## Карта знаний
 

@@ -23,3 +23,5 @@ The official support page returned HTTP 403. Historical OS 1.10D manual links ap
 The user's installed firmware is unknown. No hardware was tested, and redistribution terms were not audited. We store links, not third-party PDF copies.
 
 [Community technical projects](../../../sources/devices/elektron/README.en.md)
+
+- [Parameter display grammar and visual-atlas plan (RU)](display-grammar.md) — stock widgets, custom modulation-overlay boundaries and links to sound semantics.

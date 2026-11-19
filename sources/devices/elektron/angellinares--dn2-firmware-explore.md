@@ -23,3 +23,9 @@
 ## Ограничения
 
 Нельзя хранить или распространять Elektron firmware. Нельзя считать emulator result device verification. AGPL-код не переносится в закрытый продукт как permissive donor.
+
+## Дополнение: отображение параметров (2026-11-19)
+
+На той же закреплённой ревизии прочитан [modulation-display.md](https://github.com/angellinares/dn2_firmware_explore/blob/0394bbd627e40c8beb6a39e2ff368dad81d9afc0/docs/modulation-display.md). Автор классифицирует девять stock-типов виджетов по emulator sweep и отдельно описывает собственные modulation overlays для Waverider/modview. Изображения и устройство нами не проверены; точная stock OS/build серии захватов не установлена.
+
+[Конспект, ограничения и план визуального атласа](../../../docs/devices/digitone-ii/display-grammar.md). Значение после модуляции в памяти движка не является измерением аудио; custom usbprobe не является stock MIDI API. Это дополнение существующей карточки, не новый независимо проверенный источник.

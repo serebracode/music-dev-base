@@ -18,3 +18,7 @@ The renderer also provides a useful embedded budget: native JUCE drawing at 320�
 For DigiTool, treat visual grammar as an output after synthesis, measured features, perception and language—not as a substitute for them. Record which inputs are measured versus state/metadata; version the mapping; validate recognition and false interpretation; keep sound QA separate from visual QA; and avoid assigning words such as “bright” or “warm” to shapes without a user study.
 
 [Rhythmer OS](../devices/mpc-sample/README.en.md) · [research foundations](README.en.md) · [firmware UI](../ui/firmware-patterns.md)
+
+## Digitone II parameter displays
+
+The [display-grammar note and atlas plan (RU)](../devices/digitone-ii/display-grammar.md) separates the source's stock-widget classification from custom Waverider overlays. A parameter glyph is not a measured timbre. Next: DN2-DISPLAY-001, six display examples under fixed conditions, followed by an Original/Variant usability check. The atlas has not been collected; shape-to-semantics mappings remain unvalidated.

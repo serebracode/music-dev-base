@@ -67,3 +67,7 @@ Rhythmer OS уже показывает правильное разделени�
 - **Cross-language test:** semantic labels проверяются отдельно от визуальных метафор.
 
 [Rhythmer OS](../devices/mpc-sample/README.md) · [тембр и музыкальный язык](../../sources/research-audio/README.md) · [firmware UI](../ui/firmware-patterns.md)
+
+## Экран Digitone II как отдельный предмет исследования
+
+[Экранный язык параметров](../devices/digitone-ii/display-grammar.md) описывает stock-классификацию по стороннему источнику и отделяет её от custom Waverider overlays. Рисунок настройки не является измерением тембра. Следующий шаг — DN2-DISPLAY-001: шесть примеров экранов с фиксированными условиями, затем проверка пользы для Original/Variant. Атлас ещё не собран; семантическое соответствие форм не подтверждено.
