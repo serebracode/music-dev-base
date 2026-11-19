@@ -8,12 +8,13 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 19 ноября 2026.** Переработан Overtone: release 1.6, четыре machines, inserts, modulation/MIDI, GROOVE, slides, builder, DSP/recovery limits и отдельный digitone-2-modding-skill. Квартально отслеживаются **128 внешних источников**.
+> **Обновлено 19 ноября 2026.** Добавлена исследовательская основа DigiTool: семантика и восприятие тембра, audio-language модели, датасеты, feature extraction и DN2 pattern/SysEx evidence. Квартально отслеживается **141 внешний источник**.
 
 ## Карта знаний
 
 | Раздел | Перейти | Содержание |
 | --- | --- | --- |
+| Research | [карта](docs/research/README.md) | тембр, восприятие, язык, аудиомодели и датасеты |
 | Audio & DSP | [источники](sources/dsp/README.md) | synthesis, sampling, effects, audio I/O |
 | MIDI / SysEx | [источники](sources/midi-sysex/README.md) | protocols, messages, parameter exchange |
 | Frameworks | [каталог](sources/audio-frameworks/README.md) | plug-in APIs, app frameworks, audio backends |

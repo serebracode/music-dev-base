@@ -7,6 +7,9 @@
 - [angellinares/dn2_firmware_explore](angellinares--dn2-firmware-explore.md) — ключевой DN2 OS 1.11 toolchain: ELE3, ColdFire/SHARC, guarded mods, compatibility matrix, Waverider, emulator и recovery evidence.
 - [Digitone II Mods browser tools](angellinares--dn2-firmware-explore-site.md) — static Mod Composer, Firmware Check, LFO/glyph tools; processing локально.
 
+- [zooloo303/digi-roll](zooloo303--digi-roll.md) — hardware-graded DN2 OS 1.10D pattern/SysEx research; unknown struct versions are rejected.
+- [pencilresearch/midi](pencilresearch--midi.md) — импортируемая CSV-карта CC/NRPN; firmware и device verification не установлены.
+- [KnobKraft Orm](christofmuc--knobkraft-orm.md) — зрелая архитектура SysEx librarian; AGPL-3.0, совместимость DN2 не подтверждена.
 - [xrcstrecords/syxgrid-digitone-ii](xrcstrecords--syxgrid-digitone-ii.md) — Проекты .dn2prj/.syx, Web MIDI, presets/kits/patterns; автор заявляет OS 1.10E/1.11/1.12. Совместимость: Digitone II явно указан.
 - [elekloader/elekloader](elekloader--elekloader.md) — Формат модов, ядра устройств, SHARC DSP и документация разработчика. Совместимость: Digitone II OS 1.12 обозначен experimental.
 - [nzimas/digirust](nzimas--digirust.md) — Исследование и патчер прошивки; feature guide и ограничения. Совместимость: Digitone II OS 1.12 по README.

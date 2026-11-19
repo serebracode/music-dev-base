@@ -2,6 +2,7 @@
 
 [RU](README.md) | [EN](README.en.md)
 
+- [Sound and music-language research](research-audio/README.en.md)
 - [DSP](dsp/README.en.md)
 - [MIDI / SysEx](midi-sysex/README.en.md)
 - [Audio frameworks](audio-frameworks/README.en.md)

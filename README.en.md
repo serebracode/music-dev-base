@@ -8,12 +8,13 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 19 November 2026.** Expanded Overtone coverage: release 1.6, four machines, inserts, modulation/MIDI, GROOVE, slides, builder, DSP/recovery limits and the separate digitone-2-modding-skill. Quarterly monitoring covers **128 external sources**.
+> **Updated 19 November 2026.** Added DigiTool research foundations: timbre semantics and perception, audio-language models, datasets, feature extraction and DN2 pattern/SysEx evidence. Quarterly monitoring covers **141 external sources**.
 
 ## Knowledge map
 
 | Area | Go to | Scope |
 | --- | --- | --- |
+| Research | [map](docs/research/README.en.md) | timbre, perception, language, audio models and datasets |
 | Audio & DSP | [sources](sources/dsp/README.en.md) | synthesis, sampling, effects and audio I/O |
 | MIDI / SysEx | [sources](sources/midi-sysex/README.en.md) | protocols, messages and parameter exchange |
 | Frameworks | [catalog](sources/audio-frameworks/README.en.md) | plug-in APIs, app frameworks and audio backends |

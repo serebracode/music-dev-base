@@ -1162,6 +1162,104 @@
         "skills/digitone-2-modding-skill/references/emulators.md",
         "skills/digitone-2-modding-skill/references/workflow.md"
       ]
+    },
+    {
+      "id": "http:https://charlesames.net/pdf/JohnChowning/frequency-modulation.pdf",
+      "name": "Research: Chowning FM synthesis paper",
+      "kind": "http",
+      "url": "https://charlesames.net/pdf/JohnChowning/frequency-modulation.pdf"
+    },
+    {
+      "id": "http:https://doi.org/10.1007/BF00419633",
+      "name": "Research: McAdams perceptual timbre space",
+      "kind": "http",
+      "url": "https://doi.org/10.1007/BF00419633"
+    },
+    {
+      "id": "http:https://doi.org/10.1121/1.3642604",
+      "name": "Research: Peeters Timbre Toolbox paper",
+      "kind": "http",
+      "url": "https://doi.org/10.1121/1.3642604"
+    },
+    {
+      "id": "http:https://www.yorku.ca/vannort/smalley-spectromorphology.pdf",
+      "name": "Research: Smalley spectromorphology",
+      "kind": "http",
+      "url": "https://www.yorku.ca/vannort/smalley-spectromorphology.pdf"
+    },
+    {
+      "id": "http:https://doi.org/10.1525/mp.2014.31.4.339",
+      "name": "Research: Zacharakis interlanguage timbre semantics",
+      "kind": "http",
+      "url": "https://doi.org/10.1525/mp.2014.31.4.339"
+    },
+    {
+      "id": "http:https://arxiv.org/abs/2208.12415",
+      "name": "Research: MuLan",
+      "kind": "http",
+      "url": "https://arxiv.org/abs/2208.12415"
+    },
+    {
+      "id": "http:https://arxiv.org/abs/2311.10057",
+      "name": "Research: Song Describer Dataset",
+      "kind": "http",
+      "url": "https://arxiv.org/abs/2311.10057"
+    },
+    {
+      "id": "http:https://mtg.github.io/mtg-jamendo-dataset/",
+      "name": "Research: MTG-Jamendo Dataset",
+      "kind": "http",
+      "url": "https://mtg.github.io/mtg-jamendo-dataset/"
+    },
+    {
+      "id": "http:https://audiocommons.github.io/2018/07/15/audio-commons-audio-extractor.html",
+      "name": "Research: Audio Commons Audio Extractor",
+      "kind": "http",
+      "url": "https://audiocommons.github.io/2018/07/15/audio-commons-audio-extractor.html"
+    },
+    {
+      "id": "github:mpcl-mcgill/timbretoolbox-r2021a",
+      "name": "GitHub: MPCL-McGill/TimbreToolbox-R2021a",
+      "kind": "github",
+      "repo": "MPCL-McGill/TimbreToolbox-R2021a",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:zooloo303/digi-roll",
+      "name": "GitHub: zooloo303/digi-roll",
+      "kind": "github",
+      "repo": "zooloo303/digi-roll",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "docs/dn2-pattern-format.md",
+        "docs/elektron-sysex-protocol.md"
+      ]
+    },
+    {
+      "id": "github:pencilresearch/midi",
+      "name": "GitHub: pencilresearch/midi",
+      "kind": "github",
+      "repo": "pencilresearch/midi",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "Elektron/Digitone II.csv"
+      ]
+    },
+    {
+      "id": "github:christofmuc/knobkraft-orm",
+      "name": "GitHub: christofmuc/KnobKraft-orm",
+      "kind": "github",
+      "repo": "christofmuc/KnobKraft-orm",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+      ]
     }
   ]
 }
