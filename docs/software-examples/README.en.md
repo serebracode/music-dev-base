@@ -17,8 +17,8 @@ The primary code-reuse filter is [licences and donor suitability](licensing-and-
 | MPC Sample | [Rhythmer OS](../devices/mpc-sample/README.en.md) | custom groovebox/application layer | plug-in hosting, generative patterns, source locks and 320×240 sound sculptures | beta; physical device and recovery unverified |
 | MPC Standalone | [MPC Plugin Builder SDK](../devices/mpc-one-g2/plugin-development.md) | external instrument/effect examples and packaging | ARM DSP, parameter/state model, JSON UI, Q-Links | MPC One G2 still needs a dedicated hardware test |
 | monome norns | [studies and UI library](../ui/norns-patterns.md) | Lua scripts and device-native UI patterns | encoders, keys, redraw loop, small display | norns patterns are useful references, not drop-in ports |
-| Roland SP-404MKII | [DOOM OS, SP-ETC and related research](../devices/sp-404mkii/alternative-firmware.md) | alternative OS layers and tools | reverse engineering, recovery boundary, device workflow | experimental layer; backup and rollback are mandatory |
-| Handheld Linux / KNULLI / ArkOS | [BrickWorld suite, GrainBrick 2.0, ChooChooTracker, ECHOFIELD, TrackWerk and Pocket Synth](../platforms/handheld-linux/apps-and-porting.md) | beta applications, prototypes and ports | SDL/ALSA, physical controls, 640×480 UI, deployment and audio I/O | model, OS image, ABI and input/audio routing require separate validation |
+| Roland SP-404MKII | [DOOM OS, SP-ETC](../devices/sp-404mkii/alternative-firmware.md) and [404tui](../devices/sp-404mkii/404tui.md) | OS layers, USB/project tools and UI | reverse engineering, offline model, generators and replay | community layer; pin firmware, back up and validate writes |
+| Handheld Linux / KNULLI / ArkOS | [BrickWorld, GrainBrick 2.0, 404tui/sp404h and others](../platforms/handheld-linux/apps-and-porting.md) | beta apps and ports | SDL/ALSA, Go abstraction, controls, 640×480 and deployment | model, image, ABI and input/audio/USB need validation |
 
 ## Using the examples
 
@@ -39,6 +39,10 @@ It is a particularly useful implementation set: Python/Pygame/NumPy provide the 
 As of 18 November 2026, the current published release is [GrainBrick Beta 2.0, tag v2.0.0-beta.2](../../sources/platforms/handheld-linux/grainbrick--2.0-release.md), published on 17 November. Its release notes describe LIVE MODE, RHYTHM, expanded ORBIX, two wavetable oscillators, global tempo, MIDI Learn/Clock/transport and experimental BLE MIDI.
 
 The exact tested devices listed for this beta are the original TrimUI Brick and Anbernic RG40XXV, both running KNULLI. Other handhelds may work but are not validated for this exact Beta 2.0 release. The application is free to download, but its original application code is not currently open source.
+
+## 404tui
+
+[404tui](../devices/sp-404mkii/404tui.md) is a GPL Go application and reference: one core for terminal/browser/R36S, simulator/offline model and audio+event replay. Code reuse requires GPL compatibility; patterns may be reimplemented independently.
 
 ## Updates
 

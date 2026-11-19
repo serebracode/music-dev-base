@@ -11,6 +11,7 @@
 - [Freakier Firmware / Side-Piece](freakier-firmware--side-piece.md) — Proprietary browser-patched OS layer: multi-bus FX, LFOs, ducker, and Euclidean lanes.
 - [littletools404/404busdriver](littletools404--404busdriver.md) — Web MIDI effect-bus controller for SP-404MKII; MANUAL.md and MIDI Mode A/B setup.
 - [pauldavisf/sp404-pattern-exporter](pauldavisf--sp404-pattern-exporter.md) — SP-404MKII USB MULTIPAD export, project/bank structure, checkpoints and WAV workflows.
+- [moahbeatlab/404tui](moahbeatlab--404tui.md) — GPL Go CLI/TUI: USB/projects, simulator, generators, phone UI, R36S and replay; hardware checks remain partial.
 - [sp404community/SP-404MK2-shortcuts](sp404community--sp-404mk2-shortcuts.md) — SP-404MK2 PDF shortcut extraction, JSON, translation and publishing; includes Russian README.
 - [Mudb0y/tallfree](mudb0y--tallfree.md) — SP-404MKII screen reader, firmware hooks, engine builds and QEMU checks; README targets system program 5.52.
 - [iare-digital/open404](iare-digital--open404.md) — USB CDC-ACM/protocol toolkit, backups and formats; community reverse engineering, with firmware 5.51 claimed in its README.

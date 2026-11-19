@@ -11,6 +11,7 @@
 - [Freakier Firmware / Side-Piece](freakier-firmware--side-piece.md) — Proprietary browser-patched OS layer: multi-bus FX, LFO, ducker и Euclidean lanes.
 - [littletools404/404busdriver](littletools404--404busdriver.md) — Web MIDI-контроллер FX buses; MANUAL.md, MIDI Mode A/B. Совместимость: SP-404MKII явно указан.
 - [pauldavisf/sp404-pattern-exporter](pauldavisf--sp404-pattern-exporter.md) — USB MULTIPAD export, структура проектов/банков, checkpoints и WAV export. Совместимость: SP-404MKII явно указан; аппаратный тест здесь не выполнялся.
+- [moahbeatlab/404tui](moahbeatlab--404tui.md) — GPL Go CLI/TUI: USB/projects, simulator, generators, phone UI, R36S и replay; hardware checks частичны.
 - [sp404community/SP-404MK2-shortcuts](sp404community--sp-404mk2-shortcuts.md) — Парсинг таблиц PDF, JSON, переводы и публикация; README_RU.md. Совместимость: SP-404MK2; версия PDF должна быть выбрана отдельно.
 - [Mudb0y/tallfree](mudb0y--tallfree.md) — Screen reader, firmware hooks, engine build и QEMU checks. Совместимость: SP-404MKII; README привязан к system program 5.52.
 - [iare-digital/open404](iare-digital--open404.md) — USB CDC-ACM/protocol toolkit, backup и formats; community reverse engineering, README заявляет firmware 5.51.

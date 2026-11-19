@@ -19,6 +19,14 @@ For DigiTool, treat visual grammar as an output after synthesis, measured featur
 
 [Rhythmer OS](../devices/mpc-sample/README.en.md) · [research foundations](README.en.md) · [firmware UI](../ui/firmware-patterns.md)
 
+## Performance replay: 404tui
+
+[404tui](../devices/sp-404mkii/404tui.md) joins audio with pad hits, controllers, clock and observable status:
+
+`audio + performance events + observable device state → explainable replay`
+
+This is neither spectrum nor semantic sculpture. Its strength is action-to-sound causality; its limit is observability. Missing events must not be invented. QA covers alignment, missing events, drift, latency and firmware/transport provenance.
+
 ## Digitone II parameter displays
 
 The [display-grammar note and atlas plan (RU)](../devices/digitone-ii/display-grammar.md) separates the source's stock-widget classification from custom Waverider overlays. A parameter glyph is not a measured timbre. Next: DN2-DISPLAY-001, six display examples under fixed conditions, followed by an Original/Variant usability check. The atlas has not been collected; shape-to-semantics mappings remain unvalidated.

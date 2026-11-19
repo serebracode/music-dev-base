@@ -1298,6 +1298,27 @@
         "docs/VERIFICATION.md",
         "docs/BETA_READINESS.md"
       ]
+    },
+    {
+      "id": "github:moahbeatlab/404tui",
+      "name": "GitHub: moahbeatlab/404tui",
+      "kind": "github",
+      "repo": "moahbeatlab/404tui",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE",
+        "go.mod",
+        "docs/architecture.md",
+        "docs/ui.md",
+        "docs/tools.md",
+        "docs/midi.md",
+        "docs/unit-messages.md",
+        "docs/web.md",
+        "docs/handheld.md",
+        "docs/replay.md",
+        "docs/e2e.md"
+      ]
     }
   ]
 }

@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 19 ноября 2026.** Добавлена [карта экранных параметров Digitone II](docs/devices/digitone-ii/display-grammar.md): stock/custom границы и план атласа DN2-DISPLAY-001. Дополнительно скачана официальная OS 1.12, проверены SHA-256 и иллюстрации AMP/FX руководства; успешно запущена stock 1.12 в ElekLabs/digikit и просмотрены [18 кадров шести параметров](docs/devices/digitone-ii/display-atlas-1.12.md). Добавлен Rhythmer OS для MPC Sample и исследование sound visualization: signal, descriptors, performance state и semantic geometry. Квартально отслеживаются **143 внешних источника**.
+> **Обновлено 19 ноября 2026.** Добавлен [404tui](docs/devices/sp-404mkii/404tui.md): USB/project tooling для SP-404MKII, terminal/web/R36S architecture, музыкальные генераторы и performance replay. Зафиксированы v0.2.0, upstream commit, GPL-граница, read-only workflow и связи с handheld Linux/UI. Квартально отслеживаются **144 внешних источника**.
 
 ## Карта знаний
 
@@ -31,7 +31,7 @@
 | [Elektron Digitone II](docs/devices/digitone-ii/README.md) | manuals, MIDI/SysEx, tools, firmware research |
 | [Akai MPC Sample / Rhythmer OS](docs/devices/mpc-sample/README.md) | open beta groovebox layer, engines, GEN/Break и визуализация звучания |
 | [Akai MPC One G2](docs/devices/mpc-one-g2/README.md) | MPC OS, MIDI, projects, external VST2 SDK |
-| [Roland SP-404MKII](docs/devices/sp-404mkii/README.md) | MIDI, projects, DOOM OS, SP-ETC |
+| [Roland SP-404MKII](docs/devices/sp-404mkii/README.md) | MIDI, projects, DOOM OS, SP-ETC, 404tui и performance replay |
 | [Anbernic RG353V](docs/platforms/handheld-linux/rg353v.md) | Linux/Android, ALSA, microphone path |
 | [TrimUI Brick / Brick Pro](docs/platforms/handheld-linux/trimui-brick-development.md) | SDK, audio/MIDI architecture, apps, известные отказы и test plan |
 | [MOTU M2](docs/devices/motu-m2/README.md) | USB audio и measurement layer |
@@ -44,7 +44,7 @@
 | Reuse | Проекты | Условия |
 | --- | --- | --- |
 | **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | основной пул доноров; сохранить notices и проверить dependencies |
-| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu, Rhythmer OS | только GPL-compatible продукты |
+| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu, Rhythmer OS, 404tui | только GPL-compatible продукты |
 | **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed/component-specific terms; сверить лицензионную карту |
 | **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | закрытый код или неподтверждённая лицензия; реализацию не копировать |
 

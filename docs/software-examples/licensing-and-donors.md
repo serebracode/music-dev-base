@@ -1,6 +1,6 @@
 # Лицензии и пригодность софта как донора
 
-Проверено: 18 ноября 2026. Это инженерная классификация, а не юридическая консультация. Перед фактическим переносом кода всегда проверяются LICENSE конкретного commit/tag, заголовок каждого файла, зависимости, fonts, samples и assets.
+Проверено: 19 ноября 2026. Это инженерная классификация, а не юридическая консультация. Перед фактическим переносом кода всегда проверяются LICENSE конкретного commit/tag, заголовок каждого файла, зависимости, fonts, samples и assets.
 
 ## Приоритеты
 
@@ -25,6 +25,7 @@
 | iPlug2 | permissive zlib-like license; WebView part MIT | A | cross-platform plug-in/app framework и examples | не искажать origin, отметить изменённые sources, сохранить notice; проверить third-party libraries |
 | VSTGUI | BSD-style 3-clause terms | A | plug-in GUI toolkit | сохранить notices, disclaimer и не использовать имя Steinberg для endorsement |
 | BrickWorld suite | GPL-3.0 | B | Python/Pygame UI, native C/ALSA engines, USB drift correction, MIDI и project state | производная работа и distribution должны быть GPL-compatible; предоставить соответствующий source и notices |
+| 404tui | GPL-3.0-or-later | B | Go USB/project stack, simulator, generators, terminal/web/handheld UI и replay | GPL-compatible reuse; audit SparkyMK2, Go dependencies и assets |
 | TrackWerk | GPL-3.0-or-later по README | B | multitrack workflow и handheld/Android architecture | перед переносом проверить LICENSE; derivative distribution должна выполнять GPL |
 | JUCE examples | ISC | A для examples | отдельные учебные examples | не переносить это разрешение на JUCE modules |
 | JUCE modules | AGPLv3 или commercial JUCE licence | C | full desktop/mobile/plugin framework | AGPL подходит только совместимому open-source сценарию; иначе нужна commercial licence |

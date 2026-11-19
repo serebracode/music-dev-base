@@ -19,7 +19,7 @@
 
 Компьютер может быть редактором, librarian, visualizer или разработческой средой, а hardware — главным инструментом исполнения. Общими остаются ID параметра, шкала, единицы, automation/state и protocol mapping. Разными могут быть layout, количество одновременно видимых контролов и последовательность действий.
 
-Пример для этой базы: [UI внешнего MPC-плагина](../devices/mpc-one-g2/plugin-development.md) описывается данными для pages и Q-Links, а не переносом desktop VST window. Альтернативные слои [SP-404MKII](../devices/sp-404mkii/alternative-firmware.md) — материал для изучения управления sequencer'ом и pad-based editing, но не спецификация Roland.
+Пример для этой базы: [UI внешнего MPC-плагина](../devices/mpc-one-g2/plugin-development.md) описывается данными для pages и Q-Links, а не переносом desktop VST window. Альтернативные слои [SP-404MKII](../devices/sp-404mkii/alternative-firmware.md) — материал для изучения управления sequencer'ом и pad-based editing, но не спецификация Roland. [404tui](../devices/sp-404mkii/404tui.md) показывает bridge-pattern: одно core, terminal/pixel/web backends и phone performance screen.
 
 ## Неподходящие переносы
 

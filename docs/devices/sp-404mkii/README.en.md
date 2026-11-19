@@ -10,6 +10,7 @@ The SP-404MKII technical section separates three layers: Roland's published MIDI
 - [USB, projects and formats](usb-projects.md) — the boundary between official MIDI and research protocols.
 - [Alternative firmware and OS layers](alternative-firmware.md) — DOOM OS forks, experiment boundaries and rollback.
 - [SP-ETC v9.53 technical snapshot](sp-etc-v9-53.md) — Sound Generator, kits, guitar synth, MIDI, install boundaries and verification status.
+- [404tui technical synthesis](404tui.md) — USB/project tooling, terminal/web/R36S, generators and performance replay.
 - [Research tools and risk](research-tools.md) — GitHub projects, their evidence status, and safe handling.
 - [Official documents](official.md).
 - [Source register](../../../sources/devices/roland/README.en.md).

@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 19 November 2026.** Added the [Digitone II display grammar](docs/devices/digitone-ii/display-grammar.md): stock/custom boundaries and the DN2-DISPLAY-001 atlas plan. Downloaded official OS 1.12, verified SHA-256 and inspected manual AMP/FX illustrations; booted stock 1.12 in ElekLabs/digikit and inspected [18 captures across six parameters](docs/devices/digitone-ii/display-atlas-1.12.md). Added Rhythmer OS for MPC Sample and sound-visualization research covering signal, descriptors, performance state and semantic geometry. Quarterly monitoring covers **143 external sources**.
+> **Updated 19 November 2026.** Added [404tui](docs/devices/sp-404mkii/404tui.md): SP-404MKII USB/project tooling, terminal/web/R36S architecture, musical generators and performance replay. Recorded v0.2.0, the upstream commit, GPL boundary, read-only workflow and handheld-Linux/UI links. Quarterly monitoring covers **144 external sources**.
 
 ## Knowledge map
 
@@ -31,7 +31,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | [Elektron Digitone II](docs/devices/digitone-ii/README.en.md) | manuals, MIDI/SysEx, tools and firmware research |
 | [Akai MPC Sample / Rhythmer OS](docs/devices/mpc-sample/README.en.md) | open beta groovebox layer, engines, GEN/Break and sound visualization |
 | [Akai MPC One G2](docs/devices/mpc-one-g2/README.en.md) | MPC OS, MIDI, projects and external VST2 SDK |
-| [Roland SP-404MKII](docs/devices/sp-404mkii/README.en.md) | MIDI, projects, DOOM OS and SP-ETC |
+| [Roland SP-404MKII](docs/devices/sp-404mkii/README.en.md) | MIDI, projects, DOOM OS, SP-ETC, 404tui and performance replay |
 | [Anbernic RG353V](docs/platforms/handheld-linux/rg353v.md) | Linux/Android, ALSA and microphone path |
 | [TrimUI Brick / Brick Pro](docs/platforms/handheld-linux/trimui-brick-development.md) | SDKs, audio/MIDI architecture, apps, known failures and test plan |
 | [MOTU M2](docs/devices/motu-m2/README.en.md) | USB audio and measurement layer |
@@ -44,7 +44,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | Reuse | Projects | Terms |
 | --- | --- | --- |
 | **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | primary donor pool; retain notices and inspect dependencies |
-| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu, Rhythmer OS | GPL-compatible products only |
+| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu, Rhythmer OS, 404tui | GPL-compatible products only |
 | **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed or component-specific terms; inspect the licence map |
 | **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | closed code or unverified licence; do not copy implementation |
 

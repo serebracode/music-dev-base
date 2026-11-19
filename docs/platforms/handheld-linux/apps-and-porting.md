@@ -13,6 +13,7 @@
 | PolyBrik | Tracker CE port tested on Brick Pro/NextUI; synth/sample/edit/export documented | audio input, USB Audio и MIDI не поддерживаются; обычный Brick не device-tested |
 | M8Tape | design для 24ch S24_3LE/44.1 kHz capture и split pipeline | реальный arecord capture на Brick автором не подтверждён; LICENSE в корне не найден |
 | OZMA | WIP button workflow: notes, velocity, probability, timing | recording и performance не подтверждены; repository/licence не установлены |
+| 404tui / sp404h | одно Go core для terminal/web/R36S; ArkOS, 640×480 и evdev; partial upstream test | TrimUI Brick, RG353V и другие images не проверены; валидировать USB serial, ALSA, framebuffer, ABI и packaging |
 
 Подробная кросс-платформенная карта: [примеры музыкального софта по платформам](../../software-examples/README.md).
 

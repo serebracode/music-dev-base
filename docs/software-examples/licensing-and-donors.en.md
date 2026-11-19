@@ -25,6 +25,7 @@ Checked: 18 November 2026. This is an engineering classification, not legal advi
 | iPlug2 | permissive zlib-like terms; WebView portion MIT | A | cross-platform plug-in/app framework and examples | do not misrepresent origin, mark altered sources and retain notice; inspect third-party libraries |
 | VSTGUI | BSD-style three-clause terms | A | plug-in GUI toolkit | retain notices/disclaimer and do not use Steinberg for endorsement |
 | BrickWorld suite | GPL-3.0 | B | Python/Pygame UI, native C/ALSA engines, USB drift correction, MIDI and project state | derived distribution must remain GPL-compatible and provide corresponding source/notices |
+| 404tui | GPL-3.0-or-later | B | Go USB/project stack, simulator, generators, terminal/web/handheld UI and replay | GPL-compatible reuse; audit SparkyMK2, Go dependencies and assets |
 | TrackWerk | GPL-3.0-or-later in README | B | multitrack workflow and handheld/Android architecture | verify LICENSE before copying; derived distribution must comply with GPL |
 | JUCE examples | ISC | A for examples | individual educational examples | do not extend this permission to JUCE modules |
 | JUCE modules | AGPLv3 or commercial JUCE licence | C | full desktop/mobile/plug-in framework | AGPL only fits a compatible open-source scenario; otherwise obtain a commercial licence |
