@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [ПО](#каталог-по) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 19 ноября 2026.** Добавлен полный каталог ПО: ОС, прошивки, plug-in/API, движки, приложения, редакторы, эмуляторы и скрипты, сгруппированные по платформе и назначению с reuse-метками. Последнее исследование — [404tui](docs/devices/sp-404mkii/404tui.md). Квартально отслеживаются **144 внешних источника**.
+> **Обновлено 20 ноября 2026.** Добавлены [Melodee](sources/devices/akai/keremimo--melodee-sample.md), [SampQOL OS](sources/devices/akai/snarebes--sampqol-os.md) и [MiniMod](sources/devices/akai/ioma8--mpc-minimod.md) для MPC Sample; расширена карточка официального MPC Plugin Builder SDK и каталог его девяти AI-agent skills. Зафиксированы лицензии AGPL-3.0 / custom reference-only / MIT. Квартально отслеживаются **147 внешних источников**.
 
 ## Карта знаний
 
@@ -124,7 +124,10 @@
 | ПО | Применение | Платформа | Reuse |
 | --- | --- | --- | --- |
 | [MPC OS](docs/devices/mpc-one-g2/official.md) | official OS/firmware | MPC One G2 и MPC standalone | D |
-| [MPC Plugin Builder SDK](sources/devices/akai/inmusic-software--mpc-plugin-builder-sdk.md) | instrument/effect SDK and host simulator | MPC OS, ARM, desktop host | ? |
+| [MPC Plugin Builder SDK](sources/devices/akai/inmusic-software--mpc-plugin-builder-sdk.md) | instrument/effect SDK, host simulator и agent skills | MPC OS, ARM, desktop host | A |
+| [Melodee](sources/devices/akai/keremimo--melodee-sample.md) | groovebox, sampler, synth/plug-in host, sequencer | MPC Sample 1.3.0.12 | B |
+| [SampQOL OS](sources/devices/akai/snarebes--sampqol-os.md) | SD-card OS/QOL mod, sampler/sequencer/mixer | MPC Sample 1.3.0.12 | D |
+| [MiniMod](sources/devices/akai/ioma8--mpc-minimod.md) | Rust mod, DSP/sample utility, converter/research | MPC Sample | A |
 | [Rhythmer OS](sources/devices/akai/jazzyrhythmer--mpc-sample-rhythmer-os.md) | groovebox, synth/sampler engines, generative sequencing | MPC Sample | C |
 | [MPC One G2 Bitwig controller](sources/devices/akai/fannon--mpc-one-g2-qfg-bitwig-controller.md) | DAW controller script | Bitwig / JavaScript / MPC One G2 | ? |
 | [MPC-LiveXplore](sources/devices/akai/thekikgen--mpc-livexplore.md) | firmware/Linux exploration utilities | MPC Live/X/Force/One | ? |
@@ -179,10 +182,10 @@
 
 | Reuse | Проекты | Условия |
 | --- | --- | --- |
-| **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | основной пул доноров; сохранить notices и проверить dependencies |
-| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu, Rhythmer OS, 404tui | только GPL-compatible продукты |
+| **Permissive** | MPC Plugin Builder SDK, MiniMod, Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | основной пул доноров; сохранить notices и проверить dependencies |
+| **Copyleft** | Melodee, BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu, Rhythmer OS, 404tui | только GPL-compatible продукты |
 | **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed/component-specific terms; сверить лицензионную карту |
-| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | закрытый код или неподтверждённая лицензия; реализацию не копировать |
+| **Reference only** | SampQOL OS, GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | закрытый код или неподтверждённая лицензия; реализацию не копировать |
 
 > [!IMPORTANT]
 > Наличие исходников не означает разрешение на перенос. Проверяются LICENSE на pinned commit, file headers, dependencies, fonts, samples и assets.
