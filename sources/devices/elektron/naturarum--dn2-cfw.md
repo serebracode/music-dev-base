@@ -1,20 +1,25 @@
+---
+id: "source-devices-elektron-naturarum-dn2-cfw"
+title: "naturarum/dn2-cfw"
+url: "https://github.com/naturarum/dn2-cfw"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "зафиксирован blob README, не commit всего проекта; проверить release перед использованием"
+commit: null
+verification_ref: "blob:b7ecaac5df4f081e60fe8a6afa957620c87d8306"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; читать LICENSE и условия зависимостей в исходном репозитории"
+reuse: "?"
+devices: ["digitone-ii"]
+topics: ["devices","elektron","development","protocols","tools"]
+monitor: [{"id":"github:naturarum/dn2-cfw","name":"GitHub: naturarum/dn2-cfw","kind":"github","repo":"naturarum/dn2-cfw","files":["README.md","CHANGELOG.md","LICENSE"],"order":16}]
+software: [{"group":"elektron","order":28,"name":"Digiwerk / dn2-cfw","role_ru":"custom firmware/DSP patches","role_en":"custom firmware/DSP patches","platform_ru":"Digitone II","platform_en":"Digitone II","reuse":"?"}]
+---
 # naturarum/dn2-cfw
-
-- **URL:** https://github.com/naturarum/dn2-cfw
-- **Автор / организация:** naturarum
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/elektron; development, protocols, tools
-- **Задача:** Digiwerk; docs/DEVELOPERS.md, DSP и firmware patches.
-- **Краткое содержание:** Digiwerk; docs/DEVELOPERS.md, DSP и firmware patches.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA b7ecaac5df4f081e60fe8a6afa957620c87d8306. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** Digitone II OS 1.12 по README
-- **Связанные записи:** [раздел](README.md)
 
 ## Полезные детали
 

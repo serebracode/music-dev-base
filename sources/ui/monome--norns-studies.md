@@ -1,20 +1,24 @@
+---
+id: "source-ui-monome-norns-studies"
+title: "monome norns studies"
+url: "https://monome.org/docs/norns/studies/"
+source_type: "documentation"
+source_status: "unknown"
+evidence: "official"
+verification: "documented"
+checked: "2026-11-17"
+version: "не указан"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "условия распространения текста и примеров отдельно не проверены; не копировать уроки/код целиком."
+reuse: "?"
+devices: ["norns"]
+topics: ["ui","hardware-interaction","norns","lua","supercollider"]
+monitor: [{"id":"http:https://monome.org/docs/norns/studies/","name":"monome norns studies","kind":"http","url":"https://monome.org/docs/norns/studies/","order":51}]
+software: [{"group":"norns","order":93,"name":"norns studies","role_ru":"Lua application examples","role_en":"Lua application examples","platform_ru":"norns","platform_en":"norns","reuse":"?"}]
+---
 # monome norns studies
-
-- **URL:** https://monome.org/docs/norns/studies/
-- **Автор / организация:** monome
-- **Тип:** официальная учебная документация
-- **Раздел и теги:** UI музыкального ПО, hardware interaction, norns, Lua, SuperCollider
-- **Задача:** изучить, как учебные сценарии связывают маленький экран, keys/encoders, parameters, clock, MIDI и audio engine.
-- **Краткое содержание:** Раздел содержит вводные и расширенные lessons: keys/encoders, screen drawing, functions/tables, parameters/time, MIDI/clock, OSC/file storage, softcut и SuperCollider engines. Это полезная программа освоения interaction model, а не универсальная спецификация UI.
-- **Статус знаний:** по документации
-- **Доступность:** публичная документация
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** открыта официальная index-страница; она предупреждает, что уроки предполагают актуальную версию norns.
-- **Версия / tag / commit:** не указан
-- **Лицензия / условия:** условия распространения текста и примеров отдельно не проверены; не копировать уроки/код целиком.
-- **Язык / платформы / зависимости:** norns, Lua, SuperCollider; отдельные lessons используют MIDI, OSC, grid/arc.
-- **Устройство / прошивка / транспорт:** norns; конкретная версия в карточке не зафиксирована
-- **Связанные записи:** [Norns patterns](../../docs/ui/norns-patterns.md), [UI library](monome--norns-ui.md)
 
 ## Полезные детали
 

@@ -1,20 +1,24 @@
+---
+id: "source-ui-faceplate-github-unavailable"
+title: "Faceplate GitHub repository (unavailable)"
+url: "https://github.com/AllTheMachines/Faceplate"
+source_type: "repository"
+source_status: "unavailable"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "последние упомянутые releases 0.9.5/0.9.6; repository недоступен 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не установлено; никакого reuse"
+reuse: "D"
+devices: []
+topics: ["ui","juce","webview","source-preservation"]
+monitor: []
+software: [{"group":"desktop-ui","order":15,"name":"Faceplate","role_ru":"visual audio-plugin UI designer","role_en":"visual audio-plugin UI designer","platform_ru":"JUCE WebView / desktop","platform_en":"JUCE WebView / desktop","reuse":"D"}]
+---
 # Faceplate GitHub repository (unavailable)
-
-- **URL:** https://github.com/AllTheMachines/Faceplate
-- **Автор / организация:** All The Machines
-- **Тип:** репозиторий / недоступный источник
-- **Раздел и теги:** JUCE, WebView, source preservation
-- **Задача:** Зафиксировать исчезновение первичного repository.
-- **Краткое содержание:** GitHub API и страница возвращали 404 2026-11-18. Исторические forum/Reddit/marketplace pages подтверждают, что repository существовал, но содержимое и LICENSE сейчас не проверяются.
-- **Статус знаний:** недоступен
-- **Доступность:** недоступен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** последние упомянутые releases 0.9.5/0.9.6; repository недоступен 2026-11-18
-- **Лицензия / условия:** не установлено; никакого reuse
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

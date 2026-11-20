@@ -1,20 +1,24 @@
+---
+id: "source-ui-g200kg-webaudio-controls"
+title: "webaudio-controls"
+url: "https://github.com/g200kg/webaudio-controls"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "b40171548d2007506c4f52e523c165b2d5c8bbf9"
+commit: "b40171548d2007506c4f52e523c165b2d5c8bbf9"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки."
+reuse: "?"
+devices: []
+topics: ["ui","web"]
+monitor: [{"id":"github:g200kg/webaudio-controls","name":"GitHub: g200kg/webaudio-controls","kind":"github","repo":"g200kg/webaudio-controls","files":["README.md","CHANGELOG.md","LICENSE"],"order":48}]
+software: [{"group":"desktop-ui","order":9,"name":"webaudio-controls","role_ru":"audio Web Components","role_en":"audio Web Components","platform_ru":"browser","platform_en":"browser","reuse":"?"}]
+---
 # webaudio-controls
-
-- **URL:** https://github.com/g200kg/webaudio-controls
-- **Автор / организация:** g200kg
-- **Тип:** репозиторий / первичная документация
-- **Раздел и теги:** UI музыкального ПО, Web
-- **Задача:** оценить стек или паттерны интерфейса для музыкального продукта.
-- **Краткое содержание:** Web Components library for music UI parts such as knobs, sliders, switches, parameter displays and keyboards. Карточка фиксирует назначение источника, а не рекомендацию для конкретного продукта.
-- **Статус знаний:** по документации
-- **Доступность:** публичный GitHub-репозиторий
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README в default branch через GitHub; код не запускался.
-- **Версия / tag / commit:** b40171548d2007506c4f52e523c165b2d5c8bbf9
-- **Лицензия / условия:** смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки.
-- **Язык / платформы / зависимости:** см. README и документацию проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [выбор стека](../../docs/ui/stack-selection.md)
 
 ## Полезные детали
 

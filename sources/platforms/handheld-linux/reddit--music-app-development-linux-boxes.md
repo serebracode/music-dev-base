@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-reddit-music-app-development-linux-boxes"
+title: "Music Application Development on Linux Boxes"
+url: "https://www.reddit.com/r/trimui/comments/1xhqnry/music_application_development_on_linux_boxes/"
+source_type: "community-report"
+source_status: "active"
+evidence: "community"
+verification: "external-report"
+checked: "2026-11-18"
+version: "публикация 2026-10/11; проверено по предоставленному исследованию 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "пользовательский текст; не источник кода для reuse"
+reuse: "?"
+devices: []
+topics: ["platforms","trimui","music-apps","udp-sync","sequencing","community-evidence"]
+monitor: [{"id":"http:https://www.reddit.com/r/trimui/comments/1xhqnry/music_application_development_on_linux_boxes/","name":"Reddit: Music Application Development on Linux Boxes","kind":"http","url":"https://www.reddit.com/r/trimui/comments/1xhqnry/music_application_development_on_linux_boxes/","order":99}]
+software: []
+---
 # Music Application Development on Linux Boxes
-
-- **URL:** https://www.reddit.com/r/trimui/comments/1xhqnry/music_application_development_on_linux_boxes/
-- **Автор / организация:** автор Reddit thread
-- **Тип:** обсуждение разработчика
-- **Раздел и теги:** TrimUI, music apps, UDP sync, sequencing
-- **Задача:** Сохранить контакт и направления реальной разработки музыкальных приложений.
-- **Краткое содержание:** Автор описывает перенос музыкальных инструментов, UDP sync, отдельный click output, euclidean sequencing, physical modelling и Lamina. Сопоставимых performance/latency measurements в материале нет.
-- **Статус знаний:** внешний отчёт
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** публикация 2026-10/11; проверено по предоставленному исследованию 2026-11-18
-- **Лицензия / условия:** пользовательский текст; не источник кода для reuse
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

@@ -1,20 +1,25 @@
+---
+id: "source-devices-roland-littletools404-404busdriver"
+title: "littletools404/404busdriver"
+url: "https://github.com/littletools404/404busdriver"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "зафиксирован blob README, не commit всего проекта; проверить release перед использованием"
+commit: null
+verification_ref: "blob:b4326c4e53c2c2593ffc63c94f6a6bc8f3243336"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; читать LICENSE и условия зависимостей в исходном репозитории"
+reuse: "?"
+devices: ["sp-404mkii"]
+topics: ["devices","roland","development","protocols","tools"]
+monitor: [{"id":"github:littletools404/404busdriver","name":"GitHub: littletools404/404busdriver","kind":"github","repo":"littletools404/404busdriver","files":["README.md","CHANGELOG.md","LICENSE"],"order":29}]
+software: [{"group":"roland","order":45,"name":"404busdriver","role_ru":"FX-bus Web MIDI controller","role_en":"FX-bus Web MIDI controller","platform_ru":"browser / SP-404MKII","platform_en":"browser / SP-404MKII","reuse":"?"}]
+---
 # littletools404/404busdriver
-
-- **URL:** https://github.com/littletools404/404busdriver
-- **Автор / организация:** littletools404
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/roland; development, protocols, tools
-- **Задача:** Web MIDI-контроллер FX buses; MANUAL.md, MIDI Mode A/B.
-- **Краткое содержание:** Web MIDI-контроллер FX buses; MANUAL.md, MIDI Mode A/B.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA b4326c4e53c2c2593ffc63c94f6a6bc8f3243336. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** SP-404MKII явно указан
-- **Связанные записи:** [раздел](README.md)
 
 ## Полезные детали
 

@@ -8,7 +8,9 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [ПО](#каталог-по) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 > [!NOTE]
-> **Обновлено 20 ноября 2026.** Добавлены [Melodee](sources/devices/akai/keremimo--melodee-sample.md), [SampQOL OS](sources/devices/akai/snarebes--sampqol-os.md) и [MiniMod](sources/devices/akai/ioma8--mpc-minimod.md) для MPC Sample; расширена карточка официального MPC Plugin Builder SDK и каталог его девяти AI-agent skills. Зафиксированы лицензии AGPL-3.0 / custom reference-only / MIT. Квартально отслеживаются **147 внешних источников**.
+<!-- BEGIN GENERATED STATUS -->
+> **Обновлено 20 ноября 2026.** Введены YAML-метаданные карточек, машинный catalog.json, генерация каталога ПО и мониторинга, а также CI-проверки схемы, дублей, ссылок и generated-файлов. Квартально отслеживаются **147 внешних источников**.
+<!-- END GENERATED STATUS -->
 
 ## Карта знаний
 
@@ -40,17 +42,18 @@
 
 ## Каталог ПО
 
-Полный индекс программных проектов, ОС, прошивок, плагинных технологий, движков и скриптов, для которых в базе есть карточка или технический раздел. Руководства, статьи и hardware без программного артефакта сюда не включены. Ищите по названию или типу через поиск страницы.
+<!-- BEGIN GENERATED SOFTWARE CATALOG -->
+Полный индекс программных проектов, ОС, прошивок, плагинных технологий, движков и скриптов формируется из метаданных карточек.
 
 **Типы применения:** OS/firmware · sampler · synth · sequencer/groovebox · effect/DSP · engine/framework/API · editor/librarian · utility/script · emulator/research · UI toolkit · driver/audio I/O.
 
-**Reuse:** A permissive · B copyleft · C mixed/conditional · D reference only · ? не классифицировано. Метка относится к текущей проверенной записи, а не автоматически ко всем assets и dependencies.
+**Reuse:** A permissive · B copyleft · C mixed/conditional · D reference only · ? не классифицировано.
 
 ### Desktop, mobile, web и embedded UI
 
 | ПО | Применение | Платформа | Reuse |
 | --- | --- | --- | --- |
-| [MOTU M-Series software](docs/devices/motu-m2/README.md) | driver, firmware, audio I/O | Windows, macOS, USB Audio | ? |
+| [MOTU M-Series software](sources/devices/motu-m2/official-software.md) | driver, firmware, audio I/O | Windows, macOS, USB Audio | ? |
 | [CLAP](sources/audio-frameworks/clap.md) | plug-in API | Windows, macOS, Linux | A |
 | [JUCE](sources/ui/juce-framework--juce.md) | app/plug-in framework | desktop, mobile, plug-in hosts | C |
 | [iPlug2](sources/ui/iplug2--iplug2.md) | app/plug-in framework | desktop, mobile, web | A |
@@ -72,7 +75,7 @@
 | ПО | Применение | Платформа | Reuse |
 | --- | --- | --- | --- |
 | [SP4T](sources/ui/nun4tak--sp4t-repo.md) | Ambisonics modules/effects | VCV Rack | B |
-| [Spatial Audio Framework](sources/ui/spatial-audio-framework--repo.md) | spatial DSP engine | C / desktop/embedded | A/C |
+| [Spatial Audio Framework](sources/ui/spatial-audio-framework--repo.md) | spatial DSP engine | C / desktop/embedded | C |
 | [AriaModules](sources/ui/ariasalvatrice--aria-modules.md) | synth/sequencer modules | VCV Rack | C |
 | [VCV Rack](sources/ui/vcvrack--license.md) | modular host/SDK | Windows, macOS, Linux | C |
 | [VCV Component Library](sources/ui/vcvrack--component-library.md) | UI assets/components | VCV Rack/SVG | D |
@@ -83,7 +86,7 @@
 
 | ПО | Применение | Платформа | Reuse |
 | --- | --- | --- | --- |
-| [Digitone II OS](docs/devices/digitone-ii/README.md) | official firmware/OS | Digitone II | D |
+| [Digitone II OS](sources/devices/elektron/official-digitone-ii-docs.md) | official firmware/OS | Digitone II | D |
 | [dn2_firmware_explore / dnfw](sources/devices/elektron/angellinares--dn2-firmware-explore.md) | firmware toolchain/patcher | Digitone II OS 1.11+ | B |
 | [Digitone II Mods browser tools](sources/devices/elektron/angellinares--dn2-firmware-explore-site.md) | local firmware utilities | browser | B |
 | [Overtone 1.6](sources/devices/elektron/complex-ping--overtone.md) | custom firmware: synths, effects, sequencing | Digitone II OS 1.12 | B |
@@ -105,7 +108,7 @@
 
 | ПО | Применение | Платформа | Reuse |
 | --- | --- | --- | --- |
-| [SP-404MKII System Program](docs/devices/sp-404mkii/official.md) | official firmware | SP-404MKII | D |
+| [SP-404MKII System Program](sources/devices/roland/official-sp-404mkii-docs.md) | official firmware | SP-404MKII | D |
 | [DOOM OS](sources/devices/roland/klangfeld-labs--doom-os.md) | custom OS: sequencer, instruments, automation | SP-404MKII 5.52 base | ? |
 | [SP-ETC](sources/devices/roland/tracelistener--sp-etc.md) | sound generator, synth kits, MIDI | SP-404MKII / DOOM OS | ? |
 | [MIDI Conductor](sources/devices/roland/danielmcc123--doom-os-midi-conductor.md) | MIDI sequencer/controller firmware | SP-404MKII | ? |
@@ -123,7 +126,7 @@
 
 | ПО | Применение | Платформа | Reuse |
 | --- | --- | --- | --- |
-| [MPC OS](docs/devices/mpc-one-g2/official.md) | official OS/firmware | MPC One G2 и MPC standalone | D |
+| [MPC OS](sources/devices/akai/official-mpc-one-g2-docs.md) | official OS/firmware | MPC One G2 и MPC standalone | D |
 | [MPC Plugin Builder SDK](sources/devices/akai/inmusic-software--mpc-plugin-builder-sdk.md) | instrument/effect SDK, host simulator и agent skills | MPC OS, ARM, desktop host | A |
 | [Melodee](sources/devices/akai/keremimo--melodee-sample.md) | groovebox, sampler, synth/plug-in host, sequencer | MPC Sample 1.3.0.12 | B |
 | [SampQOL OS](sources/devices/akai/snarebes--sampqol-os.md) | SD-card OS/QOL mod, sampler/sequencer/mixer | MPC Sample 1.3.0.12 | D |
@@ -175,6 +178,7 @@
 | --- | --- | --- | --- |
 | [norns studies](sources/ui/monome--norns-studies.md) | Lua application examples | norns | ? |
 | [norns UI library](sources/ui/monome--norns-ui.md) | device-native UI toolkit | norns / Lua | ? |
+<!-- END GENERATED SOFTWARE CATALOG -->
 
 ## Открытые компоненты и доноры
 

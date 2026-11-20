@@ -1,20 +1,24 @@
+---
+id: "source-research-audio-peeters-2011-timbre-toolbox"
+title: "Peeters et al. — The Timbre Toolbox"
+url: "https://doi.org/10.1121/1.3642604"
+source_type: "paper"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "JASA 130(5), 2011"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "издательские авторские права; код toolbox рассматривается отдельно"
+reuse: "?"
+devices: []
+topics: ["research-audio","research","audio-descriptors","timbre","mir"]
+monitor: [{"id":"http:https://doi.org/10.1121/1.3642604","name":"Research: Peeters Timbre Toolbox paper","kind":"http","url":"https://doi.org/10.1121/1.3642604","order":130}]
+software: []
+---
 # Peeters et al. — The Timbre Toolbox
-
-- **URL:** https://doi.org/10.1121/1.3642604
-- **Автор / организация:** Geoffroy Peeters, Bruno L. Giordano, Patrick Susini, Nicolas Misdariis, Stephen McAdams
-- **Тип:** научная статья
-- **Раздел и теги:** research, audio descriptors, timbre, MIR
-- **Задача:** Выбрать воспроизводимые аудиодескрипторы для анализа тембра.
-- **Краткое содержание:** Статья систематизирует вычисление дескрипторов тембра и лежит в основе Timbre Toolbox. Она полезна как словарь измеримых признаков для сопоставления аудио, параметров синтеза и словесных описаний.
-- **Статус знаний:** по документации
-- **Доступность:** страница DOI доступна не во всех автоматических клиентах
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Библиографические данные сверены по архиву исследования и странице McGill Research Tools, которая связывает статью с Timbre Toolbox.
-- **Версия / tag / commit:** JASA 130(5), 2011
-- **Лицензия / условия:** издательские авторские права; код toolbox рассматривается отдельно
-- **Язык / платформы / зависимости:** английский; MATLAB относится к отдельной реализации
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [Timbre Toolbox](timbre-toolbox-r2021a.md), [McAdams et al.](mcadams-1995-timbre-space.md)
 
 ## Полезные детали
 

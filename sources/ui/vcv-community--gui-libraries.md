@@ -1,20 +1,24 @@
+---
+id: "source-ui-vcv-community-gui-libraries"
+title: "VCV Community: GUI libraries"
+url: "https://community.vcvrack.com/t/gui-libraries-knobs-sliders-jacks-and-more/24469"
+source_type: "web-page"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-18"
+version: "проверено 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "пользовательское обсуждение; лицензии только из linked primary sources"
+reuse: "?"
+devices: []
+topics: ["ui","vcv-ui-components","asset-discovery","licensing"]
+monitor: [{"id":"http:https://community.vcvrack.com/t/gui-libraries-knobs-sliders-jacks-and-more/24469","name":"VCV Community GUI libraries discussion","kind":"http","url":"https://community.vcvrack.com/t/gui-libraries-knobs-sliders-jacks-and-more/24469","order":119}]
+software: []
+---
 # VCV Community: GUI libraries
-
-- **URL:** https://community.vcvrack.com/t/gui-libraries-knobs-sliders-jacks-and-more/24469
-- **Автор / организация:** VCV Community participants
-- **Тип:** обсуждение
-- **Раздел и теги:** VCV UI components, asset discovery, licensing
-- **Задача:** Сохранить discovery discussion и предупреждения о graphics licences.
-- **Краткое содержание:** Thread указывает на official Component Library и подчёркивает, что code и graphics одного plugin могут иметь разные licenses, включая NC/ND.
-- **Статус знаний:** внешнее обсуждение
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** проверено 2026-11-18
-- **Лицензия / условия:** пользовательское обсуждение; лицензии только из linked primary sources
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

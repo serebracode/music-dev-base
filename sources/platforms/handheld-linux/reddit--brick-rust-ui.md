@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-reddit-brick-rust-ui"
+title: "Custom Rust UI on TrimUI Brick"
+url: "https://www.reddit.com/r/SBCGaming/comments/1xdcz9e/i_couldnt_stop_tinkering_with_the_socket_ui_on_my/"
+source_type: "community-report"
+source_status: "active"
+evidence: "community"
+verification: "external-report"
+checked: "2026-11-18"
+version: "публикация 2026; проверено по предоставленному исследованию 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не установлено"
+reuse: "?"
+devices: ["trimui-brick"]
+topics: ["platforms","trimui-brick","rust","custom-ui","community-evidence"]
+monitor: [{"id":"http:https://www.reddit.com/r/SBCGaming/comments/1xdcz9e/i_couldnt_stop_tinkering_with_the_socket_ui_on_my/","name":"Reddit: custom Rust UI on TrimUI Brick","kind":"http","url":"https://www.reddit.com/r/SBCGaming/comments/1xdcz9e/i_couldnt_stop_tinkering_with_the_socket_ui_on_my/","order":107}]
+software: []
+---
 # Custom Rust UI on TrimUI Brick
-
-- **URL:** https://www.reddit.com/r/SBCGaming/comments/1xdcz9e/i_couldnt_stop_tinkering_with_the_socket_ui_on_my/
-- **Автор / организация:** Reddit author
-- **Тип:** обсуждение / prototype report
-- **Раздел и теги:** TrimUI Brick, Rust, custom UI
-- **Задача:** Сохранить ещё один пример нативного custom UI без новой OS.
-- **Краткое содержание:** Публикация показывает custom Rust UI на обычном Brick; техническая воспроизводимость и лицензия из предоставленного материала не установлены.
-- **Статус знаний:** внешний отчёт
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** публикация 2026; проверено по предоставленному исследованию 2026-11-18
-- **Лицензия / условия:** не установлено
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

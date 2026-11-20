@@ -1,19 +1,25 @@
+---
+id: "source-devices-akai-akai-preservation-society-open-akai-research"
+title: "Akai-Preservation-Society/open-akai-research"
+url: "https://github.com/Akai-Preservation-Society/open-akai-research"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "см. описание; commit проекта не зафиксирован"
+commit: null
+verification_ref: "blob:90fd2d246bb38d52b12552611cd8e27e52f58a21"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; смотреть исходный LICENSE"
+reuse: "?"
+devices: []
+topics: ["devices","akai","formats","research"]
+monitor: [{"id":"github:akai-preservation-society/open-akai-research","name":"GitHub: Akai-Preservation-Society/open-akai-research","kind":"github","repo":"Akai-Preservation-Society/open-akai-research","files":["README.md","CHANGELOG.md","LICENSE"],"order":28}]
+software: [{"group":"akai","order":65,"name":"open-akai-research","role_ru":"ROM/storage/format research tools","role_en":"ROM/storage/format research tools","platform_ru":"vintage MPC/S-series","platform_en":"vintage MPC/S-series","reuse":"?"}]
+---
 # Akai-Preservation-Society/open-akai-research
-
-- **URL:** https://github.com/Akai-Preservation-Society/open-akai-research
-- **Автор / организация:** Akai-Preservation-Society
-- **Тип:** репозиторий, исследование сообщества
-- **Раздел и теги:** akai, formats, research
-- **Задача и содержание:** Карты памяти, boot paths и форматы винтажных MPC/S-series. Справочный контекст; не документация G2.
-- **Статус знаний:** по README автора
-- **Доступность:** README получен
-- **Дата проверки:** 2026-11-17
-- **Способ проверки:** чтение README.md, blob SHA 90fd2d246bb38d52b12552611cd8e27e52f58a21; код не запускался
-- **Версия:** см. описание; commit проекта не зафиксирован
-- **Лицензия / условия:** не проверено; смотреть исходный LICENSE
-- **Язык / платформы / зависимости:** английский; зависимости не проверены
-- **Устройство / прошивка / транспорт:** совместимость с One G2 не подтверждена
-- **Связанные записи:** [каталог](README.md)
 
 ## Ограничения и следующий шаг
 

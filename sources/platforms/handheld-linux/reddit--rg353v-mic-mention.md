@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-reddit-rg353v-mic-mention"
+title: "RG353V mic mention"
+url: "https://www.reddit.com/r/RG353V/comments/zsfx29/"
+source_type: "community-report"
+source_status: "active"
+evidence: "community"
+verification: "external-report"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "?"
+devices: ["rg353v"]
+topics: ["platforms","handheld-linux","arm64","community-evidence"]
+monitor: [{"id":"http:https://www.reddit.com/r/RG353V/comments/zsfx29/","name":"RG353V microphone report","kind":"http","url":"https://www.reddit.com/r/RG353V/comments/zsfx29/","order":73}]
+software: []
+---
 # RG353V mic mention
-
-- **URL:** https://www.reddit.com/r/RG353V/comments/zsfx29/
-- **Автор / организация:** участники r/RG353V
-- **Тип:** пользовательский отчёт
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** Упоминание встроенного микрофона; не независимый Linux-тест.
-- **Статус знаний:** по документации
-- **Доступность:** не удалось независимо открыть в момент проверки; содержание зафиксировано в предоставленном пакете
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

@@ -1,15 +1,24 @@
+---
+id: "source-devices-roland-iare-digital-open404"
+title: "iare-digital/open404"
+url: "https://github.com/iare-digital/open404"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "авторы заявляют тестирование на SP-404MKII firmware 5.51; это не доказывает совместимость с 5.50/5.52 или будущими версиями."
+commit: null
+license: "MIT"
+license_status: "verified"
+license_notes: "MIT по README; перед переносом частей кода сверить LICENSE и зависимости."
+reuse: "?"
+devices: ["sp-404mkii"]
+topics: ["devices","roland","sp-404mkii","usb-cdc-acm","project","sample","midi","reverse-engineering"]
+monitor: [{"id":"github:iare-digital/open404","name":"GitHub: iare-digital/open404","kind":"github","repo":"iare-digital/open404","files":["README.md","CHANGELOG.md","LICENSE"],"order":34}]
+software: [{"group":"roland","order":50,"name":"open404","role_ru":"USB protocol, backup and format toolkit","role_en":"USB protocol, backup and format toolkit","platform_ru":"desktop / SP-404MKII","platform_en":"desktop / SP-404MKII","reuse":"?"}]
+---
 # iare-digital/open404
-
-- **URL:** https://github.com/iare-digital/open404
-- **Автор / организация:** iare-digital
-- **Тип:** открытый Go toolkit, CLI и библиотека; MIT по README.
-- **Раздел и теги:** devices/roland; SP-404MKII, USB CDC-ACM, project, sample, MIDI, reverse engineering.
-- **Задача:** программное управление, backup/export и исследование протокола SP-404MKII.
-- **Статус знаний:** community reverse engineering; не официальный Roland API.
-- **Дата и способ проверки:** 2026-11-17; прочитан README.md, blob `527435c977150c0872cd6…`; код и железо не запускались.
-- **Версия / firmware:** авторы заявляют тестирование на SP-404MKII firmware 5.51; это не доказывает совместимость с 5.50/5.52 или будущими версиями.
-- **Лицензия / условия:** MIT по README; перед переносом частей кода сверить LICENSE и зависимости.
-- **Риски:** README прямо предупреждает о flash/internal memory, data loss, project corruption и необходимости backup.
 
 ## Полезное
 

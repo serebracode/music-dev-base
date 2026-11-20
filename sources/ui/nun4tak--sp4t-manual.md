@@ -1,20 +1,24 @@
+---
+id: "source-ui-nun4tak-sp4t-manual"
+title: "SP4T manual"
+url: "https://sp4t.nun4tak.net/"
+source_type: "documentation"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-18"
+version: "для SP4T 2.0.4, проверено 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "условия документации/изображений отдельно не установлены; не зеркалировать целиком"
+reuse: "?"
+devices: []
+topics: ["ui","ambisonics","modules","dsp-usage"]
+monitor: [{"id":"http:https://nun4tak.github.io/sp4t-docs/","name":"SP4T manual","kind":"http","url":"https://nun4tak.github.io/sp4t-docs/","order":116}]
+software: []
+---
 # SP4T manual
-
-- **URL:** https://sp4t.nun4tak.net/
-- **Автор / организация:** Nun4tak / Benoit Bovy
-- **Тип:** документация
-- **Раздел и теги:** Ambisonics, modules, DSP usage
-- **Задача:** Изучить Ambisonics primer и behavior каждого SP4T module.
-- **Краткое содержание:** Manual связан из plugin.json и VCV Library; описывает encoding, processing и decoding workflow.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** для SP4T 2.0.4, проверено 2026-11-18
-- **Лицензия / условия:** условия документации/изображений отдельно не установлены; не зеркалировать целиком
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

@@ -1,20 +1,25 @@
+---
+id: "source-platforms-handheld-linux-norns-ui"
+title: "monome norns UI library"
+url: "https://monome.org/docs/norns/reference/lib/ui"
+source_type: "documentation"
+source_status: "unknown"
+evidence: "official"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "?"
+devices: ["rg353v","norns"]
+topics: ["platforms","handheld-linux","arm64"]
+canonical: "source-ui-monome-norns-ui"
+monitor: []
+software: []
+---
 # monome norns UI library
-
-- **URL:** https://monome.org/docs/norns/reference/lib/ui
-- **Автор / организация:** monome / @markeats
-- **Тип:** официальная документация
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** Pages, tabs, lists, dials и redraw model; не API RG353V.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

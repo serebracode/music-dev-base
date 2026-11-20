@@ -1,20 +1,24 @@
+---
+id: "source-devices-elektron-zooloo303-digi-roll"
+title: "zooloo303/digi-roll"
+url: "https://github.com/zooloo303/digi-roll"
+source_type: "repository"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "commit aa22cede04b89b01286f3118542273c34c182993"
+commit: "aa22cede04b89b01286f3118542273c34c182993"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "LICENSE не обнаружен GitHub; reference only, код и fixtures не копировать без разрешения"
+reuse: "?"
+devices: ["digitone-ii"]
+topics: ["devices","digitone-ii","sysex","pattern-format","web-midi"]
+monitor: [{"id":"github:zooloo303/digi-roll","name":"GitHub: zooloo303/digi-roll","kind":"github","repo":"zooloo303/digi-roll","files":["README.md","LICENSE","docs/dn2-pattern-format.md","docs/elektron-sysex-protocol.md"],"order":138}]
+software: [{"group":"elektron","order":33,"name":"digi-roll","role_ru":"pattern/SysEx research tools","role_en":"pattern/SysEx research tools","platform_ru":"Digitone II","platform_en":"Digitone II","reuse":"?"}]
+---
 # zooloo303/digi-roll
-
-- **URL:** https://github.com/zooloo303/digi-roll
-- **Автор / организация:** zooloo303 / contributors
-- **Тип:** репозиторий и техническая документация
-- **Раздел и теги:** Digitone II, SysEx, pattern format, Web MIDI
-- **Задача:** Разбирать и записывать DN2 pattern-kit dumps с явными evidence grades.
-- **Краткое содержание:** Browser piano roll содержит подробные документы по Elektron SysEx framing и формату Digitone II pattern dump. Автор помечает поля как hardware-observed, sibling inference или controlled experiment и отказывает неизвестным struct versions.
-- **Статус знаний:** по документации
-- **Доступность:** доступен
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Проверены repository metadata и документы docs/dn2-pattern-format.md и docs/elektron-sysex-protocol.md; код не запускался, устройство не тестировалось.
-- **Версия / tag / commit:** commit aa22cede04b89b01286f3118542273c34c182993
-- **Лицензия / условия:** LICENSE не обнаружен GitHub; reference only, код и fixtures не копировать без разрешения
-- **Язык / платформы / зависимости:** JavaScript, browser, Web MIDI
-- **Устройство / прошивка / транспорт:** Digitone II OS 1.10D build 0049; SysEx; авторские hardware captures
-- **Связанные записи:** [SYXGRID](xrcstrecords--syxgrid-digitone-ii.md), [Digitone II](../../../docs/devices/digitone-ii/README.md)
 
 ## Полезные детали
 

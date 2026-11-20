@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-arkos-repo"
+title: "ArkOS repository"
+url: "https://github.com/christianhaitian/arkos"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "?"
+devices: []
+topics: ["platforms","handheld-linux","arm64"]
+monitor: [{"id":"github:christianhaitian/arkos","name":"GitHub: christianhaitian/arkos","kind":"github","repo":"christianhaitian/arkos","files":["README.md","CHANGELOG.md","LICENSE"],"order":61}]
+software: [{"group":"handheld","order":67,"name":"ArkOS","role_ru":"handheld Linux OS","role_en":"handheld Linux OS","platform_ru":"Anbernic/RK handhelds","platform_en":"Anbernic/RK handhelds","reuse":"?"}]
+---
 # ArkOS repository
-
-- **URL:** https://github.com/christianhaitian/arkos
-- **Автор / организация:** christianhaitian
-- **Тип:** репозиторий
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** Контекст ArkOS и releases; не подтверждённый mic capture.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

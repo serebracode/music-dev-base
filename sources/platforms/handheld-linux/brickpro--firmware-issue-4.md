@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-brickpro-firmware-issue-4"
+title: "Brick Pro firmware #4: Wi-Fi freezes/reboots"
+url: "https://github.com/trimui/firmware_brickpro/issues/4"
+source_type: "issue"
+source_status: "active"
+evidence: "secondary"
+verification: "external-report"
+checked: "2026-11-18"
+version: "firmware repository commit 08cb7b5c92ea6b0df5f43f1bc66334f351a3f6eb; issue проверен 2026-11-18"
+commit: "08cb7b5c92ea6b0df5f43f1bc66334f351a3f6eb"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не применимо к копированию кода; условия firmware repository проверять отдельно"
+reuse: "?"
+devices: ["trimui-brick"]
+topics: ["platforms","brick-pro","wi-fi","i2c","kernel-stability"]
+monitor: [{"id":"github:trimui/firmware_brickpro","name":"GitHub: trimui/firmware_brickpro","kind":"github","repo":"trimui/firmware_brickpro","files":["README.md","CHANGELOG.md","LICENSE"],"order":94},{"id":"http:https://github.com/trimui/firmware_brickpro/issues/4","name":"Brick Pro firmware issue #4: Wi-Fi freezes/reboots","kind":"http","url":"https://github.com/trimui/firmware_brickpro/issues/4","order":97}]
+software: []
+---
 # Brick Pro firmware #4: Wi-Fi freezes/reboots
-
-- **URL:** https://github.com/trimui/firmware_brickpro/issues/4
-- **Автор / организация:** trimui / reporters
-- **Тип:** issue / stability investigation
-- **Раздел и теги:** Brick Pro, Wi-Fi, I2C, kernel stability
-- **Задача:** Учесть аварии платформы в live/recording tests.
-- **Краткое содержание:** Issue сообщает зависания/перезагрузки с Wi-Fi и результаты workaround на одном устройстве. Это серьёзный сигнал, но не универсальная статистика и не подтверждение исправления всех units/OS.
-- **Статус знаний:** внешний технический отчёт
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** firmware repository commit 08cb7b5c92ea6b0df5f43f1bc66334f351a3f6eb; issue проверен 2026-11-18
-- **Лицензия / условия:** не применимо к копированию кода; условия firmware repository проверять отдельно
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

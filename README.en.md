@@ -8,7 +8,9 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Software](#software-catalogue) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 20 November 2026.** Added [Melodee](sources/devices/akai/keremimo--melodee-sample.md), [SampQOL OS](sources/devices/akai/snarebes--sampqol-os.md) and [MiniMod](sources/devices/akai/ioma8--mpc-minimod.md) for MPC Sample; expanded the official MPC Plugin Builder SDK card and catalogued its nine AI-agent skills. Recorded AGPL-3.0 / custom reference-only / MIT boundaries. Quarterly monitoring now covers **147 external sources**.
+<!-- BEGIN GENERATED STATUS -->
+> **Updated 20 November 2026.** Introduced YAML card metadata, machine-readable catalog.json, generated software/monitoring indexes, and CI checks for schema, duplicates, links and generated files. Quarterly monitoring covers **147 external sources**.
+<!-- END GENERATED STATUS -->
 
 ## Knowledge map
 
@@ -40,17 +42,18 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 ## Software catalogue
 
-Complete index of software projects, operating systems, firmware, plug-in technologies, engines and scripts with a source card or technical section in this knowledge base. Manuals, papers and hardware without a software artefact are excluded. Search the page by name or role.
+<!-- BEGIN GENERATED SOFTWARE CATALOG -->
+This index of software projects, operating systems, firmware, plug-in technologies, engines and scripts is generated from source-card metadata.
 
 **Roles:** OS/firmware · sampler · synth · sequencer/groovebox · effect/DSP · engine/framework/API · editor/librarian · utility/script · emulator/research · UI toolkit · driver/audio I/O.
 
-**Reuse:** A permissive · B copyleft · C mixed/conditional · D reference only · ? not classified. A mark covers the reviewed record, not every asset or dependency.
+**Reuse:** A permissive · B copyleft · C mixed/conditional · D reference only · ? not classified.
 
 ### Desktop, mobile, web and embedded UI
 
 | Software | Role | Platform | Reuse |
 | --- | --- | --- | --- |
-| [MOTU M-Series software](docs/devices/motu-m2/README.en.md) | driver, firmware, audio I/O | Windows, macOS, USB Audio | ? |
+| [MOTU M-Series software](sources/devices/motu-m2/official-software.md) | driver, firmware, audio I/O | Windows, macOS, USB Audio | ? |
 | [CLAP](sources/audio-frameworks/clap.md) | plug-in API | Windows, macOS, Linux | A |
 | [JUCE](sources/ui/juce-framework--juce.md) | app/plug-in framework | desktop, mobile, plug-in hosts | C |
 | [iPlug2](sources/ui/iplug2--iplug2.md) | app/plug-in framework | desktop, mobile, web | A |
@@ -72,7 +75,7 @@ Complete index of software projects, operating systems, firmware, plug-in techno
 | Software | Role | Platform | Reuse |
 | --- | --- | --- | --- |
 | [SP4T](sources/ui/nun4tak--sp4t-repo.md) | Ambisonics modules/effects | VCV Rack | B |
-| [Spatial Audio Framework](sources/ui/spatial-audio-framework--repo.md) | spatial DSP engine | C / desktop/embedded | A/C |
+| [Spatial Audio Framework](sources/ui/spatial-audio-framework--repo.md) | spatial DSP engine | C / desktop/embedded | C |
 | [AriaModules](sources/ui/ariasalvatrice--aria-modules.md) | synth/sequencer modules | VCV Rack | C |
 | [VCV Rack](sources/ui/vcvrack--license.md) | modular host/SDK | Windows, macOS, Linux | C |
 | [VCV Component Library](sources/ui/vcvrack--component-library.md) | UI assets/components | VCV Rack/SVG | D |
@@ -83,7 +86,7 @@ Complete index of software projects, operating systems, firmware, plug-in techno
 
 | Software | Role | Platform | Reuse |
 | --- | --- | --- | --- |
-| [Digitone II OS](docs/devices/digitone-ii/README.en.md) | official firmware/OS | Digitone II | D |
+| [Digitone II OS](sources/devices/elektron/official-digitone-ii-docs.md) | official firmware/OS | Digitone II | D |
 | [dn2_firmware_explore / dnfw](sources/devices/elektron/angellinares--dn2-firmware-explore.md) | firmware toolchain/patcher | Digitone II OS 1.11+ | B |
 | [Digitone II Mods browser tools](sources/devices/elektron/angellinares--dn2-firmware-explore-site.md) | local firmware utilities | browser | B |
 | [Overtone 1.6](sources/devices/elektron/complex-ping--overtone.md) | custom firmware: synths, effects, sequencing | Digitone II OS 1.12 | B |
@@ -105,7 +108,7 @@ Complete index of software projects, operating systems, firmware, plug-in techno
 
 | Software | Role | Platform | Reuse |
 | --- | --- | --- | --- |
-| [SP-404MKII System Program](docs/devices/sp-404mkii/official.md) | official firmware | SP-404MKII | D |
+| [SP-404MKII System Program](sources/devices/roland/official-sp-404mkii-docs.md) | official firmware | SP-404MKII | D |
 | [DOOM OS](sources/devices/roland/klangfeld-labs--doom-os.md) | custom OS: sequencer, instruments, automation | SP-404MKII 5.52 base | ? |
 | [SP-ETC](sources/devices/roland/tracelistener--sp-etc.md) | sound generator, synth kits, MIDI | SP-404MKII / DOOM OS | ? |
 | [MIDI Conductor](sources/devices/roland/danielmcc123--doom-os-midi-conductor.md) | MIDI sequencer/controller firmware | SP-404MKII | ? |
@@ -123,7 +126,7 @@ Complete index of software projects, operating systems, firmware, plug-in techno
 
 | Software | Role | Platform | Reuse |
 | --- | --- | --- | --- |
-| [MPC OS](docs/devices/mpc-one-g2/official.md) | official OS/firmware | MPC One G2 and MPC standalone | D |
+| [MPC OS](sources/devices/akai/official-mpc-one-g2-docs.md) | official OS/firmware | MPC One G2 and MPC standalone | D |
 | [MPC Plugin Builder SDK](sources/devices/akai/inmusic-software--mpc-plugin-builder-sdk.md) | instrument/effect SDK, host simulator and agent skills | MPC OS, ARM, desktop host | A |
 | [Melodee](sources/devices/akai/keremimo--melodee-sample.md) | groovebox, sampler, synth/plug-in host and sequencer | MPC Sample 1.3.0.12 | B |
 | [SampQOL OS](sources/devices/akai/snarebes--sampqol-os.md) | SD-card OS/QOL mod, sampler/sequencer/mixer | MPC Sample 1.3.0.12 | D |
@@ -175,6 +178,7 @@ Complete index of software projects, operating systems, firmware, plug-in techno
 | --- | --- | --- | --- |
 | [norns studies](sources/ui/monome--norns-studies.md) | Lua application examples | norns | ? |
 | [norns UI library](sources/ui/monome--norns-ui.md) | device-native UI toolkit | norns / Lua | ? |
+<!-- END GENERATED SOFTWARE CATALOG -->
 
 ## Open components and donors
 

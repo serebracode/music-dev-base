@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-reddit-turborelic-yocto"
+title: "TurboRelic Yocto distro for RG353V"
+url: "https://www.reddit.com/r/yocto/comments/1ssgx9q/built_a_fromscratch_yocto_distro_for_the_anbernic/"
+source_type: "community-report"
+source_status: "active"
+evidence: "community"
+verification: "external-report"
+checked: "2026-11-18"
+version: "публикация 2026-04; проверено по предоставленному исследованию 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "пользовательский отчёт; лицензии кода проверять в repository"
+reuse: "?"
+devices: ["rg353v"]
+topics: ["platforms","rg353v","yocto","linux","system-development","community-evidence"]
+monitor: [{"id":"http:https://www.reddit.com/r/yocto/comments/1ssgx9q/built_a_fromscratch_yocto_distro_for_the_anbernic/","name":"Reddit: TurboRelic Yocto distro for RG353V","kind":"http","url":"https://www.reddit.com/r/yocto/comments/1ssgx9q/built_a_fromscratch_yocto_distro_for_the_anbernic/","order":108}]
+software: [{"group":"handheld","order":75,"name":"TurboRelic / Yocto","role_ru":"custom Linux distribution","role_en":"custom Linux distribution","platform_ru":"RG353V","platform_en":"RG353V","reuse":"?"}]
+---
 # TurboRelic Yocto distro for RG353V
-
-- **URL:** https://www.reddit.com/r/yocto/comments/1ssgx9q/built_a_fromscratch_yocto_distro_for_the_anbernic/
-- **Автор / организация:** TurboRelic developer
-- **Тип:** обсуждение разработчика
-- **Раздел и теги:** RG353V, Yocto, Linux, system development
-- **Задача:** Сохранить авторский контекст собственного дистрибутива RG353V.
-- **Краткое содержание:** Автор описывает Yocto/Linux 6.15 system work: display, input, power, updates, hardware encoding и сложности RK817/Wi-Fi. Точные факты нужно связывать с public repository и pinned files.
-- **Статус знаний:** внешний отчёт
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** публикация 2026-04; проверено по предоставленному исследованию 2026-11-18
-- **Лицензия / условия:** пользовательский отчёт; лицензии кода проверять в repository
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

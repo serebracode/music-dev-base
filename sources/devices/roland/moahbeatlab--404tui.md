@@ -1,20 +1,24 @@
+---
+id: "source-devices-roland-moahbeatlab-404tui"
+title: "moahbeatlab/404tui"
+url: "https://github.com/moahbeatlab/404tui"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "v0.2.0 (2026-11-11); main 04156c4ae05305cdc1709b3b37308a8cbe9bd8a5 (2026-11-18)"
+commit: "04156c4ae05305cdc1709b3b37308a8cbe9bd8a5"
+license: "GPL-3.0-or-later"
+license_status: "unknown"
+license_notes: "GPL-3.0-or-later, класс B; проверить headers, Go dependencies, web assets/fonts и provenance SparkyMK2"
+reuse: "B"
+devices: ["sp-404mkii"]
+topics: ["devices","sp-404mkii","usb","project-formats","midi","sequencer","performance-replay","handheld-linux"]
+monitor: [{"id":"github:moahbeatlab/404tui","name":"GitHub: moahbeatlab/404tui","kind":"github","repo":"moahbeatlab/404tui","files":["README.md","CHANGELOG.md","LICENSE","go.mod","docs/architecture.md","docs/ui.md","docs/tools.md","docs/midi.md","docs/unit-messages.md","docs/web.md","docs/handheld.md","docs/replay.md","docs/e2e.md"],"order":143}]
+software: [{"group":"roland","order":47,"name":"404tui","role_ru":"project editor, sequencer, sampler tools, replay","role_en":"project editor, sequencer, sampler tools, replay","platform_ru":"desktop, browser, R36S / USB","platform_en":"desktop, browser, R36S / USB","reuse":"B"},{"group":"handheld","order":92,"name":"404tui / sp404h","role_ru":"SP-404 editor/sequencer frontend","role_en":"SP-404 editor/sequencer frontend","platform_ru":"R36S / ArkOS","platform_en":"R36S / ArkOS","reuse":"B"}]
+---
 # moahbeatlab/404tui
-
-- **URL:** https://github.com/moahbeatlab/404tui
-- **Автор / организация:** moahbeatlab; protocol work derived from TuscanPL/SparkyMK2
-- **Тип:** repository; CLI/TUI; local web UI; research tool
-- **Раздел и теги:** SP-404MKII; USB; project formats; MIDI; sequencer; performance replay; handheld Linux
-- **Задача:** управление SP-404MKII, offline project editing и переносимый музыкальный UI
-- **Краткое содержание:** Go-port SparkyMK2 с TUI/CLI, simulator, offline projects, sequencer, slicing, MIDI, pattern generators, phone UI и audio+event replay.
-- **Статус знаний:** по upstream; локально и на устройстве не запускалось
-- **Доступность:** публичный repository и releases
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** просмотрены README, LICENSE, CHANGELOG и docs: architecture, UI/web, unit messages, handheld, replay, tests; release и commit сверены через GitHub API
-- **Версия / tag / commit:** v0.2.0 (2026-11-11); main `04156c4ae05305cdc1709b3b37308a8cbe9bd8a5` (2026-11-18)
-- **Лицензия / условия:** GPL-3.0-or-later, класс B; проверить headers, Go dependencies, web assets/fonts и provenance SparkyMK2
-- **Язык / платформы / зависимости:** Go; Linux/macOS/Windows; Linux arm64; R36S/ArkOS; browser companion; ffmpeg + Chromium-family browser для video
-- **Устройство / прошивка / транспорт:** SP-404MKII; USB serial `0582:02e7`, MIDI и USB audio по upstream; firmware прогона unit-messages не указана
-- **Связанные записи:** [выжимка](../../../docs/devices/sp-404mkii/404tui.md), [handheld](../../../docs/platforms/handheld-linux/apps-and-porting.md), [визуализация](../../../docs/research/sound-visualization.md)
 
 ## Полезные детали
 

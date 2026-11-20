@@ -1,20 +1,24 @@
+---
+id: "source-research-audio-song-describer-dataset"
+title: "The Song Describer Dataset"
+url: "https://arxiv.org/abs/2311.10057"
+source_type: "dataset"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "arXiv:2311.10057v3, 2023"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "статья имеет отдельную arXiv-лицензию; аудио и данные требуют проверки Creative Commons условий по каждому компоненту"
+reuse: "?"
+devices: []
+topics: ["research-audio","research","dataset","music-captions","evaluation"]
+monitor: [{"id":"http:https://arxiv.org/abs/2311.10057","name":"Research: Song Describer Dataset","kind":"http","url":"https://arxiv.org/abs/2311.10057","order":134}]
+software: []
+---
 # The Song Describer Dataset
-
-- **URL:** https://arxiv.org/abs/2311.10057
-- **Автор / организация:** Ilaria Manco et al.
-- **Тип:** статья и описание датасета
-- **Раздел и теги:** research, dataset, music captions, evaluation
-- **Задача:** Получить human-written описания для проверки music-language моделей.
-- **Краткое содержание:** SDD содержит 1,1 тыс. человеческих описаний для 706 публично доступных музыкальных записей и предназначен прежде всего для оценки captioning, retrieval и text-to-music систем.
-- **Статус знаний:** по документации
-- **Доступность:** доступен
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Открыта arXiv v3; подтверждены объём, происхождение описаний, назначение и дата последней редакции.
-- **Версия / tag / commit:** arXiv:2311.10057v3, 2023
-- **Лицензия / условия:** статья имеет отдельную arXiv-лицензию; аудио и данные требуют проверки Creative Commons условий по каждому компоненту
-- **Язык / платформы / зависимости:** английский; dataset tooling
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [MuLan](mulan.md), [MTG-Jamendo](mtg-jamendo.md)
 
 ## Полезные детали
 

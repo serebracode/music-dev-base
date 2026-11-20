@@ -1,20 +1,24 @@
+---
+id: "source-devices-elektron-angellinares-dn2-firmware-explore"
+title: "angellinares/dn2_firmware_explore"
+url: "https://github.com/angellinares/dn2_firmware_explore"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "0394bbd627e40c8beb6a39e2ff368dad81d9afc0; current mods primarily target Digitone II OS 1.11"
+commit: "0394bbd627e40c8beb6a39e2ff368dad81d9afc0"
+license: "LicenseRef-Mixed"
+license_status: "mixed"
+license_notes: "GNU AGPL-3.0-or-later; third-party notices включают MIT/GPL components"
+reuse: "B"
+devices: ["digitone-ii"]
+topics: ["devices","elektron","digitone-ii","dn1","ele3","coldfire-v4e","sharc","sysex","mods"]
+monitor: []
+software: [{"group":"elektron","order":24,"name":"dn2_firmware_explore / dnfw","role_ru":"firmware toolchain/patcher","role_en":"firmware toolchain/patcher","platform_ru":"Digitone II OS 1.11+","platform_en":"Digitone II OS 1.11+","reuse":"B"}]
+---
 # angellinares/dn2_firmware_explore
-
-- **URL:** https://github.com/angellinares/dn2_firmware_explore
-- **Автор / организация:** Angelina Linares and contributors
-- **Тип:** firmware research, rebuild toolchain and mods
-- **Раздел и теги:** Elektron, Digitone II, DN1, ELE3, ColdFire V4e, SHARC+, SysEx, mods
-- **Задача:** исследовать, безопасно модифицировать и проверять пользовательскую копию firmware.
-- **Краткое содержание:** `dnfw` разбирает SysEx/ELE3/aPLib, пересобирает integrity fields, применяет guarded patches/mods, строит compatibility matrix и поддерживает emulator/hardware evidence.
-- **Статус знаний:** первичная документация и код; неофициальный проект
-- **Доступность:** публичный repository, проверен 2026-11-19
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** прочитаны README, AGENTS, CONTRIBUTING, LICENSE, THIRD-PARTY и основные technical docs; код, browser patcher и hardware не запускались.
-- **Версия / commit:** `0394bbd627e40c8beb6a39e2ff368dad81d9afc0`; current mods primarily target Digitone II OS 1.11
-- **Лицензия / условия:** GNU AGPL-3.0-or-later; third-party notices включают MIT/GPL components
-- **Язык / платформы / зависимости:** Python 3.11; optional Rust packer; Node для browser parity tests; external emulator/disassembler для отдельных gates
-- **Устройство / прошивка / транспорт:** Digitone II, Digitone, Digitone Keys; SysEx/ELE3; device evidence зависит от конкретного mod
-- **Связанные записи:** [техническая карта](../../../docs/devices/digitone-ii/firmware-development.md), [browser tools](angellinares--dn2-firmware-explore-site.md)
 
 ## Основная ценность
 

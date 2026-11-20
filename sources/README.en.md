@@ -14,4 +14,6 @@
 - [Official device documentation](../docs/devices/README.en.md)
 - [GitHub search coverage (Russian)](github-research.md)
 
+[Complete generated catalogue](CATALOG.en.md) · [JSON for agents](../catalog.json)
+
 Cards describe references, not certified compatibility. Use the [template](../templates/source.md) and [contribution guide](../CONTRIBUTING.md).

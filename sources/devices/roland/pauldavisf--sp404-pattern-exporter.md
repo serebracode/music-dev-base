@@ -1,20 +1,25 @@
+---
+id: "source-devices-roland-pauldavisf-sp404-pattern-exporter"
+title: "pauldavisf/sp404-pattern-exporter"
+url: "https://github.com/pauldavisf/sp404-pattern-exporter"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "зафиксирован blob README, не commit всего проекта; проверить release перед использованием"
+commit: null
+verification_ref: "blob:dd0b218112a625f548b1b2811b14f67d6313fff9"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; читать LICENSE и условия зависимостей в исходном репозитории"
+reuse: "?"
+devices: ["sp-404mkii"]
+topics: ["devices","roland","development","protocols","tools"]
+monitor: [{"id":"github:pauldavisf/sp404-pattern-exporter","name":"GitHub: pauldavisf/sp404-pattern-exporter","kind":"github","repo":"pauldavisf/sp404-pattern-exporter","files":["README.md","CHANGELOG.md","LICENSE"],"order":30}]
+software: [{"group":"roland","order":46,"name":"SP404 Pattern Exporter","role_ru":"pattern/stem exporter","role_en":"pattern/stem exporter","platform_ru":"Windows, macOS / USB","platform_en":"Windows, macOS / USB","reuse":"?"}]
+---
 # pauldavisf/sp404-pattern-exporter
-
-- **URL:** https://github.com/pauldavisf/sp404-pattern-exporter
-- **Автор / организация:** pauldavisf
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/roland; development, protocols, tools
-- **Задача:** USB MULTIPAD export, структура проектов/банков, checkpoints и WAV export.
-- **Краткое содержание:** USB MULTIPAD export, структура проектов/банков, checkpoints и WAV export.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA dd0b218112a625f548b1b2811b14f67d6313fff9. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** SP-404MKII явно указан; аппаратный тест здесь не выполнялся
-- **Связанные записи:** [раздел](README.md)
 
 ## Полезные детали
 

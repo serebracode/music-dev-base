@@ -1,20 +1,25 @@
+---
+id: "source-devices-roland-mudb0y-tallfree"
+title: "Mudb0y/tallfree"
+url: "https://github.com/Mudb0y/tallfree"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "зафиксирован blob README, не commit всего проекта; проверить release перед использованием"
+commit: null
+verification_ref: "blob:f3445ee49c0c74f219ce0124abde081fc53f0174"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; читать LICENSE и условия зависимостей в исходном репозитории"
+reuse: "?"
+devices: ["sp-404mkii"]
+topics: ["devices","roland","development","protocols","tools"]
+monitor: [{"id":"github:mudb0y/tallfree","name":"GitHub: Mudb0y/tallfree","kind":"github","repo":"Mudb0y/tallfree","files":["README.md","CHANGELOG.md","LICENSE"],"order":32}]
+software: [{"group":"roland","order":49,"name":"Tallfree","role_ru":"screen reader, hooks, engine/QEMU tools","role_en":"screen reader, hooks, engine/QEMU tools","platform_ru":"SP-404MKII","platform_en":"SP-404MKII","reuse":"?"}]
+---
 # Mudb0y/tallfree
-
-- **URL:** https://github.com/Mudb0y/tallfree
-- **Автор / организация:** Mudb0y
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/roland; development, protocols, tools
-- **Задача:** Screen reader, firmware hooks, engine build и QEMU checks.
-- **Краткое содержание:** Screen reader, firmware hooks, engine build и QEMU checks.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA f3445ee49c0c74f219ce0124abde081fc53f0174. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** SP-404MKII; README привязан к system program 5.52
-- **Связанные записи:** [раздел](README.md)
 
 ## Полезные детали
 

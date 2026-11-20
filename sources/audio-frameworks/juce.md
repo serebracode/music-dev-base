@@ -1,20 +1,24 @@
+---
+id: "source-audio-frameworks-juce"
+title: "JUCE documentation"
+url: "https://juce.com/learn/documentation/"
+source_type: "documentation"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-17"
+version: "не зафиксирована; перед внедрением выбрать версию"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; смотреть условия на сайте или LICENSE репозитория"
+reuse: "?"
+devices: []
+topics: ["audio-frameworks"]
+monitor: []
+software: []
+---
 # JUCE documentation
-
-- **URL:** https://juce.com/learn/documentation/
-- **Автор / организация:** Raw Material Software
-- **Тип:** документация / репозиторий
-- **Раздел и теги:** audio-frameworks
-- **Задача:** Документация для разработки музыкальных приложений и плагинов.
-- **Краткое содержание:** Документация для разработки музыкальных приложений и плагинов.
-- **Статус знаний:** по документации
-- **Доступность:** см. результат проверки
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** Страница открыта; есть ссылки на stable и develop.
-- **Версия / tag / commit:** не зафиксирована; перед внедрением выбрать версию
-- **Лицензия / условия:** не проверено; смотреть условия на сайте или LICENSE репозитория
-- **Язык / платформы / зависимости:** английский; зависимости не проверены
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог](../README.md)
 
 ## Ограничения и следующий шаг
 

@@ -1,20 +1,25 @@
+---
+id: "source-devices-elektron-elekloader-elekloader"
+title: "elekloader/elekloader"
+url: "https://github.com/elekloader/elekloader"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "зафиксирован blob README, не commit всего проекта; проверить release перед использованием"
+commit: null
+verification_ref: "blob:e32a09ea653c7b6eeb83d784a8991b22a237b81f"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; читать LICENSE и условия зависимостей в исходном репозитории"
+reuse: "?"
+devices: ["digitone-ii"]
+topics: ["devices","elektron","development","protocols","tools"]
+monitor: []
+software: [{"group":"elektron","order":30,"name":"Elekloader","role_ru":"mod loader/device cores","role_en":"mod loader/device cores","platform_ru":"Digi devices, experimental DN2","platform_en":"Digi devices, experimental DN2","reuse":"?"}]
+---
 # elekloader/elekloader
-
-- **URL:** https://github.com/elekloader/elekloader
-- **Автор / организация:** elekloader
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/elektron; development, protocols, tools
-- **Задача:** Формат модов, ядра устройств, SHARC DSP и документация разработчика.
-- **Краткое содержание:** Формат модов, ядра устройств, SHARC DSP и документация разработчика.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA e32a09ea653c7b6eeb83d784a8991b22a237b81f. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** Digitone II OS 1.12 обозначен experimental
-- **Связанные записи:** [раздел](README.md)
 
 ## Полезные детали
 

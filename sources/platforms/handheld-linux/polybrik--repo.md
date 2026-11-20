@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-polybrik-repo"
+title: "PolyBrik"
+url: "https://github.com/boorch/polybrik-public"
+source_type: "repository"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "commit c03c5ceefc5a2131148eacfcd0967ba67b8a7d48"
+commit: "c03c5ceefc5a2131148eacfcd0967ba67b8a7d48"
+license: "LicenseRef-Proprietary"
+license_status: "custom"
+license_notes: "Смешанные условия: root LICENSE, proprietary synth/DSP binaries, third-party notices и отдельные sample/preset licenses"
+reuse: "C"
+devices: ["trimui-brick"]
+topics: ["platforms","trimui-brick-pro","tracker","sdl","alsa"]
+monitor: [{"id":"github:boorch/polybrik-public","name":"GitHub: boorch/polybrik-public","kind":"github","repo":"boorch/polybrik-public","files":["README.md","CHANGELOG.md","LICENSE"],"order":88}]
+software: [{"group":"handheld","order":85,"name":"PolyBrik","role_ru":"tracker/synth/sample workstation","role_en":"tracker/synth/sample workstation","platform_ru":"Brick Pro / NextUI","platform_en":"Brick Pro / NextUI","reuse":"C"}]
+---
 # PolyBrik
-
-- **URL:** https://github.com/boorch/polybrik-public
-- **Автор / организация:** boorch
-- **Тип:** репозиторий / порт firmware
-- **Раздел и теги:** TrimUI Brick Pro, tracker, SDL, ALSA
-- **Задача:** Изучить перенос сложной музыкальной firmware и UI на handheld Linux.
-- **Краткое содержание:** На commit c03c5ceefc5a2131148eacfcd0967ba67b8a7d48 README отмечает Brick Pro/NextUI как tested, обычный Brick как untested. Audio input, USB Audio и MIDI не поддерживаются.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** commit c03c5ceefc5a2131148eacfcd0967ba67b8a7d48
-- **Лицензия / условия:** Смешанные условия: root LICENSE, proprietary synth/DSP binaries, third-party notices и отдельные sample/preset licenses
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

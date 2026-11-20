@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-reddit-truepod-brick-pro-usb-dac"
+title: "TruePOD USB DAC report on Brick Pro"
+url: "https://www.reddit.com/r/trimui/comments/1wwo0ri/truepod_a_music_player_support_dac_with_high/"
+source_type: "community-report"
+source_status: "active"
+evidence: "community"
+verification: "external-report"
+checked: "2026-11-18"
+version: "публикация 2026; проверено по предоставленному исследованию 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "лицензия реализации не установлена"
+reuse: "?"
+devices: ["trimui-brick"]
+topics: ["platforms","brick-pro","usb-dac","stock-os","spruceos","community-evidence"]
+monitor: [{"id":"http:https://www.reddit.com/r/trimui/comments/1wwo0ri/truepod_a_music_player_support_dac_with_high/","name":"Reddit: TruePOD USB DAC on Brick Pro","kind":"http","url":"https://www.reddit.com/r/trimui/comments/1wwo0ri/truepod_a_music_player_support_dac_with_high/","order":103}]
+software: [{"group":"handheld","order":89,"name":"TruePOD","role_ru":"music player / USB DAC utility","role_en":"music player / USB DAC utility","platform_ru":"TrimUI Brick Pro","platform_en":"TrimUI Brick Pro","reuse":"?"}]
+---
 # TruePOD USB DAC report on Brick Pro
-
-- **URL:** https://www.reddit.com/r/trimui/comments/1wwo0ri/truepod_a_music_player_support_dac_with_high/
-- **Автор / организация:** TruePOD author
-- **Тип:** пользовательский/авторский отчёт
-- **Раздел и теги:** Brick Pro, USB DAC, stock OS, spruceOS
-- **Задача:** Сохранить положительный USB playback report, не обобщая его до capture.
-- **Краткое содержание:** Автор заявляет USB DAC playback и сохранение sample rate на Brick Pro в stock OS/spruceOS. Это противовес отрицательному report, но не подтверждение всех DAC или USB input.
-- **Статус знаний:** внешний отчёт
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** публикация 2026; проверено по предоставленному исследованию 2026-11-18
-- **Лицензия / условия:** лицензия реализации не установлена
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

@@ -1,18 +1,24 @@
+---
+id: "source-agent-skills-dn2-firmware-explore-agent-workflow"
+title: "dn2_firmware_explore agent workflow"
+url: "https://github.com/angellinares/dn2_firmware_explore/blob/0394bbd627e40c8beb6a39e2ff368dad81d9afc0/AGENTS.md"
+source_type: "skill"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "0394bbd627e40c8beb6a39e2ff368dad81d9afc0"
+commit: "0394bbd627e40c8beb6a39e2ff368dad81d9afc0"
+license: "AGPL-3.0-or-later"
+license_status: "unknown"
+license_notes: "repository AGPL-3.0-or-later"
+reuse: "B"
+devices: ["digitone-ii"]
+topics: ["agent-skills","firmware-development","agents","testing","hardware-safety"]
+monitor: [{"id":"github:angellinares/dn2_firmware_explore","name":"GitHub: angellinares/dn2_firmware_explore","kind":"github","repo":"angellinares/dn2_firmware_explore","files":["README.md","LICENSE","AGENTS.md","CONTRIBUTING.md","THIRD-PARTY.md","pyproject.toml","docs/mods.md","docs/mods-compatibility.md","docs/flashing.md","docs/emulator.md","docs/ele3-format.md","docs/mainos-image.md","docs/drive-storage-research.md","docs/waverider-manual.md","docs/waverider-performance.md","docs/references.md","site/index.html"],"order":124}]
+software: []
+---
 # dn2_firmware_explore agent workflow
-
-- **URL:** https://github.com/angellinares/dn2_firmware_explore/blob/0394bbd627e40c8beb6a39e2ff368dad81d9afc0/AGENTS.md
-- **Автор / организация:** angellinares/dn2_firmware_explore
-- **Тип:** project-specific agent instructions; не устанавливаемый skill
-- **Раздел и теги:** firmware development, agents, testing, hardware safety
-- **Задача:** ограничить действия coding agent при работе с firmware research.
-- **Краткое содержание:** следовать CONTRIBUTING, не push в main, запускать fast tests перед PR и никогда не flash instrument.
-- **Статус знаний:** первичный AGENTS.md
-- **Доступность:** stable permalink, проверен 2026-11-19
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** прочитаны AGENTS.md и CONTRIBUTING.md; команды не выполнялись.
-- **Версия / commit:** `0394bbd627e40c8beb6a39e2ff368dad81d9afc0`
-- **Лицензия / условия:** repository AGPL-3.0-or-later
-- **Связанные записи:** [каталог agent skills](README.md), [firmware development](../../docs/devices/digitone-ii/firmware-development.md)
 
 ## Почему полезно
 

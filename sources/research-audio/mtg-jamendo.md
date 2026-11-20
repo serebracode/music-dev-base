@@ -1,20 +1,24 @@
+---
+id: "source-research-audio-mtg-jamendo"
+title: "MTG-Jamendo Dataset"
+url: "https://mtg.github.io/mtg-jamendo-dataset/"
+source_type: "dataset"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "страница проверена 2026-11-19"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "треки имеют индивидуальные Creative Commons лицензии; metadata/scripts и каждый audio item проверять отдельно"
+reuse: "?"
+devices: []
+topics: ["research-audio","research","dataset","autotagging","mood","instrument","genre"]
+monitor: [{"id":"http:https://mtg.github.io/mtg-jamendo-dataset/","name":"Research: MTG-Jamendo Dataset","kind":"http","url":"https://mtg.github.io/mtg-jamendo-dataset/","order":135}]
+software: []
+---
 # MTG-Jamendo Dataset
-
-- **URL:** https://mtg.github.io/mtg-jamendo-dataset/
-- **Автор / организация:** Music Technology Group, Universitat Pompeu Fabra
-- **Тип:** датасет и документация
-- **Раздел и теги:** research, dataset, autotagging, mood, instrument, genre
-- **Задача:** Использовать воспроизводимые splits и музыкальные теги как внешний baseline.
-- **Краткое содержание:** Каталог описывает более 55 тыс. полных треков и 195 тегов по жанру, инструменту и mood/theme, а также metadata, scripts и baseline splits.
-- **Статус знаний:** по документации
-- **Доступность:** доступен
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Открыта официальная страница проекта; подтверждены размеры, группы тегов, структура данных и наличие лицензионного раздела.
-- **Версия / tag / commit:** страница проверена 2026-11-19
-- **Лицензия / условия:** треки имеют индивидуальные Creative Commons лицензии; metadata/scripts и каждый audio item проверять отдельно
-- **Язык / платформы / зависимости:** английский; Python examples
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [Song Describer](song-describer-dataset.md), [MuLan](mulan.md)
 
 ## Полезные детали
 

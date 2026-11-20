@@ -1,20 +1,25 @@
+---
+id: "source-devices-roland-irpina-sampson-sample-manager"
+title: "irpina/Sampson-Sample-Manager"
+url: "https://github.com/irpina/Sampson-Sample-Manager"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "зафиксирован blob README, не commit всего проекта; проверить release перед использованием"
+commit: null
+verification_ref: "blob:ddab3b62cea36f3260ad8c0aa6c9b9c71e419fed"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; читать LICENSE и условия зависимостей в исходном репозитории"
+reuse: "?"
+devices: ["sp-404mkii"]
+topics: ["devices","roland","development","protocols","tools"]
+monitor: [{"id":"github:irpina/sampson-sample-manager","name":"GitHub: irpina/Sampson-Sample-Manager","kind":"github","repo":"irpina/Sampson-Sample-Manager","files":["README.md","CHANGELOG.md","LICENSE"],"order":33}]
+software: [{"group":"roland","order":52,"name":"Sampson Sample Manager","role_ru":"sample manager/converter","role_en":"sample manager/converter","platform_ru":"desktop / SP-404MKII, MPC","platform_en":"desktop / SP-404MKII, MPC","reuse":"?"}]
+---
 # irpina/Sampson-Sample-Manager
-
-- **URL:** https://github.com/irpina/Sampson-Sample-Manager
-- **Автор / организация:** irpina
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/roland; development, protocols, tools
-- **Задача:** Менеджер сэмплов; профили файлов и форматов для SP-404MKII и MPC One.
-- **Краткое содержание:** Менеджер сэмплов; профили файлов и форматов для SP-404MKII и MPC One.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA ddab3b62cea36f3260ad8c0aa6c9b9c71e419fed. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** Профили по README, ограничения G2 не подтверждены
-- **Связанные записи:** [раздел](README.md)
 
 ## Полезные детали
 

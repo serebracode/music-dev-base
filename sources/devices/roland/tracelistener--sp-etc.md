@@ -1,15 +1,24 @@
+---
+id: "source-devices-roland-tracelistener-sp-etc"
+title: "tracelistener/SP-ETC"
+url: "https://github.com/tracelistener/SP-ETC"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "Sound Generator + Kits v9.53; commit 95aa2cb3d388ccf627c6276120a025a98c256307; включает DOOM OS 0.6.1 ED5E и принимает только чистый Roland 5.52 APP1."
+commit: "95aa2cb3d388ccf627c6276120a025a98c256307"
+license: "MIT"
+license_status: "unknown"
+license_notes: "repository MIT; DOOM OS copyright сохранён. FX deep-edit table получен из MIT-licensed DM-404 и указан в THIRD-PARTY-NOTICES."
+reuse: "?"
+devices: ["sp-404mkii"]
+topics: ["devices","roland","sp-404mkii","doom-os","synth","kits","guitar-synth","midi","effects"]
+monitor: [{"id":"github:tracelistener/sp-etc","name":"GitHub: tracelistener/SP-ETC","kind":"github","repo":"tracelistener/SP-ETC","files":["README.md","CHANGELOG.md","LICENSE","THIRD-PARTY-NOTICES.md","synth/GUITAR_SYNTH.md","synth/KITS_MIDI.md","synth/FX_DEEP_EDIT.md"],"order":37}]
+software: [{"group":"roland","order":42,"name":"SP-ETC","role_ru":"sound generator, synth kits, MIDI","role_en":"sound generator, synth kits, MIDI","platform_ru":"SP-404MKII / DOOM OS","platform_en":"SP-404MKII / DOOM OS","reuse":"?"}]
+---
 # tracelistener/SP-ETC
-
-- **URL:** https://github.com/tracelistener/SP-ETC
-- **Автор / организация:** tracelistener
-- **Тип:** custom firmware fork / исходники browser patcher
-- **Раздел и теги:** devices/roland; SP-404MKII, DOOM OS, synth, kits, guitar synth, MIDI, effects
-- **Статус знаний:** первичные README, CHANGELOG, LICENSE и technical notes; проект экспериментальный и не Roland-supported.
-- **Дата и способ проверки:** 2026-11-19; прочитаны repository head, README.md, CHANGELOG.md, LICENSE и THIRD-PARTY-NOTICES.md. Код и hardware не запускались.
-- **Версия / commit:** Sound Generator + Kits v9.53; commit `95aa2cb3d388ccf627c6276120a025a98c256307`; включает DOOM OS 0.6.1 ED5E и принимает только чистый Roland 5.52 APP1.
-- **Совместимость:** установка заменяет текущий stock/DOOM OS/older mod; переход с более нового DOOM OS может не перенести новые settings/patterns.
-- **Лицензия:** repository MIT; DOOM OS copyright сохранён. FX deep-edit table получен из MIT-licensed DM-404 и указан в THIRD-PARTY-NOTICES.
-- **Риск:** hidden FX могут резко повышать level; исходную firmware pair и backups хранить отдельно.
 
 ## Проверенный статус
 

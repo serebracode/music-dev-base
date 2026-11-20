@@ -1,20 +1,24 @@
+---
+id: "source-devices-elektron-elekloader-digiemu"
+title: "elekloader/digiemu"
+url: "https://github.com/elekloader/digiemu"
+source_type: "repository"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "6f2d619fd1bc9579a62868688fc6bdd1dcf844db"
+commit: "6f2d619fd1bc9579a62868688fc6bdd1dcf844db"
+license: "LicenseRef-Proprietary"
+license_status: "custom"
+license_notes: "README заявляет GPL-2.0-or-later; корневой LICENSE содержит текст GPL-2.0. Copyleft-код, не permissive donor для закрытого продукта. Лицензия проекта не распространяется на пользовательскую firmware Elektron."
+reuse: "B"
+devices: []
+topics: ["devices","elektron","firmware-emulation","coldfire","sharc","unicorn","midi","audio"]
+monitor: [{"id":"github:elekloader/digiemu","name":"GitHub: elekloader/digiemu","kind":"github","repo":"elekloader/digiemu","files":["README.md","LICENSE","docs/STATUS.md","docs/FIRMWARE-CHECK.md","DIGITONE-MK1.md","MODELS.md","docs/UPSTREAM-README.md","docs/FINDINGS.md","docs/TOOLS.md","pyproject.toml"],"order":141}]
+software: [{"group":"elektron","order":31,"name":"digiemu","role_ru":"firmware emulator/headless checker","role_en":"firmware emulator/headless checker","platform_ru":"Digitakt/Digitone mk1, Models","platform_en":"Digitakt/Digitone mk1, Models","reuse":"B"}]
+---
 # elekloader/digiemu
-
-- **URL:** https://github.com/elekloader/digiemu
-- **Автор / организация:** elekloader / contributors
-- **Тип:** репозиторий, эмулятор и техническая документация
-- **Раздел и теги:** Elektron, firmware emulation, ColdFire, SHARC, Unicorn, MIDI, audio
-- **Задача:** Изучить воспроизводимую эмуляцию firmware Elektron, headless-проверки custom builds, timing, audio/MIDI и evidence-driven reverse engineering.
-- **Краткое содержание:** digiemu запускает пользовательскую копию firmware Digitakt mk1, Digitone mk1, Model:Cycles и Model:Samples на эмулируемом ColdFire CPU, с UI, +Drive, MIDI и живым 48 kHz audio. Для Digitone mk1 отдельно эмулируется второй CPU с собственным FM voice engine firmware. Проект содержит firmware checker, headless session и большой корпус технической документации, но не распространяет firmware Elektron.
-- **Статус знаний:** по документации
-- **Доступность:** доступен
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Прочитаны README, LICENSE, MODELS.md, индекс mk1-документации, TOOLS, FINDINGS и repository metadata на закреплённом commit; код и готовые приложения не запускались.
-- **Версия / tag / commit:** 6f2d619fd1bc9579a62868688fc6bdd1dcf844db
-- **Лицензия / условия:** README заявляет GPL-2.0-or-later; корневой LICENSE содержит текст GPL-2.0. Copyleft-код, не permissive donor для закрытого продукта. Лицензия проекта не распространяется на пользовательскую firmware Elektron.
-- **Язык / платформы / зависимости:** Python 3.12, patched Unicorn/QEMU code; Windows 11, Apple silicon macOS; source path также описывает Linux/WSL2 и PulseAudio.
-- **Устройство / прошивка / транспорт:** Проверенные upstream сочетания: Digitakt mk1 OS 1.53, Digitone mk1 OS 1.43/1.44, Model:Cycles 1.13, Model:Samples 1.13; MIDI DIN/virtual ports, 48 kHz audio. Digitone II как поддержанный продукт не заявлен.
-- **Связанные записи:** [граница применения к Digitone II](../../../docs/devices/digitone-ii/emulation.md), [dn2_firmware_explore](angellinares--dn2-firmware-explore.md), [elekloader](elekloader--elekloader.md)
 
 ## Полезные детали
 

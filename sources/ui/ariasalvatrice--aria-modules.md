@@ -1,20 +1,24 @@
+---
+id: "source-ui-ariasalvatrice-aria-modules"
+title: "AriaModules"
+url: "https://github.com/AriaSalvatrice/AriaModules"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "commit 4a1f7b7c537a9070622f5a0dabe629de282f48fe"
+commit: "4a1f7b7c537a9070622f5a0dabe629de282f48fe"
+license: "LicenseRef-Custom"
+license_status: "custom"
+license_notes: "GPL-3.0 repository; отдельные assets включают CC-BY-NC-SA, OFL и custom terms"
+reuse: "C"
+devices: []
+topics: ["ui","custom-modular-ui","controls","graphics"]
+monitor: [{"id":"github:ariasalvatrice/ariamodules","name":"GitHub: AriaSalvatrice/AriaModules","kind":"github","repo":"AriaSalvatrice/AriaModules","files":["README.md","LICENSE.txt","plugin.json"],"order":113}]
+software: [{"group":"modular-spatial","order":18,"name":"AriaModules","role_ru":"synth/sequencer modules","role_en":"synth/sequencer modules","platform_ru":"VCV Rack","platform_en":"VCV Rack","reuse":"C"}]
+---
 # AriaModules
-
-- **URL:** https://github.com/AriaSalvatrice/AriaModules
-- **Автор / организация:** Aria Salvatrice
-- **Тип:** репозиторий / VCV/Cardinal modules
-- **Раздел и теги:** custom modular UI, controls, graphics
-- **Задача:** Изучить самостоятельную модульную visual system вне стандартной Component Library.
-- **Краткое содержание:** Коллекция показывает custom panels/components и integrated performance workflow. README фиксирует отдельные условия некоторых graphics/fonts и правила rebranding forks.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** commit 4a1f7b7c537a9070622f5a0dabe629de282f48fe
-- **Лицензия / условия:** GPL-3.0 repository; отдельные assets включают CC-BY-NC-SA, OFL и custom terms
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

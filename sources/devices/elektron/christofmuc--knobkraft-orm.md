@@ -1,20 +1,24 @@
+---
+id: "source-devices-elektron-christofmuc-knobkraft-orm"
+title: "christofmuc/KnobKraft-orm"
+url: "https://github.com/christofmuc/KnobKraft-orm"
+source_type: "repository"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "commit 523a10c72fad2728c908be3fb6fb8d92155c5821"
+commit: "523a10c72fad2728c908be3fb6fb8d92155c5821"
+license: "LicenseRef-Proprietary"
+license_status: "custom"
+license_notes: "AGPL-3.0; copyleft, не permissive donor для закрытого продукта"
+reuse: "B"
+devices: ["digitone-ii"]
+topics: ["devices","midi","sysex-librarian","presets","adaptation-scripts"]
+monitor: [{"id":"github:christofmuc/knobkraft-orm","name":"GitHub: christofmuc/KnobKraft-orm","kind":"github","repo":"christofmuc/KnobKraft-orm","files":["README.md","CHANGELOG.md","LICENSE"],"order":140}]
+software: [{"group":"elektron","order":35,"name":"KnobKraft Orm","role_ru":"SysEx librarian","role_en":"SysEx librarian","platform_ru":"desktop / MIDI devices","platform_en":"desktop / MIDI devices","reuse":"B"}]
+---
 # christofmuc/KnobKraft-orm
-
-- **URL:** https://github.com/christofmuc/KnobKraft-orm
-- **Автор / организация:** Christof Ruch / contributors
-- **Тип:** репозиторий
-- **Раздел и теги:** MIDI, SysEx librarian, presets, adaptation scripts
-- **Задача:** Изучить архитектуру кроссплатформенного SysEx librarian и адаптеров устройств.
-- **Краткое содержание:** KnobKraft Orm — кроссплатформенный librarian для MIDI SysEx presets. Полезен как зрелый reference по обнаружению устройств, bulk exchange, fingerprinting и адаптациям синтезаторов.
-- **Статус знаний:** по документации
-- **Доступность:** доступен
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Проверены GitHub metadata и заявленная лицензия; код и список поддерживаемых адаптаций не тестировались.
-- **Версия / tag / commit:** commit 523a10c72fad2728c908be3fb6fb8d92155c5821
-- **Лицензия / условия:** AGPL-3.0; copyleft, не permissive donor для закрытого продукта
-- **Язык / платформы / зависимости:** Python/C++/JUCE; desktop
-- **Устройство / прошивка / транспорт:** много устройств; совместимость Digitone II этой карточкой не подтверждается
-- **Связанные записи:** [MIDI / SysEx](../../midi-sysex/README.md), [Digitone II](../../../docs/devices/digitone-ii/README.md)
 
 ## Полезные детали
 

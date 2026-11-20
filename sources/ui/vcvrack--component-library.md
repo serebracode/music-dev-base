@@ -1,20 +1,24 @@
+---
+id: "source-ui-vcvrack-component-library"
+title: "VCV Rack Component Library"
+url: "https://github.com/VCVRack/Rack/tree/v2/res/ComponentLibrary"
+source_type: "source-code"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "branch v2, repository commit 061ccf63c1758599396ac1bb10d47345d9d34076"
+commit: "061ccf63c1758599396ac1bb10d47345d9d34076"
+license: "CC-BY-NC-4.0"
+license_status: "unknown"
+license_notes: "графика Component Library — CC BY-NC 4.0; commercial use только по условиям VCV"
+reuse: "D"
+devices: []
+topics: ["ui","vcv-rack","svg","knobs","jacks","switches"]
+monitor: [{"id":"github:vcvrack/rack","name":"GitHub: VCVRack/Rack","kind":"github","repo":"VCVRack/Rack","files":["README.md","LICENSE.md","res/ComponentLibrary/ADAT.svg"],"order":111}]
+software: [{"group":"modular-spatial","order":20,"name":"VCV Component Library","role_ru":"UI assets/components","role_en":"UI assets/components","platform_ru":"VCV Rack/SVG","platform_en":"VCV Rack/SVG","reuse":"D"}]
+---
 # VCV Rack Component Library
-
-- **URL:** https://github.com/VCVRack/Rack/tree/v2/res/ComponentLibrary
-- **Автор / организация:** VCV
-- **Тип:** графическая component library
-- **Раздел и теги:** VCV Rack, SVG, knobs, jacks, switches
-- **Задача:** Изучить реальные UI assets, размеры и состояния стандартных Rack controls.
-- **Краткое содержание:** Каталог содержит production SVG для knobs, switches, sliders, jacks и других Rack components.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** branch v2, repository commit 061ccf63c1758599396ac1bb10d47345d9d34076
-- **Лицензия / условия:** графика Component Library — CC BY-NC 4.0; commercial use только по условиям VCV
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

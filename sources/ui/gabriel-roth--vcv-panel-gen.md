@@ -1,20 +1,24 @@
+---
+id: "source-ui-gabriel-roth-vcv-panel-gen"
+title: "vcv-panel-gen"
+url: "https://github.com/gabriel-roth/vcv-panel-gen"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "commit 1d6632d8812dcb8cf996325ed182ed2f93553ece"
+commit: "1d6632d8812dcb8cf996325ed182ed2f93553ece"
+license: "MIT"
+license_status: "unknown"
+license_notes: "MIT для кода; VCV preview assets имеют отдельные условия"
+reuse: "A"
+devices: []
+topics: ["ui","vcv-rack","metamodule","svg","agent-workflow"]
+monitor: []
+software: [{"group":"modular-spatial","order":21,"name":"vcv-panel-gen","role_ru":"panel generator","role_en":"panel generator","platform_ru":"Web/SVG/VCV","platform_en":"Web/SVG/VCV","reuse":"A"}]
+---
 # vcv-panel-gen
-
-- **URL:** https://github.com/gabriel-roth/vcv-panel-gen
-- **Автор / организация:** Gabriel Roth
-- **Тип:** репозиторий / generator
-- **Раздел и теги:** VCV Rack, MetaModule, SVG, agent workflow
-- **Задача:** Генерировать reproducible panels из spec вместо ручного SVG.
-- **Краткое содержание:** Инструмент создаёт SVG и hidden components layer, превращает text в paths, валидирует bounds/overlaps, даёт browser preview и MetaModule sync.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** commit 1d6632d8812dcb8cf996325ed182ed2f93553ece
-- **Лицензия / условия:** MIT для кода; VCV preview assets имеют отдельные условия
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

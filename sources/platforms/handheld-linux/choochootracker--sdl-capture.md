@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-choochootracker-sdl-capture"
+title: "ChooChooTracker SDL capture"
+url: "https://github.com/paiheulevrai/Choochootracker/blob/main/tracker/platforms/sdl2/corelib_audio.cpp"
+source_type: "source-code"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "?"
+devices: []
+topics: ["platforms","handheld-linux","arm64"]
+monitor: []
+software: []
+---
 # ChooChooTracker SDL capture
-
-- **URL:** https://github.com/paiheulevrai/Choochootracker/blob/main/tracker/platforms/sdl2/corelib_audio.cpp
-- **Автор / организация:** paiheulevrai
-- **Тип:** исходный файл
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** SDL_OpenAudioDevice с capture flag; не готовность RK817.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

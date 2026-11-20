@@ -1,20 +1,24 @@
+---
+id: "source-ui-cutoff-audio-ui"
+title: "cutoff/audio-ui"
+url: "https://github.com/cutoff/audio-ui"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "прежняя фиксация 3e1829e7bbf15b738c579f94bb5aa720863a0c4c"
+commit: "3e1829e7bbf15b738c579f94bb5aa720863a0c4c"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE этого репозитория."
+reuse: "A"
+devices: []
+topics: ["ui","web"]
+monitor: [{"id":"github:cutoff/audio-ui","name":"GitHub: cutoff/audio-ui","kind":"github","repo":"cutoff/audio-ui","files":["README.md","CHANGELOG.md","LICENSE"],"order":47}]
+software: [{"group":"desktop-ui","order":8,"name":"audio/ui","role_ru":"accessible audio controls","role_en":"accessible audio controls","platform_ru":"React, Vue, Svelte, Web","platform_en":"React, Vue, Svelte, Web","reuse":"A"}]
+---
 # cutoff/audio-ui
-
-- **URL:** https://github.com/cutoff/audio-ui
-- **Автор / организация:** cutoff
-- **Тип:** отдельный исторически найденный репозиторий
-- **Раздел и теги:** UI музыкального ПО, Web
-- **Задача:** сохранить отдельный источник без смешения с текущим проектом Ouest Labs.
-- **Краткое содержание:** Этот URL не является текущим upstream audio/ui с сайтом audio-ui.dev и agent skills.
-- **Статус знаний:** требует отдельной переоценки
-- **Доступность:** публичный GitHub-репозиторий на дату прежней проверки
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** идентичность проекта сверена с текущим upstream Ouest Labs; код не запускался.
-- **Версия / tag / commit:** прежняя фиксация 3e1829e7bbf15b738c579f94bb5aa720863a0c4c
-- **Лицензия / условия:** смотреть LICENSE этого репозитория.
-- **Язык / платформы / зависимости:** см. README проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [текущий Ouest Labs audio/ui](../agent-skills/audio-ui--repository.md), [каталог UI](README.md)
 
 ## Ограничение
 

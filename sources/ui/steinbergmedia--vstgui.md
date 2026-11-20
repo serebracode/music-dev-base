@@ -1,20 +1,24 @@
+---
+id: "source-ui-steinbergmedia-vstgui"
+title: "VSTGUI"
+url: "https://github.com/steinbergmedia/vstgui"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "f0d7386ff14ca404b1da27966e4d0c5eab7c8bd0"
+commit: "f0d7386ff14ca404b1da27966e4d0c5eab7c8bd0"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки."
+reuse: "A"
+devices: []
+topics: ["ui","desktop","plugin"]
+monitor: [{"id":"github:steinbergmedia/vstgui","name":"GitHub: steinbergmedia/vstgui","kind":"github","repo":"steinbergmedia/vstgui","files":["README.md","CHANGELOG.md","LICENSE"],"order":41}]
+software: [{"group":"desktop-ui","order":5,"name":"VSTGUI","role_ru":"plug-in UI toolkit","role_en":"plug-in UI toolkit","platform_ru":"VST/AU/AAX hosts","platform_en":"VST/AU/AAX hosts","reuse":"A"}]
+---
 # VSTGUI
-
-- **URL:** https://github.com/steinbergmedia/vstgui
-- **Автор / организация:** steinbergmedia
-- **Тип:** репозиторий / первичная документация
-- **Раздел и теги:** UI музыкального ПО, Desktop / plugin
-- **Задача:** оценить стек или паттерны интерфейса для музыкального продукта.
-- **Краткое содержание:** Audio-plugin UI toolkit designed to work with VST3 and wrapper formats such as AU and AAX. Карточка фиксирует назначение источника, а не рекомендацию для конкретного продукта.
-- **Статус знаний:** по документации
-- **Доступность:** публичный GitHub-репозиторий
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README в default branch через GitHub; код не запускался.
-- **Версия / tag / commit:** f0d7386ff14ca404b1da27966e4d0c5eab7c8bd0
-- **Лицензия / условия:** смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки.
-- **Язык / платформы / зависимости:** см. README и документацию проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [выбор стека](../../docs/ui/stack-selection.md)
 
 ## Полезные детали
 

@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-anbernic-rg353v-rg353vs"
+title: "Anbernic RG353V/RG353VS"
+url: "https://anbernic.com/products/rg353v-rg353vs"
+source_type: "web-page"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "?"
+devices: ["rg353v"]
+topics: ["platforms","handheld-linux","arm64"]
+monitor: [{"id":"http:https://anbernic.com/products/rg353v-rg353vs","name":"Anbernic RG353V/RG353VS specification","kind":"http","url":"https://anbernic.com/products/rg353v-rg353vs","order":68}]
+software: []
+---
 # Anbernic RG353V/RG353VS
-
-- **URL:** https://anbernic.com/products/rg353v-rg353vs
-- **Автор / организация:** Anbernic
-- **Тип:** официальная спецификация
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** RG353V: RK3566, 2 GB RAM, Android 11 + Linux, 640×480 и multitouch; встроенный микрофон не указан.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

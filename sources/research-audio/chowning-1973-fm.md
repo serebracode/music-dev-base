@@ -1,20 +1,24 @@
+---
+id: "source-research-audio-chowning-1973-fm"
+title: "Chowning — The Synthesis of Complex Audio Spectra by Means of Frequency Modulation"
+url: "https://charlesames.net/pdf/JohnChowning/frequency-modulation.pdf"
+source_type: "paper"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "цифровая версия 2007; оригинал 1973"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "авторские права; использовать как исследовательский источник, не как свободный код или свободный текст"
+reuse: "?"
+devices: []
+topics: ["research-audio","research","timbre","fm-synthesis","dynamic-spectra"]
+monitor: [{"id":"http:https://charlesames.net/pdf/JohnChowning/frequency-modulation.pdf","name":"Research: Chowning FM synthesis paper","kind":"http","url":"https://charlesames.net/pdf/JohnChowning/frequency-modulation.pdf","order":128}]
+software: []
+---
 # Chowning — The Synthesis of Complex Audio Spectra by Means of Frequency Modulation
-
-- **URL:** https://charlesames.net/pdf/JohnChowning/frequency-modulation.pdf
-- **Автор / организация:** John M. Chowning
-- **Тип:** научная статья
-- **Раздел и теги:** research, timbre, FM synthesis, dynamic spectra
-- **Задача:** Связать параметры FM с эволюцией спектра и воспринимаемым тембром.
-- **Краткое содержание:** Классическая работа показывает, как частотная модуляция создаёт сложные динамические спектры с небольшим числом управляющих параметров. Для базы важен акцент на временной эволюции спектральных компонентов, а не только на статическом наборе гармоник.
-- **Статус знаний:** по документации
-- **Доступность:** доступен
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Открыт PDF на 10 страниц; подтверждены название, автор и указание на первую публикацию в JAES 21(7), 1973.
-- **Версия / tag / commit:** цифровая версия 2007; оригинал 1973
-- **Лицензия / условия:** авторские права; использовать как исследовательский источник, не как свободный код или свободный текст
-- **Язык / платформы / зависимости:** английский; не применимо
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [карта исследования](../../docs/research/README.md)
 
 ## Полезные детали
 
