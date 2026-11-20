@@ -18,7 +18,7 @@
 | MPC Standalone | [MPC Plugin Builder SDK](../devices/mpc-one-g2/plugin-development.md) | внешние instrument/effect examples и packaging | ARM DSP, parameter/state model, JSON UI, Q-Links | MPC One G2 ещё требует отдельного hardware test |
 | monome norns | [studies и UI library](../ui/norns-patterns.md) | Lua scripts и device-native UI patterns | encoders, keys, redraw loop, малый экран | norns patterns полезны как reference, но не переносятся один к одному |
 | Roland SP-404MKII | [DOOM OS, SP-ETC](../devices/sp-404mkii/alternative-firmware.md) и [404tui](../devices/sp-404mkii/404tui.md) | OS layers, USB/project tools и UI | reverse engineering, offline model, generators и replay | community layer; firmware pin, backup и проверка write paths |
-| Handheld Linux / KNULLI / ArkOS | [BrickWorld, GrainBrick 2.0, 404tui/sp404h и другие](../platforms/handheld-linux/apps-and-porting.md) | beta apps и ports | SDL/ALSA, Go abstraction, controls, 640×480 и deploy | модель, image, ABI и input/audio/USB проверяются отдельно |
+| Handheld Linux / KNULLI / ArkOS | [BrickWorld, GrainBrick 2.0, R36S tools и 404tui/sp404h](../platforms/handheld-linux/r36s-open-music.md) | beta apps, ports и open instruments | SDL/ALSA, core/platform split, controls, 640×480 и deploy | модель, image, ABI и input/audio/USB проверяются отдельно |
 
 ## Как пользоваться примерами
 
@@ -44,6 +44,11 @@
 
 [404tui](../devices/sp-404mkii/404tui.md) — GPL Go application и reference: одно core для terminal/browser/R36S, simulator/offline model и audio+event replay. Код — только для GPL-compatible reuse; patterns можно реализовать независимо.
 
+## R36S open instruments
+
+[RHYTHM](../../sources/platforms/handheld-linux/r36s--rhythm.md), ECHOFIELD и два Pocket Synth расширяют handheld-примеры реальным исходным кодом для маленького Linux-устройства. Их ценность — не в обещании «работает на любом R36S», а в конкретных донорских приёмах: разделение core/platform, desktop/headless tests, SDL2/ALSA diagnostics, cross-build и device-specific MIDI bridge. Полная карта и границы доказательств — в [разделе R36S](../platforms/handheld-linux/r36s-open-music.md).
+
 ## Обновления
 
 GitHub-репозитории из матрицы входят в [квартальный мониторинг](../../maintenance/README.md). Для GrainBrick монитор сравнивает default-branch commit, latest release, latest tag и ключевые файлы; новая версия создаёт сигнал для ручной сверки карточки и этой матрицы. Мониторинг не устанавливает релиз и не доказывает совместимость.
+

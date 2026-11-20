@@ -6,6 +6,12 @@
 
 ## Материалы
 
+- [R36S: профиль экспериментальной музыкальной платформы](r36s.md)
+- [R36S: Linux, toolchains и доставка приложений](r36s-development.md)
+- [R36S: аппаратные ревизии, клоны и DTB](r36s-hardware-variants.md)
+- [R36S: открытое музыкальное ПО](r36s-open-music.md)
+- [R36S: план аппаратной проверки](r36s-validation.md)
+- [R36S и соседние handheld-платформы](r36s-comparison.md)
 - [TrimUI Brick / Brick Pro: рабочая база для музыкального приложения](trimui-brick-development.md)
 - [RG353V: профиль и границы доказательств](rg353v.md)
 - [RG353V: микрофон и плата](hardware-forensics.md)
@@ -27,3 +33,4 @@
 ## Статус TrimUI Brick / Brick Pro
 
 Рабочая карта теперь разделяет приложение, SDK, OS и hardware evidence. Для нового проекта начните с [базы разработки TrimUI](trimui-brick-development.md): там собраны audio/MIDI enumeration, failure cases, доноры, UI-паттерны и программа device tests. Критические открытые вопросы — Brick Pro Wi-Fi stability, точная USB Audio matrix, live/MIDI latency и лицензии нескольких promising repositories.
+

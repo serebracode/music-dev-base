@@ -6,6 +6,12 @@ This is a **development-platform** section, not a game-console catalog. Its shar
 
 ## Material
 
+- [R36S: experimental music-platform profile](r36s.md) (Russian; technical identifiers are preserved)
+- [R36S: Linux, toolchains and delivery](r36s-development.md) (Russian)
+- [R36S: hardware variants, clones and DTB](r36s-hardware-variants.md) (Russian)
+- [R36S: open music software](r36s-open-music.md) (Russian)
+- [R36S: device-validation plan](r36s-validation.md) (Russian)
+- [R36S and neighbouring handheld platforms](r36s-comparison.md) (Russian)
 - [TrimUI Brick / Brick Pro development field guide](trimui-brick-development.md) (Russian; technical identifiers are preserved)
 - [RG353V: profile and evidence boundary](rg353v.md)
 - [RG353V: microphone and PCB](hardware-forensics.md)
@@ -27,3 +33,4 @@ Kernel and OS sources establish an RK817/ALSA driver path and a microphone-path 
 ## TrimUI Brick / Brick Pro status
 
 The platform map now separates application, SDK, OS and hardware evidence. Start a new project with the [TrimUI development field guide](trimui-brick-development.md): it covers audio/MIDI enumeration, failure cases, donors, UI patterns and the device-test programme. Critical open questions remain Brick Pro Wi-Fi stability, the exact USB Audio matrix, live/MIDI latency and licences for several promising repositories.
+

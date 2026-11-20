@@ -3696,14 +3696,16 @@
       "source_status": "unknown",
       "evidence": "primary",
       "verification": "documented",
-      "checked": "2026-11-17",
+      "checked": "2026-11-20",
       "version": "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.",
       "commit": null,
-      "license": "NOASSERTION",
-      "license_status": "unknown",
-      "license_notes": "см. первичный файл",
-      "reuse": "?",
-      "devices": [],
+      "license": "MIT",
+      "license_status": "verified",
+      "license_notes": "Root LICENSE states MIT; dependencies, samples and assets require separate review.",
+      "reuse": "A",
+      "devices": [
+        "r36s"
+      ],
       "topics": [
         "platforms",
         "handheld-linux",
@@ -3734,14 +3736,16 @@
       "source_status": "unknown",
       "evidence": "primary",
       "verification": "documented",
-      "checked": "2026-11-17",
+      "checked": "2026-11-20",
       "version": "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.",
       "commit": null,
-      "license": "NOASSERTION",
-      "license_status": "unknown",
-      "license_notes": "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.",
+      "license": "MIT",
+      "license_status": "verified",
+      "license_notes": "Root LICENSE states MIT; check third-party code, samples and assets separately.",
       "reuse": "A",
-      "devices": [],
+      "devices": [
+        "r36s"
+      ],
       "topics": [
         "platforms",
         "handheld-linux",
@@ -4703,6 +4707,471 @@
           "reuse": "C"
         }
       ]
+    },
+    {
+      "path": "sources/platforms/handheld-linux/r36s--arch-r.md",
+      "id": "source-platforms-handheld-linux-r36s-arch-r",
+      "title": "Arch R",
+      "url": "https://github.com/archr-linux/Arch-R",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-20",
+      "version": null,
+      "commit": null,
+      "verification_ref": "blob:0ecd281cf93a8b586130e061268a81013f1f4565",
+      "license": "LicenseRef-Mixed",
+      "license_status": "mixed",
+      "license_notes": "Repository scripts and derived components have separate terms; audit files and bundled assets before reuse.",
+      "reuse": "C",
+      "devices": [
+        "r36s"
+      ],
+      "topics": [
+        "platforms",
+        "handheld-linux",
+        "operating-system",
+        "arm64"
+      ],
+      "monitor": [
+        {
+          "id": "github:archr-linux/arch-r",
+          "name": "GitHub: archr-linux/Arch-R",
+          "kind": "github",
+          "repo": "archr-linux/Arch-R",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 147
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 93,
+          "name": "Arch R",
+          "role_ru": "ОС и build tooling",
+          "role_en": "OS and build tooling",
+          "platform_ru": "R36S / Arch Linux ARM",
+          "platform_en": "R36S / Arch Linux ARM",
+          "reuse": "C"
+        }
+      ]
+    },
+    {
+      "path": "sources/platforms/handheld-linux/r36s--arkos-archive.md",
+      "id": "source-platforms-handheld-linux-r36s-arkos-archive",
+      "title": "AeolusUX ArkOS-R3XS",
+      "url": "https://github.com/AeolusUX/ArkOS-R3XS",
+      "source_type": "repository",
+      "source_status": "archived",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-20",
+      "version": null,
+      "commit": null,
+      "verification_ref": "blob:bb45eedd7eee51b391f18e8dd2ca5472202bd072",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Historical firmware repository; redistribution terms for the full image were not established.",
+      "reuse": "?",
+      "devices": [
+        "r36s"
+      ],
+      "topics": [
+        "platforms",
+        "handheld-linux",
+        "firmware",
+        "dtb"
+      ],
+      "monitor": [
+        {
+          "id": "github:aeolusux/arkos-r3xs",
+          "name": "GitHub: AeolusUX/ArkOS-R3XS",
+          "kind": "github",
+          "repo": "AeolusUX/ArkOS-R3XS",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 148
+        }
+      ],
+      "software": []
+    },
+    {
+      "path": "sources/platforms/handheld-linux/r36s--arkos4clone.md",
+      "id": "source-platforms-handheld-linux-r36s-arkos4clone",
+      "title": "ArkOS4Clone",
+      "url": "https://github.com/lcdyk0517/arkos4clone",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-20",
+      "version": null,
+      "commit": null,
+      "verification_ref": "blob:7352d6baae8db1f4ebd7d010802895488f4d3359",
+      "license": "MIT",
+      "license_status": "verified",
+      "license_notes": "Check separate bundled firmware, DTB and dependency terms before redistribution.",
+      "reuse": "A",
+      "devices": [
+        "r36s"
+      ],
+      "topics": [
+        "platforms",
+        "handheld-linux",
+        "firmware",
+        "dtb"
+      ],
+      "monitor": [
+        {
+          "id": "github:lcdyk0517/arkos4clone",
+          "name": "GitHub: lcdyk0517/arkos4clone",
+          "kind": "github",
+          "repo": "lcdyk0517/arkos4clone",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 149
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 94,
+          "name": "ArkOS4Clone",
+          "role_ru": "инструменты DTB и портирования",
+          "role_en": "DTB and porting tools",
+          "platform_ru": "клоны R36S / Linux",
+          "platform_en": "R36S clones / Linux",
+          "reuse": "A"
+        }
+      ]
+    },
+    {
+      "path": "sources/platforms/handheld-linux/r36s--clones-wiki.md",
+      "id": "source-platforms-handheld-linux-r36s-clones-wiki",
+      "title": "Handhelds Wiki — R36S Clones",
+      "url": "https://handhelds.wiki/R36S_Clones",
+      "source_type": "web-page",
+      "source_status": "unknown",
+      "evidence": "community",
+      "verification": "external-report",
+      "checked": "2026-11-20",
+      "version": null,
+      "commit": null,
+      "verification_ref": null,
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Community reference; link only. Reuse terms were not inspected.",
+      "reuse": "?",
+      "devices": [
+        "r36s"
+      ],
+      "topics": [
+        "platforms",
+        "handheld-linux",
+        "hardware",
+        "dtb"
+      ],
+      "monitor": [
+        {
+          "id": "http:handhelds-wiki-r36s-clones",
+          "name": "Handhelds Wiki: R36S Clones",
+          "kind": "http",
+          "url": "https://handhelds.wiki/R36S_Clones",
+          "order": 150
+        }
+      ],
+      "software": []
+    },
+    {
+      "path": "sources/platforms/handheld-linux/r36s--darkosre.md",
+      "id": "source-platforms-handheld-linux-r36s-darkosre",
+      "title": "dArkOSRE-R36",
+      "url": "https://github.com/southoz/dArkOSRE-R36",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-20",
+      "version": null,
+      "commit": null,
+      "verification_ref": "blob:6c41d1cb82d93f37d1534f25cf4645e38cbef952",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Firmware and transitive packages have separate terms; full-image redistribution is not established.",
+      "reuse": "?",
+      "devices": [
+        "r36s"
+      ],
+      "topics": [
+        "platforms",
+        "handheld-linux",
+        "firmware",
+        "dtb"
+      ],
+      "monitor": [
+        {
+          "id": "github:southoz/darkosre-r36",
+          "name": "GitHub: southoz/dArkOSRE-R36",
+          "kind": "github",
+          "repo": "southoz/dArkOSRE-R36",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 151
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 95,
+          "name": "dArkOSRE-R36",
+          "role_ru": "прошивка и матрица ревизий",
+          "role_en": "firmware and revision matrix",
+          "platform_ru": "R36S и клоны",
+          "platform_en": "R36S and clones",
+          "reuse": "?"
+        }
+      ]
+    },
+    {
+      "path": "sources/platforms/handheld-linux/r36s--otg-reddit.md",
+      "id": "source-platforms-handheld-linux-r36s-otg-reddit",
+      "title": "r/R36S — USB OTG/DTB debugging report",
+      "url": "https://www.reddit.com/r/R36S/comments/1w3tyt3/r36s_otg_doesnt_work_on_arkos_i_spent_23_hours/",
+      "source_type": "community-report",
+      "source_status": "unknown",
+      "evidence": "community",
+      "verification": "external-report",
+      "checked": "2026-11-20",
+      "version": null,
+      "commit": null,
+      "verification_ref": null,
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Community evidence only; do not republish text or images.",
+      "reuse": "?",
+      "devices": [
+        "r36s"
+      ],
+      "topics": [
+        "platforms",
+        "handheld-linux",
+        "usb",
+        "dtb"
+      ],
+      "monitor": [],
+      "software": []
+    },
+    {
+      "path": "sources/platforms/handheld-linux/r36s--pocketsynth-harmonicsystems.md",
+      "id": "source-platforms-handheld-linux-r36s-pocketsynth-harmonicsystems",
+      "title": "PocketSynth — Harmonic Systems",
+      "url": "https://github.com/harmonicsystems/pocketsynth",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-20",
+      "version": null,
+      "commit": null,
+      "verification_ref": "blob:b7a9aa03291a049179a333f7992416e6bcf423c8",
+      "license": "MIT",
+      "license_status": "verified",
+      "license_notes": "Godot, FRT, gptokeyb and other dependencies retain separate terms.",
+      "reuse": "A",
+      "devices": [
+        "r36s"
+      ],
+      "topics": [
+        "platforms",
+        "handheld-linux",
+        "midi",
+        "synthesizer"
+      ],
+      "monitor": [
+        {
+          "id": "github:harmonicsystems/pocketsynth",
+          "name": "GitHub: harmonicsystems/pocketsynth",
+          "kind": "github",
+          "repo": "harmonicsystems/pocketsynth",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 152
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 96,
+          "name": "PocketSynth (Harmonic Systems)",
+          "role_ru": "сэмплерный синтезатор и USB-MIDI мост",
+          "role_en": "sample synthesizer and USB-MIDI bridge",
+          "platform_ru": "R36S / ArkOS / Godot 3.5",
+          "platform_en": "R36S / ArkOS / Godot 3.5",
+          "reuse": "A"
+        }
+      ]
+    },
+    {
+      "path": "sources/platforms/handheld-linux/r36s--programming.md",
+      "id": "source-platforms-handheld-linux-r36s-programming",
+      "title": "Programming the R36S — dov",
+      "url": "https://github.com/dov/r36s-programming",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-20",
+      "version": null,
+      "commit": null,
+      "verification_ref": "blob:7cf72922e4779d80ec64e76b62eca01428340c81",
+      "license": "BSD-2-Clause",
+      "license_status": "verified",
+      "license_notes": "Check third-party components and board-image files separately.",
+      "reuse": "A",
+      "devices": [
+        "r36s"
+      ],
+      "topics": [
+        "platforms",
+        "handheld-linux",
+        "sdl",
+        "alsa",
+        "development"
+      ],
+      "monitor": [
+        {
+          "id": "github:dov/r36s-programming",
+          "name": "GitHub: dov/r36s-programming",
+          "kind": "github",
+          "repo": "dov/r36s-programming",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 153
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 97,
+          "name": "Programming the R36S",
+          "role_ru": "руководство и примеры SDL2/ALSA",
+          "role_en": "SDL2/ALSA tutorial and examples",
+          "platform_ru": "R36S / ArkOS-подобный Linux",
+          "platform_en": "R36S / ArkOS-like Linux",
+          "reuse": "A"
+        }
+      ]
+    },
+    {
+      "path": "sources/platforms/handheld-linux/r36s--rhythm.md",
+      "id": "source-platforms-handheld-linux-r36s-rhythm",
+      "title": "RHYTHM",
+      "url": "https://github.com/willbearfruits/r36s-rhythm",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-20",
+      "version": null,
+      "commit": null,
+      "verification_ref": "blob:e136fd35500a6f071f09c84b6b8b069afe9a3459",
+      "license": "GPL-3.0-or-later",
+      "license_status": "verified",
+      "license_notes": "Terminus Font is OFL-1.1; PortMaster and other dependencies have separate terms.",
+      "reuse": "B",
+      "devices": [
+        "r36s"
+      ],
+      "topics": [
+        "platforms",
+        "handheld-linux",
+        "drum-machine",
+        "sdl",
+        "alsa",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:willbearfruits/r36s-rhythm",
+          "name": "GitHub: willbearfruits/r36s-rhythm",
+          "kind": "github",
+          "repo": "willbearfruits/r36s-rhythm",
+          "files": [
+            "README.md",
+            "LICENSE",
+            "NOTICE"
+          ],
+          "order": 154
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 98,
+          "name": "RHYTHM",
+          "role_ru": "драм-машина и сэмплер",
+          "role_en": "drum machine and sampler",
+          "platform_ru": "R36S / ArkOS / Linux",
+          "platform_en": "R36S / ArkOS / Linux",
+          "reuse": "B"
+        }
+      ]
+    },
+    {
+      "path": "sources/platforms/handheld-linux/r36s--usb-gadget-fixtures.md",
+      "id": "source-platforms-handheld-linux-r36s-usb-gadget-fixtures",
+      "title": "R36S dArkOS fixtures / USB gadget report",
+      "url": "https://github.com/khizhnik/r36s-darkos-fixtures",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-20",
+      "version": null,
+      "commit": null,
+      "verification_ref": "blob:a77f5651f0f53201ccf7ca211ddd14e9fd0ca36d",
+      "license": "LicenseRef-Mixed",
+      "license_status": "mixed",
+      "license_notes": "Repository code declares MPL-2.0; original firmware, DTB and reference objects have separate rights and must not be mirrored.",
+      "reuse": "C",
+      "devices": [
+        "r36s"
+      ],
+      "topics": [
+        "platforms",
+        "handheld-linux",
+        "usb",
+        "dtb",
+        "firmware"
+      ],
+      "monitor": [
+        {
+          "id": "github:khizhnik/r36s-darkos-fixtures",
+          "name": "GitHub: khizhnik/r36s-darkos-fixtures",
+          "kind": "github",
+          "repo": "khizhnik/r36s-darkos-fixtures",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 155
+        }
+      ],
+      "software": []
     },
     {
       "path": "sources/platforms/handheld-linux/reddit--brick-cross-compilation.md",

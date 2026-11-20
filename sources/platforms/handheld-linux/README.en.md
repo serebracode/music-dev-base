@@ -12,6 +12,7 @@ Primary sources for the [handheld Linux platform](../../../docs/platforms/handhe
 
 ## Apps and existing reports
 
+- [RHYTHM](r36s--rhythm.md), [PocketSynth (Harmonic Systems)](r36s--pocketsynth-harmonicsystems.md), [R36S programming guide](r36s--programming.md)
 - [BrickWorld site](brickworld--site.md), [GitHub/source](brickworld--github.md)
 - [ChooChooTracker](choochootracker--manual.md), [RG353V hardware report](reddit--choochootracker-mic-test.md), [GrainBrick README](grainbrick--readme.md), [Beta 2.0 release](grainbrick--2.0-release.md), [ECHOFIELD](echofield--readme.md), [TrackWerk](trackwerk--readme.md), [Pocket Synth](pocket-synth--readme.md)
 - [TrimUI Brick Resources](trimui--resources.md), [Nerves RG40XX V](nerves--rg40xxv.md)
@@ -35,5 +36,10 @@ Primary sources for the [handheld Linux platform](../../../docs/platforms/handhe
 ## RG353V: system development
 
 - [TurboRelic Yocto developer report](reddit--turborelic-yocto.md)
+
+## R36S: operating systems, boards and USB
+
+- [Arch R](r36s--arch-r.md), [archived ArkOS-R3XS](r36s--arkos-archive.md), [ArkOS4Clone](r36s--arkos4clone.md), [dArkOSRE-R36](r36s--darkosre.md)
+- [clone reference](r36s--clones-wiki.md), [OTG community report](r36s--otg-reddit.md), [USB-gadget fixtures](r36s--usb-gadget-fixtures.md)
 
 All durable external sources are in quarterly monitoring. One repository entry is sufficient for GrainBrick because it tracks the latest release/tag and key files; the immutable card for a specific release does not need a duplicate monitor target. Monitoring does not establish application, audio-input or compatibility behaviour.

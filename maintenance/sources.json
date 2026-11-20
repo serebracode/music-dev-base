@@ -1377,6 +1377,93 @@
         "converter/docs/FINDINGS.md",
         "converter/docs/FORMAT.md"
       ]
+    },
+    {
+      "id": "github:archr-linux/arch-r",
+      "name": "GitHub: archr-linux/Arch-R",
+      "kind": "github",
+      "repo": "archr-linux/Arch-R",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:aeolusux/arkos-r3xs",
+      "name": "GitHub: AeolusUX/ArkOS-R3XS",
+      "kind": "github",
+      "repo": "AeolusUX/ArkOS-R3XS",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:lcdyk0517/arkos4clone",
+      "name": "GitHub: lcdyk0517/arkos4clone",
+      "kind": "github",
+      "repo": "lcdyk0517/arkos4clone",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "http:handhelds-wiki-r36s-clones",
+      "name": "Handhelds Wiki: R36S Clones",
+      "kind": "http",
+      "url": "https://handhelds.wiki/R36S_Clones"
+    },
+    {
+      "id": "github:southoz/darkosre-r36",
+      "name": "GitHub: southoz/dArkOSRE-R36",
+      "kind": "github",
+      "repo": "southoz/dArkOSRE-R36",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:harmonicsystems/pocketsynth",
+      "name": "GitHub: harmonicsystems/pocketsynth",
+      "kind": "github",
+      "repo": "harmonicsystems/pocketsynth",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:dov/r36s-programming",
+      "name": "GitHub: dov/r36s-programming",
+      "kind": "github",
+      "repo": "dov/r36s-programming",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:willbearfruits/r36s-rhythm",
+      "name": "GitHub: willbearfruits/r36s-rhythm",
+      "kind": "github",
+      "repo": "willbearfruits/r36s-rhythm",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "NOTICE"
+      ]
+    },
+    {
+      "id": "github:khizhnik/r36s-darkos-fixtures",
+      "name": "GitHub: khizhnik/r36s-darkos-fixtures",
+      "kind": "github",
+      "repo": "khizhnik/r36s-darkos-fixtures",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
     }
   ]
 }

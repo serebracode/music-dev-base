@@ -18,7 +18,7 @@ The primary code-reuse filter is [licences and donor suitability](licensing-and-
 | MPC Standalone | [MPC Plugin Builder SDK](../devices/mpc-one-g2/plugin-development.md) | external instrument/effect examples and packaging | ARM DSP, parameter/state model, JSON UI, Q-Links | MPC One G2 still needs a dedicated hardware test |
 | monome norns | [studies and UI library](../ui/norns-patterns.md) | Lua scripts and device-native UI patterns | encoders, keys, redraw loop, small display | norns patterns are useful references, not drop-in ports |
 | Roland SP-404MKII | [DOOM OS, SP-ETC](../devices/sp-404mkii/alternative-firmware.md) and [404tui](../devices/sp-404mkii/404tui.md) | OS layers, USB/project tools and UI | reverse engineering, offline model, generators and replay | community layer; pin firmware, back up and validate writes |
-| Handheld Linux / KNULLI / ArkOS | [BrickWorld, GrainBrick 2.0, 404tui/sp404h and others](../platforms/handheld-linux/apps-and-porting.md) | beta apps and ports | SDL/ALSA, Go abstraction, controls, 640×480 and deployment | model, image, ABI and input/audio/USB need validation |
+| Handheld Linux / KNULLI / ArkOS | [BrickWorld, GrainBrick 2.0, R36S tools and 404tui/sp404h](../platforms/handheld-linux/r36s-open-music.md) | beta apps, ports and open instruments | SDL/ALSA, core/platform split, controls, 640×480 and deployment | model, image, ABI and input/audio/USB need validation |
 
 ## Using the examples
 
@@ -44,6 +44,11 @@ The exact tested devices listed for this beta are the original TrimUI Brick and 
 
 [404tui](../devices/sp-404mkii/404tui.md) is a GPL Go application and reference: one core for terminal/browser/R36S, simulator/offline model and audio+event replay. Code reuse requires GPL compatibility; patterns may be reimplemented independently.
 
+## R36S open instruments
+
+[RHYTHM](../../sources/platforms/handheld-linux/r36s--rhythm.md), ECHOFIELD and two Pocket Synth projects extend the handheld examples with actual small-Linux source code. Their value is not a claim that they work on every R36S: it is the documented donor techniques — core/platform separation, desktop/headless tests, SDL2/ALSA diagnostics, cross compilation and a device-specific MIDI bridge. The [R36S section](../platforms/handheld-linux/r36s-open-music.md) records the evidence boundaries.
+
 ## Updates
 
 The GitHub repositories in this matrix are covered by [quarterly monitoring](../../maintenance/README.en.md). For GrainBrick it compares the default-branch commit, latest release, latest tag and key files; a new version raises a signal for manual review of the source card and this matrix. Monitoring neither installs releases nor establishes compatibility.
+

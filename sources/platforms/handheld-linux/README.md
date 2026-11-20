@@ -15,6 +15,7 @@
 
 ## Apps и device reports
 
+- [RHYTHM](r36s--rhythm.md), [PocketSynth (Harmonic Systems)](r36s--pocketsynth-harmonicsystems.md), [R36S programming guide](r36s--programming.md)
 - [ChooChooTracker manual](choochootracker--manual.md), [SDL capture](choochootracker--sdl-capture.md), [Brick Pro issue](choochootracker--brick-pro-issue.md), [license](choochootracker--license.md)
 - [BrickWorld site](brickworld--site.md), [GitHub/source](brickworld--github.md)
 - [GrainBrick README](grainbrick--readme.md), [Beta 2.0 release](grainbrick--2.0-release.md), [USB-audio issue](grainbrick--usb-audio-issue.md)
@@ -41,6 +42,11 @@
 ## RG353V: системная разработка
 
 - [TurboRelic Yocto developer report](reddit--turborelic-yocto.md)
+
+## R36S: ОС, платы и USB
+
+- [Arch R](r36s--arch-r.md), [archived ArkOS-R3XS](r36s--arkos-archive.md), [ArkOS4Clone](r36s--arkos4clone.md), [dArkOSRE-R36](r36s--darkosre.md)
+- [clone reference](r36s--clones-wiki.md), [OTG community report](r36s--otg-reddit.md), [USB-gadget fixtures](r36s--usb-gadget-fixtures.md)
 
 ## UI
 

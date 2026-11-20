@@ -9,7 +9,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 20 November 2026.** Introduced YAML card metadata, machine-readable catalog.json, generated software/monitoring indexes, and CI checks for schema, duplicates, links and generated files. Quarterly monitoring covers **147 external sources**.
+> **Updated 20 November 2026.** Added the R36S map: hardware and clone boundaries, operating systems and toolchains, open music projects, a device-validation plan, and quarterly source monitoring. Quarterly monitoring covers **156 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
@@ -171,6 +171,12 @@ This index of software projects, operating systems, firmware, plug-in technologi
 | [TrimUI Brick Resources / brickio](sources/platforms/handheld-linux/trimui--resources.md) | device integration/scripts | TrimUI Brick | D |
 | [trimui-fixes](sources/platforms/handheld-linux/trimui-fixes--usb-dac.md) | USB audio routing scripts | TrimUI Brick | D |
 | [404tui / sp404h](sources/devices/roland/moahbeatlab--404tui.md) | SP-404 editor/sequencer frontend | R36S / ArkOS | B |
+| [Arch R](sources/platforms/handheld-linux/r36s--arch-r.md) | OS and build tooling | R36S / Arch Linux ARM | C |
+| [ArkOS4Clone](sources/platforms/handheld-linux/r36s--arkos4clone.md) | DTB and porting tools | R36S clones / Linux | A |
+| [dArkOSRE-R36](sources/platforms/handheld-linux/r36s--darkosre.md) | firmware and revision matrix | R36S and clones | ? |
+| [PocketSynth (Harmonic Systems)](sources/platforms/handheld-linux/r36s--pocketsynth-harmonicsystems.md) | sample synthesizer and USB-MIDI bridge | R36S / ArkOS / Godot 3.5 | A |
+| [Programming the R36S](sources/platforms/handheld-linux/r36s--programming.md) | SDL2/ALSA tutorial and examples | R36S / ArkOS-like Linux | A |
+| [RHYTHM](sources/platforms/handheld-linux/r36s--rhythm.md) | drum machine and sampler | R36S / ArkOS / Linux | B |
 
 ### monome norns
 
@@ -236,3 +242,4 @@ Monitoring reports changes but does not install software or update knowledge aut
 [Monitoring details](maintenance/README.en.md)
 
 </details>
+

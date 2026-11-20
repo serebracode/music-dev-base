@@ -110,10 +110,13 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 
 | Card | Type | Evidence | Checked | Reuse |
 | --- | --- | --- | --- | --- |
+| [AeolusUX ArkOS-R3XS](platforms/handheld-linux/r36s--arkos-archive.md) | repository | primary | 2026-11-20 | ? |
 | [Anbernic RG353V/RG353VS](platforms/handheld-linux/anbernic--rg353v-rg353vs.md) | web-page | secondary | 2026-11-17 | ? |
 | [Android audio-input documentation](platforms/handheld-linux/android--audio-input.md) | web-page | official | 2026-11-17 | C |
+| [Arch R](platforms/handheld-linux/r36s--arch-r.md) | repository | primary | 2026-11-20 | C |
 | [ArkOS repository](platforms/handheld-linux/arkos--repo.md) | repository | primary | 2026-11-17 | ? |
 | [ArkOS Wiki](platforms/handheld-linux/arkos--wiki.md) | documentation | secondary | 2026-11-17 | ? |
+| [ArkOS4Clone](platforms/handheld-linux/r36s--arkos4clone.md) | repository | primary | 2026-11-20 | A |
 | [audio/ui repository](platforms/handheld-linux/audio-ui--repo.md) | repository | primary | 2026-11-17 | ? |
 | [Brick Pro firmware #4: Wi-Fi freezes/reboots](platforms/handheld-linux/brickpro--firmware-issue-4.md) | issue | secondary | 2026-11-18 | ? |
 | [BrickWorld GitHub repository](platforms/handheld-linux/brickworld--github.md) | repository | primary | 2026-11-18 | B |
@@ -128,12 +131,14 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [dArkOS kernel RK817 codec](platforms/handheld-linux/darkos-kernel--rk817-codec.md) | source-code | primary | 2026-11-17 | ? |
 | [dArkOS RG353V ALSA config](platforms/handheld-linux/darkos--rg353v-asoundrc.md) | source-code | primary | 2026-11-17 | ? |
 | [dArkOS RG353V build](platforms/handheld-linux/darkos--build-rg353v.md) | source-code | primary | 2026-11-17 | ? |
-| [ECHOFIELD license](platforms/handheld-linux/echofield--license.md) | source-code | primary | 2026-11-17 | ? |
-| [ECHOFIELD README](platforms/handheld-linux/echofield--readme.md) | source-code | primary | 2026-11-17 | A |
+| [dArkOSRE-R36](platforms/handheld-linux/r36s--darkosre.md) | repository | primary | 2026-11-20 | ? |
+| [ECHOFIELD license](platforms/handheld-linux/echofield--license.md) | source-code | primary | 2026-11-20 | A |
+| [ECHOFIELD README](platforms/handheld-linux/echofield--readme.md) | source-code | primary | 2026-11-20 | A |
 | [EUCLIDTRACK](platforms/handheld-linux/euclidtrack--repo.md) | repository | primary | 2026-11-18 | D |
 | [GrainBrick Beta 2.0 release](platforms/handheld-linux/grainbrick--2.0-release.md) | release | secondary | 2026-11-18 | D |
 | [GrainBrick README](platforms/handheld-linux/grainbrick--readme.md) | source-code | primary | 2026-11-18 | ? |
 | [GrainBrick USB-audio issue](platforms/handheld-linux/grainbrick--usb-audio-issue.md) | issue | secondary | 2026-11-17 | ? |
+| [Handhelds Wiki — R36S Clones](platforms/handheld-linux/r36s--clones-wiki.md) | web-page | community | 2026-11-20 | ? |
 | [Handkit](platforms/handheld-linux/handkit--repo.md) | repository | primary | 2026-11-18 | A |
 | [iFixit RG353V circuit-board replacement](platforms/handheld-linux/ifixit--rg353v-board.md) | documentation | secondary | 2026-11-17 | ? |
 | [iFixit RG353V speaker replacement](platforms/handheld-linux/ifixit--rg353v-speaker.md) | documentation | secondary | 2026-11-17 | ? |
@@ -151,7 +156,11 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [NextUI #891: MIDI-only controller misdetected as DAC](platforms/handheld-linux/nextui--issue-891-midi-as-dac.md) | issue | secondary | 2026-11-18 | ? |
 | [Nuxnik RG353V disassembly](platforms/handheld-linux/nuxnik--rg353v-disassembly.md) | web-page | secondary | 2026-11-17 | ? |
 | [Pocket Synth README](platforms/handheld-linux/pocket-synth--readme.md) | source-code | primary | 2026-11-17 | A |
+| [PocketSynth — Harmonic Systems](platforms/handheld-linux/r36s--pocketsynth-harmonicsystems.md) | repository | primary | 2026-11-20 | A |
 | [PolyBrik](platforms/handheld-linux/polybrik--repo.md) | repository | primary | 2026-11-18 | C |
+| [Programming the R36S — dov](platforms/handheld-linux/r36s--programming.md) | repository | primary | 2026-11-20 | A |
+| [R36S dArkOS fixtures / USB gadget report](platforms/handheld-linux/r36s--usb-gadget-fixtures.md) | repository | primary | 2026-11-20 | C |
+| [RHYTHM](platforms/handheld-linux/r36s--rhythm.md) | repository | primary | 2026-11-20 | B |
 | [ROCKNIX RG353 P/M/V/VS](platforms/handheld-linux/rocknix--rg353.md) | web-page | secondary | 2026-11-17 | ? |
 | [spruceOS #1616: Brick Pro idle speaker noise](platforms/handheld-linux/spruceos--issue-1616-audio-noise.md) | issue | secondary | 2026-11-18 | ? |
 | [TortOS Installer](platforms/handheld-linux/tortos--installer.md) | repository | primary | 2026-11-18 | B |
@@ -230,6 +239,7 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [Improved Brick Cold Boot Times / TortOS](platforms/handheld-linux/reddit--tortos-cold-boot.md) | 2026-11-18 | trimui-brick |
 | [Music Application Development on Linux Boxes](platforms/handheld-linux/reddit--music-app-development-linux-boxes.md) | 2026-11-18 | — |
 | [OZMA pocket groovebox WIP](platforms/handheld-linux/reddit--ozma-groovebox.md) | 2026-11-18 | trimui-brick |
+| [r/R36S — USB OTG/DTB debugging report](platforms/handheld-linux/r36s--otg-reddit.md) | 2026-11-20 | r36s |
 | [RetroHub on TrimUI Brick](platforms/handheld-linux/reddit--retrohub-brick.md) | 2026-11-18 | trimui-brick |
 | [RG353V Android mic report](platforms/handheld-linux/reddit--rg353v-android-mic.md) | 2026-11-17 | rg353v |
 | [RG353V mic mention](platforms/handheld-linux/reddit--rg353v-mic-mention.md) | 2026-11-17 | rg353v |

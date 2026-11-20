@@ -9,7 +9,7 @@
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Обновлено 20 ноября 2026.** Введены YAML-метаданные карточек, машинный catalog.json, генерация каталога ПО и мониторинга, а также CI-проверки схемы, дублей, ссылок и generated-файлов. Квартально отслеживаются **147 внешних источников**.
+> **Обновлено 20 ноября 2026.** Добавлена R36S-карта: аппаратные границы и клоны, ОС и toolchains, открытые музыкальные проекты, план device-проверки и квартальный мониторинг источников. Квартально отслеживаются **156 внешних источников**.
 <!-- END GENERATED STATUS -->
 
 ## Карта знаний
@@ -171,6 +171,12 @@
 | [TrimUI Brick Resources / brickio](sources/platforms/handheld-linux/trimui--resources.md) | device integration/scripts | TrimUI Brick | D |
 | [trimui-fixes](sources/platforms/handheld-linux/trimui-fixes--usb-dac.md) | USB audio routing scripts | TrimUI Brick | D |
 | [404tui / sp404h](sources/devices/roland/moahbeatlab--404tui.md) | SP-404 editor/sequencer frontend | R36S / ArkOS | B |
+| [Arch R](sources/platforms/handheld-linux/r36s--arch-r.md) | ОС и build tooling | R36S / Arch Linux ARM | C |
+| [ArkOS4Clone](sources/platforms/handheld-linux/r36s--arkos4clone.md) | инструменты DTB и портирования | клоны R36S / Linux | A |
+| [dArkOSRE-R36](sources/platforms/handheld-linux/r36s--darkosre.md) | прошивка и матрица ревизий | R36S и клоны | ? |
+| [PocketSynth (Harmonic Systems)](sources/platforms/handheld-linux/r36s--pocketsynth-harmonicsystems.md) | сэмплерный синтезатор и USB-MIDI мост | R36S / ArkOS / Godot 3.5 | A |
+| [Programming the R36S](sources/platforms/handheld-linux/r36s--programming.md) | руководство и примеры SDL2/ALSA | R36S / ArkOS-подобный Linux | A |
+| [RHYTHM](sources/platforms/handheld-linux/r36s--rhythm.md) | драм-машина и сэмплер | R36S / ArkOS / Linux | B |
 
 ### monome norns
 
@@ -236,3 +242,4 @@ Progress: **Open · Needs validation · Confirmed · Rejected · Closed · Ongoi
 [Описание мониторинга](maintenance/README.md)
 
 </details>
+

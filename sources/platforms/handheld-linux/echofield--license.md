@@ -6,14 +6,14 @@ source_type: "source-code"
 source_status: "unknown"
 evidence: "primary"
 verification: "documented"
-checked: "2026-11-17"
+checked: "2026-11-20"
 version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
 commit: null
-license: "NOASSERTION"
-license_status: "unknown"
-license_notes: "см. первичный файл"
-reuse: "?"
-devices: []
+license: "MIT"
+license_status: "verified"
+license_notes: "Root LICENSE states MIT; dependencies, samples and assets require separate review."
+reuse: "A"
+devices: ["r36s"]
 topics: ["platforms","handheld-linux","arm64"]
 monitor: [{"id":"github:philip-bos/echofield-r36s","name":"GitHub: Philip-Bos/echofield-r36s","kind":"github","repo":"Philip-Bos/echofield-r36s","files":["README.md","CHANGELOG.md","LICENSE"],"order":60}]
 software: []
@@ -22,8 +22,9 @@ software: []
 
 ## Полезные детали
 
-Источник используется только для утверждения, явно описанного в кратком содержании. Он не доказывает совместимость соседней модели, другой ОС или другой версии firmware.
+The primary root LICENSE is MIT. This applies to the repository's licensed code, not automatically to third-party dependencies, samples or other assets.
 
 ## Ограничения и следующий шаг
 
 Перед практическим применением сверить текущую версию/commit, лицензию и результат на конкретной модели + OS build. Не копировать чужие code, firmware, binary, assets или документацию целиком без отдельного разрешения.
+
