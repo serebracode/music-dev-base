@@ -29,7 +29,7 @@
 | Профиль | Что находится внутри |
 | --- | --- |
 | [Elektron Digitone II](docs/devices/digitone-ii/README.md) | manuals, MIDI/SysEx, tools, firmware research |
-| [Akai MPC Sample / Rhythmer OS](docs/devices/mpc-sample/README.md) | open beta groovebox layer, engines, GEN/Break и визуализация звучания |
+| [Akai MPC Sample](docs/devices/mpc-sample/README.md) | Rhythmer OS, Melodee, SampQOL OS, MiniMod, plug-in hosting и исследования workflow/форматов |
 | [Akai MPC One G2](docs/devices/mpc-one-g2/README.md) | MPC OS, MIDI, projects, external VST2 SDK |
 | [Roland SP-404MKII](docs/devices/sp-404mkii/README.md) | MIDI, projects, DOOM OS, SP-ETC, 404tui и performance replay |
 | [Anbernic RG353V](docs/platforms/handheld-linux/rg353v.md) | Linux/Android, ALSA, microphone path |
