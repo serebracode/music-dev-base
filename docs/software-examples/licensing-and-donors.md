@@ -15,6 +15,10 @@
 
 | Проект | Подтверждённая лицензия | Класс | Что полезно как донор | Основное обязательство / риск |
 | --- | --- | --- | --- | --- |
+| MPC Plugin Builder SDK | MIT at commit a5949cf6fe2c | A | official C++ framework, DSP blocks, host simulator, UI schemas, tools, examples and agent skills | сохранить MIT notice; проверить заимствованный DSP/content/assets; MPC One G2 пока не подтверждён |
+| MiniMod | MIT at commit 0a29d662de80 | A | Rust device-mod patterns, tests, hypotheses, project converter и format/device probes | отдельно проверить WAV/project fixtures, dependencies и SDK |
+| Melodee | AGPL-3.0-only at commit f11466589c7d | B | groovebox architecture, plug-in hosting, UI, sequencing, sampling и tests | derivatives/network use должны выполнять AGPL; fonts, boot graphics, plug-ins и submodule имеют отдельные условия |
+| SampQOL OS | custom freeware, all rights reserved | D | behaviour, hardware-control mapping, recovery и project-safety reference | запрещены redistribution и mirrors; без разрешения допустимы только использование и частное изучение/изменение |
 | ECHOFIELD | MIT | A | C/SDL2/ALSA granulator, diagnostics, handheld deployment | сохранить copyright и MIT notice; отдельно соблюдать licenses fonts |
 | Pocket Synth | MIT по metadata репозитория | A | C++/SDL2 synth и small-screen controls | перед копированием сверить точный LICENSE и file headers на pinned commit |
 | LVGL | MIT | A | embedded widgets, rendering, input abstraction | сохранить MIT notice; проверить licenses bundled examples/assets |
