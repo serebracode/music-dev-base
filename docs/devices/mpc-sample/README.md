@@ -1,10 +1,21 @@
-# MPC Sample и Rhythmer OS
+# MPC Sample: альтернативный софт и исследования
 
 [RU](README.md) | [EN](README.en.md)
 
-Проверено: 2026-11-19. Основной источник — [jazzyrhythmer/mpc-sample-rhythmer-os](../../../sources/devices/akai/jazzyrhythmer--mpc-sample-rhythmer-os.md), release v0.2.0, commit `c42da620d6789f605080adffb6a8096634d09bc0`.
+Обновлено: 2026-11-20. Это отдельный профиль **MPC Sample**, не MPC One G2. Ни один результат нельзя переносить на соседнюю модель без отдельной проверки firmware, architecture и hardware.
 
-Это отдельный профиль **MPC Sample**, не MPC One G2. Rhythmer OS — неофициальный beta custom firmware/application layer; база не подтверждает его установку или работу на физическом устройстве.
+## Карта проектов
+
+| Проект | Роль | Лицензия / reuse | Главное для исследования |
+| --- | --- | --- | --- |
+| [Rhythmer OS](../../../sources/devices/akai/jazzyrhythmer--mpc-sample-rhythmer-os.md) | groovebox/application layer | mixed/copyleft | generative engines, sound visualization, source locks |
+| [Melodee](../../../sources/devices/akai/keremimo--melodee-sample.md) | 16-track groovebox и plug-in host | AGPL-3.0-only / B | sequencing, sampling, song/looper, UI, VST3/LV2/CLAP/Open MPC/VST2 hosting |
+| [SampQOL OS](../../../sources/devices/akai/snarebes--sampqol-os.md) | SD-card QOL mod | closed custom licence / D | stock-workflow extension, mixer, chopping, project safety, control mapping |
+| [MiniMod](../../../sources/devices/akai/ioma8--mpc-minimod.md) | Rust mod и converter research | MIT / A | sample/DSP workflow, tests, hypotheses, device probes и project formats |
+
+Все проекты неофициальные и требуют точного совпадения целевой firmware. База не подтверждает их установку или работу на физическом устройстве.
+
+## Rhythmer OS
 
 ## Что содержит проект
 
@@ -36,4 +47,4 @@ Upstream software verification охватывает audio tests, plug-in loading
 
 База не хранит release ZIP, firmware image, copyrighted sound banks или device dumps. До любой установки нужны official recovery procedure, backup, exact hardware/OS identification и отдельная задача владельца.
 
-[Источник](../../../sources/devices/akai/jazzyrhythmer--mpc-sample-rhythmer-os.md) · [MPC One G2](../mpc-one-g2/README.md)
+[Источники Akai](../../../sources/devices/akai/README.md) · [Примеры ПО](../../software-examples/README.md) · [MPC One G2](../mpc-one-g2/README.md)
