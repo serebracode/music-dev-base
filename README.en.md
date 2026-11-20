@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Software](#software-catalogue) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 > [!NOTE]
-> **Updated 19 November 2026.** Added the complete software catalogue: operating systems, firmware, plug-in APIs, engines, applications, editors, emulators and scripts grouped by platform and role with reuse marks. Latest research: [404tui](docs/devices/sp-404mkii/404tui.md). Quarterly monitoring covers **144 external sources**.
+> **Updated 20 November 2026.** Added [Melodee](sources/devices/akai/keremimo--melodee-sample.md), [SampQOL OS](sources/devices/akai/snarebes--sampqol-os.md) and [MiniMod](sources/devices/akai/ioma8--mpc-minimod.md) for MPC Sample; expanded the official MPC Plugin Builder SDK card and catalogued its nine AI-agent skills. Recorded AGPL-3.0 / custom reference-only / MIT boundaries. Quarterly monitoring now covers **147 external sources**.
 
 ## Knowledge map
 
@@ -124,7 +124,10 @@ Complete index of software projects, operating systems, firmware, plug-in techno
 | Software | Role | Platform | Reuse |
 | --- | --- | --- | --- |
 | [MPC OS](docs/devices/mpc-one-g2/official.md) | official OS/firmware | MPC One G2 and MPC standalone | D |
-| [MPC Plugin Builder SDK](sources/devices/akai/inmusic-software--mpc-plugin-builder-sdk.md) | instrument/effect SDK and host simulator | MPC OS, ARM, desktop host | ? |
+| [MPC Plugin Builder SDK](sources/devices/akai/inmusic-software--mpc-plugin-builder-sdk.md) | instrument/effect SDK, host simulator and agent skills | MPC OS, ARM, desktop host | A |
+| [Melodee](sources/devices/akai/keremimo--melodee-sample.md) | groovebox, sampler, synth/plug-in host and sequencer | MPC Sample 1.3.0.12 | B |
+| [SampQOL OS](sources/devices/akai/snarebes--sampqol-os.md) | SD-card OS/QOL mod, sampler/sequencer/mixer | MPC Sample 1.3.0.12 | D |
+| [MiniMod](sources/devices/akai/ioma8--mpc-minimod.md) | Rust mod, DSP/sample utility and converter/research | MPC Sample | A |
 | [Rhythmer OS](sources/devices/akai/jazzyrhythmer--mpc-sample-rhythmer-os.md) | groovebox, synth/sampler engines, generative sequencing | MPC Sample | C |
 | [MPC One G2 Bitwig controller](sources/devices/akai/fannon--mpc-one-g2-qfg-bitwig-controller.md) | DAW controller script | Bitwig / JavaScript / MPC One G2 | ? |
 | [MPC-LiveXplore](sources/devices/akai/thekikgen--mpc-livexplore.md) | firmware/Linux exploration utilities | MPC Live/X/Force/One | ? |
@@ -179,10 +182,10 @@ Complete index of software projects, operating systems, firmware, plug-in techno
 
 | Reuse | Projects | Terms |
 | --- | --- | --- |
-| **Permissive** | Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | primary donor pool; retain notices and inspect dependencies |
-| **Copyleft** | BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu, Rhythmer OS, 404tui | GPL-compatible products only |
+| **Permissive** | MPC Plugin Builder SDK, MiniMod, Handkit, ECHOFIELD, Pocket Synth, iPlug2, VSTGUI, LVGL, Dear ImGui, Nuklear, audio/ui, SAF core, vcv-panel-gen | primary donor pool; retain notices and inspect dependencies |
+| **Copyleft** | Melodee, BrickWorld, TrackWerk, SP4T, dn2_firmware_explore, digiemu, Rhythmer OS, 404tui | GPL-compatible products only |
 | **Conditional** | PolyBrik, JUCE modules, VCV Rack code, AriaModules | mixed or component-specific terms; inspect the licence map |
-| **Reference only** | GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | closed code or unverified licence; do not copy implementation |
+| **Reference only** | SampQOL OS, GrainBrick, EUCLIDTRACK, M8Tape, brickio/TrimUI Resources, VCV graphics, Faceplate | closed code or unverified licence; do not copy implementation |
 
 > [!IMPORTANT]
 > Source availability is not permission to copy. Inspect the LICENSE at a pinned commit, file headers, dependencies, fonts, samples and assets.
