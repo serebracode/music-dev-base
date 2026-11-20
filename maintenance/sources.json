@@ -182,7 +182,18 @@
       "files": [
         "README.md",
         "CHANGELOG.md",
-        "LICENSE"
+        "LICENSE",
+        "AGENTS.md",
+        "docs/changelog.md",
+        ".agents/skills/mpc-plugin-new/SKILL.md",
+        ".agents/skills/mpc-plugin-dsp/SKILL.md",
+        ".agents/skills/mpc-plugin-ui/SKILL.md",
+        ".agents/skills/mpc-plugin-build/SKILL.md",
+        ".agents/skills/mpc-plugin-test/SKILL.md",
+        ".agents/skills/mpc-plugin-package/SKILL.md",
+        ".agents/skills/mpc-plugin-deploy/SKILL.md",
+        ".agents/skills/mpc-plugin-presets/SKILL.md",
+        ".agents/skills/mpc-plugin-troubleshoot/SKILL.md"
       ]
     },
     {
@@ -1318,6 +1329,53 @@
         "docs/handheld.md",
         "docs/replay.md",
         "docs/e2e.md"
+      ]
+    },
+    {
+      "id": "github:keremimo/melodee-sample",
+      "name": "GitHub: keremimo/melodee-sample",
+      "kind": "github",
+      "repo": "keremimo/melodee-sample",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "THIRD_PARTY.md",
+        "AGENTS.md",
+        "docs/GUIDE.md",
+        "docs/MELODEE.md",
+        "docs/LOOPER.md",
+        "docs/MIDI_TRACKS.md"
+      ]
+    },
+    {
+      "id": "github:snarebes/sampqol-os",
+      "name": "GitHub: snarebes/SampQOL-OS",
+      "kind": "github",
+      "repo": "snarebes/SampQOL-OS",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "CHANGELOG.md",
+        "index.html"
+      ]
+    },
+    {
+      "id": "github:ioma8/mpc-minimod",
+      "name": "GitHub: ioma8/mpc-minimod",
+      "kind": "github",
+      "repo": "ioma8/mpc-minimod",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "DESIGN.md",
+        "PRODUCT.md",
+        "HANDOFF.md",
+        "HYPOTHESES.csv",
+        "RELEASE-NOTES.md",
+        "docs/RUST-PORT.md",
+        "converter/docs/DEVICE-PROBE.md",
+        "converter/docs/FINDINGS.md",
+        "converter/docs/FORMAT.md"
       ]
     }
   ]
