@@ -9,6 +9,7 @@ verification: "documented"
 checked: "YYYY-MM-DD"
 version: null
 commit: null
+verification_ref: null
 license: "NOASSERTION"
 license_status: "unknown"
 license_notes: "Что именно проверено; отдельно отметить код, assets, fonts и samples."

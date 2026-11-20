@@ -8,7 +8,7 @@ evidence: "primary"
 verification: "documented"
 checked: "2026-11-19"
 version: "MPC OS >= 3.10.1; включить Preferences → Enhancements (Beta) → Enable Enhancements и External Plugin Support."
-commit: null
+commit: "a5949cf6fe2cbfb95bcbe0ddf1f7ef555e71f2be"
 license: "MIT"
 license_status: "verified"
 license_notes: "MIT; LICENSE подтверждён. SDK не содержит Steinberg VST SDK. Отдельно проверять лицензии переносимого DSP-кода, content и assets."

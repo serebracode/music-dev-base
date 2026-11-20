@@ -9,6 +9,7 @@ verification: "documented"
 checked: "2026-11-17"
 version: "DOOM OS 0.7.4 build 651C (2026-11-13); патчит только stock Roland System Program 5.52 APP1."
 commit: null
+verification_ref: "blob:3c579f8175ef968d4cb22a56cf22266e0f56425d"
 license: "NOASSERTION"
 license_status: "unknown"
 license_notes: "free to use, включая коммерческую музыку; копирование/изменение/распространение требуют permission по README."

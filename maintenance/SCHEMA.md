@@ -7,6 +7,8 @@ Key distinctions:
 - `source_status`: availability/lifecycle of the source.
 - `evidence`: official, primary, secondary, community or internal provenance.
 - `verification`: how far this knowledge base verified the claim.
+- `commit`: repository commit only; do not put a file/blob hash here.
+- `verification_ref`: optional immutable reference used during verification, such as a Git blob SHA.
 - `license_status`: confidence and complexity of the licence finding.
 - `reuse`: engineering reuse class A/B/C/D/?.
 - `monitor`: external endpoints used to generate `sources.json`.

@@ -9,6 +9,7 @@ verification: "documented"
 checked: "2026-11-17"
 version: "README называет Roland System Program 5.52; firmware не включён, пользователь предоставляет свою копию."
 commit: null
+verification_ref: "blob:6f6269cedeee3e7c49c44f3a9fcec39c6077eff5"
 license: "LicenseRef-Mixed"
 license_status: "mixed"
 license_notes: "части имеют разные лицензии (GPL/AGPL/MIT/LGPL); проверять LICENSES перед любым повторным использованием."

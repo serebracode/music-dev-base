@@ -9,6 +9,7 @@ verification: "documented"
 checked: "2026-11-17"
 version: "см. описание; commit проекта не зафиксирован"
 commit: null
+verification_ref: "blob:90fd2d246bb38d52b12552611cd8e27e52f58a21"
 license: "NOASSERTION"
 license_status: "unknown"
 license_notes: "не проверено; смотреть исходный LICENSE"

@@ -9,6 +9,7 @@ verification: "documented"
 checked: "2026-11-17"
 version: "актуальная README описывает DOOM OS 0.7.4 build 651C на Roland 5.52; patcher принимает только original 5.52 APP1."
 commit: null
+verification_ref: "blob:ecf56d2eb8e396f9bfb3934ab72cae02c5351cf2"
 license: "NOASSERTION"
 license_status: "unknown"
 license_notes: "PolyForm Shield 1.0.0 для собственных частей; DOOM OS используется с permission, условия версий различаются."
