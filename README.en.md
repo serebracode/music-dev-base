@@ -75,7 +75,7 @@ This index of software projects, operating systems, firmware, plug-in technologi
 | Software | Role | Platform | Reuse |
 | --- | --- | --- | --- |
 | [SP4T](sources/ui/nun4tak--sp4t-repo.md) | Ambisonics modules/effects | VCV Rack | B |
-| [Spatial Audio Framework](sources/ui/spatial-audio-framework--repo.md) | spatial DSP engine | C / desktop/embedded | A/C |
+| [Spatial Audio Framework](sources/ui/spatial-audio-framework--repo.md) | spatial DSP engine | C / desktop/embedded | C |
 | [AriaModules](sources/ui/ariasalvatrice--aria-modules.md) | synth/sequencer modules | VCV Rack | C |
 | [VCV Rack](sources/ui/vcvrack--license.md) | modular host/SDK | Windows, macOS, Linux | C |
 | [VCV Component Library](sources/ui/vcvrack--component-library.md) | UI assets/components | VCV Rack/SVG | D |
