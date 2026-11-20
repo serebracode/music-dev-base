@@ -11,6 +11,7 @@
 - [elekloader doc-hygiene skill](elekloader--doc-hygiene.md)
 - [dn2 firmware agent workflow](dn2-firmware-explore--agent-workflow.md)
 - [digitone-2-modding-skill](complex-ping--digitone-2-modding-skill.md)
+- [MPC Plugin Builder SDK agent skills](inmusic--mpc-plugin-builder-sdk.md)
 - [audio/ui agents documentation](../ui/cutoff--audio-ui-agents.md)
 
 [Practical map](../../docs/agent-skills/README.en.md)
