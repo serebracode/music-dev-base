@@ -1,20 +1,24 @@
+---
+id: "source-ui-juce-framework-juce"
+title: "JUCE"
+url: "https://github.com/juce-framework/JUCE"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "302a2ecd5a55360c95d70b0953a3f55b0b1b4b16"
+commit: "302a2ecd5a55360c95d70b0953a3f55b0b1b4b16"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки."
+reuse: "C"
+devices: []
+topics: ["ui","desktop","plugin"]
+monitor: [{"id":"github:juce-framework/juce","name":"GitHub: juce-framework/JUCE","kind":"github","repo":"juce-framework/JUCE","files":["README.md","CHANGELOG.md","LICENSE"],"order":39}]
+software: [{"group":"desktop-ui","order":2,"name":"JUCE","role_ru":"app/plug-in framework","role_en":"app/plug-in framework","platform_ru":"desktop, mobile, plug-in hosts","platform_en":"desktop, mobile, plug-in hosts","reuse":"C"}]
+---
 # JUCE
-
-- **URL:** https://github.com/juce-framework/JUCE
-- **Автор / организация:** juce-framework
-- **Тип:** репозиторий / первичная документация
-- **Раздел и теги:** UI музыкального ПО, Desktop / plugin
-- **Задача:** оценить стек или паттерны интерфейса для музыкального продукта.
-- **Краткое содержание:** C++ framework for desktop/mobile applications and plugin formats including VST, VST3, AU, AUv3, AAX and LV2. Карточка фиксирует назначение источника, а не рекомендацию для конкретного продукта.
-- **Статус знаний:** по документации
-- **Доступность:** публичный GitHub-репозиторий
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README в default branch через GitHub; код не запускался.
-- **Версия / tag / commit:** 302a2ecd5a55360c95d70b0953a3f55b0b1b4b16
-- **Лицензия / условия:** смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки.
-- **Язык / платформы / зависимости:** см. README и документацию проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [выбор стека](../../docs/ui/stack-selection.md)
 
 ## Полезные детали
 

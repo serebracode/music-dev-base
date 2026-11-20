@@ -1,19 +1,24 @@
+---
+id: "source-devices-akai-kurtjcu-mpc-project-file-definitions"
+title: "kurtjcu/MPC-project-file-definitions"
+url: "https://github.com/kurtjcu/MPC-project-file-definitions"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "см. описание; commit проекта не зафиксирован"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; смотреть исходный LICENSE"
+reuse: "?"
+devices: []
+topics: ["devices","akai","formats","research"]
+monitor: [{"id":"github:kurtjcu/mpc-project-file-definitions","name":"GitHub: kurtjcu/MPC-project-file-definitions","kind":"github","repo":"kurtjcu/MPC-project-file-definitions","files":["README.md","CHANGELOG.md","LICENSE"],"order":25}]
+software: [{"group":"akai","order":63,"name":"MPC project definitions","role_ru":"XPJ format definitions/analysis","role_en":"XPJ format definitions/analysis","platform_ru":"MPC OS 3.7+","platform_en":"MPC OS 3.7+","reuse":"?"}]
+---
 # kurtjcu/MPC-project-file-definitions
-
-- **URL:** https://github.com/kurtjcu/MPC-project-file-definitions
-- **Автор / организация:** kurtjcu
-- **Тип:** репозиторий, исследование сообщества
-- **Раздел и теги:** akai, formats, research
-- **Задача и содержание:** Формат .xpj для firmware 3.7+: структура, automation, programs и анализ 18 проектов. Автор явно предупреждает о неполноте и UNCONFIRMED полях.
-- **Статус знаний:** по README автора
-- **Доступность:** README получен
-- **Дата проверки:** 2026-11-17
-- **Способ проверки:** чтение README.md, blob SHA 23c269b0cd3f7ce9a102b8a88fe179fd7825379e; код не запускался
-- **Версия:** см. описание; commit проекта не зафиксирован
-- **Лицензия / условия:** не проверено; смотреть исходный LICENSE
-- **Язык / платформы / зависимости:** английский; зависимости не проверены
-- **Устройство / прошивка / транспорт:** совместимость с One G2 не подтверждена
-- **Связанные записи:** [каталог](README.md)
 
 ## Ограничения и следующий шаг
 

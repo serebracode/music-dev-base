@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-echofield-readme"
+title: "ECHOFIELD README"
+url: "https://github.com/Philip-Bos/echofield-r36s/blob/main/README.md"
+source_type: "source-code"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "A"
+devices: []
+topics: ["platforms","handheld-linux","arm64"]
+monitor: []
+software: [{"group":"handheld","order":81,"name":"ECHOFIELD","role_ru":"granular sampler/effect","role_en":"granular sampler/effect","platform_ru":"R36S / SDL2/ALSA","platform_en":"R36S / SDL2/ALSA","reuse":"A"}]
+---
 # ECHOFIELD README
-
-- **URL:** https://github.com/Philip-Bos/echofield-r36s/blob/main/README.md
-- **Автор / организация:** Philip Bos
-- **Тип:** README
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** C/SDL2 granulator for R36S, WAV/DSP/diagnostics; USB input отмечен как неработающий в описанном состоянии.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

@@ -1,20 +1,24 @@
+---
+id: "source-research-audio-mcadams-1995-timbre-space"
+title: "McAdams et al. — Perceptual scaling of synthesized musical timbres"
+url: "https://doi.org/10.1007/BF00419633"
+source_type: "paper"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "Psychological Research 58, 177–192 (1995)"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "издательские авторские права; использование как reference"
+reuse: "?"
+devices: []
+topics: ["research-audio","research","timbre-space","multidimensional-scaling","perception"]
+monitor: [{"id":"http:https://doi.org/10.1007/BF00419633","name":"Research: McAdams perceptual timbre space","kind":"http","url":"https://doi.org/10.1007/BF00419633","order":129}]
+software: []
+---
 # McAdams et al. — Perceptual scaling of synthesized musical timbres
-
-- **URL:** https://doi.org/10.1007/BF00419633
-- **Автор / организация:** Stephen McAdams, Suzanne Winsberg, Sophie Donnadieu, Geert De Soete, Jochen Krimphoff
-- **Тип:** научная статья
-- **Раздел и теги:** research, timbre space, multidimensional scaling, perception
-- **Задача:** Определить подтверждённые перцептивные измерения тембра и их акустические корреляты.
-- **Краткое содержание:** Работа строит трёхмерное пространство тембров с учётом специфических признаков отдельных звуков. В абстракте общие измерения соотносятся с log-rise time, spectral centroid и spectral variation.
-- **Статус знаний:** по документации
-- **Доступность:** абстракт доступен; полный текст может требовать подписку
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Открыта первичная страница Springer по DOI; сверены библиография, абстракт и ограничения доступа.
-- **Версия / tag / commit:** Psychological Research 58, 177–192 (1995)
-- **Лицензия / условия:** издательские авторские права; использование как reference
-- **Язык / платформы / зависимости:** английский; не применимо
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [Chowning](chowning-1973-fm.md), [Peeters et al.](peeters-2011-timbre-toolbox.md)
 
 ## Полезные детали
 

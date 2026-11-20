@@ -1,12 +1,24 @@
+---
+id: "source-devices-akai-keremimo-melodee-sample"
+title: "keremimo/melodee-sample"
+url: "https://github.com/keremimo/melodee-sample"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "f11466589c7d28a3dd386c15a30743a6abc23fa3 (2026-11-18)."
+commit: "f11466589c7d28a3dd386c15a30743a6abc23fa3"
+license: "LicenseRef-Mixed"
+license_status: "mixed"
+license_notes: "AGPL-3.0-only для Melodee; JUCE используется по AGPLv3; fonts — SIL OFL 1.1; logo/backdrop boot animation не покрыты AGPL."
+reuse: "B"
+devices: ["mpc-one-g2","mpc-sample"]
+topics: ["devices"]
+monitor: [{"id":"github:keremimo/melodee-sample","name":"GitHub: keremimo/melodee-sample","kind":"github","repo":"keremimo/melodee-sample","files":["README.md","LICENSE","THIRD_PARTY.md","AGENTS.md","docs/GUIDE.md","docs/MELODEE.md","docs/LOOPER.md","docs/MIDI_TRACKS.md"],"order":144}]
+software: [{"group":"akai","order":55,"name":"Melodee","role_ru":"groovebox, sampler, synth/plug-in host, sequencer","role_en":"groovebox, sampler, synth/plug-in host and sequencer","platform_ru":"MPC Sample 1.3.0.12","platform_en":"MPC Sample 1.3.0.12","reuse":"B"}]
+---
 # keremimo/melodee-sample
-
-- **URL:** https://github.com/keremimo/melodee-sample
-- **Проверенный commit:** `f11466589c7d28a3dd386c15a30743a6abc23fa3` (2026-11-18).
-- **Тип:** 16-track groovebox/application layer для Akai MPC Sample.
-- **Цель:** firmware 1.3.0.12; запускается с microSD вместо stock application, не записывает firmware.
-- **Лицензия:** AGPL-3.0-only для Melodee; JUCE используется по AGPLv3; fonts — SIL OFL 1.1; logo/backdrop boot animation не покрыты AGPL.
-- **Reuse:** **B — copyleft** для кода. Assets, fonts, plug-ins и submodule `sample-base` проверять отдельно.
-- **Проверено:** 2026-11-19; README, LICENSE и дерево документации. Код и устройство не запускались.
 
 ## Что содержит
 

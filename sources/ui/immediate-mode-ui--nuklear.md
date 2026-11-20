@@ -1,20 +1,24 @@
+---
+id: "source-ui-immediate-mode-ui-nuklear"
+title: "Nuklear"
+url: "https://github.com/Immediate-Mode-UI/Nuklear"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "949d4894c47ef58746766fa208d2a58ad498cc1a"
+commit: "949d4894c47ef58746766fa208d2a58ad498cc1a"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки."
+reuse: "A"
+devices: []
+topics: ["ui","immediate-mode","embedded-tools"]
+monitor: [{"id":"github:immediate-mode-ui/nuklear","name":"GitHub: Immediate-Mode-UI/Nuklear","kind":"github","repo":"Immediate-Mode-UI/Nuklear","files":["README.md","CHANGELOG.md","LICENSE"],"order":46}]
+software: [{"group":"desktop-ui","order":12,"name":"Nuklear","role_ru":"constrained immediate UI","role_en":"constrained immediate UI","platform_ru":"C / embedded/desktop","platform_en":"C / embedded/desktop","reuse":"A"}]
+---
 # Nuklear
-
-- **URL:** https://github.com/Immediate-Mode-UI/Nuklear
-- **Автор / организация:** Immediate-Mode-UI
-- **Тип:** репозиторий / первичная документация
-- **Раздел и теги:** UI музыкального ПО, Immediate mode / embedded tools
-- **Задача:** оценить стек или паттерны интерфейса для музыкального продукта.
-- **Краткое содержание:** Minimal-state, single-header ANSI C immediate-mode toolkit with low memory use and no default backend. Карточка фиксирует назначение источника, а не рекомендацию для конкретного продукта.
-- **Статус знаний:** по документации
-- **Доступность:** публичный GitHub-репозиторий
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README в default branch через GitHub; код не запускался.
-- **Версия / tag / commit:** 949d4894c47ef58746766fa208d2a58ad498cc1a
-- **Лицензия / условия:** смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки.
-- **Язык / платформы / зависимости:** см. README и документацию проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [выбор стека](../../docs/ui/stack-selection.md)
 
 ## Полезные детали
 

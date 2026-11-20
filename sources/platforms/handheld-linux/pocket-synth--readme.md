@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-pocket-synth-readme"
+title: "Pocket Synth README"
+url: "https://github.com/FrostMiKu/pocket-synth/blob/main/README.md"
+source_type: "source-code"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "A"
+devices: ["rg353v"]
+topics: ["platforms","handheld-linux","arm64"]
+monitor: [{"id":"github:frostmiku/pocket-synth","name":"GitHub: FrostMiKu/pocket-synth","kind":"github","repo":"FrostMiKu/pocket-synth","files":["README.md","CHANGELOG.md","LICENSE"],"order":63}]
+software: [{"group":"handheld","order":83,"name":"Pocket Synth","role_ru":"synthesizer","role_en":"synthesizer","platform_ru":"R36S / SDL2","platform_en":"R36S / SDL2","reuse":"A"}]
+---
 # Pocket Synth README
-
-- **URL:** https://github.com/FrostMiKu/pocket-synth/blob/main/README.md
-- **Автор / организация:** FrostMiKu
-- **Тип:** README
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** C++/SDL2, R36S/macOS и SSH deployment; не RG353V.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

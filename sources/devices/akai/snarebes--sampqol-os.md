@@ -1,13 +1,24 @@
+---
+id: "source-devices-akai-snarebes-sampqol-os"
+title: "snarebes/SampQOL-OS"
+url: "https://github.com/snarebes/SampQOL-OS"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "cb7b914839a4f9d7a76be785e5b19b18e4a5a68a (2026-11-18)."
+commit: "cb7b914839a4f9d7a76be785e5b19b18e4a5a68a"
+license: "LicenseRef-Proprietary"
+license_status: "custom"
+license_notes: "custom freeware, all rights reserved; исходный код закрыт."
+reuse: "D"
+devices: ["mpc-sample"]
+topics: ["devices"]
+monitor: [{"id":"github:snarebes/sampqol-os","name":"GitHub: snarebes/SampQOL-OS","kind":"github","repo":"snarebes/SampQOL-OS","files":["README.md","LICENSE","CHANGELOG.md","index.html"],"order":145}]
+software: [{"group":"akai","order":56,"name":"SampQOL OS","role_ru":"SD-card OS/QOL mod, sampler/sequencer/mixer","role_en":"SD-card OS/QOL mod, sampler/sequencer/mixer","platform_ru":"MPC Sample 1.3.0.12","platform_en":"MPC Sample 1.3.0.12","reuse":"D"}]
+---
 # snarebes/SampQOL-OS
-
-- **URL:** https://github.com/snarebes/SampQOL-OS
-- **Проверенный commit:** `cb7b914839a4f9d7a76be785e5b19b18e4a5a68a` (2026-11-18).
-- **Версия в CHANGELOG:** 0.3.0 от 2026-11-14.
-- **Тип:** SD-card quality-of-life mod для Akai MPC Sample.
-- **Цель:** только MPC Sample firmware 1.3.0 / 1.3.0.12; MPC One, Live и X не проверены.
-- **Лицензия:** custom freeware, all rights reserved; исходный код закрыт.
-- **Reuse:** **D — reference only**.
-- **Проверено:** 2026-11-19; README, LICENSE и CHANGELOG. Устройство и release не запускались.
 
 ## Что содержит
 

@@ -1,20 +1,24 @@
+---
+id: "source-audio-frameworks-rtaudio"
+title: "RtAudio"
+url: "https://github.com/thestk/rtaudio"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "не зафиксирована; перед внедрением выбрать версию"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; смотреть условия на сайте или LICENSE репозитория"
+reuse: "?"
+devices: []
+topics: ["audio-frameworks"]
+monitor: []
+software: [{"group":"desktop-ui","order":4,"name":"RtAudio","role_ru":"audio I/O API","role_en":"audio I/O API","platform_ru":"Windows, macOS, Linux","platform_en":"Windows, macOS, Linux","reuse":"?"}]
+---
 # RtAudio
-
-- **URL:** https://github.com/thestk/rtaudio
-- **Автор / организация:** The STK developers
-- **Тип:** документация / репозиторий
-- **Раздел и теги:** audio-frameworks
-- **Задача:** C++ API для аудио ввода и вывода.
-- **Краткое содержание:** C++ API для аудио ввода и вывода.
-- **Статус знаний:** по документации
-- **Доступность:** см. результат проверки
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** Страница репозитория открыта; код не запускался.
-- **Версия / tag / commit:** не зафиксирована; перед внедрением выбрать версию
-- **Лицензия / условия:** не проверено; смотреть условия на сайте или LICENSE репозитория
-- **Язык / платформы / зависимости:** английский; зависимости не проверены
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог](../README.md)
 
 ## Ограничения и следующий шаг
 

@@ -1,20 +1,24 @@
+---
+id: "source-research-audio-mulan"
+title: "MuLan — A Joint Embedding of Music Audio and Natural Language"
+url: "https://arxiv.org/abs/2208.12415"
+source_type: "paper"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "arXiv:2208.12415v1, 2022"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "лицензия текста указана на arXiv; веса и обучающие данные не считать доступными без отдельной проверки"
+reuse: "?"
+devices: []
+topics: ["research-audio","research","audio-language","embeddings","retrieval","tagging"]
+monitor: [{"id":"http:https://arxiv.org/abs/2208.12415","name":"Research: MuLan","kind":"http","url":"https://arxiv.org/abs/2208.12415","order":133}]
+software: []
+---
 # MuLan — A Joint Embedding of Music Audio and Natural Language
-
-- **URL:** https://arxiv.org/abs/2208.12415
-- **Автор / организация:** Qingqing Huang et al.
-- **Тип:** научная статья
-- **Раздел и теги:** research, audio-language, embeddings, retrieval, tagging
-- **Задача:** Оценить архитектуру общего пространства для музыки и свободного текста.
-- **Краткое содержание:** MuLan использует two-tower audio/text model и contrastive learning для связи музыкального аудио со свободными описаниями. Авторы показывают zero-shot tagging, retrieval и transfer learning.
-- **Статус знаний:** по документации
-- **Доступность:** доступен
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Открыта первичная страница arXiv; подтверждены версия v1, авторы, задачи и описание обучения на 44 млн записей.
-- **Версия / tag / commit:** arXiv:2208.12415v1, 2022
-- **Лицензия / условия:** лицензия текста указана на arXiv; веса и обучающие данные не считать доступными без отдельной проверки
-- **Язык / платформы / зависимости:** английский; ML stack не зафиксирован в карточке
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [Song Describer](song-describer-dataset.md), [MTG-Jamendo](mtg-jamendo.md)
 
 ## Полезные детали
 

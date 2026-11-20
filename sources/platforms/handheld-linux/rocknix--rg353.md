@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-rocknix-rg353"
+title: "ROCKNIX RG353 P/M/V/VS"
+url: "https://rocknix.org/devices/anbernic/rg353pmvvs/"
+source_type: "web-page"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "?"
+devices: []
+topics: ["platforms","handheld-linux","arm64"]
+monitor: [{"id":"http:https://rocknix.org/devices/anbernic/rg353pmvvs/","name":"ROCKNIX RG353 P/M/V/VS","kind":"http","url":"https://rocknix.org/devices/anbernic/rg353pmvvs/","order":69}]
+software: [{"group":"handheld","order":69,"name":"ROCKNIX","role_ru":"mainline-oriented handheld OS","role_en":"mainline-oriented handheld OS","platform_ru":"RG353 family","platform_en":"RG353 family","reuse":"?"}]
+---
 # ROCKNIX RG353 P/M/V/VS
-
-- **URL:** https://rocknix.org/devices/anbernic/rg353pmvvs/
-- **Автор / организация:** ROCKNIX
-- **Тип:** официальная wiki
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** Поддержку family RG353 P/M/V/VS; не запись built-in mic.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

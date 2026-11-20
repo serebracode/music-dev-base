@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-reddit-brick-pro-usb-c-audio"
+title: "Brick Pro USB-C audio failure report"
+url: "https://www.reddit.com/r/trimui/comments/1x8e7cx/usb_c_audio_not_working_on_brick_pro/"
+source_type: "community-report"
+source_status: "active"
+evidence: "community"
+verification: "external-report"
+checked: "2026-11-18"
+version: "публикация 2026-10; проверено по предоставленному исследованию 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не применимо"
+reuse: "?"
+devices: ["trimui-brick"]
+topics: ["platforms","brick-pro","usb-dac","nextui","stock-os","community-evidence"]
+monitor: [{"id":"http:https://www.reddit.com/r/trimui/comments/1x8e7cx/usb_c_audio_not_working_on_brick_pro/","name":"Reddit: Brick Pro USB-C audio failure report","kind":"http","url":"https://www.reddit.com/r/trimui/comments/1x8e7cx/usb_c_audio_not_working_on_brick_pro/","order":102}]
+software: []
+---
 # Brick Pro USB-C audio failure report
-
-- **URL:** https://www.reddit.com/r/trimui/comments/1x8e7cx/usb_c_audio_not_working_on_brick_pro/
-- **Автор / организация:** Reddit user
-- **Тип:** пользовательский отчёт
-- **Раздел и теги:** Brick Pro, USB DAC, NextUI, stock OS
-- **Задача:** Зафиксировать отрицательный compatibility report для матрицы.
-- **Краткое содержание:** Один DAC, работавший на обычном Brick, по отчёту не заработал на Brick Pro с NextUI и stock OS. Это не доказательство общего hardware запрета.
-- **Статус знаний:** внешний отчёт
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** публикация 2026-10; проверено по предоставленному исследованию 2026-11-18
-- **Лицензия / условия:** не применимо
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

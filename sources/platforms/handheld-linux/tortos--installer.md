@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-tortos-installer"
+title: "TortOS Installer"
+url: "https://github.com/ericreinsmidt/TortOS-Installer"
+source_type: "repository"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "commit 5636763529a99af284e67766a77b7fc5fba1efa4"
+commit: "5636763529a99af284e67766a77b7fc5fba1efa4"
+license: "LicenseRef-Mixed"
+license_status: "mixed"
+license_notes: "GPL-3.0-or-later для текущего installer; до 2.0.0 README сообщает MIT"
+reuse: "B"
+devices: ["trimui-brick"]
+topics: ["platforms","trimui-brick","buildroot-based-os","deployment"]
+monitor: [{"id":"github:ericreinsmidt/tortos-installer","name":"GitHub: ericreinsmidt/TortOS-Installer","kind":"github","repo":"ericreinsmidt/TortOS-Installer","files":["README.md","CHANGELOG.md","LICENSE","THIRD-PARTY.md"],"order":92}]
+software: [{"group":"handheld","order":74,"name":"TortOS / Installer","role_ru":"Buildroot OS and installer","role_en":"Buildroot OS and installer","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"B"}]
+---
 # TortOS Installer
-
-- **URL:** https://github.com/ericreinsmidt/TortOS-Installer
-- **Автор / организация:** Eric Reinsmidt
-- **Тип:** репозиторий / installer
-- **Раздел и теги:** TrimUI Brick, Buildroot-based OS, deployment
-- **Задача:** Изучить установку и обновление минимальной handheld OS.
-- **Краткое содержание:** На commit 5636763529a99af284e67766a77b7fc5fba1efa4 installer устанавливает TortOS на Brick/GKD Pixel 2, проверяет checksums и поддерживает обновление с сохранением части данных.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** commit 5636763529a99af284e67766a77b7fc5fba1efa4
-- **Лицензия / условия:** GPL-3.0-or-later для текущего installer; до 2.0.0 README сообщает MIT
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

@@ -1,16 +1,24 @@
+---
+id: "source-devices-akai-inmusic-software-mpc-plugin-builder-sdk"
+title: "inmusic-software/mpc-plugin-builder-sdk"
+url: "https://github.com/inmusic-software/mpc-plugin-builder-sdk"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "MPC OS >= 3.10.1; включить Preferences → Enhancements (Beta) → Enable Enhancements и External Plugin Support."
+commit: null
+license: "MIT"
+license_status: "verified"
+license_notes: "MIT; LICENSE подтверждён. SDK не содержит Steinberg VST SDK. Отдельно проверять лицензии переносимого DSP-кода, content и assets."
+reuse: "A"
+devices: ["mpc-one-g2"]
+topics: ["devices","akai","mpc","vst2-abi","c","dsp","arm-cross-compilation","ui","packaging"]
+monitor: [{"id":"github:inmusic-software/mpc-plugin-builder-sdk","name":"GitHub: inmusic-software/mpc-plugin-builder-sdk","kind":"github","repo":"inmusic-software/mpc-plugin-builder-sdk","files":["README.md","CHANGELOG.md","LICENSE","AGENTS.md","docs/changelog.md",".agents/skills/mpc-plugin-new/SKILL.md",".agents/skills/mpc-plugin-dsp/SKILL.md",".agents/skills/mpc-plugin-ui/SKILL.md",".agents/skills/mpc-plugin-build/SKILL.md",".agents/skills/mpc-plugin-test/SKILL.md",".agents/skills/mpc-plugin-package/SKILL.md",".agents/skills/mpc-plugin-deploy/SKILL.md",".agents/skills/mpc-plugin-presets/SKILL.md",".agents/skills/mpc-plugin-troubleshoot/SKILL.md"],"order":21}]
+software: [{"group":"akai","order":54,"name":"MPC Plugin Builder SDK","role_ru":"instrument/effect SDK, host simulator и agent skills","role_en":"instrument/effect SDK, host simulator and agent skills","platform_ru":"MPC OS, ARM, desktop host","platform_en":"MPC OS, ARM, desktop host","reuse":"A"}]
+---
 # inmusic-software/mpc-plugin-builder-sdk
-
-- **URL:** https://github.com/inmusic-software/mpc-plugin-builder-sdk
-- **Автор / организация:** inmusic-software (GitHub Organization)
-- **Тип:** открытый MPC Plugin SDK; MIT по README.
-- **Раздел и теги:** devices/akai; MPC, VST2 ABI, C++, DSP, ARM cross-compilation, UI, packaging.
-- **Задача:** создавать instrument/effect plugins для MPC standalone.
-- **Статус знаний:** первичный источник от организации inMusic по признаку владельца GitHub-репозитория; всё равно сверять release/лицензию перед применением.
-- **Дата и способ проверки:** 2026-11-19; README, LICENSE и AGENTS.md на commit `a5949cf6fe2cbfb95bcbe0ddf1f7ef555e71f2be`.
-- **Версия / условия:** MPC OS >= 3.10.1; включить Preferences → Enhancements (Beta) → Enable Enhancements и External Plugin Support.
-- **Совместимость:** SDK явно перечисляет MPC One и One+ в ARM32 group, но не называет MPC One G2. G2 — hardware verification required.
-- **Лицензия:** MIT; LICENSE подтверждён. SDK не содержит Steinberg VST SDK. Отдельно проверять лицензии переносимого DSP-кода, content и assets.
-- **Риск:** plugin загружается внутри процесса MPC; баг может freeze/restart устройство, сторонние плагины не поддерживаются inMusic.
 
 ## Полезное
 

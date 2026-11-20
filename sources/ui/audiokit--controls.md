@@ -1,20 +1,24 @@
+---
+id: "source-ui-audiokit-controls"
+title: "AudioKit Controls"
+url: "https://github.com/AudioKit/Controls"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "c90529a8da10ea0cdaef9526faae83ac8e31e51a"
+commit: "c90529a8da10ea0cdaef9526faae83ac8e31e51a"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки."
+reuse: "A"
+devices: []
+topics: ["ui","apple-native"]
+monitor: [{"id":"github:audiokit/controls","name":"GitHub: AudioKit/Controls","kind":"github","repo":"AudioKit/Controls","files":["README.md","CHANGELOG.md","LICENSE"],"order":43}]
+software: [{"group":"desktop-ui","order":7,"name":"AudioKit Controls","role_ru":"knobs, sliders, pads","role_en":"knobs, sliders, pads","platform_ru":"SwiftUI / Apple","platform_en":"SwiftUI / Apple","reuse":"A"}]
+---
 # AudioKit Controls
-
-- **URL:** https://github.com/AudioKit/Controls
-- **Автор / организация:** AudioKit
-- **Тип:** репозиторий / первичная документация
-- **Раздел и теги:** UI музыкального ПО, Apple native
-- **Задача:** оценить стек или паттерны интерфейса для музыкального продукта.
-- **Краткое содержание:** Generic SwiftUI-style knobs, sliders and XY pads; useful for examining gesture geometries. Карточка фиксирует назначение источника, а не рекомендацию для конкретного продукта.
-- **Статус знаний:** по документации
-- **Доступность:** публичный GitHub-репозиторий
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README в default branch через GitHub; код не запускался.
-- **Версия / tag / commit:** c90529a8da10ea0cdaef9526faae83ac8e31e51a
-- **Лицензия / условия:** смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки.
-- **Язык / платформы / зависимости:** см. README и документацию проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [выбор стека](../../docs/ui/stack-selection.md)
 
 ## Полезные детали
 

@@ -1,20 +1,24 @@
+---
+id: "source-ui-ocornut-imgui"
+title: "Dear ImGui"
+url: "https://github.com/ocornut/imgui"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "не зафиксирован"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки."
+reuse: "A"
+devices: []
+topics: ["ui","immediate-mode","debug"]
+monitor: [{"id":"github:ocornut/imgui","name":"GitHub: ocornut/imgui","kind":"github","repo":"ocornut/imgui","files":["README.md","CHANGELOG.md","LICENSE"],"order":45}]
+software: [{"group":"desktop-ui","order":11,"name":"Dear ImGui","role_ru":"immediate-mode engineering UI","role_en":"immediate-mode engineering UI","platform_ru":"C++ desktop/tools","platform_en":"C++ desktop/tools","reuse":"A"}]
+---
 # Dear ImGui
-
-- **URL:** https://github.com/ocornut/imgui
-- **Автор / организация:** ocornut
-- **Тип:** репозиторий / первичная документация
-- **Раздел и теги:** UI музыкального ПО, Immediate mode / debug
-- **Задача:** оценить стек или паттерны интерфейса для музыкального продукта.
-- **Краткое содержание:** Immediate-mode C++ GUI toolkit. Treat as a tool/debug/prototyping option unless end-user UX is separately designed. Карточка фиксирует назначение источника, а не рекомендацию для конкретного продукта.
-- **Статус знаний:** по документации
-- **Доступность:** публичный GitHub-репозиторий
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README в default branch через GitHub; код не запускался.
-- **Версия / tag / commit:** не зафиксирован
-- **Лицензия / условия:** смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки.
-- **Язык / платформы / зависимости:** см. README и документацию проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [выбор стека](../../docs/ui/stack-selection.md)
 
 ## Полезные детали
 

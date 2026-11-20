@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-reddit-tortos-cold-boot"
+title: "Improved Brick Cold Boot Times / TortOS"
+url: "https://www.reddit.com/r/trimui/comments/1x54vs6/improved_brick_cold_boot_times/"
+source_type: "community-report"
+source_status: "active"
+evidence: "community"
+verification: "external-report"
+checked: "2026-11-18"
+version: "публикация 2026-10; проверено по предоставленному исследованию 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "пользовательский отчёт; код и package licences проверять в repositories"
+reuse: "?"
+devices: ["trimui-brick"]
+topics: ["platforms","trimui-brick","buildroot","boot","sdl2","alsa","community-evidence"]
+monitor: [{"id":"http:https://www.reddit.com/r/trimui/comments/1x54vs6/improved_brick_cold_boot_times/","name":"Reddit: TortOS improved Brick cold boot times","kind":"http","url":"https://www.reddit.com/r/trimui/comments/1x54vs6/improved_brick_cold_boot_times/","order":104}]
+software: []
+---
 # Improved Brick Cold Boot Times / TortOS
-
-- **URL:** https://www.reddit.com/r/trimui/comments/1x54vs6/improved_brick_cold_boot_times/
-- **Автор / организация:** TortOS developer
-- **Тип:** обсуждение разработчика
-- **Раздел и теги:** TrimUI Brick, Buildroot, boot, SDL2, ALSA
-- **Задача:** Зафиксировать системный путь разработки ниже уровня приложений.
-- **Краткое содержание:** Материал описывает Buildroot environment с BusyBox, ALSA, SDL2, FFmpeg и SQLite и работу над PowerVR backend/cold boot.
-- **Статус знаний:** внешний отчёт
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** публикация 2026-10; проверено по предоставленному исследованию 2026-11-18
-- **Лицензия / условия:** пользовательский отчёт; код и package licences проверять в repositories
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

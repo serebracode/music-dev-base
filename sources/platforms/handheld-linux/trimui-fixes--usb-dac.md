@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-trimui-fixes-usb-dac"
+title: "trimui-fixes: NextUI USB DAC routing"
+url: "https://github.com/jaezdev/trimui-fixes"
+source_type: "repository"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "commit fa01c71ce99f26c0a861bd45ce76fc216b742bd9"
+commit: "fa01c71ce99f26c0a861bd45ce76fc216b742bd9"
+license: "NOASSERTION"
+license_status: "missing"
+license_notes: "LICENSE в корне не найден 2026-11-18; не копировать реализацию без разрешения"
+reuse: "D"
+devices: ["trimui-brick"]
+topics: ["platforms","trimui-brick","nextui","alsa","sdl","usb-dac"]
+monitor: [{"id":"github:jaezdev/trimui-fixes","name":"GitHub: jaezdev/trimui-fixes","kind":"github","repo":"jaezdev/trimui-fixes","files":["README.md","CHANGELOG.md","LICENSE"],"order":90}]
+software: [{"group":"handheld","order":91,"name":"trimui-fixes","role_ru":"USB audio routing scripts","role_en":"USB audio routing scripts","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"D"}]
+---
 # trimui-fixes: NextUI USB DAC routing
-
-- **URL:** https://github.com/jaezdev/trimui-fixes
-- **Автор / организация:** jaezdev
-- **Тип:** репозиторий / workaround
-- **Раздел и теги:** TrimUI Brick, NextUI, ALSA, SDL, USB DAC
-- **Задача:** Изучить явный выбор USB playback device.
-- **Краткое содержание:** На единственном commit fa01c71ce99f26c0a861bd45ce76fc216b742bd9 автор сообщает, что bundled libasound игнорирует asoundrc/asound.conf, и выбирает USB card через AUDIODEV. Hotplug требует restart.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** commit fa01c71ce99f26c0a861bd45ce76fc216b742bd9
-- **Лицензия / условия:** LICENSE в корне не найден 2026-11-18; не копировать реализацию без разрешения
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

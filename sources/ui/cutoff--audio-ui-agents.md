@@ -1,20 +1,24 @@
+---
+id: "source-ui-cutoff-audio-ui-agents"
+title: "audio/ui Agent Skill documentation"
+url: "https://www.audio-ui.dev/docs/agents"
+source_type: "documentation"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-18"
+version: "страница без pinned version; repository commit 76526fb40e387884934c4c928f997fca92393451"
+commit: "76526fb40e387884934c4c928f997fca92393451"
+license: "MIT"
+license_status: "unknown"
+license_notes: "MIT в upstream repository; dependencies/assets проверять отдельно."
+reuse: "A"
+devices: []
+topics: ["ui","software-development","web-audio","agent-skills"]
+monitor: [{"id":"http:https://www.audio-ui.dev/docs/agents","name":"audio/ui Agent Skill documentation","kind":"http","url":"https://www.audio-ui.dev/docs/agents","order":53}]
+software: []
+---
 # audio/ui Agent Skill documentation
-
-- **URL:** https://www.audio-ui.dev/docs/agents
-- **Автор / организация:** Ouest Labs / audio/ui
-- **Тип:** документация для coding agents
-- **Раздел и теги:** UI музыкального ПО, software development, Web Audio, agent skills
-- **Задача:** проверить публичное описание навыков для создания audio UI.
-- **Краткое содержание:** Страница описывает component choice, Web Audio/live data, design и framework-free core. Устойчивые принципы: parameter ramping, audio-clock scheduling, отсутствие React render на каждый frame и keyboard/accessibility checks.
-- **Статус знаний:** по документации с выявленным расхождением
-- **Доступность:** публичная документация
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** страница сравнена с repository commit 76526fb40e387884934c4c928f997fca92393451; skills не устанавливались и команды не запускались.
-- **Версия / tag / commit:** страница без pinned version; repository commit 76526fb40e387884934c4c928f997fca92393451
-- **Лицензия / условия:** MIT в upstream repository; dependencies/assets проверять отдельно.
-- **Язык / платформы / зависимости:** web, React и Web Audio; конкретные requirements — в pinned SKILL.md.
-- **Устройство / прошивка / транспорт:** не применимо без адаптации
-- **Связанные записи:** [каталог skills](../agent-skills/README.md), [практическая карта](../../docs/agent-skills/README.md)
 
 ## Выявленное расхождение
 

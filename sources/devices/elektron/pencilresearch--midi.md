@@ -1,20 +1,24 @@
+---
+id: "source-devices-elektron-pencilresearch-midi"
+title: "pencilresearch/midi"
+url: "https://github.com/pencilresearch/midi"
+source_type: "repository"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "commit 215c64e8d3b33e0b248f62f75531b409a002ea2f"
+commit: "215c64e8d3b33e0b248f62f75531b409a002ea2f"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "LICENSE не подтверждён; данные reference only до проверки условий"
+reuse: "?"
+devices: ["digitone-ii"]
+topics: ["devices","midi","cc","nrpn","digitone-ii","parameter-mapping"]
+monitor: [{"id":"github:pencilresearch/midi","name":"GitHub: pencilresearch/midi","kind":"github","repo":"pencilresearch/midi","files":["README.md","LICENSE","Elektron/Digitone II.csv"],"order":139}]
+software: [{"group":"elektron","order":38,"name":"Pencil Research MIDI map","role_ru":"CC/NRPN data/tooling","role_en":"CC/NRPN data/tooling","platform_ru":"Digitone II / MIDI","platform_en":"Digitone II / MIDI","reuse":"?"}]
+---
 # pencilresearch/midi
-
-- **URL:** https://github.com/pencilresearch/midi
-- **Автор / организация:** Pencil Research
-- **Тип:** репозиторий данных
-- **Раздел и теги:** MIDI, CC, NRPN, Digitone II, parameter mapping
-- **Задача:** Использовать таблицу Digitone II как проверяемую гипотезу mapping для контроллеров и редакторов.
-- **Краткое содержание:** Репозиторий собирает унифицированные CSV-таблицы MIDI-параметров устройств. Файл Elektron/Digitone II.csv содержит группы, display ranges, CC/NRPN и scale metadata.
-- **Статус знаний:** по документации
-- **Доступность:** доступен
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Открыт текущий CSV и repository metadata; значения не сверялись с устройством или официальным manual.
-- **Версия / tag / commit:** commit 215c64e8d3b33e0b248f62f75531b409a002ea2f
-- **Лицензия / условия:** LICENSE не подтверждён; данные reference only до проверки условий
-- **Язык / платформы / зависимости:** CSV; любое ПО с явным parser/schema
-- **Устройство / прошивка / транспорт:** Digitone II; firmware coverage не указана; MIDI CC/NRPN
-- **Связанные записи:** [digi-roll](zooloo303--digi-roll.md), [MIDI specifications](../../midi-sysex/midi-specs.md)
 
 ## Полезные детали
 

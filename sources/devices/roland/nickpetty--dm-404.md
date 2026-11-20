@@ -1,13 +1,24 @@
+---
+id: "source-devices-roland-nickpetty-dm-404"
+title: "nickpetty/dm-404"
+url: "https://github.com/nickpetty/dm-404"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "README называет Roland System Program 5.52; firmware не включён, пользователь предоставляет свою копию."
+commit: null
+license: "LicenseRef-Mixed"
+license_status: "mixed"
+license_notes: "части имеют разные лицензии (GPL/AGPL/MIT/LGPL); проверять LICENSES перед любым повторным использованием."
+reuse: "?"
+devices: ["sp-404mkii"]
+topics: ["devices","roland","sp-404mkii","qemu","firmware-research","emulator","vst3"]
+monitor: [{"id":"github:nickpetty/dm-404","name":"GitHub: nickpetty/dm-404","kind":"github","repo":"nickpetty/dm-404","files":["README.md","CHANGELOG.md","LICENSE"],"order":35}]
+software: [{"group":"roland","order":51,"name":"dm-404","role_ru":"firmware emulator and VST3 link","role_en":"firmware emulator and VST3 link","platform_ru":"QEMU, desktop, DAW","platform_en":"QEMU, desktop, DAW","reuse":"?"}]
+---
 # nickpetty/dm-404
-
-- **URL:** https://github.com/nickpetty/dm-404
-- **Автор / организация:** nickpetty
-- **Тип:** эмулятор SP-404MKII firmware в QEMU и VST3 link layer.
-- **Раздел и теги:** devices/roland; SP-404MKII, QEMU, firmware research, emulator, VST3.
-- **Статус знаний:** исследовательская среда, не официальный Roland продукт.
-- **Дата и способ проверки:** 2026-11-17; прочитан README.md, blob `6f6269cedeee3e7c49c44f3a9fcec39c6077eff5`; не запускался.
-- **Firmware:** README называет Roland System Program 5.52; firmware не включён, пользователь предоставляет свою копию.
-- **Лицензия / условия:** части имеют разные лицензии (GPL/AGPL/MIT/LGPL); проверять LICENSES перед любым повторным использованием.
 
 ## Полезное
 

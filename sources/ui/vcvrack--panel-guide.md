@@ -1,20 +1,24 @@
+---
+id: "source-ui-vcvrack-panel-guide"
+title: "VCV Rack Module Panel Guide"
+url: "https://vcvrack.com/manual/Panel"
+source_type: "documentation"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-18"
+version: "проверено 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "документация VCV; graphics и code terms смотреть отдельно"
+reuse: "?"
+devices: []
+topics: ["ui","panel-svg","component-layer","layout","helper-py"]
+monitor: [{"id":"http:https://vcvrack.com/manual/Panel","name":"VCV Rack Panel guide","kind":"http","url":"https://vcvrack.com/manual/Panel","order":118}]
+software: []
+---
 # VCV Rack Module Panel Guide
-
-- **URL:** https://vcvrack.com/manual/Panel
-- **Автор / организация:** VCV
-- **Тип:** официальная документация
-- **Раздел и теги:** panel SVG, component layer, layout, helper.py
-- **Задача:** Зафиксировать production workflow панелей Rack.
-- **Краткое содержание:** Guide задаёт mm/HP dimensions, physical spacing, input/output distinction, text-to-path, components layer, placeholder colors и C++ generation.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** проверено 2026-11-18
-- **Лицензия / условия:** документация VCV; graphics и code terms смотреть отдельно
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

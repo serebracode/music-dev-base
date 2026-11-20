@@ -15,6 +15,8 @@
 | [Akai](devices/akai/README.md) | Документы и поддержка устройств |
 | [Handheld Linux](platforms/handheld-linux/README.md) | ARM64 Linux, аудио, portable music apps и профили устройств |
 
+[Полный машинный каталог](CATALOG.md) · [JSON для агентов](../catalog.json)
+
 Карточки содержат сведения об источнике, а не сертификат совместимости. Добавление: [инструкция](../CONTRIBUTING.md), [шаблон](../templates/source.md).
 
 [Документация устройств](../docs/devices/README.md) · [Отчёт поиска GitHub](github-research.md)

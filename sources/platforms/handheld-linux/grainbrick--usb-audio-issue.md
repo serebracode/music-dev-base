@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-grainbrick-usb-audio-issue"
+title: "GrainBrick USB-audio issue"
+url: "https://github.com/ETRNLIAM/GrainBrick/issues/16"
+source_type: "issue"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "?"
+devices: ["rg353v"]
+topics: ["platforms","handheld-linux","arm64"]
+monitor: [{"id":"http:https://github.com/ETRNLIAM/GrainBrick/issues/16","name":"GrainBrick USB-audio issue","kind":"http","url":"https://github.com/ETRNLIAM/GrainBrick/issues/16","order":70}]
+software: []
+---
 # GrainBrick USB-audio issue
-
-- **URL:** https://github.com/ETRNLIAM/GrainBrick/issues/16
-- **Автор / организация:** ETRNLIAM community
-- **Тип:** issue
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** Наблюдение проблем USB audio; не RG353V.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

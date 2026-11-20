@@ -1,20 +1,24 @@
+---
+id: "source-ui-vcvrack-license"
+title: "VCV Rack licence map"
+url: "https://github.com/VCVRack/Rack/blob/v2/LICENSE.md"
+source_type: "source-code"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "branch v2, commit 061ccf63c1758599396ac1bb10d47345d9d34076"
+commit: "061ccf63c1758599396ac1bb10d47345d9d34076"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "см. первичный LICENSE.md"
+reuse: "C"
+devices: []
+topics: ["ui","vcv-rack","code","api","graphics","trademark"]
+monitor: []
+software: [{"group":"modular-spatial","order":19,"name":"VCV Rack","role_ru":"modular host/SDK","role_en":"modular host/SDK","platform_ru":"Windows, macOS, Linux","platform_en":"Windows, macOS, Linux","reuse":"C"}]
+---
 # VCV Rack licence map
-
-- **URL:** https://github.com/VCVRack/Rack/blob/v2/LICENSE.md
-- **Автор / организация:** VCV
-- **Тип:** лицензия
-- **Раздел и теги:** VCV Rack, code, API, graphics, trademark
-- **Задача:** Разделить условия кода, plugin API, Component Library и Core visual design.
-- **Краткое содержание:** Code GPLv3-or-later с Non-Commercial Plugin License Exception и commercial option; Component Library CC BY-NC 4.0; Core visual design CC BY-NC-ND 4.0; logo/icon и name имеют отдельные ограничения.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** branch v2, commit 061ccf63c1758599396ac1bb10d47345d9d34076
-- **Лицензия / условия:** см. первичный LICENSE.md
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

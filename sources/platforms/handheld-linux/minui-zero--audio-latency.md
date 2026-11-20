@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-minui-zero-audio-latency"
+title: "MinUI-Zero audio latency decisions"
+url: "https://github.com/Zero-Labs-CFW/MinUI-Zero/blob/main/docs/DECISIONS.md"
+source_type: "source-code"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "commit 297d3b6eeb81fc834748ad272659501b8086a610"
+commit: "297d3b6eeb81fc834748ad272659501b8086a610"
+license: "NOASSERTION"
+license_status: "missing"
+license_notes: "LICENSE в корне не найден при проверке 2026-11-18"
+reuse: "B"
+devices: ["trimui-brick"]
+topics: ["platforms","trimui-brick","brick-pro","playback-latency"]
+monitor: [{"id":"github:zero-labs-cfw/minui-zero","name":"GitHub: Zero-Labs-CFW/MinUI-Zero","kind":"github","repo":"Zero-Labs-CFW/MinUI-Zero","files":["README.md","CHANGELOG.md","LICENSE","docs/DECISIONS.md"],"order":91}]
+software: [{"group":"handheld","order":72,"name":"MinUI-Zero","role_ru":"handheld OS/runtime","role_en":"handheld OS/runtime","platform_ru":"constrained handhelds","platform_en":"constrained handhelds","reuse":"B"}]
+---
 # MinUI-Zero audio latency decisions
-
-- **URL:** https://github.com/Zero-Labs-CFW/MinUI-Zero/blob/main/docs/DECISIONS.md
-- **Автор / организация:** Zero-Labs-CFW
-- **Тип:** документация / измерения
-- **Раздел и теги:** TrimUI Brick, Brick Pro, playback latency
-- **Задача:** Изучить методику оптимизации emulator playback buffers.
-- **Краткое содержание:** Документ на repository commit 297d3b6eeb81fc834748ad272659501b8086a610 описывает снижение измеренного playback path примерно с 115 до 55 мс на Brick/Brick Pro и ограничения теста.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** commit 297d3b6eeb81fc834748ad272659501b8086a610
-- **Лицензия / условия:** LICENSE в корне не найден при проверке 2026-11-18
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

@@ -1,20 +1,24 @@
+---
+id: "source-devices-elektron-xrcstrecords-syxgrid-digitone-ii"
+title: "xrcstrecords/syxgrid-digitone-ii"
+url: "https://github.com/xrcstrecords/syxgrid-digitone-ii"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "зафиксирован blob README, не commit всего проекта; проверить release перед использованием"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; читать LICENSE и условия зависимостей в исходном репозитории"
+reuse: "?"
+devices: ["digitone-ii"]
+topics: ["devices","elektron","development","protocols","tools"]
+monitor: [{"id":"github:xrcstrecords/syxgrid-digitone-ii","name":"GitHub: xrcstrecords/syxgrid-digitone-ii","kind":"github","repo":"xrcstrecords/syxgrid-digitone-ii","files":["README.md","CHANGELOG.md","LICENSE"],"order":13}]
+software: [{"group":"elektron","order":34,"name":"SyxGrid Digitone II","role_ru":"project/preset/pattern editor","role_en":"project/preset/pattern editor","platform_ru":"Web MIDI / Digitone II","platform_en":"Web MIDI / Digitone II","reuse":"?"}]
+---
 # xrcstrecords/syxgrid-digitone-ii
-
-- **URL:** https://github.com/xrcstrecords/syxgrid-digitone-ii
-- **Автор / организация:** xrcstrecords
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/elektron; development, protocols, tools
-- **Задача:** Проекты .dn2prj/.syx, Web MIDI, presets/kits/patterns; автор заявляет OS 1.10E/1.11/1.12.
-- **Краткое содержание:** Проекты .dn2prj/.syx, Web MIDI, presets/kits/patterns; автор заявляет OS 1.10E/1.11/1.12.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA 4e318c03daf26bfacafe0418a6ea7675ddcead1c. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** Digitone II явно указан
-- **Связанные записи:** [раздел](README.md)
 
 ## Полезные детали
 

@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-ifixit-rg353v-board"
+title: "iFixit RG353V circuit-board replacement"
+url: "https://www.ifixit.com/Guide/Anbernic+RG353V+Circuit+Board+Replacement/177389"
+source_type: "documentation"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-17"
+version: "не применимо или живая страница"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не копировать фото, текст или code без отдельной проверки прав; для Reddit-фото права на републикацию не установлены."
+reuse: "?"
+devices: ["rg353v"]
+topics: ["platforms","handheld-linux","rg353v","microphone","pcb","alsa"]
+monitor: [{"id":"http:https://www.ifixit.com/Guide/Anbernic+RG353V+Circuit+Board+Replacement/177389","name":"iFixit RG353V circuit-board replacement","kind":"http","url":"https://www.ifixit.com/Guide/Anbernic+RG353V+Circuit+Board+Replacement/177389","order":81}]
+software: []
+---
 # iFixit RG353V circuit-board replacement
-
-- **URL:** https://www.ifixit.com/Guide/Anbernic+RG353V+Circuit+Board+Replacement/177389
-- **Автор / организация:** iFixit contributors
-- **Тип:** ремонтная инструкция
-- **Раздел и теги:** handheld Linux, RG353V, microphone, PCB, ALSA
-- **Задача:** уточнить наличие, маршрут и фактическую работу built-in microphone RG353V.
-- **Краткое содержание:** Компоновка PCB и порядок извлечения; не трассировка акустического порта.
-- **Статус знаний:** по документации / пользовательскому материалу
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник прочитан; фото, код и hardware самостоятельно не запускались/не измерялись.
-- **Версия / tag / commit:** не применимо или живая страница
-- **Лицензия / условия:** не копировать фото, текст или code без отдельной проверки прав; для Reddit-фото права на републикацию не установлены.
-- **Язык / платформы / зависимости:** RG353V; конкретная OS только если прямо указана.
-- **Устройство / прошивка / транспорт:** см. краткое содержание; не обобщать на RG353VS или другие images.
-- **Связанные записи:** [hardware forensics](../../../docs/platforms/handheld-linux/hardware-forensics.md), [MIC-RG353V-001](../../../docs/platforms/handheld-linux/mic-validation.md)
 
 ## Ограничения и следующий шаг
 

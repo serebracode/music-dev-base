@@ -1,20 +1,24 @@
+---
+id: "source-ui-vcv-library-sp4t"
+title: "VCV Library: Nun4tak SP4T"
+url: "https://library.vcvrack.com/Nun4tak-SP4T"
+source_type: "web-page"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-18"
+version: "2.0.4, проверено 2026-11-18"
+commit: null
+license: "GPL-3.0-only"
+license_status: "unknown"
+license_notes: "GPL-3.0-only для plugin по записи; VCV platform/assets имеют отдельные terms"
+reuse: "B"
+devices: []
+topics: ["ui","vcv-rack","module-catalog","release"]
+monitor: [{"id":"http:https://library.vcvrack.com/Nun4tak-SP4T","name":"VCV Library: Nun4tak SP4T","kind":"http","url":"https://library.vcvrack.com/Nun4tak-SP4T","order":115}]
+software: []
+---
 # VCV Library: Nun4tak SP4T
-
-- **URL:** https://library.vcvrack.com/Nun4tak-SP4T
-- **Автор / организация:** VCV / Nun4tak
-- **Тип:** официальная библиотечная запись
-- **Раздел и теги:** VCV Rack, module catalog, release
-- **Задача:** Проверять опубликованную version/module list и library availability.
-- **Краткое содержание:** Страница перечисляет 13 modules, version 2.0.4, author, manual/source/changelog и GPL-3.0-only.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** 2.0.4, проверено 2026-11-18
-- **Лицензия / условия:** GPL-3.0-only для plugin по записи; VCV platform/assets имеют отдельные terms
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

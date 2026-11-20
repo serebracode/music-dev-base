@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-trackwerk-readme"
+title: "TrackWerk README"
+url: "https://github.com/kidbee85-beep/TrackWerk/blob/main/README.md"
+source_type: "source-code"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "B"
+devices: []
+topics: ["platforms","handheld-linux","arm64"]
+monitor: [{"id":"github:kidbee85-beep/trackwerk","name":"GitHub: kidbee85-beep/TrackWerk","kind":"github","repo":"kidbee85-beep/TrackWerk","files":["README.md","CHANGELOG.md","LICENSE"],"order":62}]
+software: [{"group":"handheld","order":82,"name":"TrackWerk","role_ru":"multitrack workstation","role_en":"multitrack workstation","platform_ru":"KNULLI/Android targets","platform_en":"KNULLI/Android targets","reuse":"B"}]
+---
 # TrackWerk README
-
-- **URL:** https://github.com/kidbee85-beep/TrackWerk/blob/main/README.md
-- **Автор / организация:** Kid Bunka
-- **Тип:** README
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** 8-track workflow и заявленные targets; GPL-3.0-or-later.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

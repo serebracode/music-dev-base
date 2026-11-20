@@ -1,19 +1,24 @@
+---
+id: "source-devices-elektron-angellinares-dn2-firmware-explore-site"
+title: "Digitone II Mods browser tools"
+url: "https://angellinares.github.io/dn2_firmware_explore/"
+source_type: "web-page"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-19"
+version: "repository commit 0394bbd627e40c8beb6a39e2ff368dad81d9afc0"
+commit: "0394bbd627e40c8beb6a39e2ff368dad81d9afc0"
+license: "AGPL-3.0-or-later"
+license_status: "unknown"
+license_notes: "AGPL-3.0-or-later; пользователь самостоятельно предоставляет Elektron OS image"
+reuse: "B"
+devices: ["digitone-ii"]
+topics: ["devices","digitone-ii","browser-firmware-tooling","mod-composer","glyph-editor"]
+monitor: [{"id":"http:https://angellinares.github.io/dn2_firmware_explore/","name":"Digitone II Mods browser tools","kind":"http","url":"https://angellinares.github.io/dn2_firmware_explore/","order":125}]
+software: [{"group":"elektron","order":25,"name":"Digitone II Mods browser tools","role_ru":"local firmware utilities","role_en":"local firmware utilities","platform_ru":"browser","platform_en":"browser","reuse":"B"}]
+---
 # Digitone II Mods browser tools
-
-- **URL:** https://angellinares.github.io/dn2_firmware_explore/
-- **Автор / организация:** angellinares/dn2_firmware_explore
-- **Тип:** static browser patcher and design tools
-- **Раздел и теги:** Digitone II, browser firmware tooling, Mod Composer, glyph editor
-- **Задача:** создавать guarded modified images локально в browser и визуализировать firmware UI assets.
-- **Краткое содержание:** Mod Composer, Firmware Check, LFO Shape Bench, Glyph Editor, Glyph Animator и страницы отдельных mods.
-- **Статус знаний:** source-backed; сайт не открылся через текущий web reader
-- **Доступность:** GitHub Pages URL; source `site/index.html` проверен 2026-11-19
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** прочитан source сайта на upstream commit; browser UI и file processing не запускались.
-- **Версия / commit:** repository commit `0394bbd627e40c8beb6a39e2ff368dad81d9afc0`
-- **Лицензия / условия:** AGPL-3.0-or-later; пользователь самостоятельно предоставляет Elektron OS image
-- **Устройство / прошивка / транспорт:** Digitone II OS 1.11; сайт создаёт файл, но не отправляет его на устройство
-- **Связанные записи:** [repository](angellinares--dn2-firmware-explore.md), [техническая карта](../../../docs/devices/digitone-ii/firmware-development.md)
 
 ## Безопасная архитектура
 

@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-m8tape-repo"
+title: "M8Tape"
+url: "https://github.com/romainguerif/M8Tape"
+source_type: "repository"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "commit 1b9a0749f2826bad3c465ef5943880bb20a32354"
+commit: "1b9a0749f2826bad3c465ef5943880bb20a32354"
+license: "NOASSERTION"
+license_status: "missing"
+license_notes: "LICENSE в корне не найден 2026-11-18"
+reuse: "D"
+devices: ["trimui-brick"]
+topics: ["platforms","trimui-brick","usb-audio","multichannel-recording"]
+monitor: [{"id":"github:romainguerif/m8tape","name":"GitHub: romainguerif/M8Tape","kind":"github","repo":"romainguerif/M8Tape","files":["README.md","CHANGELOG.md","LICENSE"],"order":89}]
+software: [{"group":"handheld","order":86,"name":"M8Tape","role_ru":"multichannel recorder","role_en":"multichannel recorder","platform_ru":"handheld Linux","platform_en":"handheld Linux","reuse":"D"}]
+---
 # M8Tape
-
-- **URL:** https://github.com/romainguerif/M8Tape
-- **Автор / организация:** Romain Guerif
-- **Тип:** репозиторий / recorder prototype
-- **Раздел и теги:** TrimUI Brick, USB Audio, multichannel recording
-- **Задача:** Изучить 24-channel USB capture, storage pipeline и device detection.
-- **Краткое содержание:** README на commit 1b9a0749f2826bad3c465ef5943880bb20a32354 описывает 24ch S24_3LE/44.1 kHz capture, splitting, USB tuning и RAM fallback. Автор прямо пишет, что реальный arecord capture на Brick ещё не подтверждён.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** commit 1b9a0749f2826bad3c465ef5943880bb20a32354
-- **Лицензия / условия:** LICENSE в корне не найден 2026-11-18
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

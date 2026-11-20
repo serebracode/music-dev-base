@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-choochootracker-manual"
+title: "ChooChooTracker manual"
+url: "https://github.com/paiheulevrai/Choochootracker/blob/main/docs/USER_MANUAL.md"
+source_type: "source-code"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "?"
+devices: ["rg353v"]
+topics: ["platforms","handheld-linux","arm64"]
+monitor: []
+software: [{"group":"handheld","order":80,"name":"ChooChooTracker","role_ru":"tracker/sampler/recorder","role_en":"tracker/sampler/recorder","platform_ru":"handheld Linux / SDL","platform_en":"handheld Linux / SDL","reuse":"?"}]
+---
 # ChooChooTracker manual
-
-- **URL:** https://github.com/paiheulevrai/Choochootracker/blob/main/docs/USER_MANUAL.md
-- **Автор / организация:** paiheulevrai
-- **Тип:** руководство
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** Выбор input, ARM и запись WAV в alpha-приложении; не RG353V mic test.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

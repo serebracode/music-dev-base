@@ -1,20 +1,24 @@
+---
+id: "source-research-audio-smalley-1997-spectromorphology"
+title: "Smalley — Spectromorphology: explaining sound-shapes"
+url: "https://www.yorku.ca/vannort/smalley-spectromorphology.pdf"
+source_type: "paper"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "Organised Sound 2(2), 1997"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "авторские права; хранить ссылку и собственное резюме"
+reuse: "?"
+devices: []
+topics: ["research-audio","research","spectromorphology","sound-description","electroacoustic-music"]
+monitor: [{"id":"http:https://www.yorku.ca/vannort/smalley-spectromorphology.pdf","name":"Research: Smalley spectromorphology","kind":"http","url":"https://www.yorku.ca/vannort/smalley-spectromorphology.pdf","order":131}]
+software: []
+---
 # Smalley — Spectromorphology: explaining sound-shapes
-
-- **URL:** https://www.yorku.ca/vannort/smalley-spectromorphology.pdf
-- **Автор / организация:** Denis Smalley
-- **Тип:** научная статья
-- **Раздел и теги:** research, spectromorphology, sound description, electroacoustic music
-- **Задача:** Дать язык для описания временной формы, спектрального поведения и движения звука.
-- **Краткое содержание:** Смалли предлагает перцептивный описательный аппарат для электроакустических звуков, где источник не всегда узнаваем. Для базы это дополнение к числовым дескрипторам: форма onset–continuant–termination, движение, плотность и спектральная занятость.
-- **Статус знаний:** по документации
-- **Доступность:** доступен
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Открыт PDF на 20 страниц; подтверждены автор, название и назначение spectromorphology как описательного, а не композиционного метода.
-- **Версия / tag / commit:** Organised Sound 2(2), 1997
-- **Лицензия / условия:** авторские права; хранить ссылку и собственное резюме
-- **Язык / платформы / зависимости:** английский; не применимо
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [карта исследования](../../docs/research/README.md)
 
 ## Полезные детали
 

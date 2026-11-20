@@ -1,20 +1,24 @@
+---
+id: "source-agent-skills-audio-ui-repository"
+title: "audio/ui repository"
+url: "https://github.com/ouestlabs/audio-ui"
+source_type: "skill"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "commit 76526fb40e387884934c4c928f997fca92393451"
+commit: "76526fb40e387884934c4c928f997fca92393451"
+license: "MIT"
+license_status: "unknown"
+license_notes: "MIT; зависимости, fonts, examples и отдельные assets проверять отдельно."
+reuse: "A"
+devices: []
+topics: ["agent-skills","react","web-audio","audio-controls","skills"]
+monitor: [{"id":"github:ouestlabs/audio-ui","name":"GitHub: ouestlabs/audio-ui","kind":"github","repo":"ouestlabs/audio-ui","files":["README.md","AGENTS.md","LICENSE","skills/audio-ui/SKILL.md","skills/web-audio/SKILL.md","skills/design/SKILL.md",".claude/skills/add-registry-item/SKILL.md",".claude/skills/change-primitive/SKILL.md",".claude/skills/film-component/SKILL.md"],"order":64}]
+software: []
+---
 # audio/ui repository
-
-- **URL:** https://github.com/ouestlabs/audio-ui
-- **Автор / организация:** Ouest Labs
-- **Тип:** AI agent skill / первичный источник
-- **Раздел и теги:** React, Web Audio, audio controls, skills
-- **Задача:** сохранить проверяемую инструкцию агента для разработки ПО или интерфейса.
-- **Краткое содержание:** Текущий upstream audio/ui: accessible composable controls, registry, engine modules и пользовательские agent skills.
-- **Статус знаний:** по первичному SKILL.md
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** прочитан исходный SKILL.md; команды не выполнялись, skill не устанавливался.
-- **Версия / tag / commit:** commit 76526fb40e387884934c4c928f997fca92393451
-- **Лицензия / условия:** MIT; зависимости, fonts, examples и отдельные assets проверять отдельно.
-- **Язык / платформы / зависимости:** сверять в pinned source и целевом проекте
-- **Устройство / прошивка / транспорт:** не доказывает совместимость с устройством; требуется отдельный тест
-- **Связанные записи:** [каталог skills](README.md), [практическая карта](../../docs/agent-skills/README.md)
 
 ## Полезные детали
 

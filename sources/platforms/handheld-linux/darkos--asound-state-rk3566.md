@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-darkos-asound-state-rk3566"
+title: "dArkOS ALSA state RK3566"
+url: "https://github.com/christianhaitian/dArkOS/blob/master/audio/asound.state.rk3566"
+source_type: "source-code"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "?"
+devices: []
+topics: ["platforms","handheld-linux","arm64"]
+monitor: [{"id":"github:christianhaitian/darkos","name":"GitHub: christianhaitian/dArkOS","kind":"github","repo":"christianhaitian/dArkOS","files":["README.md","CHANGELOG.md","LICENSE"],"order":55}]
+software: []
+---
 # dArkOS ALSA state RK3566
-
-- **URL:** https://github.com/christianhaitian/dArkOS/blob/master/audio/asound.state.rk3566
-- **Автор / организация:** christianhaitian
-- **Тип:** конфигурация ALSA
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** Исходное значение Capture MIC Path = MIC OFF; не состояние установленного устройства.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

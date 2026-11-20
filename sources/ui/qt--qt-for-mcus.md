@@ -1,20 +1,24 @@
+---
+id: "source-ui-qt-qt-for-mcus"
+title: "Qt for MCUs"
+url: "https://doc.qt.io/QtForMCUs-2.12/"
+source_type: "web-page"
+source_status: "unknown"
+evidence: "official"
+verification: "documented"
+checked: "2026-11-17"
+version: "документация 2.12, по URL"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "коммерческие и evaluation условия описывает Qt; перед продуктом обязательна отдельная проверка."
+reuse: "C"
+devices: []
+topics: ["ui","embedded-firmware","mcu"]
+monitor: [{"id":"http:https://doc.qt.io/QtForMCUs-2.12/","name":"Qt for MCUs 2.12 documentation","kind":"http","url":"https://doc.qt.io/QtForMCUs-2.12/","order":50}]
+software: [{"group":"desktop-ui","order":14,"name":"Qt for MCUs","role_ru":"firmware UI framework","role_en":"firmware UI framework","platform_ru":"MCU / embedded display","platform_en":"MCU / embedded display","reuse":"C"}]
+---
 # Qt for MCUs
-
-- **URL:** https://doc.qt.io/QtForMCUs-2.12/
-- **Автор / организация:** Qt Group
-- **Тип:** официальная документация
-- **Раздел и теги:** UI музыкального ПО, embedded firmware, MCU
-- **Задача:** оценить Qt-стек для экранов устройств с ограниченными ресурсами.
-- **Краткое содержание:** Qt for MCUs — отдельная embedded-линейка Qt для создания интерфейсов на микроконтроллерах. В контексте музыкального прибора важны ограничения display/input/памяти, рендеринг текста и модель лицензирования.
-- **Статус знаний:** по документации
-- **Доступность:** публичная документация
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** официальный documentation URL добавлен как первоисточник; интеграция не проверялась.
-- **Версия / tag / commit:** документация 2.12, по URL
-- **Лицензия / условия:** коммерческие и evaluation условия описывает Qt; перед продуктом обязательна отдельная проверка.
-- **Язык / платформы / зависимости:** Qt/QML/C++; конкретные MCU и toolchain — по официальной матрице.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [firmware-паттерны](../../docs/ui/firmware-patterns.md)
 
 ## Полезные детали
 

@@ -1,20 +1,24 @@
+---
+id: "source-ui-webaudiomodules-api"
+title: "Web Audio Modules API"
+url: "https://github.com/webaudiomodules/api"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "8de14605d531ec94d3c0f0ae1df4838417608a92"
+commit: "8de14605d531ec94d3c0f0ae1df4838417608a92"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки."
+reuse: "?"
+devices: []
+topics: ["ui","web-plugin-api"]
+monitor: [{"id":"github:webaudiomodules/api","name":"GitHub: webaudiomodules/api","kind":"github","repo":"webaudiomodules/api","files":["README.md","CHANGELOG.md","LICENSE"],"order":49}]
+software: [{"group":"desktop-ui","order":10,"name":"Web Audio Modules API","role_ru":"browser plug-in API","role_en":"browser plug-in API","platform_ru":"Web Audio","platform_en":"Web Audio","reuse":"?"}]
+---
 # Web Audio Modules API
-
-- **URL:** https://github.com/webaudiomodules/api
-- **Автор / организация:** webaudiomodules
-- **Тип:** репозиторий / первичная документация
-- **Раздел и теги:** UI музыкального ПО, Web plugin API
-- **Задача:** оценить стек или паттерны интерфейса для музыкального продукта.
-- **Краткое содержание:** TypeScript/JavaScript API definitions for modular web audio plugins and compatible hosts. Карточка фиксирует назначение источника, а не рекомендацию для конкретного продукта.
-- **Статус знаний:** по документации
-- **Доступность:** публичный GitHub-репозиторий
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README в default branch через GitHub; код не запускался.
-- **Версия / tag / commit:** 8de14605d531ec94d3c0f0ae1df4838417608a92
-- **Лицензия / условия:** смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки.
-- **Язык / платформы / зависимости:** см. README и документацию проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [выбор стека](../../docs/ui/stack-selection.md)
 
 ## Полезные детали
 

@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "music-dev-base source card",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "url",
+    "source_type",
+    "source_status",
+    "evidence",
+    "verification",
+    "checked",
+    "license",
+    "license_status",
+    "license_notes",
+    "reuse",
+    "devices",
+    "topics",
+    "monitor",
+    "software"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "source_type": {
+      "enum": [
+        "repository",
+        "documentation",
+        "issue",
+        "community-report",
+        "paper",
+        "dataset",
+        "release",
+        "web-page",
+        "source-code",
+        "skill",
+        "specification",
+        "internal-note"
+      ]
+    },
+    "source_status": {
+      "enum": [
+        "active",
+        "archived",
+        "unavailable",
+        "unknown"
+      ]
+    },
+    "evidence": {
+      "enum": [
+        "official",
+        "primary",
+        "community",
+        "secondary",
+        "internal"
+      ]
+    },
+    "verification": {
+      "enum": [
+        "documented",
+        "external-report",
+        "locally-verified",
+        "device-verified",
+        "hypothesis",
+        "unverified"
+      ]
+    },
+    "checked": {
+      "type": "string",
+      "format": "date"
+    },
+    "version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "commit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-fA-F]{40}$"
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "license_status": {
+      "enum": [
+        "verified",
+        "mixed",
+        "custom",
+        "missing",
+        "unknown"
+      ]
+    },
+    "license_notes": {
+      "type": "string"
+    },
+    "reuse": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "?"
+      ]
+    },
+    "devices": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "canonical": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "monitor": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "order"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "http",
+              "github"
+            ]
+          },
+          "url": {
+            "type": "string"
+          },
+          "repo": {
+            "type": "string"
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "software": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "group",
+          "order",
+          "name",
+          "role_ru",
+          "role_en",
+          "platform_ru",
+          "platform_en",
+          "reuse"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "group": {
+            "type": "string"
+          },
+          "order": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "role_ru": {
+            "type": "string"
+          },
+          "role_en": {
+            "type": "string"
+          },
+          "platform_ru": {
+            "type": "string"
+          },
+          "platform_en": {
+            "type": "string"
+          },
+          "reuse": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "?"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

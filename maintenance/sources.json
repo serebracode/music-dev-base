@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "description": "External sources monitored quarterly. Internal repository changes are already tracked by Git.",
+  "description": "Generated from source-card frontmatter. Do not edit directly.",
   "sources": [
     {
       "id": "http:https://www.elektron.se/support-downloads/digitone-ii",

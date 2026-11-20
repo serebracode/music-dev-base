@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-euclidtrack-repo"
+title: "EUCLIDTRACK"
+url: "https://github.com/boorch/euclidtrack-pak"
+source_type: "repository"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "commit e8eeb7aa79aa09c3f3162a5dc9c0425a9ed434c6"
+commit: "e8eeb7aa79aa09c3f3162a5dc9c0425a9ed434c6"
+license: "NOASSERTION"
+license_status: "missing"
+license_notes: "LICENSE в корне не найден 2026-11-18; код и assets не копировать до выяснения условий"
+reuse: "D"
+devices: ["trimui-brick"]
+topics: ["platforms","trimui-brick","ui","synthesis","sequencer"]
+monitor: [{"id":"github:boorch/euclidtrack-pak","name":"GitHub: boorch/euclidtrack-pak","kind":"github","repo":"boorch/euclidtrack-pak","files":["README.md","CHANGELOG.md","LICENSE"],"order":87}]
+software: [{"group":"handheld","order":84,"name":"EUCLIDTRACK","role_ru":"synth/sequencer/groovebox","role_en":"synth/sequencer/groovebox","platform_ru":"TrimUI Brick Pro","platform_en":"TrimUI Brick Pro","reuse":"D"}]
+---
 # EUCLIDTRACK
-
-- **URL:** https://github.com/boorch/euclidtrack-pak
-- **Автор / организация:** boorch
-- **Тип:** репозиторий / музыкальное приложение
-- **Раздел и теги:** TrimUI Brick, UI, synthesis, sequencer
-- **Задача:** Изучить button-first интерфейс сложной музыкальной рабочей станции.
-- **Краткое содержание:** README на commit e8eeb7aa79aa09c3f3162a5dc9c0425a9ed434c6 описывает четыре трека, synth/effects/modulation/scenes/macros/looper и управление кнопками; правый стик Brick Pro ускоряет изменение параметров.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** commit e8eeb7aa79aa09c3f3162a5dc9c0425a9ed434c6
-- **Лицензия / условия:** LICENSE в корне не найден 2026-11-18; код и assets не копировать до выяснения условий
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

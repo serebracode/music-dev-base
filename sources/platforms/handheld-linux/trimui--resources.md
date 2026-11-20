@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-trimui-resources"
+title: "TrimUI Brick Resources"
+url: "https://github.com/sydilaxe/Trimui-Brick-Resources"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "commit bac5585e3fc95728de7e35f4ba60a2710b687878 (проверено 2026-11-18)"
+commit: "bac5585e3fc95728de7e35f4ba60a2710b687878"
+license: "NOASSERTION"
+license_status: "missing"
+license_notes: "LICENSE в корне не найден 2026-11-18; использовать как reference, код/ассеты не переносить до выяснения условий конкретного файла."
+reuse: "D"
+devices: ["trimui-brick"]
+topics: ["platforms","handheld-linux","arm64"]
+monitor: [{"id":"github:sydilaxe/trimui-brick-resources","name":"GitHub: sydilaxe/Trimui-Brick-Resources","kind":"github","repo":"sydilaxe/Trimui-Brick-Resources","files":["README.md","CHANGELOG.md","LICENSE"],"order":65}]
+software: [{"group":"handheld","order":90,"name":"TrimUI Brick Resources / brickio","role_ru":"device integration/scripts","role_en":"device integration/scripts","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"D"}]
+---
 # TrimUI Brick Resources
-
-- **URL:** https://github.com/sydilaxe/Trimui-Brick-Resources
-- **Автор / организация:** sydilaxe
-- **Тип:** технические ресурсы
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** Техническая база для audio apps на Brick/Brick Pro и MustardOS: packaging, controls, direct audio, USB I/O, MIDI hotplug, performance logging и аппаратные функции. Это не ROCKNIX и не автоматическое доказательство работы каждого demo.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** commit bac5585e3fc95728de7e35f4ba60a2710b687878 (проверено 2026-11-18)
-- **Лицензия / условия:** LICENSE в корне не найден 2026-11-18; использовать как reference, код/ассеты не переносить до выяснения условий конкретного файла.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

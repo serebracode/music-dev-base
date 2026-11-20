@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-nextui-issue-891-midi-as-dac"
+title: "NextUI #891: MIDI-only controller misdetected as DAC"
+url: "https://github.com/LoveRetro/NextUI/issues/891"
+source_type: "issue"
+source_status: "active"
+evidence: "secondary"
+verification: "external-report"
+checked: "2026-11-18"
+version: "NextUI 20261013-0, commit 39a06de; issue проверен 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "Условия репозитория NextUI проверять отдельно; issue используется как технический отчёт"
+reuse: "?"
+devices: []
+topics: ["platforms","nextui","alsa","usb-midi","usb-audio"]
+monitor: [{"id":"github:loveretro/nextui","name":"GitHub: LoveRetro/NextUI","kind":"github","repo":"LoveRetro/NextUI","files":["README.md","CHANGELOG.md","LICENSE"],"order":93},{"id":"http:https://github.com/LoveRetro/NextUI/issues/891","name":"NextUI issue #891: MIDI-only device detected as DAC","kind":"http","url":"https://github.com/LoveRetro/NextUI/issues/891","order":96}]
+software: [{"group":"handheld","order":71,"name":"NextUI","role_ru":"handheld OS/runtime","role_en":"handheld OS/runtime","platform_ru":"TrimUI devices","platform_en":"TrimUI devices","reuse":"?"}]
+---
 # NextUI #891: MIDI-only controller misdetected as DAC
-
-- **URL:** https://github.com/LoveRetro/NextUI/issues/891
-- **Автор / организация:** LoveRetro / reporter
-- **Тип:** issue / hardware investigation
-- **Раздел и теги:** NextUI, ALSA, USB MIDI, USB Audio
-- **Задача:** Не допустить разрушения playback route при подключении MIDI-only устройства.
-- **Краткое содержание:** Issue содержит ALSA/sysfs evidence для Novation Launch Control XL 3: control и MIDI nodes есть, PCM playback/capture нет, но NextUI записывает card как default DAC.
-- **Статус знаний:** внешний технический отчёт
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** NextUI 20261013-0, commit 39a06de; issue проверен 2026-11-18
-- **Лицензия / условия:** Условия репозитория NextUI проверять отдельно; issue используется как технический отчёт
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

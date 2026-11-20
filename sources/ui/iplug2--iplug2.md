@@ -1,20 +1,24 @@
+---
+id: "source-ui-iplug2-iplug2"
+title: "iPlug2"
+url: "https://github.com/iPlug2/iPlug2"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "c5a409f0435c514e7950bf7c2b4803f001dbfc46"
+commit: "c5a409f0435c514e7950bf7c2b4803f001dbfc46"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки."
+reuse: "A"
+devices: []
+topics: ["ui","desktop","plugin"]
+monitor: [{"id":"github:iplug2/iplug2","name":"GitHub: iPlug2/iPlug2","kind":"github","repo":"iPlug2/iPlug2","files":["README.md","CHANGELOG.md","LICENSE"],"order":40}]
+software: [{"group":"desktop-ui","order":3,"name":"iPlug2","role_ru":"app/plug-in framework","role_en":"app/plug-in framework","platform_ru":"desktop, mobile, web","platform_en":"desktop, mobile, web","reuse":"A"}]
+---
 # iPlug2
-
-- **URL:** https://github.com/iPlug2/iPlug2
-- **Автор / организация:** iPlug2
-- **Тип:** репозиторий / первичная документация
-- **Раздел и теги:** UI музыкального ПО, Desktop / plugin
-- **Задача:** оценить стек или паттерны интерфейса для музыкального продукта.
-- **Краткое содержание:** C++ plugin/app framework with IGraphics; its README describes bitmap/vector controls and optional web/SwiftUI layers. Карточка фиксирует назначение источника, а не рекомендацию для конкретного продукта.
-- **Статус знаний:** по документации
-- **Доступность:** публичный GitHub-репозиторий
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README в default branch через GitHub; код не запускался.
-- **Версия / tag / commit:** c5a409f0435c514e7950bf7c2b4803f001dbfc46
-- **Лицензия / условия:** смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки.
-- **Язык / платформы / зависимости:** см. README и документацию проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [выбор стека](../../docs/ui/stack-selection.md)
 
 ## Полезные детали
 

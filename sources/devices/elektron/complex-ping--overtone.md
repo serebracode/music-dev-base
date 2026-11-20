@@ -1,20 +1,24 @@
+---
+id: "source-devices-elektron-complex-ping-overtone"
+title: "complex-ping/overtone"
+url: "https://github.com/complex-ping/overtone"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "release 1.6 (2026-11-16), commit 8e56e1b1db1f32a8a69d4a8055e0d57ea4296035"
+commit: "8e56e1b1db1f32a8a69d4a8055e0d57ea4296035"
+license: "AGPL-3.0-or-later"
+license_status: "unknown"
+license_notes: "AGPL-3.0-or-later; credits/ports проверять отдельно; firmware Elektron не распространяется"
+reuse: "B"
+devices: ["digitone-ii"]
+topics: ["devices","digitone-ii","os-1-12","machines","inserts","modulation","sequencing"]
+monitor: [{"id":"github:complex-ping/overtone","name":"GitHub: complex-ping/overtone","kind":"github","repo":"complex-ping/overtone","files":["README.md","LICENSE","index.html","patcher/patch.py","patcher/packs/index.json","patcher/packs/Overtone-1.6.json"],"order":17}]
+software: [{"group":"elektron","order":26,"name":"Overtone 1.6","role_ru":"custom firmware: synths, effects, sequencing","role_en":"custom firmware: synths, effects, sequencing","platform_ru":"Digitone II OS 1.12","platform_en":"Digitone II OS 1.12","reuse":"B"}]
+---
 # complex-ping/overtone
-
-- **URL:** https://github.com/complex-ping/overtone
-- **Автор / организация:** complex-ping
-- **Тип:** custom firmware and verified patcher
-- **Раздел и теги:** Digitone II, OS 1.12, machines, inserts, modulation, sequencing
-- **Задача:** собрать Overtone из пользовательской копии stock OS 1.12 и документировать новые musical/UI systems.
-- **Краткое содержание:** SOPHIE, MACHINEDRUM, LOOP, THRU, per-track inserts, followers, dual arps, MIDI modulation, GROOVE, slides и DSP-load UI.
-- **Статус знаний:** первичный README, release metadata, pack manifest и source
-- **Доступность:** публичный repository, проверен 2026-11-19
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** прочитаны README, LICENSE, pack index/manifest, releases и builder source; код и hardware не запускались.
-- **Версия / tag / commit:** release 1.6 (2026-11-16), commit `8e56e1b1db1f32a8a69d4a8055e0d57ea4296035`
-- **Лицензия / условия:** AGPL-3.0-or-later; credits/ports проверять отдельно; firmware Elektron не распространяется
-- **Язык / платформы / зависимости:** browser builder либо Python 3.11 patcher; Elektron Transfer для установки
-- **Устройство / прошивка / транспорт:** только Digitone II OS 1.12; USB normal install, DIN MIDI recovery
-- **Связанные записи:** [техническая карта Overtone](../../../docs/devices/digitone-ii/overtone.md), [builder](complex-ping--overtone-site.md)
 
 ## Evidence
 

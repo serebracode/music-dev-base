@@ -1,10 +1,25 @@
+---
+id: "source-agent-skills-inmusic-mpc-plugin-builder-sdk"
+title: "MPC Plugin Builder SDK — agent skills"
+url: "https://github.com/inmusic-software/mpc-plugin-builder-sdk"
+source_type: "skill"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "a5949cf6fe2cbfb95bcbe0ddf1f7ef555e71f2be."
+commit: "a5949cf6fe2cbfb95bcbe0ddf1f7ef555e71f2be"
+license: "MIT"
+license_status: "unknown"
+license_notes: "MIT."
+reuse: "A"
+devices: []
+topics: ["agent-skills"]
+canonical: "source-devices-akai-inmusic-software-mpc-plugin-builder-sdk"
+monitor: []
+software: []
+---
 # MPC Plugin Builder SDK — agent skills
-
-- **Repository:** https://github.com/inmusic-software/mpc-plugin-builder-sdk
-- **Проверенный commit:** `a5949cf6fe2cbfb95bcbe0ddf1f7ef555e71f2be`.
-- **Primary instructions:** [AGENTS.md](https://github.com/inmusic-software/mpc-plugin-builder-sdk/blob/a5949cf6fe2cbfb95bcbe0ddf1f7ef555e71f2be/AGENTS.md)
-- **Лицензия:** MIT.
-- **Проверено:** 2026-11-19; README, LICENSE, AGENTS.md и объявленный skill set.
 
 ## Навыки
 

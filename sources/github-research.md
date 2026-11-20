@@ -1,3 +1,23 @@
+---
+id: "source-github-research"
+title: "Поиск технических источников на GitHub"
+url: null
+source_type: "internal-note"
+source_status: "unknown"
+evidence: "internal"
+verification: "documented"
+checked: "2026-11-17"
+version: null
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не установлено"
+reuse: "?"
+devices: ["digitone-ii","sp-404mkii","mpc-one-g2"]
+topics: ["github-research.md"]
+monitor: []
+software: []
+---
 # Поиск технических источников на GitHub
 
 Дата: 2026-11-17. Поиск через подключённый GitHub: digitone, "Digitone II", sp404, "SP-404MKII", "SP-404MK2", "akai mpc", "MPC One G2", elektron sysex, mpc xpm xpj, mpc plugin sdk, sp404 sysex, mpc file format, digitone sysex, SP-404MKII protocol. Просмотрено до 20 результатов на запрос; это широкий стартовый поиск, не исчерпывающая индексация GitHub.

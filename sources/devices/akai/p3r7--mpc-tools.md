@@ -1,19 +1,24 @@
+---
+id: "source-devices-akai-p3r7-mpc-tools"
+title: "p3r7/mpc-tools"
+url: "https://github.com/p3r7/mpc-tools"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "см. описание; commit проекта не зафиксирован"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; смотреть исходный LICENSE"
+reuse: "?"
+devices: ["mpc-one-g2"]
+topics: ["devices","akai","formats","research"]
+monitor: [{"id":"github:p3r7/mpc-tools","name":"GitHub: p3r7/mpc-tools","kind":"github","repo":"p3r7/mpc-tools","files":["README.md","CHANGELOG.md","LICENSE"],"order":27}]
+software: [{"group":"akai","order":64,"name":"mpc-tools","role_ru":"CLI and Kaitai format tools","role_en":"CLI and Kaitai format tools","platform_ru":"MPC2000XL formats","platform_en":"MPC2000XL formats","reuse":"?"}]
+---
 # p3r7/mpc-tools
-
-- **URL:** https://github.com/p3r7/mpc-tools
-- **Автор / организация:** p3r7
-- **Тип:** репозиторий, исследование сообщества
-- **Раздел и теги:** akai, formats, research
-- **Задача и содержание:** CLI-инструменты и Kaitai-описание PGM MPC2000XL. Исторический формат, не формат MPC One G2.
-- **Статус знаний:** по README автора
-- **Доступность:** README получен
-- **Дата проверки:** 2026-11-17
-- **Способ проверки:** чтение README.md, blob SHA 410c3c6568f9953ae96f96231f584b213e8a461b; код не запускался
-- **Версия:** см. описание; commit проекта не зафиксирован
-- **Лицензия / условия:** не проверено; смотреть исходный LICENSE
-- **Язык / платформы / зависимости:** английский; зависимости не проверены
-- **Устройство / прошивка / транспорт:** совместимость с One G2 не подтверждена
-- **Связанные записи:** [каталог](README.md)
 
 ## Ограничения и следующий шаг
 

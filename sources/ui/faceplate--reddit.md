@@ -1,20 +1,24 @@
+---
+id: "source-ui-faceplate-reddit"
+title: "Faceplate announcement on Reddit"
+url: "https://www.reddit.com/r/musicprogramming/comments/1qv0mey/faceplate_a_visual_ui_designer/"
+source_type: "community-report"
+source_status: "unknown"
+evidence: "community"
+verification: "external-report"
+checked: "2026-11-18"
+version: "публикация 2026, проверена 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "лицензия из первичного repository недоступна; не считать open-source/permissive"
+reuse: "?"
+devices: []
+topics: ["ui","juce","webview2","svg","visual-ui-builder","community-evidence"]
+monitor: [{"id":"http:https://www.reddit.com/r/musicprogramming/comments/1qv0mey/","name":"Faceplate announcement","kind":"http","url":"https://www.reddit.com/r/musicprogramming/comments/1qv0mey/","order":121}]
+software: []
+---
 # Faceplate announcement on Reddit
-
-- **URL:** https://www.reddit.com/r/musicprogramming/comments/1qv0mey/faceplate_a_visual_ui_designer/
-- **Автор / организация:** u/_trashcode / All The Machines
-- **Тип:** авторская публикация
-- **Раздел и теги:** JUCE, WebView2, SVG, visual UI builder
-- **Задача:** Сохранить workflow visual design → HTML/CSS/JS → JUCE parameters.
-- **Краткое содержание:** Пост описывает visual editor, SVG import/layers и generated WebView bundle. Linked GitHub repository недоступен 2026-11-18.
-- **Статус знаний:** исторический авторский отчёт
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** публикация 2026, проверена 2026-11-18
-- **Лицензия / условия:** лицензия из первичного repository недоступна; не считать open-source/permissive
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

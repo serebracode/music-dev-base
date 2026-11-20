@@ -1,20 +1,24 @@
+---
+id: "source-devices-elektron-d-huck-libdigitone"
+title: "d-huck/libdigitone"
+url: "https://github.com/d-huck/libdigitone"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "зафиксирован blob README, не commit всего проекта; проверить release перед использованием"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; читать LICENSE и условия зависимостей в исходном репозитории"
+reuse: "?"
+devices: []
+topics: ["devices","elektron","development","protocols","tools"]
+monitor: [{"id":"github:d-huck/libdigitone","name":"GitHub: d-huck/libdigitone","kind":"github","repo":"d-huck/libdigitone","files":["README.md","CHANGELOG.md","LICENSE"],"order":20}]
+software: [{"group":"elektron","order":37,"name":"libdigitone","role_ru":"SysEx parser/library","role_en":"SysEx parser/library","platform_ru":"Python / Digitone mk1","platform_en":"Python / Digitone mk1","reuse":"?"}]
+---
 # d-huck/libdigitone
-
-- **URL:** https://github.com/d-huck/libdigitone
-- **Автор / организация:** d-huck
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/elektron; development, protocols, tools
-- **Задача:** Python-разбор SysEx patches, ссылки на notebook; ограничения декодирования.
-- **Краткое содержание:** Python-разбор SysEx patches, ссылки на notebook; ограничения декодирования.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA ae7d6b07ce26cf1ee01e1dbc0ae2b77f0e2ce999. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** Первый Digitone; совместимость с II НЕ подтверждена
-- **Связанные записи:** [раздел](README.md)
 
 ## Полезные детали
 

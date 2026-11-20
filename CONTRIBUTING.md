@@ -1,5 +1,8 @@
 # Добавление источников
 
+> Source cards use YAML frontmatter. `catalog.json`, README software tables and `maintenance/sources.json` are generated; do not edit them manually.
+
+
 ## Быстрый путь через GitHub
 
 1. Найди источник в [каталоге](sources/README.md). Проверь, нет ли уже такого URL или проекта.

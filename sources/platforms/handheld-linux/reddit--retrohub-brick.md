@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-reddit-retrohub-brick"
+title: "RetroHub on TrimUI Brick"
+url: "https://www.reddit.com/r/trimui/comments/1w0d2f2/retrohub_a_game_browser_and_toolbox_for_the/"
+source_type: "community-report"
+source_status: "active"
+evidence: "community"
+verification: "external-report"
+checked: "2026-11-18"
+version: "публикация 2026; проверено по предоставленному исследованию 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "лицензия и repository не установлены в этой карточке"
+reuse: "?"
+devices: ["trimui-brick"]
+topics: ["platforms","trimui-brick","python","sdl2","stock-os","community-evidence"]
+monitor: [{"id":"http:https://www.reddit.com/r/trimui/comments/1w0d2f2/retrohub_a_game_browser_and_toolbox_for_the/","name":"Reddit: RetroHub on TrimUI Brick","kind":"http","url":"https://www.reddit.com/r/trimui/comments/1w0d2f2/retrohub_a_game_browser_and_toolbox_for_the/","order":106}]
+software: [{"group":"handheld","order":88,"name":"RetroHub","role_ru":"launcher/toolbox","role_en":"launcher/toolbox","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"?"}]
+---
 # RetroHub on TrimUI Brick
-
-- **URL:** https://www.reddit.com/r/trimui/comments/1w0d2f2/retrohub_a_game_browser_and_toolbox_for_the/
-- **Автор / организация:** RetroHub author
-- **Тип:** обсуждение / application report
-- **Раздел и теги:** TrimUI Brick, Python, SDL2, stock OS
-- **Задача:** Подтвердить возможность самостоятельного приложения поверх stock OS.
-- **Краткое содержание:** Автор описывает Python/SDL2 application с file management, SSH/SFTP, screen streaming и updates без PortMaster.
-- **Статус знаний:** внешний отчёт
-- **Доступность:** публичный источник; доступность проверена 2026-11-18 либо подтверждена GitHub connector
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** первичный URL/README/issue просмотрен; код не запускался, устройство не тестировалось
-- **Версия / tag / commit:** публикация 2026; проверено по предоставленному исследованию 2026-11-18
-- **Лицензия / условия:** лицензия и repository не установлены в этой карточке
-- **Язык / платформы / зависимости:** см. источник; фиксировать exact target перед сборкой
-- **Устройство / прошивка / транспорт:** только явно названные в источнике
-- **Связанные записи:** [каталог](README.md), [рабочая база TrimUI](../../../docs/platforms/handheld-linux/trimui-brick-development.md)
 
 ## Полезные детали
 

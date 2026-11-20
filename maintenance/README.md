@@ -31,4 +31,6 @@ GitHub Action [Quarterly external source updates](../.github/workflows/documenta
 
 ## Поддержка списка
 
-При добавлении новой карточки внешнего источника добавляй соответствующую запись в sources.json: http для страниц/документов либо github для репозитория. Для GitHub указываются ключевые файлы, нужные для базы знаний, включая SKILL.md, когда источник содержит инструкции агента. Большие PDF, прошивки, binaries и приватные источники не добавляются без отдельной политики доступа и хранения.
+`sources.json` генерируется из поля `monitor` карточек и вручную не редактируется. После изменения карточки запусти `python maintenance/build.py`, затем `python maintenance/validate.py`. Для GitHub в `monitor` перечисляются ключевые README/LICENSE/CHANGELOG/SKILL.md. Большие PDF, прошивки, binaries и приватные источники не добавляются без отдельной политики доступа и хранения.
+
+[Схема метаданных](SCHEMA.md) · [Отчёт миграции](MIGRATION_REPORT.md)

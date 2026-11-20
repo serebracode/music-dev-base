@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-arkos-wiki"
+title: "ArkOS Wiki"
+url: "https://github.com/christianhaitian/arkos/wiki/"
+source_type: "documentation"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-17"
+version: "живая документация или подвижная ветка; pin нужен для воспроизводимости."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "проверить перед переносом code/assets/images."
+reuse: "?"
+devices: []
+topics: ["platforms","handheld-linux","sdk","compatibility"]
+monitor: []
+software: []
+---
 # ArkOS Wiki
-
-- **URL:** https://github.com/christianhaitian/arkos/wiki/
-- **Автор / организация:** christianhaitian
-- **Тип:** официальная wiki
-- **Раздел и теги:** handheld Linux, ОС, SDK, compatibility
-- **Задача:** фиксировать OS/device boundary для portable music development.
-- **Краткое содержание:** Загрузки и FAQ для ArkOS devices; конкретный audio route следует проверять на release.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан первичный материал; image, code и device не запускались.
-- **Версия / tag / commit:** живая документация или подвижная ветка; pin нужен для воспроизводимости.
-- **Лицензия / условия:** проверить перед переносом code/assets/images.
-- **Язык / платформы / зависимости:** см. источник.
-- **Устройство / прошивка / транспорт:** только явно указанное источником.
-- **Связанные записи:** [OS и SDK](../../../docs/platforms/handheld-linux/os-and-sdks.md)
 
 ## Ограничения и следующий шаг
 

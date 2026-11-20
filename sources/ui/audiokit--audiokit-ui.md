@@ -1,20 +1,24 @@
+---
+id: "source-ui-audiokit-audiokit-ui"
+title: "AudioKitUI"
+url: "https://github.com/AudioKit/AudioKitUI"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "715147c6190c27a967d0d66af73eaf4c777ad1a9"
+commit: "715147c6190c27a967d0d66af73eaf4c777ad1a9"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки."
+reuse: "A"
+devices: []
+topics: ["ui","apple-native"]
+monitor: [{"id":"github:audiokit/audiokitui","name":"GitHub: AudioKit/AudioKitUI","kind":"github","repo":"AudioKit/AudioKitUI","files":["README.md","CHANGELOG.md","LICENSE"],"order":42}]
+software: [{"group":"desktop-ui","order":6,"name":"AudioKitUI","role_ru":"audio UI/visualization","role_en":"audio UI/visualization","platform_ru":"iOS, macOS","platform_en":"iOS, macOS","reuse":"A"}]
+---
 # AudioKitUI
-
-- **URL:** https://github.com/AudioKit/AudioKitUI
-- **Автор / организация:** AudioKit
-- **Тип:** репозиторий / первичная документация
-- **Раздел и теги:** UI музыкального ПО, Apple native
-- **Задача:** оценить стек или паттерны интерфейса для музыкального продукта.
-- **Краткое содержание:** SwiftUI waveform plots and controls for AudioKit-powered applications. Карточка фиксирует назначение источника, а не рекомендацию для конкретного продукта.
-- **Статус знаний:** по документации
-- **Доступность:** публичный GitHub-репозиторий
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README в default branch через GitHub; код не запускался.
-- **Версия / tag / commit:** 715147c6190c27a967d0d66af73eaf4c777ad1a9
-- **Лицензия / условия:** смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки.
-- **Язык / платформы / зависимости:** см. README и документацию проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [выбор стека](../../docs/ui/stack-selection.md)
 
 ## Полезные детали
 

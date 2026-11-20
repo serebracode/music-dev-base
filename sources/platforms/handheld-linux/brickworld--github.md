@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-brickworld-github"
+title: "BrickWorld GitHub repository"
+url: "https://github.com/brickworldhub/brickworldhub.github.io"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "default branch main; на момент проверки head d1dc370f5f4f43bac48bd5a407ad76b2e296698e; GitHub Releases отсутствуют, версии публикуются как ZIPs и исходники в репозитории/на сайте."
+commit: "d1dc370f5f4f43bac48bd5a407ad76b2e296698e"
+license: "LicenseRef-Custom"
+license_status: "custom"
+license_notes: "repository license GPL-3.0; отдельные app README указывают GPL-3.0 или GPL-3.0-or-later. Bundled NumPy и fonts сохраняют собственные лицензии; проверять конкретный каталог/ZIP перед переиспользованием."
+reuse: "B"
+devices: ["trimui-brick"]
+topics: ["platforms","trimui-brick","knulli","python","pygame","numpy","c","alsa","midi","gpl-3-0"]
+monitor: [{"id":"github:brickworldhub/brickworldhub.github.io","name":"GitHub: brickworldhub/brickworldhub.github.io","kind":"github","repo":"brickworldhub/brickworldhub.github.io","files":["README.md","src/README.md","LICENSE","src/bricksampler/CHANGELOG.md","src/brickambientfx/CHANGELOG.md"],"order":84}]
+software: [{"group":"handheld","order":78,"name":"BrickWorld suite","role_ru":"BrickSampler, BrickLooper, BrickTape, BrickFX, BrickAmbientFX","role_en":"BrickSampler, BrickLooper, BrickTape, BrickFX, BrickAmbientFX","platform_ru":"TrimUI Brick / KNULLI","platform_en":"TrimUI Brick / KNULLI","reuse":"B"}]
+---
 # BrickWorld GitHub repository
-
-- **URL:** https://github.com/brickworldhub/brickworldhub.github.io
-- **Автор / организация:** BrickWorld / Alessandro Pietrosanti
-- **Тип:** GitHub repository, source code and website
-- **Раздел и теги:** TrimUI Brick, KNULLI, Python, Pygame, NumPy, C, ALSA, MIDI, GPL-3.0
-- **Задача:** проверить, существует ли за сайтом реальный открытый код, и зафиксировать пригодные для изучения приложения и DSP-архитектуру.
-- **Краткое содержание:** репозиторий содержит сайт, installable ZIPs, manuals и исходники пяти приложений: BrickSampler 2.0.0, BrickLooper 1.5.0, BrickTape 1.1.0, BrickFX 1.0.0 и BrickAmbientFX 1.0.0. UI написан на Python/Pygame/NumPy, real-time audio engines — на C с ALSA; build scripts собирают AArch64 libraries через Zig.
-- **Статус знаний:** по исходникам и README; не запускалось
-- **Доступность:** публичный репозиторий
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** через GitHub API проверены metadata, LICENSE, README, src/README.md, каталоги приложений и их README; исходный код и binaries не запускались.
-- **Версия / tag / commit:** default branch main; на момент проверки head d1dc370f5f4f43bac48bd5a407ad76b2e296698e; GitHub Releases отсутствуют, версии публикуются как ZIPs и исходники в репозитории/на сайте.
-- **Лицензия / условия:** repository license GPL-3.0; отдельные app README указывают GPL-3.0 или GPL-3.0-or-later. Bundled NumPy и fonts сохраняют собственные лицензии; проверять конкретный каталог/ZIP перед переиспользованием.
-- **Язык / платформы / зависимости:** Python, Pygame, NumPy, native C, ALSA; AArch64/KNULLI на Original TrimUI Brick; часть приложений имеет Linux desktop test mode.
-- **Устройство / прошивка / транспорт:** Original TrimUI Brick, KNULLI Scarab; built-in mic, class-compliant USB audio и USB MIDI зависят от приложения.
-- **Связанные записи:** [сайт](brickworld--site.md), [примеры по платформам](../../../docs/software-examples/README.md), [приложения и переносимость](../../../docs/platforms/handheld-linux/apps-and-porting.md)
 
 ## Что особенно полезно для разработки
 

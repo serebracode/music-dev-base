@@ -1,17 +1,24 @@
+---
+id: "source-devices-elektron-eleklabs-digikit"
+title: "ElekLabs/digikit"
+url: "https://github.com/ElekLabs/digikit"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "937991708c92ffc958b46a248c4b25f6667af210."
+commit: "937991708c92ffc958b46a248c4b25f6667af210"
+license: "LicenseRef-Proprietary"
+license_status: "custom"
+license_notes: "AGPL-3.0-or-later с дополнительными условиями NOTICE (attribution, origin, names); не permissive donor для закрытого DigiTool. Полный аудит транзитивных зависимостей и file headers не выполнен."
+reuse: "?"
+devices: ["digitone-ii"]
+topics: ["devices","firmware-emulator","module-runtime","elektron","dn2","dt2","coldfire","sharc"]
+monitor: []
+software: [{"group":"elektron","order":32,"name":"ElekLabs/digikit","role_ru":"stock firmware emulator/UI capture","role_en":"stock firmware emulator/UI capture","platform_ru":"Digitone II OS 1.12","platform_en":"Digitone II OS 1.12","reuse":"?"}]
+---
 # ElekLabs/digikit
-
-- **URL:** https://github.com/ElekLabs/digikit
-- **Автор:** Em D; прежний адрес m-dwyer/digikit перенаправляется сюда.
-- **Тип / теги:** firmware emulator, module runtime, Elektron, DN2, DT2, ColdFire, SHARC.
-- **Задача в базе:** изучение штатного дисплея Digitone II без установки custom firmware на устройство.
-- **Дата и способ проверки:** 2026-11-19; GitHub API redirect, README, docs/DEVELOPMENT.md, LICENSE, NOTICE; официальный SYX скачан отдельно и хеширован.
-- **Commit:** `937991708c92ffc958b46a248c4b25f6667af210`.
-- **Статус:** Documented; дополнительно выполнен локальный stock DN2 1.12 UI-only запуск и 18 кадров (Measured in emulator).
-- **Платформы / зависимости:** desktop/web workbench; по документации mise, uv/Python 3.12, Rust, pnpm; headless release build Rust 1.98.1 проверен на macOS arm64; полный workbench не собирался.
-- **Совместимость:** документация заявляет DN2 OS 1.12 и DT2 1.17; также сохранены ранние версии. DN2 hardware testing автор README не заявляет.
-- **Лицензия:** AGPL-3.0-or-later с дополнительными условиями NOTICE (attribution, origin, names); не permissive donor для закрытого DigiTool. Полный аудит транзитивных зависимостей и file headers не выполнен.
-- **Данные:** firmware предоставляет пользователь; права Elektron не покрываются лицензией кода.
-- **Мониторинг:** новая карточка, ещё не включена в прежний квартальный набор из 143 источников.
 
 ## Проверка входного образа
 

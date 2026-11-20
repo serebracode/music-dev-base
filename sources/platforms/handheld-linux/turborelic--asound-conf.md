@@ -1,20 +1,24 @@
+---
+id: "source-platforms-handheld-linux-turborelic-asound-conf"
+title: "TurboRelic ALSA routing"
+url: "https://github.com/bomba5/turborelic-public/blob/main/meta-rg353v/recipes-multimedia/alsa-state/alsa-state-rk817/asound.conf"
+source_type: "source-code"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов."
+reuse: "?"
+devices: ["rg353v"]
+topics: ["platforms","handheld-linux","arm64"]
+monitor: [{"id":"github:bomba5/turborelic-public","name":"GitHub: bomba5/turborelic-public","kind":"github","repo":"bomba5/turborelic-public","files":["README.md","CHANGELOG.md","LICENSE"],"order":57}]
+software: []
+---
 # TurboRelic ALSA routing
-
-- **URL:** https://github.com/bomba5/turborelic-public/blob/main/meta-rg353v/recipes-multimedia/alsa-state/alsa-state-rk817/asound.conf
-- **Автор / организация:** bomba5
-- **Тип:** конфигурация ALSA
-- **Раздел и теги:** handheld Linux, ARM64, музыкальное ПО
-- **Задача:** проверить факты для профилей портативных целей и их музыкального применения.
-- **Краткое содержание:** snd-aloop для system playback capture; не микрофон.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** источник указан в предоставленном исследовательском пакете; для GitHub-репозиториев дополнительно проверены доступность репозитория и метаданные. Код, firmware и команды не запускались.
-- **Версия / tag / commit:** подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.
-- **Лицензия / условия:** не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.
-- **Язык / платформы / зависимости:** см. первоисточник; не установлено полностью.
-- **Устройство / прошивка / транспорт:** только в пределах, явно описанных источником.
-- **Связанные записи:** [каталог handheld-источников](README.md), [платформа](../../../docs/platforms/handheld-linux/README.md)
 
 ## Полезные детали
 

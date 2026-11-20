@@ -1,20 +1,24 @@
+---
+id: "source-research-audio-zacharakis-2014-interlanguage"
+title: "Zacharakis, Pastiadis & Reiss — An Interlanguage Study of Musical Timbre Semantic Dimensions"
+url: "https://doi.org/10.1525/mp.2014.31.4.339"
+source_type: "paper"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-19"
+version: "Music Perception 31(4), 339–358 (2014)"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "издательские авторские права; reference"
+reuse: "?"
+devices: []
+topics: ["research-audio","research","timbre-semantics","language","acoustic-correlates"]
+monitor: [{"id":"http:https://doi.org/10.1525/mp.2014.31.4.339","name":"Research: Zacharakis interlanguage timbre semantics","kind":"http","url":"https://doi.org/10.1525/mp.2014.31.4.339","order":132}]
+software: []
+---
 # Zacharakis, Pastiadis & Reiss — An Interlanguage Study of Musical Timbre Semantic Dimensions
-
-- **URL:** https://doi.org/10.1525/mp.2014.31.4.339
-- **Автор / организация:** Asterios Zacharakis, Kostas Pastiadis, Joshua D. Reiss
-- **Тип:** научная статья
-- **Раздел и теги:** research, timbre semantics, language, acoustic correlates
-- **Задача:** Отделить устойчивые семантические оси тембра от особенностей конкретного языка.
-- **Краткое содержание:** Исследование сопоставляет словесные измерения тембра и их акустические корреляты между языками. Это основа для многоязычного словаря DigiTool и предостережение против прямого перевода без валидации.
-- **Статус знаний:** по документации
-- **Доступность:** страница DOI; полный текст может иметь отдельные условия доступа
-- **Дата проверки:** 2026-11-19
-- **Способ и результат проверки:** Библиографические данные сверены по исследовательскому архиву; автоматическое открытие DOI ограничено.
-- **Версия / tag / commit:** Music Perception 31(4), 339–358 (2014)
-- **Лицензия / условия:** издательские авторские права; reference
-- **Язык / платформы / зависимости:** английский и исследованные языки; не применимо
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [карта исследования](../../docs/research/README.md)
 
 ## Полезные детали
 

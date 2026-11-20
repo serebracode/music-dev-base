@@ -1,20 +1,24 @@
+---
+id: "source-devices-akai-thekikgen-mpc-livexplore"
+title: "TheKikGen/MPC-LiveXplore"
+url: "https://github.com/TheKikGen/MPC-LiveXplore"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "зафиксирован blob README, не commit всего проекта; проверить release перед использованием"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "не проверено; читать LICENSE и условия зависимостей в исходном репозитории"
+reuse: "?"
+devices: []
+topics: ["devices","akai","development","protocols","tools"]
+monitor: [{"id":"github:thekikgen/mpc-livexplore","name":"GitHub: TheKikGen/MPC-LiveXplore","kind":"github","repo":"TheKikGen/MPC-LiveXplore","files":["README.md","CHANGELOG.md","LICENSE"],"order":23}]
+software: [{"group":"akai","order":60,"name":"MPC-LiveXplore","role_ru":"firmware/Linux exploration utilities","role_en":"firmware/Linux exploration utilities","platform_ru":"MPC Live/X/Force/One","platform_en":"MPC Live/X/Force/One","reuse":"?"}]
+---
 # TheKikGen/MPC-LiveXplore
-
-- **URL:** https://github.com/TheKikGen/MPC-LiveXplore
-- **Автор / организация:** TheKikGen
-- **Тип:** репозиторий, неофициальный источник (для SDK смотреть принадлежность организации и условия)
-- **Раздел и теги:** devices/akai; development, protocols, tools
-- **Задача:** Wiki, Linux/firmware exploration, mpcimg и ссылки на библиотеки.
-- **Краткое содержание:** Wiki, Linux/firmware exploration, mpcimg и ссылки на библиотеки.
-- **Статус знаний:** по документации автора, независимо не подтверждено
-- **Доступность:** README.md получен через GitHub
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README.md; blob SHA 38033e2695c0364106157c290673ea53e4acb881. Код не запускался.
-- **Версия / tag / commit:** зафиксирован blob README, не commit всего проекта; проверить release перед использованием
-- **Лицензия / условия:** не проверено; читать LICENSE и условия зависимостей в исходном репозитории
-- **Язык / платформы / зависимости:** английский; полный список платформ и зависимостей не проверен
-- **Устройство / прошивка / транспорт:** Live/X/Force/One; перенос выводов на G2 не подтверждён
-- **Связанные записи:** [раздел](README.md)
 
 ## Полезные детали
 

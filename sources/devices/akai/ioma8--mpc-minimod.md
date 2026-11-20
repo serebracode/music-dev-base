@@ -1,11 +1,24 @@
+---
+id: "source-devices-akai-ioma8-mpc-minimod"
+title: "ioma8/mpc-minimod"
+url: "https://github.com/ioma8/mpc-minimod"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "0a29d662de807bc6ae000d8bd99839520aff5597 (2026-11-18)."
+commit: "0a29d662de807bc6ae000d8bd99839520aff5597"
+license: "MIT"
+license_status: "unknown"
+license_notes: "MIT для репозитория; bundled projects, WAV/audio fixtures, dependencies и сторонние assets требуют отдельного audit."
+reuse: "A"
+devices: ["mpc-one-g2","mpc-sample"]
+topics: ["devices"]
+monitor: [{"id":"github:ioma8/mpc-minimod","name":"GitHub: ioma8/mpc-minimod","kind":"github","repo":"ioma8/mpc-minimod","files":["README.md","LICENSE","DESIGN.md","PRODUCT.md","HANDOFF.md","HYPOTHESES.csv","RELEASE-NOTES.md","docs/RUST-PORT.md","converter/docs/DEVICE-PROBE.md","converter/docs/FINDINGS.md","converter/docs/FORMAT.md"],"order":146}]
+software: [{"group":"akai","order":57,"name":"MiniMod","role_ru":"Rust mod, DSP/sample utility, converter/research","role_en":"Rust mod, DSP/sample utility and converter/research","platform_ru":"MPC Sample","platform_en":"MPC Sample","reuse":"A"}]
+---
 # ioma8/mpc-minimod
-
-- **URL:** https://github.com/ioma8/mpc-minimod
-- **Проверенный commit:** `0a29d662de807bc6ae000d8bd99839520aff5597` (2026-11-18).
-- **Тип:** Rust mod и исследовательский набор для Akai MPC Sample поверх `mpc-sample-sdk`.
-- **Лицензия:** MIT для репозитория; bundled projects, WAV/audio fixtures, dependencies и сторонние assets требуют отдельного audit.
-- **Reuse:** **A — permissive donor** для MIT-кода после per-file/dependency проверки.
-- **Проверено:** 2026-11-19; README, LICENSE и документированное дерево. Код и устройство не запускались.
 
 ## Что содержит
 

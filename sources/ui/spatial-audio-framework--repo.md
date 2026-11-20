@@ -1,20 +1,24 @@
+---
+id: "source-ui-spatial-audio-framework-repo"
+title: "Spatial Audio Framework"
+url: "https://github.com/leomccormack/Spatial_Audio_Framework"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-18"
+version: "commit 18fd5aba46e20787b51f28f7197a68506c965c07"
+commit: "18fd5aba46e20787b51f28f7197a68506c965c07"
+license: "LicenseRef-Mixed"
+license_status: "mixed"
+license_notes: "dual by module: core/sofa reader ISC; optional tracker/HADES GPLv2; third-party/performance dependencies отдельно"
+reuse: "C"
+devices: []
+topics: ["ui","spatial-audio","ambisonics","hrtf","vbap","room-simulation"]
+monitor: [{"id":"github:leomccormack/spatial_audio_framework","name":"GitHub: leomccormack/Spatial_Audio_Framework","kind":"github","repo":"leomccormack/Spatial_Audio_Framework","files":["README.md","LICENSE.md","CMakeLists.txt"],"order":110}]
+software: [{"group":"modular-spatial","order":17,"name":"Spatial Audio Framework","role_ru":"spatial DSP engine","role_en":"spatial DSP engine","platform_ru":"C / desktop/embedded","platform_en":"C / desktop/embedded","reuse":"C"}]
+---
 # Spatial Audio Framework
-
-- **URL:** https://github.com/leomccormack/Spatial_Audio_Framework
-- **Автор / организация:** Leo McCormack and contributors
-- **Тип:** репозиторий / DSP framework
-- **Раздел и теги:** spatial audio, Ambisonics, HRTF, VBAP, room simulation
-- **Задача:** Использовать как основной алгоритмический источник за SP4T.
-- **Краткое содержание:** Core modules охватывают HOA, spherical harmonics, VBAP, HRIR, reverb и utilities; examples включают encoders, decoders, binaural rendering, rotation и visualization.
-- **Статус знаний:** по документации
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** commit 18fd5aba46e20787b51f28f7197a68506c965c07
-- **Лицензия / условия:** dual by module: core/sofa reader ISC; optional tracker/HADES GPLv2; third-party/performance dependencies отдельно
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 

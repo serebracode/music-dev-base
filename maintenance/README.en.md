@@ -29,4 +29,6 @@ A detected change is a review signal, not proof of a new compatible version. Che
 
 ## Maintaining the list
 
-When adding an external-source card, add its matching entry to sources.json: http for pages/documents or github for a repository. For GitHub, select the key files needed by the knowledge base. Do not add large PDFs, firmware, binaries, or private sources without a separate access and retention policy.
+`sources.json` is generated from each card's `monitor` field and must not be edited manually. After changing a card, run `python maintenance/build.py`, then `python maintenance/validate.py`. For GitHub sources, list the relevant README/LICENSE/CHANGELOG/SKILL.md files in `monitor`. Do not add large PDFs, firmware, binaries, or private sources without a separate access and retention policy.
+
+[Metadata schema](SCHEMA.md) · [Migration report](MIGRATION_REPORT.md)

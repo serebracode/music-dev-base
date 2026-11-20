@@ -1,20 +1,24 @@
+---
+id: "source-ui-lvgl-lvgl"
+title: "LVGL"
+url: "https://github.com/lvgl/lvgl"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "3c590ce62d926cc6b748cf1ea8f19d5043505afa"
+commit: "3c590ce62d926cc6b748cf1ea8f19d5043505afa"
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки."
+reuse: "A"
+devices: []
+topics: ["ui","embedded-firmware"]
+monitor: [{"id":"github:lvgl/lvgl","name":"GitHub: lvgl/lvgl","kind":"github","repo":"lvgl/lvgl","files":["README.md","CHANGELOG.md","LICENSE"],"order":44}]
+software: [{"group":"desktop-ui","order":13,"name":"LVGL","role_ru":"firmware UI toolkit","role_en":"firmware UI toolkit","platform_ru":"MCU / embedded display","platform_en":"MCU / embedded display","reuse":"A"}]
+---
 # LVGL
-
-- **URL:** https://github.com/lvgl/lvgl
-- **Автор / организация:** lvgl
-- **Тип:** репозиторий / первичная документация
-- **Раздел и теги:** UI музыкального ПО, Embedded firmware
-- **Задача:** оценить стек или паттерны интерфейса для музыкального продукта.
-- **Краткое содержание:** Graphics library for constrained displays. Its official documentation covers input devices, groups and focus navigation. Карточка фиксирует назначение источника, а не рекомендацию для конкретного продукта.
-- **Статус знаний:** по документации
-- **Доступность:** публичный GitHub-репозиторий
-- **Дата проверки:** 2026-11-17
-- **Способ и результат проверки:** прочитан README в default branch через GitHub; код не запускался.
-- **Версия / tag / commit:** 3c590ce62d926cc6b748cf1ea8f19d5043505afa
-- **Лицензия / условия:** смотреть LICENSE в репозитории; применимость к коммерческому продукту требует отдельной проверки.
-- **Язык / платформы / зависимости:** см. README и документацию проекта.
-- **Устройство / прошивка / транспорт:** не применимо
-- **Связанные записи:** [каталог UI](README.md), [выбор стека](../../docs/ui/stack-selection.md)
 
 ## Полезные детали
 

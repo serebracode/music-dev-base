@@ -1,15 +1,24 @@
+---
+id: "source-devices-roland-klangfeld-labs-doom-os"
+title: "klangfeld-labs/doom-os"
+url: "https://github.com/klangfeld-labs/doom-os"
+source_type: "repository"
+source_status: "unknown"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-17"
+version: "DOOM OS 0.7.4 build 651C (2026-11-13); патчит только stock Roland System Program 5.52 APP1."
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "free to use, включая коммерческую музыку; копирование/изменение/распространение требуют permission по README."
+reuse: "?"
+devices: ["sp-404mkii"]
+topics: ["devices","roland","sp-404mkii","firmware","sequencer","piano-roll","automation","instruments"]
+monitor: [{"id":"github:klangfeld-labs/doom-os","name":"GitHub: klangfeld-labs/doom-os","kind":"github","repo":"klangfeld-labs/doom-os","files":["README.md","CHANGELOG.md","LICENSE"],"order":36}]
+software: [{"group":"roland","order":41,"name":"DOOM OS","role_ru":"custom OS: sequencer, instruments, automation","role_en":"custom OS: sequencer, instruments, automation","platform_ru":"SP-404MKII 5.52 base","platform_en":"SP-404MKII 5.52 base","reuse":"?"}]
+---
 # klangfeld-labs/doom-os
-
-- **URL:** https://github.com/klangfeld-labs/doom-os
-- **Автор / организация:** Klangfeld Labs.
-- **Тип:** custom firmware / OS layer для Roland SP-404MKII.
-- **Раздел и теги:** devices/roland; SP-404MKII, firmware, sequencer, piano roll, automation, instruments.
-- **Статус знаний:** первичный README автора, но не официальный Roland API.
-- **Дата и способ проверки:** 2026-11-17; прочитан README.md, blob `3c579f8175ef968d4cb22a56cf22266e0f56425d`; код и hardware не запускались.
-- **Версия / база:** DOOM OS 0.7.4 build 651C (2026-11-13); патчит только stock Roland System Program 5.52 APP1.
-- **Установка/откат:** browser patcher принимает clean 5.52 `SP404MKII_APP1.bin`; возврат заявлен установкой оригинальной Roland firmware.
-- **Лицензия:** free to use, включая коммерческую музыку; копирование/изменение/распространение требуют permission по README.
-- **Риск:** неофициальная прошивка, rough edges, возможность void warranty.
 
 ## Полезное
 

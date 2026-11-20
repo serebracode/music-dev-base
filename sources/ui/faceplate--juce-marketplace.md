@@ -1,20 +1,24 @@
+---
+id: "source-ui-faceplate-juce-marketplace"
+title: "Faceplate UI Designer marketplace record"
+url: "https://marketplace.juce.com/products/faceplate_ui_designer"
+source_type: "web-page"
+source_status: "unknown"
+evidence: "secondary"
+verification: "documented"
+checked: "2026-11-18"
+version: "проверено 2026-11-18"
+commit: null
+license: "NOASSERTION"
+license_status: "unknown"
+license_notes: "условия противоречивы; class D/reference only"
+reuse: "?"
+devices: []
+topics: ["ui","juce","webview-ui","licensing"]
+monitor: [{"id":"http:https://marketplace.juce.com/products/faceplate_ui_designer","name":"Faceplate JUCE Marketplace","kind":"http","url":"https://marketplace.juce.com/products/faceplate_ui_designer","order":123}]
+software: []
+---
 # Faceplate UI Designer marketplace record
-
-- **URL:** https://marketplace.juce.com/products/faceplate_ui_designer
-- **Автор / организация:** All The Machines / JUCE Marketplace
-- **Тип:** marketplace record
-- **Раздел и теги:** JUCE, WebView UI, licensing
-- **Задача:** Сохранить последнее доступное описание функций и условий.
-- **Краткое содержание:** Страница описывает React/TypeScript/Vite tool и Elastic License 2.0/commercial Pro distinctions, но metadata также показывает MIT label; это противоречие требует первичного LICENSE.
-- **Статус знаний:** по доступной странице
-- **Доступность:** публичный источник, проверен 2026-11-18
-- **Дата проверки:** 2026-11-18
-- **Способ и результат проверки:** просмотрены первичная страница, repository metadata, README/manifest или документация; код не запускался
-- **Версия / tag / commit:** проверено 2026-11-18
-- **Лицензия / условия:** условия противоречивы; class D/reference only
-- **Язык / платформы / зависимости:** см. источник; конкретные dependencies проверяются на pinned version
-- **Устройство / прошивка / транспорт:** desktop/plugin или web tool; не применимо к firmware без отдельной адаптации
-- **Связанные записи:** [каталог UI](README.md), [модульные панели и spatial audio](../../docs/ui/modular-panels-and-spatial-audio.md)
 
 ## Полезные детали
 
