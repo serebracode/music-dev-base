@@ -10,7 +10,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 legacy = []
 for path in sorted((ROOT / "sources").rglob("*.md")):
-    if path.name.startswith("README") or path.name.startswith("CATALOG"):
+    if path.name == "AGENTS.md" or path.name.startswith("README") or path.name.startswith("CATALOG"):
         continue
     if not path.read_text(encoding="utf-8").startswith("---\n"):
         legacy.append(path.relative_to(ROOT).as_posix())
