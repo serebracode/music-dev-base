@@ -29,7 +29,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 | Profile | What it contains |
 | --- | --- |
 | [Elektron Digitone II](docs/devices/digitone-ii/README.en.md) | manuals, MIDI/SysEx, tools and firmware research |
-| [Akai MPC Sample / Rhythmer OS](docs/devices/mpc-sample/README.en.md) | open beta groovebox layer, engines, GEN/Break and sound visualization |
+| [Akai MPC Sample](docs/devices/mpc-sample/README.en.md) | Rhythmer OS, Melodee, SampQOL OS, MiniMod, plug-in hosting and workflow/format research |
 | [Akai MPC One G2](docs/devices/mpc-one-g2/README.en.md) | MPC OS, MIDI, projects and external VST2 SDK |
 | [Roland SP-404MKII](docs/devices/sp-404mkii/README.en.md) | MIDI, projects, DOOM OS, SP-ETC, 404tui and performance replay |
 | [Anbernic RG353V](docs/platforms/handheld-linux/rg353v.md) | Linux/Android, ALSA and microphone path |
