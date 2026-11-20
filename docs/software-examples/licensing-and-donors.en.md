@@ -1,6 +1,6 @@
 # Licences and donor suitability
 
-Checked: 18 November 2026. This is an engineering classification, not legal advice. Before copying code, inspect the LICENSE at the exact commit/tag, per-file headers, dependencies, fonts, samples and assets.
+Checked: 20 November 2026. This is an engineering classification, not legal advice. Before copying code, inspect the LICENSE at the exact commit/tag, per-file headers, dependencies, fonts, samples and assets.
 
 ## Classes
 
@@ -15,6 +15,10 @@ Checked: 18 November 2026. This is an engineering classification, not legal advi
 
 | Project | Verified licence | Class | Useful donor material | Main obligation / risk |
 | --- | --- | --- | --- | --- |
+| MPC Plugin Builder SDK | MIT at commit a5949cf6fe2c | A | official C++ framework, DSP blocks, host simulator, UI schemas, tools, examples and agent skills | retain MIT notice; audit borrowed DSP/content/assets; MPC One G2 remains unverified |
+| MiniMod | MIT at commit 0a29d662de80 | A | Rust device-mod patterns, tests, hypotheses, project converter and format/device probes | audit bundled WAV/project fixtures, dependencies and SDK separately |
+| Melodee | AGPL-3.0-only at commit f11466589c7d | B | full groovebox architecture, plug-in hosting, UI, sequencing, sampling and tests | distributed derivatives/network use must comply with AGPL; fonts, boot graphics, plug-ins and submodule have separate terms |
+| SampQOL OS | custom freeware, all rights reserved | D | behaviour, hardware-control mapping, recovery and project-safety reference | no redistribution or mirroring; private study/modification only without written permission |
 | ECHOFIELD | MIT | A | C/SDL2/ALSA granulator, diagnostics and handheld deployment | retain copyright and MIT notice; follow font licences separately |
 | Pocket Synth | MIT in repository metadata | A | C++/SDL2 synth and small-screen controls | verify the exact LICENSE and file headers at a pinned commit |
 | LVGL | MIT | A | embedded widgets, rendering and input abstraction | retain MIT notice; inspect bundled examples/assets |
