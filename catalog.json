@@ -298,9 +298,9 @@
       "topics": [
         "agent-skills"
       ],
+      "canonical": "source-devices-akai-inmusic-software-mpc-plugin-builder-sdk",
       "monitor": [],
-      "software": [],
-      "canonical": "source-devices-akai-inmusic-software-mpc-plugin-builder-sdk"
+      "software": []
     },
     {
       "path": "sources/agent-skills/vcv-panel--skill.md",
@@ -3206,9 +3206,9 @@
         "handheld-linux",
         "arm64"
       ],
+      "canonical": "source-agent-skills-audio-ui-repository",
       "monitor": [],
-      "software": [],
-      "canonical": "source-agent-skills-audio-ui-repository"
+      "software": []
     },
     {
       "path": "sources/platforms/handheld-linux/brickpro--firmware-issue-4.md",
@@ -4558,9 +4558,9 @@
         "handheld-linux",
         "arm64"
       ],
+      "canonical": "source-ui-monome-norns-ui",
       "monitor": [],
-      "software": [],
-      "canonical": "source-ui-monome-norns-ui"
+      "software": []
     },
     {
       "path": "sources/platforms/handheld-linux/nuxnik--rg353v-disassembly.md",
