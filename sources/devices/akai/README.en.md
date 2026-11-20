@@ -6,11 +6,14 @@
 
 - [jazzyrhythmer/mpc-sample-rhythmer-os](jazzyrhythmer--mpc-sample-rhythmer-os.md) — MPC Sample beta groovebox layer, GEN/Break and engine-specific sound visualization; a separate device, not MPC One G2.
 - [inmusic-software/mpc-plugin-builder-sdk](inmusic-software--mpc-plugin-builder-sdk.md) — Plugin Builder SDK: C++/DSP, ARM32/ARM64 builds, host simulator, UI/Q-Links, and packaging. It requires OS 3.10.1+ and External Plugin Support; One G2 is not explicitly named, so hardware verification is required.
+- [keremimo/melodee-sample](keremimo--melodee-sample.md) — AGPL-3.0 16-track MPC Sample groovebox with plug-in hosting, sampling, song/looper, mixer, extensive UI/docs and tests.
+- [snarebes/SampQOL-OS](snarebes--sampqol-os.md) — closed SD-card QOL mod for MPC Sample 1.3.0; reference only, with redistribution and mirroring prohibited.
+- [ioma8/mpc-minimod](ioma8--mpc-minimod.md) — MIT Rust mod/research source covering sample workflow, DSP, looper, project conversion, device probes and format findings.
 - [Fannon/mpc-one-g2-qfg-bitwig-controller](fannon--mpc-one-g2-qfg-bitwig-controller.md) — Bitwig JavaScript controller specifically for MPC One G2: pads, Q-Link and MIDI deduping.
 - [TheKikGen/MPC-LiveXplore](thekikgen--mpc-livexplore.md) — Linux and firmware research for Live/X/Force/One, wiki and mpcimg tools; G2 applicability unconfirmed.
 - [liotier/AkaiMPC](liotier--akaimpc.md) — .progression parsing/generation and MIDI .xpm examples; One G2 compatibility unverified.
 
-Reviewed on 2026-11-17 using author READMEs. No code or hardware was tested; licenses were not audited. Claims from older models do not establish compatibility with current devices. Firmware recovery and safety claims were not independently verified.
+Reviewed on 2026-11-19 from README/LICENSE/CHANGELOG and pinned commits. No code or hardware was tested. MPC Sample findings do not establish MPC One G2 compatibility.
 
 - [kurtjcu/MPC-project-file-definitions](kurtjcu--mpc-project-file-definitions.md) — XPJ format research for firmware 3.7+, based on 18 projects; explicitly incomplete, with unconfirmed fields.
 
