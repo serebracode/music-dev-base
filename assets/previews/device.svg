@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" role="img" aria-label="Hardware device display">
+  <rect width="320" height="96" fill="#111"/><rect x="16" y="24" width="178" height="55" fill="none" stroke="#f7f1e8" stroke-width="2"/>
+  <path d="M28 65h35l14-24 16 22 17-12 22 14h48" fill="none" stroke="#f26f45" stroke-width="3"/>
+  <g fill="#f7f1e8"><circle cx="230" cy="38" r="12"/><circle cx="272" cy="38" r="12"/><circle cx="230" cy="70" r="12"/><circle cx="272" cy="70" r="12"/></g>
+  <text x="16" y="16" fill="#f7f1e8" font-family="monospace" font-size="10">DEVICE / STATE / CONTROL</text>
+</svg>
