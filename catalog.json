@@ -1479,6 +1479,151 @@
       ]
     },
     {
+      "path": "sources/devices/elektron/drive--digitone-ii-lxr02-engines.md",
+      "id": "source-devices-elektron-drive-digitone-ii-lxr02-engines",
+      "title": "Digitone II OS 1.10E LXR-02 Engines v1.0",
+      "url": "https://drive.google.com/drive/folders/1K0pqZJYtcNvYrEzG1dU0sNei9aRC2uOd",
+      "source_type": "release",
+      "source_status": "unknown",
+      "evidence": "primary",
+      "verification": "locally-verified",
+      "checked": "2026-11-21",
+      "version": "v1.0; declared base: Digitone II OS 1.10E",
+      "commit": null,
+      "verification_ref": "SHA-256 242becc452e8b364f3776da222484a245bef6576853fb1f17fc2ba5a9fc1434b; static SysEx/ELE3 inspection and container integrity checks on 2026-11-21",
+      "license": "LicenseRef-Mixed-Proprietary-Firmware-GPL-Claim",
+      "license_status": "mixed",
+      "license_notes": "The README claims engine ports from Erica Synths LXR-02 GPL-3.0 code, but the claimed source/ directory is not in the shared folder. The distributed Elektron-derived firmware has no demonstrated redistribution or reuse permission.",
+      "reuse": "D",
+      "devices": [
+        "digitone-ii"
+      ],
+      "topics": [
+        "firmware",
+        "digitone-ii",
+        "synthesizer",
+        "drum-synthesis",
+        "reverse-engineering"
+      ],
+      "monitor": [
+        {
+          "id": "http:drive-digitone-ii-lxr02-engines",
+          "name": "Google Drive: Digitone II LXR-02 Engines",
+          "kind": "http",
+          "url": "https://drive.google.com/drive/folders/1K0pqZJYtcNvYrEzG1dU0sNei9aRC2uOd",
+          "order": 157
+        }
+      ],
+      "software": [
+        {
+          "group": "elektron",
+          "order": 40,
+          "name": "DN2 LXR-02 Engines v1.0",
+          "role_ru": "неофициальная firmware: четыре drum machines",
+          "role_en": "unofficial firmware: four drum machines",
+          "platform_ru": "Digitone II; заявленная база OS 1.10E",
+          "platform_en": "Digitone II; declared OS 1.10E base",
+          "reuse": "D"
+        }
+      ]
+    },
+    {
+      "path": "sources/devices/elektron/drive--digitone-ii-song-mode-augmented.md",
+      "id": "source-devices-elektron-drive-digitone-ii-song-mode-augmented",
+      "title": "Digitone II Song Mode Augmented",
+      "url": "https://drive.google.com/drive/folders/1lHITVQyN-6WfukuyOpDpTe7YVhacoBhM",
+      "source_type": "release",
+      "source_status": "unknown",
+      "evidence": "primary",
+      "verification": "locally-verified",
+      "checked": "2026-11-21",
+      "version": "declared base: Digitone II OS 1.10E",
+      "commit": null,
+      "verification_ref": "SHA-256 ddcb29914a75b3283ff8d92474c66095c4fc947a107e9c95228b6bcfbd5f21b3; static SysEx/ELE3 inspection and container integrity checks on 2026-11-21",
+      "license": "NOASSERTION",
+      "license_status": "missing",
+      "license_notes": "No licence or redistribution permission is provided. It is an Elektron-derived experimental firmware image, not reusable code or a distributable artifact.",
+      "reuse": "D",
+      "devices": [
+        "digitone-ii"
+      ],
+      "topics": [
+        "firmware",
+        "digitone-ii",
+        "song-mode",
+        "sequencer",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "http:drive-digitone-ii-song-mode-augmented",
+          "name": "Google Drive: Digitone II Song Mode Augmented",
+          "kind": "http",
+          "url": "https://drive.google.com/drive/folders/1lHITVQyN-6WfukuyOpDpTe7YVhacoBhM",
+          "order": 158
+        }
+      ],
+      "software": [
+        {
+          "group": "elektron",
+          "order": 41,
+          "name": "DN2 Song Mode Augmented",
+          "role_ru": "экспериментальная firmware: расширения Song Mode",
+          "role_en": "experimental firmware: Song Mode extensions",
+          "platform_ru": "Digitone II; заявленная база OS 1.10E",
+          "platform_en": "Digitone II; declared OS 1.10E base",
+          "reuse": "D"
+        }
+      ]
+    },
+    {
+      "path": "sources/devices/elektron/drive--tracker-16-beta.md",
+      "id": "source-devices-elektron-drive-tracker-16-beta",
+      "title": "Tracker 16 0.16.0-beta.9 for Bitwig Studio",
+      "url": "https://drive.google.com/file/d/1z9onxC3gTG8CIwspMP2dIX3LWmqJZJ4z/view",
+      "source_type": "release",
+      "source_status": "unknown",
+      "evidence": "primary",
+      "verification": "locally-verified",
+      "checked": "2026-11-21",
+      "version": "0.16.0-beta.9",
+      "commit": null,
+      "verification_ref": "SHA-256 786b917b5693a7357a9cad4500e2378ac84b146ac700061d03bf12c1f5f5707f; archive listing and bundled text inspected statically on 2026-11-21",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Private experimental beta. No redistribution or reuse grant was supplied. The archive contains unsigned macOS shell launchers and a version-specific Bitwig module installer; it is a reference, not an installation artifact for this base.",
+      "reuse": "D",
+      "devices": [],
+      "topics": [
+        "bitwig",
+        "tracker",
+        "sequencer",
+        "ui",
+        "plugin"
+      ],
+      "monitor": [
+        {
+          "id": "http:drive-tracker-16-beta",
+          "name": "Google Drive: Tracker 16 beta",
+          "kind": "http",
+          "url": "https://drive.google.com/file/d/1z9onxC3gTG8CIwspMP2dIX3LWmqJZJ4z/view",
+          "order": 156
+        }
+      ],
+      "software": [
+        {
+          "group": "desktop-ui",
+          "order": 15,
+          "name": "Tracker 16 beta",
+          "role_ru": "Note Grid tracker/sequencer (справочный закрытый beta-проект)",
+          "role_en": "Note Grid tracker/sequencer (closed beta reference)",
+          "platform_ru": "macOS Apple Silicon / Bitwig Studio 6.1–6.1.5",
+          "platform_en": "macOS Apple Silicon / Bitwig Studio 6.1–6.1.5",
+          "reuse": "D"
+        }
+      ]
+    },
+    {
       "path": "sources/devices/elektron/eleklabs--digikit.md",
       "id": "source-devices-elektron-eleklabs-digikit",
       "title": "ElekLabs/digikit",

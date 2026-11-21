@@ -11,6 +11,7 @@
 
 - [Эмуляция firmware и граница DN2](emulation.md) — digiemu для mk1/Models, firmware CI patterns и строгая граница совместимости.
 - [Firmware development и mods](firmware-development.md) — ELE3, ColdFire/SHARC, dnfw, browser tools, compatibility matrix, Waverider, +Drive и recovery.
+- [Статический разбор публичных Drive-артефактов](drive-artifacts-static-analysis.md) — LXR engines, Song Mode и Tracker 16: hashes, container evidence и строгая граница device validation.
 - [Overtone 1.6](overtone.md) — OS 1.12, four machines, per-track inserts, modulation, GROOVE, builder и recovery.
 - [Pattern/SysEx и parameter maps](../../../sources/devices/elektron/README.md) — digi-roll, Pencil Research, librarians и editors.
 - [Исследовательская основа тембра и языка](../../research/README.md).
@@ -25,3 +26,4 @@
 [Технические проекты GitHub](../../../sources/devices/elektron/README.md)
 
 - [Экранный язык параметров и план визуального атласа](display-grammar.md) — stock widgets, граница custom modulation overlays и сопоставление со словами.
+

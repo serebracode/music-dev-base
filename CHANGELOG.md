@@ -1,10 +1,16 @@
 ---
-latest_date: "2026-11-20"
-latest_ru: "Добавлена R36S-карта: аппаратные границы и клоны, ОС и toolchains, открытые музыкальные проекты, план device-проверки и квартальный мониторинг источников."
-latest_en: "Added the R36S map: hardware and clone boundaries, operating systems and toolchains, open music projects, a device-validation plan, and quarterly source monitoring."
+latest_date: "2026-11-21"
+latest_ru: "Добавлены публичные Drive-артефакты для Digitone II: статический разбор LXR engines и Song Mode, закрытый Bitwig Tracker 16 как reference, хэши и квартальный мониторинг без хранения бинарников."
+latest_en: "Added public Drive artifacts for Digitone II: static analysis of LXR engines and Song Mode, closed Bitwig Tracker 16 as a reference, hashes, and quarterly monitoring without storing binaries."
 ---
 
 # Changelog
+
+## 2026-11-21
+
+- Added canonical Drive source cards for Digitone II LXR-02 Engines, Song Mode Augmented and Tracker 16 beta.
+- Recorded a read-only ELE3/SysEx container inspection, exact artifact hashes, integrity findings and the limits of comparison without an exact stock 1.10E baseline.
+- Kept firmware images and closed beta archives outside the repository; no installer, launcher, flash or device action was run.
 
 ## 2026-11-20
 

@@ -55,6 +55,8 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [complex-ping/overtone](devices/elektron/complex-ping--overtone.md) | repository | primary | 2026-11-19 | B |
 | [d-huck/libdigitone](devices/elektron/d-huck--libdigitone.md) | repository | primary | 2026-11-17 | ? |
 | [Digitone II Mods browser tools](devices/elektron/angellinares--dn2-firmware-explore-site.md) | web-page | secondary | 2026-11-19 | B |
+| [Digitone II OS 1.10E LXR-02 Engines v1.0](devices/elektron/drive--digitone-ii-lxr02-engines.md) | release | primary | 2026-11-21 | D |
+| [Digitone II Song Mode Augmented](devices/elektron/drive--digitone-ii-song-mode-augmented.md) | release | primary | 2026-11-21 | D |
 | [ElekLabs/digikit](devices/elektron/eleklabs--digikit.md) | repository | primary | 2026-11-19 | ? |
 | [elekloader/digiemu](devices/elektron/elekloader--digiemu.md) | repository | primary | 2026-11-19 | B |
 | [elekloader/elekloader](devices/elektron/elekloader--elekloader.md) | repository | primary | 2026-11-17 | ? |
@@ -64,6 +66,7 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [Overtone Builder](devices/elektron/complex-ping--overtone-site.md) | web-page | secondary | 2026-11-19 | B |
 | [pencilresearch/midi](devices/elektron/pencilresearch--midi.md) | repository | primary | 2026-11-19 | ? |
 | [prestonjames3/dn2-preset-manager](devices/elektron/prestonjames3--dn2-preset-manager.md) | repository | primary | 2026-11-17 | ? |
+| [Tracker 16 0.16.0-beta.9 for Bitwig Studio](devices/elektron/drive--tracker-16-beta.md) | release | primary | 2026-11-21 | D |
 | [xrcstrecords/syxgrid-digitone-ii](devices/elektron/xrcstrecords--syxgrid-digitone-ii.md) | repository | primary | 2026-11-17 | ? |
 | [zooloo303/digi-roll](devices/elektron/zooloo303--digi-roll.md) | repository | primary | 2026-11-19 | ? |
 

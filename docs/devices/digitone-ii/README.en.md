@@ -11,6 +11,7 @@ Official manuals and technical references, reviewed on 2026-11-19.
 
 - [Firmware emulation and the DN2 boundary](emulation.en.md) — digiemu for mk1/Models, firmware-CI patterns and strict compatibility boundaries.
 - [Firmware development and mods](firmware-development.en.md) — ELE3, ColdFire/SHARC, dnfw, browser tools, compatibility matrix, Waverider, +Drive and recovery.
+- [Static analysis of public Drive artifacts](drive-artifacts-static-analysis.en.md) — LXR engines, Song Mode and Tracker 16: hashes, container evidence and strict device-validation boundary.
 - [Overtone 1.6](overtone.en.md) — OS 1.12, four machines, per-track inserts, modulation, GROOVE, builder and recovery.
 - [Pattern/SysEx and parameter maps](../../../sources/devices/elektron/README.en.md) — digi-roll, Pencil Research, librarians and editors.
 - [Timbre and language research foundations](../../research/README.en.md).
@@ -25,3 +26,4 @@ The user's installed firmware is unknown. No hardware was tested, and redistribu
 [Community technical projects](../../../sources/devices/elektron/README.en.md)
 
 - [Parameter display grammar and visual-atlas plan (RU)](display-grammar.md) — stock widgets, custom modulation-overlay boundaries and links to sound semantics.
+

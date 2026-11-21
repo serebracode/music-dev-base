@@ -23,3 +23,7 @@
 Reviewed on 2026-11-19 using author READMEs. No code or hardware was tested; licenses were not audited. Claims from older models do not establish compatibility with current devices. Firmware recovery and safety claims were not independently verified.
 
 - [ElekLabs/digikit](eleklabs--digikit.md) — DN2 1.12 stock-image emulator route; official SYX hash matched, local UI-only execution and 18 captures verified.
+- [Drive: DN2 LXR-02 Engines v1.0](drive--digitone-ii-lxr02-engines.md) — statically inspected OS 1.10E-derived SYX; four drum machines are claimed, but no device test is recorded.
+- [Drive: DN2 Song Mode Augmented](drive--digitone-ii-song-mode-augmented.md) — statically inspected experimental OS 1.10E-derived SYX; the author does not claim physical validation.
+- [Drive: Tracker 16 beta](drive--tracker-16-beta.md) — closed Bitwig Note Grid tracker reference; the archive was not run and is not donor code.
+

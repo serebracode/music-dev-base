@@ -24,3 +24,7 @@
 Дата проверки: 2026-11-19. Все описания основаны на README авторов; код и оборудование не тестировались. Лицензии отдельно не проверены. Сведения о старых моделях не доказывают совместимость с текущей.
 
 - [ElekLabs/digikit](eleklabs--digikit.md) — путь эмуляции штатной DN2 1.12; хеш официального SYX совпал, локальный UI-only запуск и 18 кадров проверены.
+- [Drive: DN2 LXR-02 Engines v1.0](drive--digitone-ii-lxr02-engines.md) — статически проверенный OS 1.10E-derived SYX; заявлены четыре drum machines, но device-test отсутствует.
+- [Drive: DN2 Song Mode Augmented](drive--digitone-ii-song-mode-augmented.md) — статически проверенный experimental OS 1.10E-derived SYX; автор не заявляет physical validation.
+- [Drive: Tracker 16 beta](drive--tracker-16-beta.md) — закрытый Bitwig Note Grid tracker reference; archive не запускался и не является donor-кодом.
+

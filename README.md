@@ -9,7 +9,7 @@
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Обновлено 20 ноября 2026.** Добавлена R36S-карта: аппаратные границы и клоны, ОС и toolchains, открытые музыкальные проекты, план device-проверки и квартальный мониторинг источников. Квартально отслеживаются **156 внешних источников**.
+> **Обновлено 21 ноября 2026.** Добавлены публичные Drive-артефакты для Digitone II: статический разбор LXR engines и Song Mode, закрытый Bitwig Tracker 16 как reference, хэши и квартальный мониторинг без хранения бинарников. Квартально отслеживаются **159 внешних источников**.
 <!-- END GENERATED STATUS -->
 
 ## Карта знаний
@@ -69,6 +69,7 @@
 | [LVGL](sources/ui/lvgl--lvgl.md) | firmware UI toolkit | MCU / embedded display | A |
 | [Qt for MCUs](sources/ui/qt--qt-for-mcus.md) | firmware UI framework | MCU / embedded display | C |
 | [Faceplate](sources/ui/faceplate--github-unavailable.md) | visual audio-plugin UI designer | JUCE WebView / desktop | D |
+| [Tracker 16 beta](sources/devices/elektron/drive--tracker-16-beta.md) | Note Grid tracker/sequencer (справочный закрытый beta-проект) | macOS Apple Silicon / Bitwig Studio 6.1–6.1.5 | D |
 
 ### Modular, spatial audio и panel tooling
 
@@ -103,6 +104,8 @@
 | [libdigitone](sources/devices/elektron/d-huck--libdigitone.md) | SysEx parser/library | Python / Digitone mk1 | ? |
 | [Pencil Research MIDI map](sources/devices/elektron/pencilresearch--midi.md) | CC/NRPN data/tooling | Digitone II / MIDI | ? |
 | [DN2/DT2 firmware research tools](sources/devices/elektron/armio--dn2-dt2-firmware-research.md) | firmware/USB/storage research | Digitone II, Digitakt II | ? |
+| [DN2 LXR-02 Engines v1.0](sources/devices/elektron/drive--digitone-ii-lxr02-engines.md) | неофициальная firmware: четыре drum machines | Digitone II; заявленная база OS 1.10E | D |
+| [DN2 Song Mode Augmented](sources/devices/elektron/drive--digitone-ii-song-mode-augmented.md) | экспериментальная firmware: расширения Song Mode | Digitone II; заявленная база OS 1.10E | D |
 
 ### Roland SP-404MKII
 

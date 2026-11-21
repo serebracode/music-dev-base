@@ -9,7 +9,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 20 November 2026.** Added the R36S map: hardware and clone boundaries, operating systems and toolchains, open music projects, a device-validation plan, and quarterly source monitoring. Quarterly monitoring covers **156 external sources**.
+> **Updated 21 November 2026.** Added public Drive artifacts for Digitone II: static analysis of LXR engines and Song Mode, closed Bitwig Tracker 16 as a reference, hashes, and quarterly monitoring without storing binaries. Quarterly monitoring covers **159 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
@@ -69,6 +69,7 @@ This index of software projects, operating systems, firmware, plug-in technologi
 | [LVGL](sources/ui/lvgl--lvgl.md) | firmware UI toolkit | MCU / embedded display | A |
 | [Qt for MCUs](sources/ui/qt--qt-for-mcus.md) | firmware UI framework | MCU / embedded display | C |
 | [Faceplate](sources/ui/faceplate--github-unavailable.md) | visual audio-plugin UI designer | JUCE WebView / desktop | D |
+| [Tracker 16 beta](sources/devices/elektron/drive--tracker-16-beta.md) | Note Grid tracker/sequencer (closed beta reference) | macOS Apple Silicon / Bitwig Studio 6.1–6.1.5 | D |
 
 ### Modular, spatial audio and panel tooling
 
@@ -103,6 +104,8 @@ This index of software projects, operating systems, firmware, plug-in technologi
 | [libdigitone](sources/devices/elektron/d-huck--libdigitone.md) | SysEx parser/library | Python / Digitone mk1 | ? |
 | [Pencil Research MIDI map](sources/devices/elektron/pencilresearch--midi.md) | CC/NRPN data/tooling | Digitone II / MIDI | ? |
 | [DN2/DT2 firmware research tools](sources/devices/elektron/armio--dn2-dt2-firmware-research.md) | firmware/USB/storage research | Digitone II, Digitakt II | ? |
+| [DN2 LXR-02 Engines v1.0](sources/devices/elektron/drive--digitone-ii-lxr02-engines.md) | unofficial firmware: four drum machines | Digitone II; declared OS 1.10E base | D |
+| [DN2 Song Mode Augmented](sources/devices/elektron/drive--digitone-ii-song-mode-augmented.md) | experimental firmware: Song Mode extensions | Digitone II; declared OS 1.10E base | D |
 
 ### Roland SP-404MKII
 

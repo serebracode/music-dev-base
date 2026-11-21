@@ -1464,6 +1464,24 @@
         "README.md",
         "LICENSE"
       ]
+    },
+    {
+      "id": "http:drive-tracker-16-beta",
+      "name": "Google Drive: Tracker 16 beta",
+      "kind": "http",
+      "url": "https://drive.google.com/file/d/1z9onxC3gTG8CIwspMP2dIX3LWmqJZJ4z/view"
+    },
+    {
+      "id": "http:drive-digitone-ii-lxr02-engines",
+      "name": "Google Drive: Digitone II LXR-02 Engines",
+      "kind": "http",
+      "url": "https://drive.google.com/drive/folders/1K0pqZJYtcNvYrEzG1dU0sNei9aRC2uOd"
+    },
+    {
+      "id": "http:drive-digitone-ii-song-mode-augmented",
+      "name": "Google Drive: Digitone II Song Mode Augmented",
+      "kind": "http",
+      "url": "https://drive.google.com/drive/folders/1lHITVQyN-6WfukuyOpDpTe7YVhacoBhM"
     }
   ]
 }
