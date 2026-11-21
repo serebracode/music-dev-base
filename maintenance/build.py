@@ -2,6 +2,7 @@
 """Build deterministic indexes from source-card YAML frontmatter."""
 from __future__ import annotations
 import argparse
+import html
 import json
 from pathlib import Path
 import re
@@ -19,13 +20,13 @@ SOFTWARE_BEGIN = "<!-- BEGIN GENERATED SOFTWARE CATALOG -->"
 SOFTWARE_END = "<!-- END GENERATED SOFTWARE CATALOG -->"
 
 GROUPS = [
-    ("desktop-ui", "Desktop, mobile, web и embedded UI", "Desktop, mobile, web and embedded UI"),
-    ("modular-spatial", "Modular, spatial audio и panel tooling", "Modular, spatial audio and panel tooling"),
-    ("elektron", "Elektron Digitone II и Digi", "Elektron Digitone II and Digi"),
-    ("roland", "Roland SP-404MKII", "Roland SP-404MKII"),
-    ("akai", "Akai MPC", "Akai MPC"),
-    ("handheld", "Handheld Linux, Android и appliance OS", "Handheld Linux, Android and appliance OS"),
-    ("norns", "monome norns", "monome norns"),
+    ("desktop-ui", "Desktop, mobile, web и embedded UI", "Desktop, mobile, web and embedded UI", "assets/previews/desktop-ui.svg"),
+    ("modular-spatial", "Modular, spatial audio и panel tooling", "Modular, spatial audio and panel tooling", "assets/previews/network.svg"),
+    ("elektron", "Elektron Digitone II и Digi", "Elektron Digitone II and Digi", "assets/previews/network.svg"),
+    ("roland", "Roland SP-404MKII", "Roland SP-404MKII", "assets/previews/device.svg"),
+    ("akai", "Akai MPC", "Akai MPC", "assets/previews/device.svg"),
+    ("handheld", "Handheld Linux, Android и appliance OS", "Handheld Linux, Android and appliance OS", "assets/previews/handheld.svg"),
+    ("norns", "monome norns", "monome norns", "assets/previews/device.svg"),
 ]
 
 def split_frontmatter(path: Path):
@@ -86,28 +87,46 @@ def software_block(cards, lang):
         lines = [
             "Полный индекс программных проектов, ОС, прошивок, плагинных технологий, движков и скриптов формируется из метаданных карточек.",
             "",
-            "**Типы применения:** OS/firmware · sampler · synth · sequencer/groovebox · effect/DSP · engine/framework/API · editor/librarian · utility/script · emulator/research · UI toolkit · driver/audio I/O.",
+            "Каждый проект показан отдельной карточкой: слева — оригинальная смысловая схема категории, справа — назначение, платформа, reuse и ссылка на первичную карточку.",
             "",
-            "**Reuse:** A permissive · B copyleft · C mixed/conditional · D reference only · ? не классифицировано.",
+            "**Пилюли:** цветная пилюля обозначает среду; вторая — reuse: A permissive · B copyleft · C mixed/conditional · D reference only · ? не классифицировано.",
         ]
     else:
         lines = [
             "This index of software projects, operating systems, firmware, plug-in technologies, engines and scripts is generated from source-card metadata.",
             "",
-            "**Roles:** OS/firmware · sampler · synth · sequencer/groovebox · effect/DSP · engine/framework/API · editor/librarian · utility/script · emulator/research · UI toolkit · driver/audio I/O.",
+            "Each project is a separate card: an original semantic category preview is on the left; purpose, platform, reuse, and the canonical card are on the right.",
             "",
-            "**Reuse:** A permissive · B copyleft · C mixed/conditional · D reference only · ? not classified.",
+            "**Pills:** the coloured pill identifies the platform family; the second is reuse: A permissive · B copyleft · C mixed/conditional · D reference only · ? not classified.",
         ]
-    for group, ru, en in GROUPS:
+    for group, ru, en, preview in GROUPS:
         rows = [x for x in entries if x["group"] == group]
         if not rows:
             continue
         lines += ["", f"### {ru if lang == 'ru' else en}", ""]
-        lines += ["| ПО | Применение | Платформа | Reuse |" if lang == "ru" else "| Software | Role | Platform | Reuse |", "| --- | --- | --- | --- |"]
         for row in rows:
             role = row["role_ru"] if lang == "ru" else row["role_en"]
             platform = row["platform_ru"] if lang == "ru" else row["platform_en"]
-            lines.append(f"| [{row['name']}]({row['path']}) | {role} | {platform} | {row['reuse']} |")
+            name = html.escape(row["name"])
+            href = html.escape(row["path"], quote=True)
+            preview_alt = html.escape((ru if lang == "ru" else en) + " preview", quote=True)
+            role = html.escape(role)
+            platform = html.escape(platform)
+            reuse_path = {"A": "reuse-a.svg", "B": "reuse-b.svg", "C": "reuse-c.svg", "D": "reuse-d.svg", "?": "reuse-unknown.svg"}[row["reuse"]]
+            lines += [
+                "<table>",
+                "<tr>",
+                f'<td width="176" valign="top"><a href="{href}"><img src="{preview}" width="160" alt="{preview_alt}"></a></td>',
+                "<td valign=\"top\">",
+                f'<strong><a href="{href}">{name}</a></strong><br>',
+                f"{role}<br>",
+                f'<img src="assets/tags/{group}.svg" height="22" alt="{preview_alt}"> <img src="assets/tags/{reuse_path}" height="22" alt="Reuse {row["reuse"]}"><br>',
+                f"<code>{platform}</code>",
+                "</td>",
+                "</tr>",
+                "</table>",
+                "",
+            ]
     return "\n".join(lines).rstrip()
 
 def source_catalog(cards, lang):
@@ -189,3 +208,4 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

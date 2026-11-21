@@ -9,35 +9,31 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 21 November 2026.** Added Frond Grid interface patterns: graph, curve, map, event and diagnostic representations with an agent contract for desktop, mobile and firmware; DN2 Drive research remains recorded without binaries. Quarterly monitoring covers **161 external sources**.
+> **Updated 21 November 2026.** README now uses vertical cards: an original preview on the left, purpose and link on the right, plus coloured platform/reuse pills; Frond Grid patterns and DN2 Drive research remain recorded without third-party binaries or assets. Quarterly monitoring covers **161 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
 
-| Area | Go to | Scope |
-| --- | --- | --- |
-| Research | [map](docs/research/README.en.md) | timbre, perception, language, audio models and datasets |
-| Audio & DSP | [sources](sources/dsp/README.en.md) | synthesis, sampling, effects and audio I/O |
-| MIDI / SysEx | [sources](sources/midi-sysex/README.en.md) | protocols, messages and parameter exchange |
-| Frameworks | [catalog](sources/audio-frameworks/README.en.md) | plug-in APIs, app frameworks and audio backends |
-| Hardware | [devices](docs/devices/README.en.md) | firmware, specifications and protocols |
-| Platforms | [handheld Linux](docs/platforms/handheld-linux/README.en.md) | OS, runtime, ARM64 and ALSA/SDL |
-| Interfaces | [UI research](docs/ui/README.en.md) | desktop, touch, web, firmware and modular UI |
-| Agent skills | [catalogue](docs/agent-skills/README.en.md) | software, Web Audio and interface-development skills |
-| Software | [matrix](docs/software-examples/README.en.md) | applications, examples and licensing |
+<table><tr><td width="176"><img src="assets/previews/desktop-ui.svg" width="160" alt="Research preview"></td><td><strong><a href="docs/research/README.en.md">Research</a></strong><br>Timbre, perception, language, audio models and datasets.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/desktop-ui.svg" width="160" alt="DSP preview"></td><td><strong><a href="sources/dsp/README.en.md">Audio &amp; DSP</a></strong><br>Synthesis, sampling, effects and audio I/O.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/timeline.svg" width="160" alt="MIDI preview"></td><td><strong><a href="sources/midi-sysex/README.en.md">MIDI / SysEx</a></strong><br>Protocols, messages and parameter exchange.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/desktop-ui.svg" width="160" alt="Framework preview"></td><td><strong><a href="sources/audio-frameworks/README.en.md">Frameworks</a></strong><br>Plug-in APIs, app frameworks and audio backends.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="Hardware preview"></td><td><strong><a href="docs/devices/README.en.md">Hardware</a></strong><br>Firmware, specifications and protocols.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/handheld.svg" width="160" alt="Platform preview"></td><td><strong><a href="docs/platforms/handheld-linux/README.en.md">Platforms</a></strong><br>OS, runtime, ARM64 and ALSA/SDL.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/desktop-ui.svg" width="160" alt="Interface preview"></td><td><strong><a href="docs/ui/README.en.md">Interfaces</a></strong><br>Desktop, touch, web, firmware and modular UI.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/network.svg" width="160" alt="Agent skills preview"></td><td><strong><a href="docs/agent-skills/README.en.md">Agent skills</a></strong><br>Software, Web Audio and interface-development skills.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/timeline.svg" width="160" alt="Software preview"></td><td><strong><a href="docs/software-examples/README.en.md">Software</a></strong><br>Applications, examples and licensing.</td></tr></table>
 
 ## Hardware and runtimes
 
-| Profile | What it contains |
-| --- | --- |
-| [Elektron Digitone II](docs/devices/digitone-ii/README.en.md) | manuals, MIDI/SysEx, tools and firmware research |
-| [Akai MPC Sample](docs/devices/mpc-sample/README.en.md) | Rhythmer OS, Melodee, SampQOL OS, MiniMod, plug-in hosting and workflow/format research |
-| [Akai MPC One G2](docs/devices/mpc-one-g2/README.en.md) | MPC OS, MIDI, projects and external VST2 SDK |
-| [Roland SP-404MKII](docs/devices/sp-404mkii/README.en.md) | MIDI, projects, DOOM OS, SP-ETC, 404tui and performance replay |
-| [Anbernic RG353V](docs/platforms/handheld-linux/rg353v.md) | Linux/Android, ALSA and microphone path |
-| [TrimUI Brick / Brick Pro](docs/platforms/handheld-linux/trimui-brick-development.md) | SDKs, audio/MIDI architecture, apps, known failures and test plan |
-| [MOTU M2](docs/devices/motu-m2/README.en.md) | USB audio and measurement layer |
-| [monome norns](docs/ui/norns-patterns.md) | Lua, scripts and UI patterns |
+<table><tr><td width="176"><img src="assets/previews/network.svg" width="160" alt="Digitone II preview"></td><td><strong><a href="docs/devices/digitone-ii/README.en.md">Elektron Digitone II</a></strong><br>Manuals, MIDI/SysEx, tools and firmware research.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="MPC Sample preview"></td><td><strong><a href="docs/devices/mpc-sample/README.en.md">Akai MPC Sample</a></strong><br>Rhythmer OS, Melodee, SampQOL OS, MiniMod, plug-in hosting and workflow/format research.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="MPC One G2 preview"></td><td><strong><a href="docs/devices/mpc-one-g2/README.en.md">Akai MPC One G2</a></strong><br>MPC OS, MIDI, projects and external VST2 SDK.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="SP-404MKII preview"></td><td><strong><a href="docs/devices/sp-404mkii/README.en.md">Roland SP-404MKII</a></strong><br>MIDI, projects, DOOM OS, SP-ETC, 404tui and performance replay.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/handheld.svg" width="160" alt="RG353V preview"></td><td><strong><a href="docs/platforms/handheld-linux/rg353v.md">Anbernic RG353V</a></strong><br>Linux/Android, ALSA and microphone path.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/handheld.svg" width="160" alt="TrimUI preview"></td><td><strong><a href="docs/platforms/handheld-linux/trimui-brick-development.md">TrimUI Brick / Brick Pro</a></strong><br>SDKs, audio/MIDI architecture, apps, known failures and test plan.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="MOTU M2 preview"></td><td><strong><a href="docs/devices/motu-m2/README.en.md">MOTU M2</a></strong><br>USB audio and measurement layer.</td></tr></table>
+<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="norns preview"></td><td><strong><a href="docs/ui/norns-patterns.md">monome norns</a></strong><br>Lua, scripts and UI patterns.</td></tr></table>
 
 
 ## Software catalogue
@@ -45,149 +41,1289 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 <!-- BEGIN GENERATED SOFTWARE CATALOG -->
 This index of software projects, operating systems, firmware, plug-in technologies, engines and scripts is generated from source-card metadata.
 
-**Roles:** OS/firmware · sampler · synth · sequencer/groovebox · effect/DSP · engine/framework/API · editor/librarian · utility/script · emulator/research · UI toolkit · driver/audio I/O.
+Each project is a separate card: an original semantic category preview is on the left; purpose, platform, reuse, and the canonical card are on the right.
 
-**Reuse:** A permissive · B copyleft · C mixed/conditional · D reference only · ? not classified.
+**Pills:** the coloured pill identifies the platform family; the second is reuse: A permissive · B copyleft · C mixed/conditional · D reference only · ? not classified.
 
 ### Desktop, mobile, web and embedded UI
 
-| Software | Role | Platform | Reuse |
-| --- | --- | --- | --- |
-| [MOTU M-Series software](sources/devices/motu-m2/official-software.md) | driver, firmware, audio I/O | Windows, macOS, USB Audio | ? |
-| [CLAP](sources/audio-frameworks/clap.md) | plug-in API | Windows, macOS, Linux | A |
-| [JUCE](sources/ui/juce-framework--juce.md) | app/plug-in framework | desktop, mobile, plug-in hosts | C |
-| [iPlug2](sources/ui/iplug2--iplug2.md) | app/plug-in framework | desktop, mobile, web | A |
-| [RtAudio](sources/audio-frameworks/rtaudio.md) | audio I/O API | Windows, macOS, Linux | ? |
-| [VSTGUI](sources/ui/steinbergmedia--vstgui.md) | plug-in UI toolkit | VST/AU/AAX hosts | A |
-| [AudioKitUI](sources/ui/audiokit--audiokit-ui.md) | audio UI/visualization | iOS, macOS | A |
-| [AudioKit Controls](sources/ui/audiokit--controls.md) | knobs, sliders, pads | SwiftUI / Apple | A |
-| [audio/ui](sources/ui/cutoff--audio-ui.md) | accessible audio controls | React, Vue, Svelte, Web | A |
-| [webaudio-controls](sources/ui/g200kg--webaudio-controls.md) | audio Web Components | browser | ? |
-| [Web Audio Modules API](sources/ui/webaudiomodules--api.md) | browser plug-in API | Web Audio | ? |
-| [Dear ImGui](sources/ui/ocornut--imgui.md) | immediate-mode engineering UI | C++ desktop/tools | A |
-| [Nuklear](sources/ui/immediate-mode-ui--nuklear.md) | constrained immediate UI | C / embedded/desktop | A |
-| [LVGL](sources/ui/lvgl--lvgl.md) | firmware UI toolkit | MCU / embedded display | A |
-| [Qt for MCUs](sources/ui/qt--qt-for-mcus.md) | firmware UI framework | MCU / embedded display | C |
-| [Faceplate](sources/ui/faceplate--github-unavailable.md) | visual audio-plugin UI designer | JUCE WebView / desktop | D |
-| [Tracker 16 beta](sources/devices/elektron/drive--tracker-16-beta.md) | Note Grid tracker/sequencer (closed beta reference) | macOS Apple Silicon / Bitwig Studio 6.1–6.1.5 | D |
-| [Frond Grid plug-ins](sources/ui/frond-grid.md) | closed desktop plug-ins; UI and state-visualization reference | macOS/Windows, AU/VST3/standalone (varies by product) | D |
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/motu-m2/official-software.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/motu-m2/official-software.md">MOTU M-Series software</a></strong><br>
+driver, firmware, audio I/O<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Windows, macOS, USB Audio</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/audio-frameworks/clap.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/audio-frameworks/clap.md">CLAP</a></strong><br>
+plug-in API<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>Windows, macOS, Linux</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/juce-framework--juce.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/juce-framework--juce.md">JUCE</a></strong><br>
+app/plug-in framework<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>desktop, mobile, plug-in hosts</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/iplug2--iplug2.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/iplug2--iplug2.md">iPlug2</a></strong><br>
+app/plug-in framework<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>desktop, mobile, web</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/audio-frameworks/rtaudio.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/audio-frameworks/rtaudio.md">RtAudio</a></strong><br>
+audio I/O API<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Windows, macOS, Linux</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/steinbergmedia--vstgui.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/steinbergmedia--vstgui.md">VSTGUI</a></strong><br>
+plug-in UI toolkit<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>VST/AU/AAX hosts</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/audiokit--audiokit-ui.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/audiokit--audiokit-ui.md">AudioKitUI</a></strong><br>
+audio UI/visualization<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>iOS, macOS</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/audiokit--controls.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/audiokit--controls.md">AudioKit Controls</a></strong><br>
+knobs, sliders, pads<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>SwiftUI / Apple</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/cutoff--audio-ui.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/cutoff--audio-ui.md">audio/ui</a></strong><br>
+accessible audio controls<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>React, Vue, Svelte, Web</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/g200kg--webaudio-controls.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/g200kg--webaudio-controls.md">webaudio-controls</a></strong><br>
+audio Web Components<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>browser</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/webaudiomodules--api.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/webaudiomodules--api.md">Web Audio Modules API</a></strong><br>
+browser plug-in API<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Web Audio</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/ocornut--imgui.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/ocornut--imgui.md">Dear ImGui</a></strong><br>
+immediate-mode engineering UI<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>C++ desktop/tools</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/immediate-mode-ui--nuklear.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/immediate-mode-ui--nuklear.md">Nuklear</a></strong><br>
+constrained immediate UI<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>C / embedded/desktop</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/lvgl--lvgl.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/lvgl--lvgl.md">LVGL</a></strong><br>
+firmware UI toolkit<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>MCU / embedded display</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/qt--qt-for-mcus.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/qt--qt-for-mcus.md">Qt for MCUs</a></strong><br>
+firmware UI framework<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>MCU / embedded display</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/faceplate--github-unavailable.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/faceplate--github-unavailable.md">Faceplate</a></strong><br>
+visual audio-plugin UI designer<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>JUCE WebView / desktop</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/drive--tracker-16-beta.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/drive--tracker-16-beta.md">Tracker 16 beta</a></strong><br>
+Note Grid tracker/sequencer (closed beta reference)<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>macOS Apple Silicon / Bitwig Studio 6.1–6.1.5</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/frond-grid.md"><img src="assets/previews/desktop-ui.svg" width="160" alt="Desktop, mobile, web and embedded UI preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/frond-grid.md">Frond Grid plug-ins</a></strong><br>
+closed desktop plug-ins; UI and state-visualization reference<br>
+<img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>macOS/Windows, AU/VST3/standalone (varies by product)</code>
+</td>
+</tr>
+</table>
+
 
 ### Modular, spatial audio and panel tooling
 
-| Software | Role | Platform | Reuse |
-| --- | --- | --- | --- |
-| [SP4T](sources/ui/nun4tak--sp4t-repo.md) | Ambisonics modules/effects | VCV Rack | B |
-| [Spatial Audio Framework](sources/ui/spatial-audio-framework--repo.md) | spatial DSP engine | C / desktop/embedded | C |
-| [AriaModules](sources/ui/ariasalvatrice--aria-modules.md) | synth/sequencer modules | VCV Rack | C |
-| [VCV Rack](sources/ui/vcvrack--license.md) | modular host/SDK | Windows, macOS, Linux | C |
-| [VCV Component Library](sources/ui/vcvrack--component-library.md) | UI assets/components | VCV Rack/SVG | D |
-| [vcv-panel-gen](sources/ui/gabriel-roth--vcv-panel-gen.md) | panel generator | Web/SVG/VCV | A |
-| [Eurorack Panel Designer](sources/ui/ratpi--eurorack-panel-designer.md) | panel generator | Web/SVG | A |
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/nun4tak--sp4t-repo.md"><img src="assets/previews/network.svg" width="160" alt="Modular, spatial audio and panel tooling preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/nun4tak--sp4t-repo.md">SP4T</a></strong><br>
+Ambisonics modules/effects<br>
+<img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>VCV Rack</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/spatial-audio-framework--repo.md"><img src="assets/previews/network.svg" width="160" alt="Modular, spatial audio and panel tooling preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/spatial-audio-framework--repo.md">Spatial Audio Framework</a></strong><br>
+spatial DSP engine<br>
+<img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling preview"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>C / desktop/embedded</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/ariasalvatrice--aria-modules.md"><img src="assets/previews/network.svg" width="160" alt="Modular, spatial audio and panel tooling preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/ariasalvatrice--aria-modules.md">AriaModules</a></strong><br>
+synth/sequencer modules<br>
+<img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling preview"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>VCV Rack</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/vcvrack--license.md"><img src="assets/previews/network.svg" width="160" alt="Modular, spatial audio and panel tooling preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/vcvrack--license.md">VCV Rack</a></strong><br>
+modular host/SDK<br>
+<img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling preview"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>Windows, macOS, Linux</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/vcvrack--component-library.md"><img src="assets/previews/network.svg" width="160" alt="Modular, spatial audio and panel tooling preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/vcvrack--component-library.md">VCV Component Library</a></strong><br>
+UI assets/components<br>
+<img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>VCV Rack/SVG</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/gabriel-roth--vcv-panel-gen.md"><img src="assets/previews/network.svg" width="160" alt="Modular, spatial audio and panel tooling preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/gabriel-roth--vcv-panel-gen.md">vcv-panel-gen</a></strong><br>
+panel generator<br>
+<img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>Web/SVG/VCV</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/ratpi--eurorack-panel-designer.md"><img src="assets/previews/network.svg" width="160" alt="Modular, spatial audio and panel tooling preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/ratpi--eurorack-panel-designer.md">Eurorack Panel Designer</a></strong><br>
+panel generator<br>
+<img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>Web/SVG</code>
+</td>
+</tr>
+</table>
+
 
 ### Elektron Digitone II and Digi
 
-| Software | Role | Platform | Reuse |
-| --- | --- | --- | --- |
-| [Digitone II OS](sources/devices/elektron/official-digitone-ii-docs.md) | official firmware/OS | Digitone II | D |
-| [dn2_firmware_explore / dnfw](sources/devices/elektron/angellinares--dn2-firmware-explore.md) | firmware toolchain/patcher | Digitone II OS 1.11+ | B |
-| [Digitone II Mods browser tools](sources/devices/elektron/angellinares--dn2-firmware-explore-site.md) | local firmware utilities | browser | B |
-| [Overtone 1.6](sources/devices/elektron/complex-ping--overtone.md) | custom firmware: synths, effects, sequencing | Digitone II OS 1.12 | B |
-| [Overtone Builder](sources/devices/elektron/complex-ping--overtone-site.md) | local firmware builder | browser | B |
-| [Digiwerk / dn2-cfw](sources/devices/elektron/naturarum--dn2-cfw.md) | custom firmware/DSP patches | Digitone II | ? |
-| [digirust](sources/devices/elektron/nzimas--digirust.md) | firmware research/patcher | Digitone II OS 1.12 | ? |
-| [Elekloader](sources/devices/elektron/elekloader--elekloader.md) | mod loader/device cores | Digi devices, experimental DN2 | ? |
-| [digiemu](sources/devices/elektron/elekloader--digiemu.md) | firmware emulator/headless checker | Digitakt/Digitone mk1, Models | B |
-| [ElekLabs/digikit](sources/devices/elektron/eleklabs--digikit.md) | stock firmware emulator/UI capture | Digitone II OS 1.12 | ? |
-| [digi-roll](sources/devices/elektron/zooloo303--digi-roll.md) | pattern/SysEx research tools | Digitone II | ? |
-| [SyxGrid Digitone II](sources/devices/elektron/xrcstrecords--syxgrid-digitone-ii.md) | project/preset/pattern editor | Web MIDI / Digitone II | ? |
-| [KnobKraft Orm](sources/devices/elektron/christofmuc--knobkraft-orm.md) | SysEx librarian | desktop / MIDI devices | B |
-| [DN2 Preset Manager](sources/devices/elektron/prestonjames3--dn2-preset-manager.md) | preset librarian/editor | Digitone II | ? |
-| [libdigitone](sources/devices/elektron/d-huck--libdigitone.md) | SysEx parser/library | Python / Digitone mk1 | ? |
-| [Pencil Research MIDI map](sources/devices/elektron/pencilresearch--midi.md) | CC/NRPN data/tooling | Digitone II / MIDI | ? |
-| [DN2/DT2 firmware research tools](sources/devices/elektron/armio--dn2-dt2-firmware-research.md) | firmware/USB/storage research | Digitone II, Digitakt II | ? |
-| [DN2 LXR-02 Engines v1.0](sources/devices/elektron/drive--digitone-ii-lxr02-engines.md) | unofficial firmware: four drum machines | Digitone II; declared OS 1.10E base | D |
-| [DN2 Song Mode Augmented](sources/devices/elektron/drive--digitone-ii-song-mode-augmented.md) | experimental firmware: Song Mode extensions | Digitone II; declared OS 1.10E base | D |
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/official-digitone-ii-docs.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/official-digitone-ii-docs.md">Digitone II OS</a></strong><br>
+official firmware/OS<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>Digitone II</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/angellinares--dn2-firmware-explore.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/angellinares--dn2-firmware-explore.md">dn2_firmware_explore / dnfw</a></strong><br>
+firmware toolchain/patcher<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>Digitone II OS 1.11+</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/angellinares--dn2-firmware-explore-site.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/angellinares--dn2-firmware-explore-site.md">Digitone II Mods browser tools</a></strong><br>
+local firmware utilities<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>browser</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/complex-ping--overtone.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/complex-ping--overtone.md">Overtone 1.6</a></strong><br>
+custom firmware: synths, effects, sequencing<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>Digitone II OS 1.12</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/complex-ping--overtone-site.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/complex-ping--overtone-site.md">Overtone Builder</a></strong><br>
+local firmware builder<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>browser</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/naturarum--dn2-cfw.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/naturarum--dn2-cfw.md">Digiwerk / dn2-cfw</a></strong><br>
+custom firmware/DSP patches<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Digitone II</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/nzimas--digirust.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/nzimas--digirust.md">digirust</a></strong><br>
+firmware research/patcher<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Digitone II OS 1.12</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/elekloader--elekloader.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/elekloader--elekloader.md">Elekloader</a></strong><br>
+mod loader/device cores<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Digi devices, experimental DN2</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/elekloader--digiemu.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/elekloader--digiemu.md">digiemu</a></strong><br>
+firmware emulator/headless checker<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>Digitakt/Digitone mk1, Models</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/eleklabs--digikit.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/eleklabs--digikit.md">ElekLabs/digikit</a></strong><br>
+stock firmware emulator/UI capture<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Digitone II OS 1.12</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/zooloo303--digi-roll.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/zooloo303--digi-roll.md">digi-roll</a></strong><br>
+pattern/SysEx research tools<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Digitone II</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/xrcstrecords--syxgrid-digitone-ii.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/xrcstrecords--syxgrid-digitone-ii.md">SyxGrid Digitone II</a></strong><br>
+project/preset/pattern editor<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Web MIDI / Digitone II</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/christofmuc--knobkraft-orm.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/christofmuc--knobkraft-orm.md">KnobKraft Orm</a></strong><br>
+SysEx librarian<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>desktop / MIDI devices</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/prestonjames3--dn2-preset-manager.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/prestonjames3--dn2-preset-manager.md">DN2 Preset Manager</a></strong><br>
+preset librarian/editor<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Digitone II</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/d-huck--libdigitone.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/d-huck--libdigitone.md">libdigitone</a></strong><br>
+SysEx parser/library<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Python / Digitone mk1</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/pencilresearch--midi.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/pencilresearch--midi.md">Pencil Research MIDI map</a></strong><br>
+CC/NRPN data/tooling<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Digitone II / MIDI</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/armio--dn2-dt2-firmware-research.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/armio--dn2-dt2-firmware-research.md">DN2/DT2 firmware research tools</a></strong><br>
+firmware/USB/storage research<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Digitone II, Digitakt II</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/drive--digitone-ii-lxr02-engines.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/drive--digitone-ii-lxr02-engines.md">DN2 LXR-02 Engines v1.0</a></strong><br>
+unofficial firmware: four drum machines<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>Digitone II; declared OS 1.10E base</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/elektron/drive--digitone-ii-song-mode-augmented.md"><img src="assets/previews/network.svg" width="160" alt="Elektron Digitone II and Digi preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/elektron/drive--digitone-ii-song-mode-augmented.md">DN2 Song Mode Augmented</a></strong><br>
+experimental firmware: Song Mode extensions<br>
+<img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>Digitone II; declared OS 1.10E base</code>
+</td>
+</tr>
+</table>
+
 
 ### Roland SP-404MKII
 
-| Software | Role | Platform | Reuse |
-| --- | --- | --- | --- |
-| [SP-404MKII System Program](sources/devices/roland/official-sp-404mkii-docs.md) | official firmware | SP-404MKII | D |
-| [DOOM OS](sources/devices/roland/klangfeld-labs--doom-os.md) | custom OS: sequencer, instruments, automation | SP-404MKII 5.52 base | ? |
-| [SP-ETC](sources/devices/roland/tracelistener--sp-etc.md) | sound generator, synth kits, MIDI | SP-404MKII / DOOM OS | ? |
-| [MIDI Conductor](sources/devices/roland/danielmcc123--doom-os-midi-conductor.md) | MIDI sequencer/controller firmware | SP-404MKII | ? |
-| [Side-Piece](sources/devices/roland/freakier-firmware--side-piece.md) | effects/LFO/Euclidean firmware layer | SP-404MKII | D |
-| [404busdriver](sources/devices/roland/littletools404--404busdriver.md) | FX-bus Web MIDI controller | browser / SP-404MKII | ? |
-| [SP404 Pattern Exporter](sources/devices/roland/pauldavisf--sp404-pattern-exporter.md) | pattern/stem exporter | Windows, macOS / USB | ? |
-| [404tui](sources/devices/roland/moahbeatlab--404tui.md) | project editor, sequencer, sampler tools, replay | desktop, browser, R36S / USB | B |
-| [SP-404MK2 Shortcuts](sources/devices/roland/sp404community--sp-404mk2-shortcuts.md) | manual parser/JSON/translation scripts | Python/Web | ? |
-| [Tallfree](sources/devices/roland/mudb0y--tallfree.md) | screen reader, hooks, engine/QEMU tools | SP-404MKII | ? |
-| [open404](sources/devices/roland/iare-digital--open404.md) | USB protocol, backup and format toolkit | desktop / SP-404MKII | ? |
-| [dm-404](sources/devices/roland/nickpetty--dm-404.md) | firmware emulator and VST3 link | QEMU, desktop, DAW | ? |
-| [Sampson Sample Manager](sources/devices/roland/irpina--sampson-sample-manager.md) | sample manager/converter | desktop / SP-404MKII, MPC | ? |
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/official-sp-404mkii-docs.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/official-sp-404mkii-docs.md">SP-404MKII System Program</a></strong><br>
+official firmware<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>SP-404MKII</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/klangfeld-labs--doom-os.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/klangfeld-labs--doom-os.md">DOOM OS</a></strong><br>
+custom OS: sequencer, instruments, automation<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>SP-404MKII 5.52 base</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/tracelistener--sp-etc.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/tracelistener--sp-etc.md">SP-ETC</a></strong><br>
+sound generator, synth kits, MIDI<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>SP-404MKII / DOOM OS</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/danielmcc123--doom-os-midi-conductor.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/danielmcc123--doom-os-midi-conductor.md">MIDI Conductor</a></strong><br>
+MIDI sequencer/controller firmware<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>SP-404MKII</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/freakier-firmware--side-piece.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/freakier-firmware--side-piece.md">Side-Piece</a></strong><br>
+effects/LFO/Euclidean firmware layer<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>SP-404MKII</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/littletools404--404busdriver.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/littletools404--404busdriver.md">404busdriver</a></strong><br>
+FX-bus Web MIDI controller<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>browser / SP-404MKII</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/pauldavisf--sp404-pattern-exporter.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/pauldavisf--sp404-pattern-exporter.md">SP404 Pattern Exporter</a></strong><br>
+pattern/stem exporter<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Windows, macOS / USB</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/moahbeatlab--404tui.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/moahbeatlab--404tui.md">404tui</a></strong><br>
+project editor, sequencer, sampler tools, replay<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>desktop, browser, R36S / USB</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/sp404community--sp-404mk2-shortcuts.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/sp404community--sp-404mk2-shortcuts.md">SP-404MK2 Shortcuts</a></strong><br>
+manual parser/JSON/translation scripts<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Python/Web</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/mudb0y--tallfree.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/mudb0y--tallfree.md">Tallfree</a></strong><br>
+screen reader, hooks, engine/QEMU tools<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>SP-404MKII</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/iare-digital--open404.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/iare-digital--open404.md">open404</a></strong><br>
+USB protocol, backup and format toolkit<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>desktop / SP-404MKII</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/nickpetty--dm-404.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/nickpetty--dm-404.md">dm-404</a></strong><br>
+firmware emulator and VST3 link<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>QEMU, desktop, DAW</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/irpina--sampson-sample-manager.md"><img src="assets/previews/device.svg" width="160" alt="Roland SP-404MKII preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/irpina--sampson-sample-manager.md">Sampson Sample Manager</a></strong><br>
+sample manager/converter<br>
+<img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>desktop / SP-404MKII, MPC</code>
+</td>
+</tr>
+</table>
+
 
 ### Akai MPC
 
-| Software | Role | Platform | Reuse |
-| --- | --- | --- | --- |
-| [MPC OS](sources/devices/akai/official-mpc-one-g2-docs.md) | official OS/firmware | MPC One G2 and MPC standalone | D |
-| [MPC Plugin Builder SDK](sources/devices/akai/inmusic-software--mpc-plugin-builder-sdk.md) | instrument/effect SDK, host simulator and agent skills | MPC OS, ARM, desktop host | A |
-| [Melodee](sources/devices/akai/keremimo--melodee-sample.md) | groovebox, sampler, synth/plug-in host and sequencer | MPC Sample 1.3.0.12 | B |
-| [SampQOL OS](sources/devices/akai/snarebes--sampqol-os.md) | SD-card OS/QOL mod, sampler/sequencer/mixer | MPC Sample 1.3.0.12 | D |
-| [MiniMod](sources/devices/akai/ioma8--mpc-minimod.md) | Rust mod, DSP/sample utility and converter/research | MPC Sample | A |
-| [Rhythmer OS](sources/devices/akai/jazzyrhythmer--mpc-sample-rhythmer-os.md) | groovebox, synth/sampler engines, generative sequencing | MPC Sample | C |
-| [MPC One G2 Bitwig controller](sources/devices/akai/fannon--mpc-one-g2-qfg-bitwig-controller.md) | DAW controller script | Bitwig / JavaScript / MPC One G2 | ? |
-| [MPC-LiveXplore](sources/devices/akai/thekikgen--mpc-livexplore.md) | firmware/Linux exploration utilities | MPC Live/X/Force/One | ? |
-| [MPCLiveXplore-libs](sources/devices/akai/thekikgen--mpclivexplore-libs.md) | MIDI/ALSA/LD_PRELOAD research tools | MPC standalone Linux | ? |
-| [AkaiMPC](sources/devices/akai/liotier--akaimpc.md) | progression/project parser/generator | MPC family / Python | ? |
-| [MPC project definitions](sources/devices/akai/kurtjcu--mpc-project-file-definitions.md) | XPJ format definitions/analysis | MPC OS 3.7+ | ? |
-| [mpc-tools](sources/devices/akai/p3r7--mpc-tools.md) | CLI and Kaitai format tools | MPC2000XL formats | ? |
-| [open-akai-research](sources/devices/akai/akai-preservation-society--open-akai-research.md) | ROM/storage/format research tools | vintage MPC/S-series | ? |
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/official-mpc-one-g2-docs.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/official-mpc-one-g2-docs.md">MPC OS</a></strong><br>
+official OS/firmware<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>MPC One G2 and MPC standalone</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/inmusic-software--mpc-plugin-builder-sdk.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/inmusic-software--mpc-plugin-builder-sdk.md">MPC Plugin Builder SDK</a></strong><br>
+instrument/effect SDK, host simulator and agent skills<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>MPC OS, ARM, desktop host</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/keremimo--melodee-sample.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/keremimo--melodee-sample.md">Melodee</a></strong><br>
+groovebox, sampler, synth/plug-in host and sequencer<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>MPC Sample 1.3.0.12</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/snarebes--sampqol-os.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/snarebes--sampqol-os.md">SampQOL OS</a></strong><br>
+SD-card OS/QOL mod, sampler/sequencer/mixer<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>MPC Sample 1.3.0.12</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/ioma8--mpc-minimod.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/ioma8--mpc-minimod.md">MiniMod</a></strong><br>
+Rust mod, DSP/sample utility and converter/research<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>MPC Sample</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/jazzyrhythmer--mpc-sample-rhythmer-os.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/jazzyrhythmer--mpc-sample-rhythmer-os.md">Rhythmer OS</a></strong><br>
+groovebox, synth/sampler engines, generative sequencing<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>MPC Sample</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/fannon--mpc-one-g2-qfg-bitwig-controller.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/fannon--mpc-one-g2-qfg-bitwig-controller.md">MPC One G2 Bitwig controller</a></strong><br>
+DAW controller script<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Bitwig / JavaScript / MPC One G2</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/thekikgen--mpc-livexplore.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/thekikgen--mpc-livexplore.md">MPC-LiveXplore</a></strong><br>
+firmware/Linux exploration utilities<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>MPC Live/X/Force/One</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/thekikgen--mpclivexplore-libs.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/thekikgen--mpclivexplore-libs.md">MPCLiveXplore-libs</a></strong><br>
+MIDI/ALSA/LD_PRELOAD research tools<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>MPC standalone Linux</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/liotier--akaimpc.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/liotier--akaimpc.md">AkaiMPC</a></strong><br>
+progression/project parser/generator<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>MPC family / Python</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/kurtjcu--mpc-project-file-definitions.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/kurtjcu--mpc-project-file-definitions.md">MPC project definitions</a></strong><br>
+XPJ format definitions/analysis<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>MPC OS 3.7+</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/p3r7--mpc-tools.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/p3r7--mpc-tools.md">mpc-tools</a></strong><br>
+CLI and Kaitai format tools<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>MPC2000XL formats</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/akai/akai-preservation-society--open-akai-research.md"><img src="assets/previews/device.svg" width="160" alt="Akai MPC preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/akai-preservation-society--open-akai-research.md">open-akai-research</a></strong><br>
+ROM/storage/format research tools<br>
+<img src="assets/tags/akai.svg" height="22" alt="Akai MPC preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>vintage MPC/S-series</code>
+</td>
+</tr>
+</table>
+
 
 ### Handheld Linux, Android and appliance OS
 
-| Software | Role | Platform | Reuse |
-| --- | --- | --- | --- |
-| [Android audio stack](sources/platforms/handheld-linux/android--audio-input.md) | OS/audio input API | Android handhelds | C |
-| [ArkOS](sources/platforms/handheld-linux/arkos--repo.md) | handheld Linux OS | Anbernic/RK handhelds | ? |
-| [dArkOS](sources/platforms/handheld-linux/darkos--build-rg353v.md) | handheld Linux OS/build | RG353V | ? |
-| [ROCKNIX](sources/platforms/handheld-linux/rocknix--rg353.md) | mainline-oriented handheld OS | RG353 family | ? |
-| [KNULLI](sources/platforms/handheld-linux/knulli--supported-devices.md) | handheld Linux OS | TrimUI/Anbernic and others | ? |
-| [NextUI](sources/platforms/handheld-linux/nextui--issue-891-midi-as-dac.md) | handheld OS/runtime | TrimUI devices | ? |
-| [MinUI-Zero](sources/platforms/handheld-linux/minui-zero--audio-latency.md) | handheld OS/runtime | constrained handhelds | B |
-| [spruceOS](sources/platforms/handheld-linux/spruceos--issue-1616-audio-noise.md) | handheld OS/runtime | TrimUI Brick Pro | ? |
-| [TortOS / Installer](sources/platforms/handheld-linux/tortos--installer.md) | Buildroot OS and installer | TrimUI Brick | B |
-| [TurboRelic / Yocto](sources/platforms/handheld-linux/reddit--turborelic-yocto.md) | custom Linux distribution | RG353V | ? |
-| [Nerves image](sources/platforms/handheld-linux/nerves--rg40xxv.md) | appliance Linux/BEAM runtime | RG40XX V | ? |
-| [Handkit](sources/platforms/handheld-linux/handkit--repo.md) | SDK/toolchain/packaging | Brick Pro/NextUI, ARM64 | A |
-| [BrickWorld suite](sources/platforms/handheld-linux/brickworld--github.md) | BrickSampler, BrickLooper, BrickTape, BrickFX, BrickAmbientFX | TrimUI Brick / KNULLI | B |
-| [GrainBrick 2.0](sources/platforms/handheld-linux/grainbrick--2.0-release.md) | granular sampler/synth/groovebox | TrimUI Brick, RG40XXV / KNULLI | D |
-| [ChooChooTracker](sources/platforms/handheld-linux/choochootracker--manual.md) | tracker/sampler/recorder | handheld Linux / SDL | ? |
-| [ECHOFIELD](sources/platforms/handheld-linux/echofield--readme.md) | granular sampler/effect | R36S / SDL2/ALSA | A |
-| [TrackWerk](sources/platforms/handheld-linux/trackwerk--readme.md) | multitrack workstation | KNULLI/Android targets | B |
-| [Pocket Synth](sources/platforms/handheld-linux/pocket-synth--readme.md) | synthesizer | R36S / SDL2 | A |
-| [EUCLIDTRACK](sources/platforms/handheld-linux/euclidtrack--repo.md) | synth/sequencer/groovebox | TrimUI Brick Pro | D |
-| [PolyBrik](sources/platforms/handheld-linux/polybrik--repo.md) | tracker/synth/sample workstation | Brick Pro / NextUI | C |
-| [M8Tape](sources/platforms/handheld-linux/m8tape--repo.md) | multichannel recorder | handheld Linux | D |
-| [OZMA](sources/platforms/handheld-linux/reddit--ozma-groovebox.md) | pocket groovebox/sequencer | TrimUI Brick | ? |
-| [RetroHub](sources/platforms/handheld-linux/reddit--retrohub-brick.md) | launcher/toolbox | TrimUI Brick | ? |
-| [TruePOD](sources/platforms/handheld-linux/reddit--truepod-brick-pro-usb-dac.md) | music player / USB DAC utility | TrimUI Brick Pro | ? |
-| [TrimUI Brick Resources / brickio](sources/platforms/handheld-linux/trimui--resources.md) | device integration/scripts | TrimUI Brick | D |
-| [trimui-fixes](sources/platforms/handheld-linux/trimui-fixes--usb-dac.md) | USB audio routing scripts | TrimUI Brick | D |
-| [404tui / sp404h](sources/devices/roland/moahbeatlab--404tui.md) | SP-404 editor/sequencer frontend | R36S / ArkOS | B |
-| [Arch R](sources/platforms/handheld-linux/r36s--arch-r.md) | OS and build tooling | R36S / Arch Linux ARM | C |
-| [ArkOS4Clone](sources/platforms/handheld-linux/r36s--arkos4clone.md) | DTB and porting tools | R36S clones / Linux | A |
-| [dArkOSRE-R36](sources/platforms/handheld-linux/r36s--darkosre.md) | firmware and revision matrix | R36S and clones | ? |
-| [PocketSynth (Harmonic Systems)](sources/platforms/handheld-linux/r36s--pocketsynth-harmonicsystems.md) | sample synthesizer and USB-MIDI bridge | R36S / ArkOS / Godot 3.5 | A |
-| [Programming the R36S](sources/platforms/handheld-linux/r36s--programming.md) | SDL2/ALSA tutorial and examples | R36S / ArkOS-like Linux | A |
-| [RHYTHM](sources/platforms/handheld-linux/r36s--rhythm.md) | drum machine and sampler | R36S / ArkOS / Linux | B |
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/android--audio-input.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/android--audio-input.md">Android audio stack</a></strong><br>
+OS/audio input API<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>Android handhelds</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/arkos--repo.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/arkos--repo.md">ArkOS</a></strong><br>
+handheld Linux OS<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>Anbernic/RK handhelds</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/darkos--build-rg353v.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/darkos--build-rg353v.md">dArkOS</a></strong><br>
+handheld Linux OS/build<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>RG353V</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/rocknix--rg353.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/rocknix--rg353.md">ROCKNIX</a></strong><br>
+mainline-oriented handheld OS<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>RG353 family</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/knulli--supported-devices.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/knulli--supported-devices.md">KNULLI</a></strong><br>
+handheld Linux OS<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>TrimUI/Anbernic and others</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/nextui--issue-891-midi-as-dac.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/nextui--issue-891-midi-as-dac.md">NextUI</a></strong><br>
+handheld OS/runtime<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>TrimUI devices</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/minui-zero--audio-latency.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/minui-zero--audio-latency.md">MinUI-Zero</a></strong><br>
+handheld OS/runtime<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>constrained handhelds</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/spruceos--issue-1616-audio-noise.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/spruceos--issue-1616-audio-noise.md">spruceOS</a></strong><br>
+handheld OS/runtime<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>TrimUI Brick Pro</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/tortos--installer.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/tortos--installer.md">TortOS / Installer</a></strong><br>
+Buildroot OS and installer<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>TrimUI Brick</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/reddit--turborelic-yocto.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/reddit--turborelic-yocto.md">TurboRelic / Yocto</a></strong><br>
+custom Linux distribution<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>RG353V</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/nerves--rg40xxv.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/nerves--rg40xxv.md">Nerves image</a></strong><br>
+appliance Linux/BEAM runtime<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>RG40XX V</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/handkit--repo.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/handkit--repo.md">Handkit</a></strong><br>
+SDK/toolchain/packaging<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>Brick Pro/NextUI, ARM64</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/brickworld--github.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/brickworld--github.md">BrickWorld suite</a></strong><br>
+BrickSampler, BrickLooper, BrickTape, BrickFX, BrickAmbientFX<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>TrimUI Brick / KNULLI</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/grainbrick--2.0-release.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/grainbrick--2.0-release.md">GrainBrick 2.0</a></strong><br>
+granular sampler/synth/groovebox<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>TrimUI Brick, RG40XXV / KNULLI</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/choochootracker--manual.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/choochootracker--manual.md">ChooChooTracker</a></strong><br>
+tracker/sampler/recorder<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>handheld Linux / SDL</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/echofield--readme.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/echofield--readme.md">ECHOFIELD</a></strong><br>
+granular sampler/effect<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>R36S / SDL2/ALSA</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/trackwerk--readme.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/trackwerk--readme.md">TrackWerk</a></strong><br>
+multitrack workstation<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>KNULLI/Android targets</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/pocket-synth--readme.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/pocket-synth--readme.md">Pocket Synth</a></strong><br>
+synthesizer<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>R36S / SDL2</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/euclidtrack--repo.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/euclidtrack--repo.md">EUCLIDTRACK</a></strong><br>
+synth/sequencer/groovebox<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>TrimUI Brick Pro</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/polybrik--repo.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/polybrik--repo.md">PolyBrik</a></strong><br>
+tracker/synth/sample workstation<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>Brick Pro / NextUI</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/m8tape--repo.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/m8tape--repo.md">M8Tape</a></strong><br>
+multichannel recorder<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>handheld Linux</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/reddit--ozma-groovebox.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/reddit--ozma-groovebox.md">OZMA</a></strong><br>
+pocket groovebox/sequencer<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>TrimUI Brick</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/reddit--retrohub-brick.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/reddit--retrohub-brick.md">RetroHub</a></strong><br>
+launcher/toolbox<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>TrimUI Brick</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/reddit--truepod-brick-pro-usb-dac.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/reddit--truepod-brick-pro-usb-dac.md">TruePOD</a></strong><br>
+music player / USB DAC utility<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>TrimUI Brick Pro</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/trimui--resources.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/trimui--resources.md">TrimUI Brick Resources / brickio</a></strong><br>
+device integration/scripts<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>TrimUI Brick</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/trimui-fixes--usb-dac.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/trimui-fixes--usb-dac.md">trimui-fixes</a></strong><br>
+USB audio routing scripts<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
+<code>TrimUI Brick</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/devices/roland/moahbeatlab--404tui.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/moahbeatlab--404tui.md">404tui / sp404h</a></strong><br>
+SP-404 editor/sequencer frontend<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>R36S / ArkOS</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/r36s--arch-r.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/r36s--arch-r.md">Arch R</a></strong><br>
+OS and build tooling<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>R36S / Arch Linux ARM</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/r36s--arkos4clone.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/r36s--arkos4clone.md">ArkOS4Clone</a></strong><br>
+DTB and porting tools<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>R36S clones / Linux</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/r36s--darkosre.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/r36s--darkosre.md">dArkOSRE-R36</a></strong><br>
+firmware and revision matrix<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>R36S and clones</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/r36s--pocketsynth-harmonicsystems.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/r36s--pocketsynth-harmonicsystems.md">PocketSynth (Harmonic Systems)</a></strong><br>
+sample synthesizer and USB-MIDI bridge<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>R36S / ArkOS / Godot 3.5</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/r36s--programming.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/r36s--programming.md">Programming the R36S</a></strong><br>
+SDL2/ALSA tutorial and examples<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
+<code>R36S / ArkOS-like Linux</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/platforms/handheld-linux/r36s--rhythm.md"><img src="assets/previews/handheld.svg" width="160" alt="Handheld Linux, Android and appliance OS preview"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/r36s--rhythm.md">RHYTHM</a></strong><br>
+drum machine and sampler<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS preview"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>R36S / ArkOS / Linux</code>
+</td>
+</tr>
+</table>
+
 
 ### monome norns
 
-| Software | Role | Platform | Reuse |
-| --- | --- | --- | --- |
-| [norns studies](sources/ui/monome--norns-studies.md) | Lua application examples | norns | ? |
-| [norns UI library](sources/ui/monome--norns-ui.md) | device-native UI toolkit | norns / Lua | ? |
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/monome--norns-studies.md"><img src="assets/previews/device.svg" width="160" alt="monome norns preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/monome--norns-studies.md">norns studies</a></strong><br>
+Lua application examples<br>
+<img src="assets/tags/norns.svg" height="22" alt="monome norns preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>norns</code>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="176" valign="top"><a href="sources/ui/monome--norns-ui.md"><img src="assets/previews/device.svg" width="160" alt="monome norns preview"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/monome--norns-ui.md">norns UI library</a></strong><br>
+device-native UI toolkit<br>
+<img src="assets/tags/norns.svg" height="22" alt="monome norns preview"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
+<code>norns / Lua</code>
+</td>
+</tr>
+</table>
 <!-- END GENERATED SOFTWARE CATALOG -->
 
 ## Open components and donors

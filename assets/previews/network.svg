@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" role="img" aria-label="Event network">
+  <rect width="320" height="96" fill="#111"/>
+  <g fill="none" stroke="#676767" stroke-width="2"><path d="M42 65 102 28 168 61 242 25 290 60"/><path d="M102 28 242 25M168 61 290 60M42 65 168 61"/></g>
+  <g fill="#f7f1e8"><circle cx="42" cy="65" r="7"/><circle cx="102" cy="28" r="7"/><circle cx="168" cy="61" r="7"/><circle cx="242" cy="25" r="7"/><circle cx="290" cy="60" r="7"/></g>
+  <circle cx="168" cy="61" r="13" fill="none" stroke="#f26f45" stroke-width="3"/>
+  <text x="16" y="16" fill="#f7f1e8" font-family="monospace" font-size="10">EVENT / ROUTING</text>
+</svg>
