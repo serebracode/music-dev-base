@@ -688,7 +688,15 @@
           "role_en": "Rust mod, DSP/sample utility and converter/research",
           "platform_ru": "MPC Sample",
           "platform_en": "MPC Sample",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/ioma8/mpc-minimod#readme",
+            "image_url": "https://raw.githubusercontent.com/ioma8/mpc-minimod/HEAD/docs/images/autotrim.png",
+            "alt_ru": "Экран AutoTrim из MiniMod",
+            "alt_en": "MiniMod AutoTrim screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -753,7 +761,15 @@
           "role_en": "groovebox, synth/sampler engines, generative sequencing",
           "platform_ru": "MPC Sample",
           "platform_en": "MPC Sample",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/jazzyrhythmer/mpc-sample-rhythmer-os#readme",
+            "image_url": "https://raw.githubusercontent.com/jazzyrhythmer/mpc-sample-rhythmer-os/HEAD/assets/preview/your-first-groove-v4.jpg",
+            "alt_ru": "Экран создания грува в Rhythmer OS",
+            "alt_en": "Rhythmer OS groove-creation screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -808,7 +824,15 @@
           "role_en": "groovebox, sampler, synth/plug-in host and sequencer",
           "platform_ru": "MPC Sample 1.3.0.12",
           "platform_en": "MPC Sample 1.3.0.12",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/keremimo/melodee-sample#readme",
+            "image_url": "https://raw.githubusercontent.com/keremimo/melodee-sample/HEAD/docs/images/melodee-promo.png",
+            "alt_ru": "Промо-экран Melodee",
+            "alt_en": "Melodee interface preview",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1818,7 +1842,15 @@
           "role_en": "custom firmware/DSP patches",
           "platform_ru": "Digitone II",
           "platform_en": "Digitone II",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/naturarum/dn2-cfw#readme",
+            "image_url": "https://raw.githubusercontent.com/naturarum/dn2-cfw/HEAD/docs/images/patcher-0.3.0-done.png",
+            "alt_ru": "Экран патчера dn2-cfw",
+            "alt_en": "dn2-cfw patcher screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -2307,7 +2339,15 @@
           "role_en": "sample manager/converter",
           "platform_ru": "desktop / SP-404MKII, MPC",
           "platform_en": "desktop / SP-404MKII, MPC",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/irpina/Sampson-Sample-Manager#readme",
+            "image_url": "https://raw.githubusercontent.com/irpina/Sampson-Sample-Manager/HEAD/ui/sampsontransparent2.png",
+            "alt_ru": "Интерфейс Sampson Sample Manager",
+            "alt_en": "Sampson Sample Manager interface",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -2658,7 +2698,15 @@
           "role_en": "pattern/stem exporter",
           "platform_ru": "Windows, macOS / USB",
           "platform_en": "Windows, macOS / USB",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/pauldavisf/sp404-pattern-exporter#readme",
+            "image_url": "https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/HEAD/docs/screenshots/interface-en.png",
+            "alt_ru": "Интерфейс SP404 Pattern Exporter",
+            "alt_en": "SP404 Pattern Exporter interface",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -3906,7 +3954,15 @@
           "role_en": "granular sampler/effect",
           "platform_ru": "R36S / SDL2/ALSA",
           "platform_en": "R36S / SDL2/ALSA",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/Philip-Bos/echofield-r36s#readme",
+            "image_url": "https://raw.githubusercontent.com/Philip-Bos/echofield-r36s/HEAD/docs/img/screens/edit-sample.png",
+            "alt_ru": "Экран редактирования сэмпла ECHOFIELD",
+            "alt_en": "ECHOFIELD sample-editing screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -3959,7 +4015,15 @@
           "role_en": "synth/sequencer/groovebox",
           "platform_ru": "TrimUI Brick Pro",
           "platform_en": "TrimUI Brick Pro",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/boorch/euclidtrack-pak#readme",
+            "image_url": "https://raw.githubusercontent.com/boorch/euclidtrack-pak/main/.github/screenshots/01.png",
+            "alt_ru": "Экран EUCLIDTRACK на handheld",
+            "alt_en": "EUCLIDTRACK handheld screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -4132,7 +4196,15 @@
           "role_en": "SDK/toolchain/packaging",
           "platform_ru": "Brick Pro/NextUI, ARM64",
           "platform_en": "Brick Pro/NextUI, ARM64",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/code-beans/handkit#readme",
+            "image_url": "https://raw.githubusercontent.com/code-beans/handkit/HEAD/docs/images/demo-gles.png",
+            "alt_ru": "Демонстрация Handkit на устройстве",
+            "alt_en": "Handkit device demonstration",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -6762,9 +6834,19 @@
           "name": "AudioKit Controls",
           "role_ru": "knobs, sliders, pads",
           "role_en": "knobs, sliders, pads",
+          "summary_ru": "Готовые SwiftUI-контролы для музыкального приложения: ручки, слайдеры и XY pad. Полезен как нативный Apple reference, а не как универсальный web-kit.",
+          "summary_en": "SwiftUI controls for music apps: knobs, sliders and an XY pad. Useful as an Apple-native reference, not as a general web kit.",
           "platform_ru": "SwiftUI / Apple",
           "platform_en": "SwiftUI / Apple",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/AudioKit/Controls#readme",
+            "image_url": "https://user-images.githubusercontent.com/13122/189456340-a5e263e7-c922-4deb-9504-e523a8aef821.png",
+            "alt_ru": "Демонстрация ручек, слайдеров и XY pad из AudioKit Controls",
+            "alt_en": "AudioKit Controls demo with knobs, sliders and XY pad",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7041,9 +7123,19 @@
           "name": "Frond Grid plug-ins",
           "role_ru": "закрытые desktop plug-ins; reference для UI и визуализации состояния",
           "role_en": "closed desktop plug-ins; UI and state-visualization reference",
+          "summary_ru": "Набор закрытых plug-ins, где музыкальное состояние показано через карту, кривые, орбиты и симуляции. Это reference для семантики визуализации; не донор кода, графики или терминов.",
+          "summary_en": "Closed plug-ins that display musical state as maps, curves, orbits and simulations. A reference for visualization semantics, not a source of code, graphics or terminology.",
           "platform_ru": "macOS/Windows, AU/VST3/standalone (зависит от продукта)",
           "platform_en": "macOS/Windows, AU/VST3/standalone (varies by product)",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "pending",
+            "source_url": "https://frondgrid.com/relay/#screens",
+            "image_url": null,
+            "alt_ru": "Официальные экраны RELAY",
+            "alt_en": "Official RELAY screens",
+            "rights": "Frond Grid EULA prohibits redistribution of bundled images. Keep an external official link only unless the rights holder grants permission."
+          }
         }
       ]
     },
@@ -7176,9 +7268,19 @@
           "name": "Nuklear",
           "role_ru": "constrained immediate UI",
           "role_en": "constrained immediate UI",
+          "summary_ru": "Минималистичный immediate-mode UI на C без тяжёлых зависимостей. Подходит для утилит, прототипов и ограниченных систем, где важны предсказуемые ресурсы.",
+          "summary_en": "Minimal immediate-mode C UI with few dependencies. Fits tools, prototypes and constrained systems where predictable resource use matters.",
           "platform_ru": "C / embedded/desktop",
           "platform_en": "C / embedded/desktop",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/Immediate-Mode-UI/Nuklear#gallery",
+            "image_url": "https://cloud.githubusercontent.com/assets/8057201/11761525/ae06f0ca-a0c6-11e5-819d-5610b25f6ef4.gif",
+            "alt_ru": "Официальная gallery Nuklear",
+            "alt_en": "Official Nuklear gallery example",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7322,9 +7424,19 @@
           "name": "LVGL",
           "role_ru": "firmware UI toolkit",
           "role_en": "firmware UI toolkit",
+          "summary_ru": "Библиотека UI для MCU и дисплеев с ограниченными ресурсами. Важна для интерфейсов прошивок: виджеты, темы, управление памятью и отрисовка на малых экранах.",
+          "summary_en": "UI library for MCUs and constrained displays. Relevant to firmware interfaces: widgets, themes, memory control and small-screen rendering.",
           "platform_ru": "MCU / embedded display",
           "platform_en": "MCU / embedded display",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/lvgl/lvgl#examples",
+            "image_url": "https://github.com/user-attachments/assets/965e8b8b-d240-45ed-9744-bdd81785967d",
+            "alt_ru": "Официальный пример LVGL на встраиваемом дисплее",
+            "alt_en": "Official LVGL embedded-display example",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },

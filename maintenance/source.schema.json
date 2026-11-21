@@ -221,6 +221,12 @@
           "role_en": {
             "type": "string"
           },
+          "summary_ru": {
+            "type": "string"
+          },
+          "summary_en": {
+            "type": "string"
+          },
           "platform_ru": {
             "type": "string"
           },
@@ -235,9 +241,37 @@
               "D",
               "?"
             ]
+          },
+          "preview": {
+            "type": "object",
+            "required": ["status", "source_url"],
+            "additionalProperties": false,
+            "properties": {
+              "status": {
+                "enum": ["verified-external", "licensed-local", "pending"]
+              },
+              "source_url": {
+                "type": ["string", "null"],
+                "format": "uri"
+              },
+              "image_url": {
+                "type": ["string", "null"],
+                "format": "uri"
+              },
+              "alt_ru": {
+                "type": "string"
+              },
+              "alt_en": {
+                "type": "string"
+              },
+              "rights": {
+                "type": "string"
+              }
+            }
           }
         }
       }
     }
   }
 }
+
