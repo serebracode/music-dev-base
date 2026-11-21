@@ -31,4 +31,8 @@ A detected change is a review signal, not proof of a new compatible version. Che
 
 `sources.json` is generated from each card's `monitor` field and must not be edited manually. After changing a card, run `python maintenance/build.py`, then `python maintenance/validate.py`. For GitHub sources, list the relevant README/LICENSE/CHANGELOG/SKILL.md files in `monitor`. Do not add large PDFs, firmware, binaries, or private sources without a separate access and retention policy.
 
+## Preview candidates
+
+Run `python maintenance/collect_previews.py` to inspect every public GitHub source card for image links in its README. The generated `preview-candidates.json` is an audit queue: it records external origins only and does not download, copy or approve images. Promote a real screen only after checking that it identifies the project, is not a logo/badge, and its display or storage is permitted; then add it to that source card's `software[].preview` metadata.
+
 [Metadata schema](SCHEMA.md) · [Migration report](MIGRATION_REPORT.md)

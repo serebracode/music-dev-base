@@ -33,4 +33,8 @@ GitHub Action [Quarterly external source updates](../.github/workflows/documenta
 
 `sources.json` генерируется из поля `monitor` карточек и вручную не редактируется. После изменения карточки запусти `python maintenance/build.py`, затем `python maintenance/validate.py`. Для GitHub в `monitor` перечисляются ключевые README/LICENSE/CHANGELOG/SKILL.md. Большие PDF, прошивки, binaries и приватные источники не добавляются без отдельной политики доступа и хранения.
 
+## Кандидаты для preview
+
+Команда `python maintenance/collect_previews.py` проходит по всем публичным GitHub-карточкам и извлекает из их README ссылки на изображения. Полученный `preview-candidates.json` — очередь проверки: он сохраняет только внешнее происхождение, не скачивает и не одобряет изображения. В `software[].preview` переносятся только реальные экраны после проверки: они должны однозначно относиться к проекту, не быть логотипом/бейджем и быть допустимыми для отображения или хранения.
+
 [Схема метаданных](SCHEMA.md) · [Отчёт миграции](MIGRATION_REPORT.md)
