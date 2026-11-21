@@ -157,7 +157,7 @@ accessible audio controls<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td width="224" valign="top"><a href="https://github.com/g200kg/webaudio-controls#readme"><img src="https://raw.githubusercontent.com/g200kg/webaudio-controls/HEAD/img/demo.png" width="208" height="118" alt="Демонстрация webaudio-controls"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/g200kg--webaudio-controls.md">webaudio-controls</a></strong><br>
 audio Web Components<br>
@@ -268,7 +268,7 @@ Note Grid tracker/sequencer (справочный закрытый beta-прое
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td width="224" valign="top"><a href="https://github.com/nun4tak/sp4t-vcv-plugin#readme"><img src="https://raw.githubusercontent.com/nun4tak/sp4t-vcv-plugin/HEAD/doc/images/sp4t-modules-20261010.png" width="208" height="118" alt="Модули SP4T для VCV Rack"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/nun4tak--sp4t-repo.md">SP4T</a></strong><br>
 Ambisonics modules/effects<br>
@@ -340,7 +340,7 @@ panel generator<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td width="224" valign="top"><a href="https://github.com/ratpi-studio/Eurorack-Panel-Designer#readme"><img src="https://raw.githubusercontent.com/ratpi-studio/Eurorack-Panel-Designer/HEAD/public/images/demo.gif" width="208" height="118" alt="Демонстрация Eurorack Panel Designer"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/ratpi--eurorack-panel-designer.md">Eurorack Panel Designer</a></strong><br>
 panel generator<br>
@@ -670,7 +670,7 @@ pattern/stem exporter<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td width="224" valign="top"><a href="https://github.com/moahbeatlab/404tui#readme"><img src="https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png" width="208" height="118" alt="404tui на handheld с pad-интерфейсом"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/moahbeatlab--404tui.md">404tui</a></strong><br>
 project editor, sequencer, sampler tools, replay<br>
@@ -1096,7 +1096,7 @@ granular sampler/effect<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td width="224" valign="top"><a href="https://github.com/kidbee85-beep/TrackWerk#readme"><img src="https://raw.githubusercontent.com/kidbee85-beep/TrackWerk/HEAD/docs/site/assets/screens/scene-39.png" width="208" height="118" alt="Экран TrackWerk"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/trackwerk--readme.md">TrackWerk</a></strong><br>
 multitrack workstation<br>
@@ -1216,7 +1216,7 @@ USB audio routing scripts<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td width="224" valign="top"><a href="https://github.com/moahbeatlab/404tui#readme"><img src="https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png" width="208" height="118" alt="404tui на handheld с pad-интерфейсом"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/moahbeatlab--404tui.md">404tui / sp404h</a></strong><br>
 SP-404 editor/sequencer frontend<br>
@@ -1276,7 +1276,7 @@ SP-404 editor/sequencer frontend<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td width="224" valign="top"><a href="https://github.com/dov/r36s-programming#readme"><img src="https://raw.githubusercontent.com/dov/r36s-programming/HEAD/images/sdl-screenshot.png" width="208" height="118" alt="SDL-пример на R36S"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/r36s--programming.md">Programming the R36S</a></strong><br>
 руководство и примеры SDL2/ALSA<br>
@@ -1288,7 +1288,7 @@ SP-404 editor/sequencer frontend<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td width="224" valign="top"><a href="https://github.com/willbearfruits/r36s-rhythm#readme"><img src="https://raw.githubusercontent.com/willbearfruits/r36s-rhythm/HEAD/docs/img/pattern.png" width="208" height="118" alt="Экран паттерна RHYTHM"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/r36s--rhythm.md">RHYTHM</a></strong><br>
 драм-машина и сэмплер<br>

@@ -2524,7 +2524,15 @@
           "role_en": "project editor, sequencer, sampler tools, replay",
           "platform_ru": "desktop, browser, R36S / USB",
           "platform_en": "desktop, browser, R36S / USB",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/moahbeatlab/404tui#readme",
+            "image_url": "https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png",
+            "alt_ru": "404tui на handheld с pad-интерфейсом",
+            "alt_en": "404tui handheld pad interface",
+            "rights": "External source preview only; not stored in this repository."
+          }
         },
         {
           "group": "handheld",
@@ -2534,7 +2542,15 @@
           "role_en": "SP-404 editor/sequencer frontend",
           "platform_ru": "R36S / ArkOS",
           "platform_en": "R36S / ArkOS",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/moahbeatlab/404tui#readme",
+            "image_url": "https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png",
+            "alt_ru": "404tui на handheld с pad-интерфейсом",
+            "alt_en": "404tui handheld pad interface",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -5289,7 +5305,15 @@
           "role_en": "SDL2/ALSA tutorial and examples",
           "platform_ru": "R36S / ArkOS-подобный Linux",
           "platform_en": "R36S / ArkOS-like Linux",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/dov/r36s-programming#readme",
+            "image_url": "https://raw.githubusercontent.com/dov/r36s-programming/HEAD/images/sdl-screenshot.png",
+            "alt_ru": "SDL-пример на R36S",
+            "alt_en": "SDL example on R36S",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -5344,7 +5368,15 @@
           "role_en": "drum machine and sampler",
           "platform_ru": "R36S / ArkOS / Linux",
           "platform_en": "R36S / ArkOS / Linux",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/willbearfruits/r36s-rhythm#readme",
+            "image_url": "https://raw.githubusercontent.com/willbearfruits/r36s-rhythm/HEAD/docs/img/pattern.png",
+            "alt_ru": "Экран паттерна RHYTHM",
+            "alt_en": "RHYTHM pattern screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -6161,7 +6193,15 @@
           "role_en": "multitrack workstation",
           "platform_ru": "KNULLI/Android targets",
           "platform_en": "KNULLI/Android targets",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/kidbee85-beep/TrackWerk#readme",
+            "image_url": "https://raw.githubusercontent.com/kidbee85-beep/TrackWerk/HEAD/docs/site/assets/screens/scene-39.png",
+            "alt_ru": "Экран TrackWerk",
+            "alt_en": "TrackWerk screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7183,7 +7223,15 @@
           "role_en": "audio Web Components",
           "platform_ru": "browser",
           "platform_en": "browser",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/g200kg/webaudio-controls#readme",
+            "image_url": "https://raw.githubusercontent.com/g200kg/webaudio-controls/HEAD/img/demo.png",
+            "alt_ru": "Демонстрация webaudio-controls",
+            "alt_en": "webaudio-controls demonstration",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7651,7 +7699,15 @@
           "role_en": "Ambisonics modules/effects",
           "platform_ru": "VCV Rack",
           "platform_en": "VCV Rack",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/nun4tak/sp4t-vcv-plugin#readme",
+            "image_url": "https://raw.githubusercontent.com/nun4tak/sp4t-vcv-plugin/HEAD/doc/images/sp4t-modules-20261010.png",
+            "alt_ru": "Модули SP4T для VCV Rack",
+            "alt_en": "SP4T modules for VCV Rack",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7796,7 +7852,15 @@
           "role_en": "panel generator",
           "platform_ru": "Web/SVG",
           "platform_en": "Web/SVG",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/ratpi-studio/Eurorack-Panel-Designer#readme",
+            "image_url": "https://raw.githubusercontent.com/ratpi-studio/Eurorack-Panel-Designer/HEAD/public/images/demo.gif",
+            "alt_ru": "Демонстрация Eurorack Panel Designer",
+            "alt_en": "Eurorack Panel Designer demonstration",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },

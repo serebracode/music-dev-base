@@ -16,7 +16,7 @@ reuse: "B"
 devices: []
 topics: ["ui","spatial-audio","ambisonics","vcv-rack","modular-ui"]
 monitor: [{"id":"github:nun4tak/sp4t-vcv-plugin","name":"GitHub: nun4tak/sp4t-vcv-plugin","kind":"github","repo":"nun4tak/sp4t-vcv-plugin","files":["README.md","LICENSE","plugin.json","docs/README.md"],"order":109}]
-software: [{"group":"modular-spatial","order":16,"name":"SP4T","role_ru":"Ambisonics modules/effects","role_en":"Ambisonics modules/effects","platform_ru":"VCV Rack","platform_en":"VCV Rack","reuse":"B"}]
+software: [{"group":"modular-spatial","order":16,"name":"SP4T","role_ru":"Ambisonics modules/effects","role_en":"Ambisonics modules/effects","platform_ru":"VCV Rack","platform_en":"VCV Rack","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/nun4tak/sp4t-vcv-plugin#readme","image_url":"https://raw.githubusercontent.com/nun4tak/sp4t-vcv-plugin/HEAD/doc/images/sp4t-modules-20261010.png","alt_ru":"Модули SP4T для VCV Rack","alt_en":"SP4T modules for VCV Rack","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Nun4tak SP4T repository
 
@@ -27,3 +27,4 @@ software: [{"group":"modular-spatial","order":16,"name":"SP4T","role_ru":"Ambiso
 ## Ограничения и следующий шаг
 
 Код не собирался; audio/DSP correctness и runtime не тестировались.
+

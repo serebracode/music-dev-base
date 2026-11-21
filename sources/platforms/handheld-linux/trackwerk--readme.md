@@ -16,7 +16,7 @@ reuse: "B"
 devices: []
 topics: ["platforms","handheld-linux","arm64"]
 monitor: [{"id":"github:kidbee85-beep/trackwerk","name":"GitHub: kidbee85-beep/TrackWerk","kind":"github","repo":"kidbee85-beep/TrackWerk","files":["README.md","CHANGELOG.md","LICENSE"],"order":62}]
-software: [{"group":"handheld","order":82,"name":"TrackWerk","role_ru":"multitrack workstation","role_en":"multitrack workstation","platform_ru":"KNULLI/Android targets","platform_en":"KNULLI/Android targets","reuse":"B"}]
+software: [{"group":"handheld","order":82,"name":"TrackWerk","role_ru":"multitrack workstation","role_en":"multitrack workstation","platform_ru":"KNULLI/Android targets","platform_en":"KNULLI/Android targets","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/kidbee85-beep/TrackWerk#readme","image_url":"https://raw.githubusercontent.com/kidbee85-beep/TrackWerk/HEAD/docs/site/assets/screens/scene-39.png","alt_ru":"Экран TrackWerk","alt_en":"TrackWerk screen","rights":"External source preview only; not stored in this repository."}}]
 ---
 # TrackWerk README
 
@@ -27,3 +27,4 @@ software: [{"group":"handheld","order":82,"name":"TrackWerk","role_ru":"multitra
 ## Ограничения и следующий шаг
 
 Перед практическим применением сверить текущую версию/commit, лицензию и результат на конкретной модели + OS build. Не копировать чужие code, firmware, binary, assets или документацию целиком без отдельного разрешения.
+

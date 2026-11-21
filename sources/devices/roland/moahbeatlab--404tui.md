@@ -16,7 +16,7 @@ reuse: "B"
 devices: ["sp-404mkii"]
 topics: ["devices","sp-404mkii","usb","project-formats","midi","sequencer","performance-replay","handheld-linux"]
 monitor: [{"id":"github:moahbeatlab/404tui","name":"GitHub: moahbeatlab/404tui","kind":"github","repo":"moahbeatlab/404tui","files":["README.md","CHANGELOG.md","LICENSE","go.mod","docs/architecture.md","docs/ui.md","docs/tools.md","docs/midi.md","docs/unit-messages.md","docs/web.md","docs/handheld.md","docs/replay.md","docs/e2e.md"],"order":143}]
-software: [{"group":"roland","order":47,"name":"404tui","role_ru":"project editor, sequencer, sampler tools, replay","role_en":"project editor, sequencer, sampler tools, replay","platform_ru":"desktop, browser, R36S / USB","platform_en":"desktop, browser, R36S / USB","reuse":"B"},{"group":"handheld","order":92,"name":"404tui / sp404h","role_ru":"SP-404 editor/sequencer frontend","role_en":"SP-404 editor/sequencer frontend","platform_ru":"R36S / ArkOS","platform_en":"R36S / ArkOS","reuse":"B"}]
+software: [{"group":"roland","order":47,"name":"404tui","role_ru":"project editor, sequencer, sampler tools, replay","role_en":"project editor, sequencer, sampler tools, replay","platform_ru":"desktop, browser, R36S / USB","platform_en":"desktop, browser, R36S / USB","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/moahbeatlab/404tui#readme","image_url":"https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png","alt_ru":"404tui на handheld с pad-интерфейсом","alt_en":"404tui handheld pad interface","rights":"External source preview only; not stored in this repository."}},{"group":"handheld","order":92,"name":"404tui / sp404h","role_ru":"SP-404 editor/sequencer frontend","role_en":"SP-404 editor/sequencer frontend","platform_ru":"R36S / ArkOS","platform_en":"R36S / ArkOS","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/moahbeatlab/404tui#readme","image_url":"https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png","alt_ru":"404tui на handheld с pad-интерфейсом","alt_en":"404tui handheld pad interface","rights":"External source preview only; not stored in this repository."}}]
 ---
 # moahbeatlab/404tui
 
@@ -31,3 +31,4 @@ software: [{"group":"roland","order":47,"name":"404tui","role_ru":"project edito
 ## Ограничения и следующий шаг
 
 Upstream сообщает реальную проверку части чтения, MIDI, USB audio и команд; sending/restoring/live editing проверены частично. Это не наш device-verified результат. Начинать с backup, simulator и read-only `doctor`; запись испытывать на отдельном проекте.
+

@@ -17,7 +17,7 @@ reuse: "B"
 devices: ["r36s"]
 topics: ["platforms","handheld-linux","drum-machine","sdl","alsa","midi"]
 monitor: [{"id":"github:willbearfruits/r36s-rhythm","name":"GitHub: willbearfruits/r36s-rhythm","kind":"github","repo":"willbearfruits/r36s-rhythm","files":["README.md","LICENSE","NOTICE"],"order":154}]
-software: [{"group":"handheld","order":98,"name":"RHYTHM","role_ru":"драм-машина и сэмплер","role_en":"drum machine and sampler","platform_ru":"R36S / ArkOS / Linux","platform_en":"R36S / ArkOS / Linux","reuse":"B"}]
+software: [{"group":"handheld","order":98,"name":"RHYTHM","role_ru":"драм-машина и сэмплер","role_en":"drum machine and sampler","platform_ru":"R36S / ArkOS / Linux","platform_en":"R36S / ArkOS / Linux","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/willbearfruits/r36s-rhythm#readme","image_url":"https://raw.githubusercontent.com/willbearfruits/r36s-rhythm/HEAD/docs/img/pattern.png","alt_ru":"Экран паттерна RHYTHM","alt_en":"RHYTHM pattern screen","rights":"External source preview only; not stored in this repository."}}]
 ---
 # RHYTHM
 
