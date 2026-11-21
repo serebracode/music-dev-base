@@ -9,6 +9,7 @@
 - [JUCE](juce-framework--juce.md)
 - [iPlug2](iplug2--iplug2.md)
 - [VSTGUI](steinbergmedia--vstgui.md)
+- [Frond Grid interface reference](frond-grid.md)
 
 ## Apple
 
@@ -44,3 +45,4 @@
 - [Web Audio Modules API](webaudiomodules--api.md)
 
 Каждый GitHub-источник и важная документационная страница включены в квартальный мониторинг. Уведомление — сигнал к ручной сверке, не автоматическое обновление знаний.
+

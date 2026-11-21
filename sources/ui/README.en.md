@@ -9,6 +9,7 @@ Primary references for the [interfaces section](../../docs/ui/README.en.md). Car
 - [JUCE](juce-framework--juce.md)
 - [iPlug2](iplug2--iplug2.md)
 - [VSTGUI](steinbergmedia--vstgui.md)
+- [Frond Grid interface reference](frond-grid.md)
 
 ## Apple
 
@@ -44,3 +45,4 @@ Primary references for the [interfaces section](../../docs/ui/README.en.md). Car
 - [Web Audio Modules API](webaudiomodules--api.md)
 
 Every GitHub source and important documentation page is in the quarterly monitor. A notification calls for manual review, not an automatic knowledge update.
+

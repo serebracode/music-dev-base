@@ -1,0 +1,30 @@
+---
+id: "source-ui-frond-grid"
+title: "Frond Grid — experimental plug-in interfaces"
+url: "https://frondgrid.com/"
+source_type: "documentation"
+source_status: "active"
+evidence: "primary"
+verification: "documented"
+checked: "2026-11-21"
+version: "product pages and EULA reviewed 2026-11-21"
+commit: null
+verification_ref: "Product pages reviewed: WEFT, MOSAIC, CUT, BUBBLE STUDIO, FIELD, RELAY, ODD PARTS, COLONY, FLOW and SPRIG; EULA updated 2026-10-23"
+license: "LicenseRef-Frond-Grid-EULA"
+license_status: "custom"
+license_notes: "Commercial personal, non-transferable licence. The EULA prohibits sharing, reverse engineering, decompiling or modifying the software, and redistribution of bundled sounds, presets, patterns and images. It names JUCE and several third-party components, but their rights do not grant rights to Frond Grid product code or assets."
+reuse: "D"
+devices: []
+topics: ["ui","desktop-ui","mobile-ui","sound-visualization","direct-manipulation","plugin-ui","generative-music"]
+monitor: [{"id":"http:frond-grid","name":"Frond Grid: product and interface reference","kind":"http","url":"https://frondgrid.com/","order":159},{"id":"http:frond-grid-eula","name":"Frond Grid: EULA","kind":"http","url":"https://frondgrid.com/legal/eula/","order":160}]
+software: [{"group":"desktop-ui","order":16,"name":"Frond Grid plug-ins","role_ru":"закрытые desktop plug-ins; reference для UI и визуализации состояния","role_en":"closed desktop plug-ins; UI and state-visualization reference","platform_ru":"macOS/Windows, AU/VST3/standalone (зависит от продукта)","platform_en":"macOS/Windows, AU/VST3/standalone (varies by product)","reuse":"D"}]
+---
+# Frond Grid — интерфейсный reference
+
+## Полезные детали
+
+Сайт документирует direct-manipulation представления музыкальных состояний: network map (RELAY), voice curves (FLOW), orbit/gesture surface (WEFT), timbre map (MOSAIC), source-to-destination slice routing (CUT), planned/played event views (FIELD), physics simulation (BUBBLE STUDIO), cellular grid (COLONY), circuit and live analysis views (ODD PARTS). Это reference для семантики представления, а не набор доступных UI-компонентов.
+
+## Права и граница
+
+EULA запрещает reverse engineering/decompiling/modifying, распространение software и извлечение bundled assets. Не копировать код, SVG, шрифты, изображения, sound/preset assets или воссоздавать интерфейс пиксель-в-пиксель. Использовать только как наблюдаемый reference; собственная реализация должна иметь независимые code, graphics и terminology.

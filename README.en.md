@@ -9,7 +9,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 21 November 2026.** Added public Drive artifacts for Digitone II: static analysis of LXR engines and Song Mode, closed Bitwig Tracker 16 as a reference, hashes, and quarterly monitoring without storing binaries. Quarterly monitoring covers **159 external sources**.
+> **Updated 21 November 2026.** Added Frond Grid interface patterns: graph, curve, map, event and diagnostic representations with an agent contract for desktop, mobile and firmware; DN2 Drive research remains recorded without binaries. Quarterly monitoring covers **161 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
@@ -70,6 +70,7 @@ This index of software projects, operating systems, firmware, plug-in technologi
 | [Qt for MCUs](sources/ui/qt--qt-for-mcus.md) | firmware UI framework | MCU / embedded display | C |
 | [Faceplate](sources/ui/faceplate--github-unavailable.md) | visual audio-plugin UI designer | JUCE WebView / desktop | D |
 | [Tracker 16 beta](sources/devices/elektron/drive--tracker-16-beta.md) | Note Grid tracker/sequencer (closed beta reference) | macOS Apple Silicon / Bitwig Studio 6.1–6.1.5 | D |
+| [Frond Grid plug-ins](sources/ui/frond-grid.md) | closed desktop plug-ins; UI and state-visualization reference | macOS/Windows, AU/VST3/standalone (varies by product) | D |
 
 ### Modular, spatial audio and panel tooling
 

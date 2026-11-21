@@ -9,7 +9,7 @@
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Обновлено 21 ноября 2026.** Добавлены публичные Drive-артефакты для Digitone II: статический разбор LXR engines и Song Mode, закрытый Bitwig Tracker 16 как reference, хэши и квартальный мониторинг без хранения бинарников. Квартально отслеживаются **159 внешних источников**.
+> **Обновлено 21 ноября 2026.** Добавлены паттерны интерфейсов Frond Grid: graph, curve, map, event и diagnostic representations с агентским контрактом для desktop, mobile и firmware; Drive-исследования DN2 сохранены без бинарников. Квартально отслеживаются **161 внешних источников**.
 <!-- END GENERATED STATUS -->
 
 ## Карта знаний
@@ -70,6 +70,7 @@
 | [Qt for MCUs](sources/ui/qt--qt-for-mcus.md) | firmware UI framework | MCU / embedded display | C |
 | [Faceplate](sources/ui/faceplate--github-unavailable.md) | visual audio-plugin UI designer | JUCE WebView / desktop | D |
 | [Tracker 16 beta](sources/devices/elektron/drive--tracker-16-beta.md) | Note Grid tracker/sequencer (справочный закрытый beta-проект) | macOS Apple Silicon / Bitwig Studio 6.1–6.1.5 | D |
+| [Frond Grid plug-ins](sources/ui/frond-grid.md) | закрытые desktop plug-ins; reference для UI и визуализации состояния | macOS/Windows, AU/VST3/standalone (зависит от продукта) | D |
 
 ### Modular, spatial audio и panel tooling
 

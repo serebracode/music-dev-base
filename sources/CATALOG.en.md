@@ -208,6 +208,7 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [Faceplate GitHub repository (unavailable)](ui/faceplate--github-unavailable.md) | repository | primary | 2026-11-18 | D |
 | [Faceplate on JUCE Forum](ui/faceplate--juce-forum.md) | web-page | secondary | 2026-11-18 | ? |
 | [Faceplate UI Designer marketplace record](ui/faceplate--juce-marketplace.md) | web-page | secondary | 2026-11-18 | ? |
+| [Frond Grid — experimental plug-in interfaces](ui/frond-grid.md) | documentation | primary | 2026-11-21 | D |
 | [iPlug2](ui/iplug2--iplug2.md) | repository | primary | 2026-11-17 | A |
 | [JUCE](ui/juce-framework--juce.md) | repository | primary | 2026-11-17 | C |
 | [LVGL](ui/lvgl--lvgl.md) | repository | primary | 2026-11-17 | A |

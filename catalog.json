@@ -6992,6 +6992,62 @@
       "software": []
     },
     {
+      "path": "sources/ui/frond-grid.md",
+      "id": "source-ui-frond-grid",
+      "title": "Frond Grid — experimental plug-in interfaces",
+      "url": "https://frondgrid.com/",
+      "source_type": "documentation",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-21",
+      "version": "product pages and EULA reviewed 2026-11-21",
+      "commit": null,
+      "verification_ref": "Product pages reviewed: WEFT, MOSAIC, CUT, BUBBLE STUDIO, FIELD, RELAY, ODD PARTS, COLONY, FLOW and SPRIG; EULA updated 2026-10-23",
+      "license": "LicenseRef-Frond-Grid-EULA",
+      "license_status": "custom",
+      "license_notes": "Commercial personal, non-transferable licence. The EULA prohibits sharing, reverse engineering, decompiling or modifying the software, and redistribution of bundled sounds, presets, patterns and images. It names JUCE and several third-party components, but their rights do not grant rights to Frond Grid product code or assets.",
+      "reuse": "D",
+      "devices": [],
+      "topics": [
+        "ui",
+        "desktop-ui",
+        "mobile-ui",
+        "sound-visualization",
+        "direct-manipulation",
+        "plugin-ui",
+        "generative-music"
+      ],
+      "monitor": [
+        {
+          "id": "http:frond-grid",
+          "name": "Frond Grid: product and interface reference",
+          "kind": "http",
+          "url": "https://frondgrid.com/",
+          "order": 159
+        },
+        {
+          "id": "http:frond-grid-eula",
+          "name": "Frond Grid: EULA",
+          "kind": "http",
+          "url": "https://frondgrid.com/legal/eula/",
+          "order": 160
+        }
+      ],
+      "software": [
+        {
+          "group": "desktop-ui",
+          "order": 16,
+          "name": "Frond Grid plug-ins",
+          "role_ru": "закрытые desktop plug-ins; reference для UI и визуализации состояния",
+          "role_en": "closed desktop plug-ins; UI and state-visualization reference",
+          "platform_ru": "macOS/Windows, AU/VST3/standalone (зависит от продукта)",
+          "platform_en": "macOS/Windows, AU/VST3/standalone (varies by product)",
+          "reuse": "D"
+        }
+      ]
+    },
+    {
       "path": "sources/ui/g200kg--webaudio-controls.md",
       "id": "source-ui-g200kg-webaudio-controls",
       "title": "webaudio-controls",

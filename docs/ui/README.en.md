@@ -12,6 +12,7 @@ This section classifies interfaces by their **interaction environment**, not vis
 - [Norns interaction patterns](norns-patterns.md)
 - [UI stack selection](stack-selection.md)
 - [Modular panels and spatial audio](modular-panels-and-spatial-audio.md)
+- [Frond Grid: working patterns for musical-state visualization](frond-grid-state-visualization.en.md)
 - [AI agent skills for software and UI](../agent-skills/README.en.md)
 - [Primary-source catalog](../../sources/ui/README.en.md)
 
@@ -24,3 +25,4 @@ Desktop/plugin UIs can use system patterns, windows, keyboard navigation and den
 ## Status
 
 This is an original synthesis of primary documentation and a research report, revised on 2026-11-17. It contains no copied code, SDK, firmware or graphic assets. Platform-specific claims are linked to source cards; device behavior needs separate hardware testing.
+
