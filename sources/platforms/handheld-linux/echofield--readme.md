@@ -16,7 +16,7 @@ reuse: "A"
 devices: ["r36s"]
 topics: ["platforms","handheld-linux","arm64"]
 monitor: []
-software: [{"group":"handheld","order":81,"name":"ECHOFIELD","role_ru":"granular sampler/effect","role_en":"granular sampler/effect","platform_ru":"R36S / SDL2/ALSA","platform_en":"R36S / SDL2/ALSA","reuse":"A"}]
+software: [{"group":"handheld","order":81,"name":"ECHOFIELD","role_ru":"granular sampler/effect","role_en":"granular sampler/effect","platform_ru":"R36S / SDL2/ALSA","platform_en":"R36S / SDL2/ALSA","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/Philip-Bos/echofield-r36s#readme","image_url":"https://raw.githubusercontent.com/Philip-Bos/echofield-r36s/HEAD/docs/img/screens/edit-sample.png","alt_ru":"Экран редактирования сэмпла ECHOFIELD","alt_en":"ECHOFIELD sample-editing screen","rights":"External source preview only; not stored in this repository."}}]
 ---
 # ECHOFIELD README
 

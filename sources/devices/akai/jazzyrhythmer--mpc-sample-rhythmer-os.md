@@ -16,7 +16,7 @@ reuse: "C"
 devices: ["mpc-sample"]
 topics: ["devices","mpc-sample","sampler","groovebox","synthesis","generative-sequencing","sound-visualization","embedded-ui"]
 monitor: [{"id":"github:jazzyrhythmer/mpc-sample-rhythmer-os","name":"GitHub: jazzyrhythmer/mpc-sample-rhythmer-os","kind":"github","repo":"jazzyrhythmer/mpc-sample-rhythmer-os","files":["README.md","VERSION","LICENSE","THIRD_PARTY_NOTICES.md","docs/SOURCE_LICENSES.md","docs/ARCHITECTURE.md","docs/DESIGN.md","docs/UI_UX_SPEC.md","docs/FINAL_UI_AUDIT.md","docs/SOURCE_SOUND_CHARACTER_KO.md","docs/VERIFICATION.md","docs/BETA_READINESS.md"],"order":142}]
-software: [{"group":"akai","order":58,"name":"Rhythmer OS","role_ru":"groovebox, synth/sampler engines, generative sequencing","role_en":"groovebox, synth/sampler engines, generative sequencing","platform_ru":"MPC Sample","platform_en":"MPC Sample","reuse":"C"}]
+software: [{"group":"akai","order":58,"name":"Rhythmer OS","role_ru":"groovebox, synth/sampler engines, generative sequencing","role_en":"groovebox, synth/sampler engines, generative sequencing","platform_ru":"MPC Sample","platform_en":"MPC Sample","reuse":"C","preview":{"status":"verified-external","source_url":"https://github.com/jazzyrhythmer/mpc-sample-rhythmer-os#readme","image_url":"https://raw.githubusercontent.com/jazzyrhythmer/mpc-sample-rhythmer-os/HEAD/assets/preview/your-first-groove-v4.jpg","alt_ru":"Экран создания грува в Rhythmer OS","alt_en":"Rhythmer OS groove-creation screen","rights":"External source preview only; not stored in this repository."}}]
 ---
 # jazzyrhythmer/mpc-sample-rhythmer-os
 
@@ -44,3 +44,4 @@ SOURCE_SOUND_CHARACTER_KO отдельно описывает измерение
 ## Ограничения и следующий шаг
 
 Не смешивать MPC Sample с MPC One G2 и не считать software preview аппаратной проверкой. Перед установкой нужны точная модель, recovery path, backup и owner-run test plan. Для повторного использования сначала выбрать конкретный компонент, проверить его SPDX/NOTICE/source pin и совместимость AGPL/GPL всей поставки.
+

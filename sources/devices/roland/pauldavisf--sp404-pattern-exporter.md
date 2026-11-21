@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["sp-404mkii"]
 topics: ["devices","roland","development","protocols","tools"]
 monitor: [{"id":"github:pauldavisf/sp404-pattern-exporter","name":"GitHub: pauldavisf/sp404-pattern-exporter","kind":"github","repo":"pauldavisf/sp404-pattern-exporter","files":["README.md","CHANGELOG.md","LICENSE"],"order":30}]
-software: [{"group":"roland","order":46,"name":"SP404 Pattern Exporter","role_ru":"pattern/stem exporter","role_en":"pattern/stem exporter","platform_ru":"Windows, macOS / USB","platform_en":"Windows, macOS / USB","reuse":"?"}]
+software: [{"group":"roland","order":46,"name":"SP404 Pattern Exporter","role_ru":"pattern/stem exporter","role_en":"pattern/stem exporter","platform_ru":"Windows, macOS / USB","platform_en":"Windows, macOS / USB","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/pauldavisf/sp404-pattern-exporter#readme","image_url":"https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/HEAD/docs/screenshots/interface-en.png","alt_ru":"Интерфейс SP404 Pattern Exporter","alt_en":"SP404 Pattern Exporter interface","rights":"External source preview only; not stored in this repository."}}]
 ---
 # pauldavisf/sp404-pattern-exporter
 
@@ -28,3 +28,4 @@ USB MULTIPAD export, структура проектов/банков, checkpoin
 ## Ограничения и следующий шаг
 
 SP-404MKII явно указан; аппаратный тест здесь не выполнялся. Заявления авторов о восстановлении устройства или безопасности прошивки не проверялись. Это ссылка для изучения, не инструкция к установке. Сверить документацию, точную версию, лицензию и аппаратные проверки прежде чем применять результат.
+

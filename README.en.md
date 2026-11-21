@@ -415,7 +415,7 @@ local firmware builder<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/naturarum/dn2-cfw#readme"><img src="https://raw.githubusercontent.com/naturarum/dn2-cfw/HEAD/docs/images/patcher-0.3.0-done.png" width="208" height="118" alt="dn2-cfw patcher screen"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/naturarum--dn2-cfw.md">Digiwerk / dn2-cfw</a></strong><br>
 custom firmware/DSP patches<br>
@@ -658,7 +658,7 @@ FX-bus Web MIDI controller<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/pauldavisf/sp404-pattern-exporter#readme"><img src="https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/HEAD/docs/screenshots/interface-en.png" width="208" height="118" alt="SP404 Pattern Exporter interface"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/pauldavisf--sp404-pattern-exporter.md">SP404 Pattern Exporter</a></strong><br>
 pattern/stem exporter<br>
@@ -730,7 +730,7 @@ firmware emulator and VST3 link<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/irpina/Sampson-Sample-Manager#readme"><img src="https://raw.githubusercontent.com/irpina/Sampson-Sample-Manager/HEAD/ui/sampsontransparent2.png" width="208" height="118" alt="Sampson Sample Manager interface"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/irpina--sampson-sample-manager.md">Sampson Sample Manager</a></strong><br>
 sample manager/converter<br>
@@ -769,7 +769,7 @@ instrument/effect SDK, host simulator and agent skills<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/keremimo/melodee-sample#readme"><img src="https://raw.githubusercontent.com/keremimo/melodee-sample/HEAD/docs/images/melodee-promo.png" width="208" height="118" alt="Melodee interface preview"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/keremimo--melodee-sample.md">Melodee</a></strong><br>
 groovebox, sampler, synth/plug-in host and sequencer<br>
@@ -793,7 +793,7 @@ SD-card OS/QOL mod, sampler/sequencer/mixer<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/ioma8/mpc-minimod#readme"><img src="https://raw.githubusercontent.com/ioma8/mpc-minimod/HEAD/docs/images/autotrim.png" width="208" height="118" alt="MiniMod AutoTrim screen"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/ioma8--mpc-minimod.md">MiniMod</a></strong><br>
 Rust mod, DSP/sample utility and converter/research<br>
@@ -805,7 +805,7 @@ Rust mod, DSP/sample utility and converter/research<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/jazzyrhythmer/mpc-sample-rhythmer-os#readme"><img src="https://raw.githubusercontent.com/jazzyrhythmer/mpc-sample-rhythmer-os/HEAD/assets/preview/your-first-groove-v4.jpg" width="208" height="118" alt="Rhythmer OS groove-creation screen"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/jazzyrhythmer--mpc-sample-rhythmer-os.md">Rhythmer OS</a></strong><br>
 groovebox, synth/sampler engines, generative sequencing<br>
@@ -1036,7 +1036,7 @@ appliance Linux/BEAM runtime<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/code-beans/handkit#readme"><img src="https://raw.githubusercontent.com/code-beans/handkit/HEAD/docs/images/demo-gles.png" width="208" height="118" alt="Handkit device demonstration"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/handkit--repo.md">Handkit</a></strong><br>
 SDK/toolchain/packaging<br>
@@ -1084,7 +1084,7 @@ tracker/sampler/recorder<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/Philip-Bos/echofield-r36s#readme"><img src="https://raw.githubusercontent.com/Philip-Bos/echofield-r36s/HEAD/docs/img/screens/edit-sample.png" width="208" height="118" alt="ECHOFIELD sample-editing screen"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/echofield--readme.md">ECHOFIELD</a></strong><br>
 granular sampler/effect<br>
@@ -1120,7 +1120,7 @@ synthesizer<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/boorch/euclidtrack-pak#readme"><img src="https://raw.githubusercontent.com/boorch/euclidtrack-pak/main/.github/screenshots/01.png" width="208" height="118" alt="EUCLIDTRACK handheld screen"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/euclidtrack--repo.md">EUCLIDTRACK</a></strong><br>
 synth/sequencer/groovebox<br>
