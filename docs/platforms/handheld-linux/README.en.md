@@ -13,6 +13,7 @@ This is a **development-platform** section, not a game-console catalog. Its shar
 - [R36S: device-validation plan](r36s-validation.md) (Russian)
 - [R36S and neighbouring handheld platforms](r36s-comparison.md) (Russian)
 - [TrimUI Brick / Brick Pro development field guide](trimui-brick-development.md) (Russian; technical identifiers are preserved)
+- [TrimUI Brick: OS images, spruceOS/oakMOSS, TortOS/ChaOS and internal eMMC](trimui-brick-os-and-emmc.md) (Russian; verified source links)
 - [RG353V: profile and evidence boundary](rg353v.md)
 - [RG353V: microphone and PCB](hardware-forensics.md)
 - [Operating systems, SDKs and compatibility matrix](os-and-sdks.md)

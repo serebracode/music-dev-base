@@ -13,6 +13,7 @@
 - [R36S: план аппаратной проверки](r36s-validation.md)
 - [R36S и соседние handheld-платформы](r36s-comparison.md)
 - [TrimUI Brick / Brick Pro: рабочая база для музыкального приложения](trimui-brick-development.md)
+- [TrimUI Brick: TortOS, plastron, ChaOS, spruceOS/oakMOSS и внутренняя eMMC](trimui-brick-os-and-emmc.md)
 - [RG353V: профиль и границы доказательств](rg353v.md)
 - [RG353V: микрофон и плата](hardware-forensics.md)
 - [ОС, SDK и матрица совместимости](os-and-sdks.md)

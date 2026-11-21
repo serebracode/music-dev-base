@@ -124,6 +124,7 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [Brick Pro firmware #4: Wi-Fi freezes/reboots](platforms/handheld-linux/brickpro--firmware-issue-4.md) | issue | secondary | 2026-11-18 | ? |
 | [BrickWorld GitHub repository](platforms/handheld-linux/brickworld--github.md) | repository | primary | 2026-11-18 | B |
 | [BrickWorld Hub website](platforms/handheld-linux/brickworld--site.md) | web-page | secondary | 2026-11-18 | B |
+| [ChaOS](platforms/handheld-linux/chaos--repo.md) | repository | primary | 2026-11-21 | B |
 | [ChooChooTracker Brick Pro capture issue](platforms/handheld-linux/choochootracker--brick-pro-issue.md) | issue | secondary | 2026-11-17 | ? |
 | [ChooChooTracker license](platforms/handheld-linux/choochootracker--license.md) | source-code | primary | 2026-11-17 | ? |
 | [ChooChooTracker manual](platforms/handheld-linux/choochootracker--manual.md) | source-code | primary | 2026-11-17 | ? |
@@ -158,6 +159,8 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [Nerves RG40XX V](platforms/handheld-linux/nerves--rg40xxv.md) | repository | primary | 2026-11-17 | ? |
 | [NextUI #891: MIDI-only controller misdetected as DAC](platforms/handheld-linux/nextui--issue-891-midi-as-dac.md) | issue | secondary | 2026-11-18 | ? |
 | [Nuxnik RG353V disassembly](platforms/handheld-linux/nuxnik--rg353v-disassembly.md) | web-page | secondary | 2026-11-17 | ? |
+| [oakMOSS](platforms/handheld-linux/oakmoss--repo.md) | repository | primary | 2026-11-21 | C |
+| [plastron](platforms/handheld-linux/plastron--repo.md) | repository | primary | 2026-11-21 | B |
 | [Pocket Synth README](platforms/handheld-linux/pocket-synth--readme.md) | source-code | primary | 2026-11-17 | A |
 | [PocketSynth — Harmonic Systems](platforms/handheld-linux/r36s--pocketsynth-harmonicsystems.md) | repository | primary | 2026-11-20 | A |
 | [PolyBrik](platforms/handheld-linux/polybrik--repo.md) | repository | primary | 2026-11-18 | C |
@@ -165,7 +168,9 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [R36S dArkOS fixtures / USB gadget report](platforms/handheld-linux/r36s--usb-gadget-fixtures.md) | repository | primary | 2026-11-20 | C |
 | [RHYTHM](platforms/handheld-linux/r36s--rhythm.md) | repository | primary | 2026-11-20 | B |
 | [ROCKNIX RG353 P/M/V/VS](platforms/handheld-linux/rocknix--rg353.md) | web-page | secondary | 2026-11-17 | ? |
+| [spruceOS](platforms/handheld-linux/spruceos--repo.md) | repository | primary | 2026-11-21 | C |
 | [spruceOS #1616: Brick Pro idle speaker noise](platforms/handheld-linux/spruceos--issue-1616-audio-noise.md) | issue | secondary | 2026-11-18 | ? |
+| [TortOS](platforms/handheld-linux/tortos--repo.md) | repository | primary | 2026-11-21 | B |
 | [TortOS Installer](platforms/handheld-linux/tortos--installer.md) | repository | primary | 2026-11-18 | B |
 | [TrackWerk README](platforms/handheld-linux/trackwerk--readme.md) | source-code | primary | 2026-11-17 | B |
 | [TrimUI Brick Resources](platforms/handheld-linux/trimui--resources.md) | repository | primary | 2026-11-17 | D |

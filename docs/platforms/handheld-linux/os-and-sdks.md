@@ -21,6 +21,8 @@ Android полезен как независимый контрольный пу
 - **KNULLI:** отдельная target-система, особенно важная для TrimUI Brick. Её образ нужно брать строго для указанной модели; документация прямо запрещает использовать image другого устройства.
 - **Nerves:** пример специализированной системы для RG40XX V; USB-gadget SSH там не становится методом deploy для соседних устройств.
 
+Подробная проверенная карта именно для **обычного TrimUI Brick**: [TortOS, plastron, ChaOS, spruceOS/oakMOSS, microSD и eMMC](trimui-brick-os-and-emmc.md). Эти системы нельзя обозначать одной общей строкой «Linux»: различаются базовая ОС, frontend, SDK, способ загрузки и лицензия.
+
 ## Программные примеры
 
 ChooChooTracker, GrainBrick, ECHOFIELD, TrackWerk и Pocket Synth — не «совместимые приложения», а examples с разными доказательствами: исходники, заявленные targets, лицензии и hardware reports. Перед переносом создать matrix `device × OS build × app commit × audio input/output × result`.

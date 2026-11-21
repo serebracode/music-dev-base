@@ -9,7 +9,7 @@
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Обновлено 21 ноября 2026.** README переведён на вертикальные карточки: слева оригинальное preview, справа назначение, ссылка и цветные пилюли платформы/reuse; Frond Grid patterns и DN2 Drive-исследования сохранены без чужих бинарников и ассетов. Квартально отслеживаются **161 внешних источников**.
+> **Обновлено 21 ноября 2026.** README переведён на вертикальные карточки: слева оригинальное preview, справа назначение, ссылка и цветные пилюли платформы/reuse; Frond Grid patterns и DN2 Drive-исследования сохранены без чужих бинарников и ассетов. Квартально отслеживаются **165 внешних источников**.
 <!-- END GENERATED STATUS -->
 
 ## Карта знаний
@@ -1294,6 +1294,66 @@ SP-404 editor/sequencer frontend<br>
 драм-машина и сэмплер<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android и appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>R36S / ArkOS / Linux</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/tortos--repo.md">TortOS</a></strong><br>
+Минимальная игровая Linux-ОС с музыкальным плеером Muse; загрузка с microSD<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android и appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>TrimUI Brick / Brick Hammer / GKD Pixel 2</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/plastron--repo.md">plastron</a></strong><br>
+Buildroot Linux: загрузчик, ядро, аппаратная база TortOS и ChaOS<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android и appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>TrimUI Brick / Brick Hammer / GKD Pixel 2</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/chaos--repo.md">ChaOS</a></strong><br>
+Расширение TortOS: PortMaster, PICO-8 и дополнительные игровые сервисы<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android и appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>TrimUI Brick / Brick Hammer</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/spruceos--repo.md">spruceOS</a></strong><br>
+Python/PyUI интерфейс, сервисы и приложения для Linux-базы oakMOSS<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android и appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>TrimUI Brick (через oakMOSS) и другие handheld</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/oakmoss--repo.md">oakMOSS</a></strong><br>
+Минимальный Linux с ядром и драйверами для запуска spruceOS на Brick<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android и appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>TrimUI Brick / Allwinner A133P</code>
 </td>
 </tr>
 </table>

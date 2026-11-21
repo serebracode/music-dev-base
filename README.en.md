@@ -9,7 +9,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 21 November 2026.** README now uses vertical cards: an original preview on the left, purpose and link on the right, plus coloured platform/reuse pills; Frond Grid patterns and DN2 Drive research remain recorded without third-party binaries or assets. Quarterly monitoring covers **161 external sources**.
+> **Updated 21 November 2026.** README now uses vertical cards: an original preview on the left, purpose and link on the right, plus coloured platform/reuse pills; Frond Grid patterns and DN2 Drive research remain recorded without third-party binaries or assets. Quarterly monitoring covers **165 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
@@ -1294,6 +1294,66 @@ SDL2/ALSA tutorial and examples<br>
 drum machine and sampler<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>R36S / ArkOS / Linux</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/tortos--repo.md">TortOS</a></strong><br>
+Minimal gaming Linux OS with Muse player; microSD boot<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>TrimUI Brick / Brick Hammer / GKD Pixel 2</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/plastron--repo.md">plastron</a></strong><br>
+Buildroot Linux base: bootloader, kernel and hardware support for TortOS/ChaOS<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>TrimUI Brick / Brick Hammer / GKD Pixel 2</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/chaos--repo.md">ChaOS</a></strong><br>
+TortOS-derived firmware with PortMaster, PICO-8 and additional gaming services<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>TrimUI Brick / Brick Hammer</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/spruceos--repo.md">spruceOS</a></strong><br>
+Python/PyUI frontend, services and apps running on oakMOSS base Linux<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>TrimUI Brick (via oakMOSS) and other handhelds</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/oakmoss--repo.md">oakMOSS</a></strong><br>
+Minimal bootable Linux base with kernel and drivers for spruceOS on Brick<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
+<code>TrimUI Brick / Allwinner A133P</code>
 </td>
 </tr>
 </table>

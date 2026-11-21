@@ -22,6 +22,7 @@ Primary sources for the [handheld Linux platform](../../../docs/platforms/handhe
 
 - [Handkit](handkit--repo.md), [EUCLIDTRACK](euclidtrack--repo.md), [PolyBrik](polybrik--repo.md), [M8Tape](m8tape--repo.md)
 - [TortOS Installer](tortos--installer.md), [TortOS/Buildroot report](reddit--tortos-cold-boot.md), [cross-compilation discussion](reddit--brick-cross-compilation.md)
+- [TortOS OS](tortos--repo.md), [plastron/Buildroot](plastron--repo.md), [ChaOS](chaos--repo.md), [spruceOS](spruceos--repo.md), [oakMOSS](oakmoss--repo.md) — distinct OS/source cards; the existing TortOS Installer and spruceOS repository monitor are reused
 - [Music Application Development thread](reddit--music-app-development-linux-boxes.md), [OZMA](reddit--ozma-groovebox.md), [RetroHub](reddit--retrohub-brick.md), [Rust UI](reddit--brick-rust-ui.md)
 - [GrainBrick FAQ](reddit--grainbrick-faq-2026-11.md), [TruePOD USB DAC report](reddit--truepod-brick-pro-usb-dac.md), [Brick Pro USB-C failure report](reddit--brick-pro-usb-c-audio.md)
 

@@ -1494,6 +1494,46 @@
       "name": "Frond Grid: EULA",
       "kind": "http",
       "url": "https://frondgrid.com/legal/eula/"
+    },
+    {
+      "id": "github:ericreinsmidt/tortos",
+      "name": "GitHub: ericreinsmidt/TortOS",
+      "kind": "github",
+      "repo": "ericreinsmidt/TortOS",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:ericreinsmidt/plastron",
+      "name": "GitHub: ericreinsmidt/plastron",
+      "kind": "github",
+      "repo": "ericreinsmidt/plastron",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:skywalker541/chaos",
+      "name": "GitHub: SkyWalker541/ChaOS",
+      "kind": "github",
+      "repo": "SkyWalker541/ChaOS",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:spruceui/oakmoss",
+      "name": "GitHub: spruceUI/oakMOSS",
+      "kind": "github",
+      "repo": "spruceUI/oakMOSS",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
     }
   ]
 }

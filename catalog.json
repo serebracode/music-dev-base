@@ -3568,6 +3568,61 @@
       "software": []
     },
     {
+      "path": "sources/platforms/handheld-linux/chaos--repo.md",
+      "id": "source-platforms-handheld-linux-chaos-repo",
+      "title": "ChaOS",
+      "url": "https://github.com/SkyWalker541/ChaOS",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-21",
+      "version": "v2.7.5 (2026-11-21)",
+      "commit": null,
+      "verification_ref": null,
+      "license": "GPL-3.0-or-later",
+      "license_status": "mixed",
+      "license_notes": "Original ChaOS changes and TortOS base GPL-3.0-or-later; third-party components and emulator cores have separate licences, including non-commercial cores. v2.7.5 declares TortOS 2.2.0 as its upstream base.",
+      "reuse": "B",
+      "devices": [
+        "trimui-brick",
+        "trimui-brick-hammer"
+      ],
+      "topics": [
+        "platforms",
+        "trimui-brick",
+        "handheld-linux",
+        "operating-system",
+        "sd-boot",
+        "emmc-research"
+      ],
+      "monitor": [
+        {
+          "id": "github:skywalker541/chaos",
+          "name": "GitHub: SkyWalker541/ChaOS",
+          "kind": "github",
+          "repo": "SkyWalker541/ChaOS",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 163
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 101,
+          "name": "ChaOS",
+          "role_ru": "Расширение TortOS: PortMaster, PICO-8 и дополнительные игровые сервисы",
+          "role_en": "TortOS-derived firmware with PortMaster, PICO-8 and additional gaming services",
+          "platform_ru": "TrimUI Brick / Brick Hammer",
+          "platform_en": "TrimUI Brick / Brick Hammer",
+          "reuse": "B"
+        }
+      ]
+    },
+    {
       "path": "sources/platforms/handheld-linux/choochootracker--brick-pro-issue.md",
       "id": "source-platforms-handheld-linux-choochootracker-brick-pro-issue",
       "title": "ChooChooTracker Brick Pro capture issue",
@@ -4838,6 +4893,115 @@
       "software": []
     },
     {
+      "path": "sources/platforms/handheld-linux/oakmoss--repo.md",
+      "id": "source-platforms-handheld-linux-oakmoss-repo",
+      "title": "oakMOSS",
+      "url": "https://github.com/spruceUI/oakMOSS",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-21",
+      "version": "v0.7.0-beta.1 (2026-11-04)",
+      "commit": null,
+      "verification_ref": null,
+      "license": "LicenseRef-Mixed",
+      "license_status": "mixed",
+      "license_notes": "Project-owned scripts/configs/docs are CC BY-NC 4.0; other sources have GPL, LGPL, ISC and third-party terms; built Brick image contains vendor components including proprietary PowerVR and trimui_inputd. Commercial reuse is restricted.",
+      "reuse": "C",
+      "devices": [
+        "trimui-brick"
+      ],
+      "topics": [
+        "platforms",
+        "trimui-brick",
+        "handheld-linux",
+        "operating-system",
+        "sd-boot",
+        "emmc-research"
+      ],
+      "monitor": [
+        {
+          "id": "github:spruceui/oakmoss",
+          "name": "GitHub: spruceUI/oakMOSS",
+          "kind": "github",
+          "repo": "spruceUI/oakMOSS",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 164
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 103,
+          "name": "oakMOSS",
+          "role_ru": "Минимальный Linux с ядром и драйверами для запуска spruceOS на Brick",
+          "role_en": "Minimal bootable Linux base with kernel and drivers for spruceOS on Brick",
+          "platform_ru": "TrimUI Brick / Allwinner A133P",
+          "platform_en": "TrimUI Brick / Allwinner A133P",
+          "reuse": "C"
+        }
+      ]
+    },
+    {
+      "path": "sources/platforms/handheld-linux/plastron--repo.md",
+      "id": "source-platforms-handheld-linux-plastron-repo",
+      "title": "plastron",
+      "url": "https://github.com/ericreinsmidt/plastron",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-21",
+      "version": "main; checked 2026-11-21",
+      "commit": null,
+      "verification_ref": null,
+      "license": "GPL-3.0-or-later",
+      "license_status": "mixed",
+      "license_notes": "Project-authored files GPL-3.0-or-later; Linux/U-Boot components have inherited terms, and the Brick build requires proprietary PowerVR GE8300 libraries and XR829 firmware not included in repository.",
+      "reuse": "B",
+      "devices": [
+        "trimui-brick",
+        "trimui-brick-hammer"
+      ],
+      "topics": [
+        "platforms",
+        "trimui-brick",
+        "handheld-linux",
+        "operating-system",
+        "sd-boot",
+        "emmc-research"
+      ],
+      "monitor": [
+        {
+          "id": "github:ericreinsmidt/plastron",
+          "name": "GitHub: ericreinsmidt/plastron",
+          "kind": "github",
+          "repo": "ericreinsmidt/plastron",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 162
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 100,
+          "name": "plastron",
+          "role_ru": "Buildroot Linux: загрузчик, ядро, аппаратная база TortOS и ChaOS",
+          "role_en": "Buildroot Linux base: bootloader, kernel and hardware support for TortOS/ChaOS",
+          "platform_ru": "TrimUI Brick / Brick Hammer / GKD Pixel 2",
+          "platform_en": "TrimUI Brick / Brick Hammer / GKD Pixel 2",
+          "reuse": "B"
+        }
+      ]
+    },
+    {
       "path": "sources/platforms/handheld-linux/pocket-synth--readme.md",
       "id": "source-platforms-handheld-linux-pocket-synth-readme",
       "title": "Pocket Synth README",
@@ -6096,6 +6260,49 @@
       ]
     },
     {
+      "path": "sources/platforms/handheld-linux/spruceos--repo.md",
+      "id": "source-platforms-handheld-linux-spruceos-repo",
+      "title": "spruceOS",
+      "url": "https://github.com/spruceUI/spruceOS",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-21",
+      "version": "v4.6.0 (2026-11-07)",
+      "commit": null,
+      "verification_ref": null,
+      "license": "LicenseRef-Custom-NonCommercial",
+      "license_status": "custom",
+      "license_notes": "Repository LICENSE declares CC BY-NC 4.0 with additional custom commercial-permission and attribution clauses. Commercial use requires written permission from spruceUI; bundled third-party programs retain their own terms. Not a permissive open-source license.",
+      "reuse": "C",
+      "devices": [
+        "trimui-brick",
+        "trimui-brick-pro"
+      ],
+      "topics": [
+        "platforms",
+        "trimui-brick",
+        "handheld-linux",
+        "operating-system",
+        "sd-boot",
+        "emmc-research"
+      ],
+      "monitor": [],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 102,
+          "name": "spruceOS",
+          "role_ru": "Python/PyUI интерфейс, сервисы и приложения для Linux-базы oakMOSS",
+          "role_en": "Python/PyUI frontend, services and apps running on oakMOSS base Linux",
+          "platform_ru": "TrimUI Brick (через oakMOSS) и другие handheld",
+          "platform_en": "TrimUI Brick (via oakMOSS) and other handhelds",
+          "reuse": "C"
+        }
+      ]
+    },
+    {
       "path": "sources/platforms/handheld-linux/tortos--installer.md",
       "id": "source-platforms-handheld-linux-tortos-installer",
       "title": "TortOS Installer",
@@ -6144,6 +6351,61 @@
           "role_en": "Buildroot OS and installer",
           "platform_ru": "TrimUI Brick",
           "platform_en": "TrimUI Brick",
+          "reuse": "B"
+        }
+      ]
+    },
+    {
+      "path": "sources/platforms/handheld-linux/tortos--repo.md",
+      "id": "source-platforms-handheld-linux-tortos-repo",
+      "title": "TortOS",
+      "url": "https://github.com/ericreinsmidt/TortOS",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-11-21",
+      "version": "v2.2.1 (2026-11-14)",
+      "commit": null,
+      "verification_ref": null,
+      "license": "GPL-3.0-or-later",
+      "license_status": "mixed",
+      "license_notes": "TortOS code GPL-3.0-or-later; diatom MPL-2.0, emulator cores retain individual terms, including non-commercial restrictions. Do not assume compiled firmware is freely resellable.",
+      "reuse": "B",
+      "devices": [
+        "trimui-brick",
+        "trimui-brick-hammer"
+      ],
+      "topics": [
+        "platforms",
+        "trimui-brick",
+        "handheld-linux",
+        "operating-system",
+        "sd-boot",
+        "emmc-research"
+      ],
+      "monitor": [
+        {
+          "id": "github:ericreinsmidt/tortos",
+          "name": "GitHub: ericreinsmidt/TortOS",
+          "kind": "github",
+          "repo": "ericreinsmidt/TortOS",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 161
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 99,
+          "name": "TortOS",
+          "role_ru": "Минимальная игровая Linux-ОС с музыкальным плеером Muse; загрузка с microSD",
+          "role_en": "Minimal gaming Linux OS with Muse player; microSD boot",
+          "platform_ru": "TrimUI Brick / Brick Hammer / GKD Pixel 2",
+          "platform_en": "TrimUI Brick / Brick Hammer / GKD Pixel 2",
           "reuse": "B"
         }
       ]
