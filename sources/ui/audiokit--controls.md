@@ -16,7 +16,7 @@ reuse: "A"
 devices: []
 topics: ["ui","apple-native"]
 monitor: [{"id":"github:audiokit/controls","name":"GitHub: AudioKit/Controls","kind":"github","repo":"AudioKit/Controls","files":["README.md","CHANGELOG.md","LICENSE"],"order":43}]
-software: [{"group":"desktop-ui","order":7,"name":"AudioKit Controls","role_ru":"knobs, sliders, pads","role_en":"knobs, sliders, pads","platform_ru":"SwiftUI / Apple","platform_en":"SwiftUI / Apple","reuse":"A"}]
+software: [{"group":"desktop-ui","order":7,"name":"AudioKit Controls","role_ru":"knobs, sliders, pads","role_en":"knobs, sliders, pads","summary_ru":"Готовые SwiftUI-контролы для музыкального приложения: ручки, слайдеры и XY pad. Полезен как нативный Apple reference, а не как универсальный web-kit.","summary_en":"SwiftUI controls for music apps: knobs, sliders and an XY pad. Useful as an Apple-native reference, not as a general web kit.","platform_ru":"SwiftUI / Apple","platform_en":"SwiftUI / Apple","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/AudioKit/Controls#readme","image_url":"https://user-images.githubusercontent.com/13122/189456340-a5e263e7-c922-4deb-9504-e523a8aef821.png","alt_ru":"Демонстрация ручек, слайдеров и XY pad из AudioKit Controls","alt_en":"AudioKit Controls demo with knobs, sliders and XY pad","rights":"External source preview only; not stored in this repository."}}]
 ---
 # AudioKit Controls
 
@@ -27,3 +27,4 @@ software: [{"group":"desktop-ui","order":7,"name":"AudioKit Controls","role_ru":
 ## Ограничения и следующий шаг
 
 Версия и лицензия могут измениться. Перед внедрением сверить актуальный tag/release, LICENSE, platform matrix, accessibility и performance на целевом host/device.
+

@@ -20,13 +20,13 @@ SOFTWARE_BEGIN = "<!-- BEGIN GENERATED SOFTWARE CATALOG -->"
 SOFTWARE_END = "<!-- END GENERATED SOFTWARE CATALOG -->"
 
 GROUPS = [
-    ("desktop-ui", "Desktop, mobile, web и embedded UI", "Desktop, mobile, web and embedded UI", "assets/previews/desktop-ui.svg"),
-    ("modular-spatial", "Modular, spatial audio и panel tooling", "Modular, spatial audio and panel tooling", "assets/previews/network.svg"),
-    ("elektron", "Elektron Digitone II и Digi", "Elektron Digitone II and Digi", "assets/previews/network.svg"),
-    ("roland", "Roland SP-404MKII", "Roland SP-404MKII", "assets/previews/device.svg"),
-    ("akai", "Akai MPC", "Akai MPC", "assets/previews/device.svg"),
-    ("handheld", "Handheld Linux, Android и appliance OS", "Handheld Linux, Android and appliance OS", "assets/previews/handheld.svg"),
-    ("norns", "monome norns", "monome norns", "assets/previews/device.svg"),
+    ("desktop-ui", "Desktop, mobile, web и embedded UI", "Desktop, mobile, web and embedded UI"),
+    ("modular-spatial", "Modular, spatial audio и panel tooling", "Modular, spatial audio and panel tooling"),
+    ("elektron", "Elektron Digitone II и Digi", "Elektron Digitone II and Digi"),
+    ("roland", "Roland SP-404MKII", "Roland SP-404MKII"),
+    ("akai", "Akai MPC", "Akai MPC"),
+    ("handheld", "Handheld Linux, Android и appliance OS", "Handheld Linux, Android and appliance OS"),
+    ("norns", "monome norns", "monome norns"),
 ]
 
 def split_frontmatter(path: Path):
@@ -81,13 +81,30 @@ def software_entries(cards):
             result.append({"path": card["path"], **entry})
     return sorted(result, key=lambda x: (x["order"], x["name"].casefold(), x["path"]))
 
+def preview_cell(row, lang):
+    preview = row.get("preview", {})
+    source_url = preview.get("source_url")
+    image_url = preview.get("image_url")
+    alt = preview.get("alt_ru" if lang == "ru" else "alt_en") or row["name"]
+    if preview.get("status") in {"verified-external", "licensed-local"} and image_url and source_url:
+        return (
+            f'<a href="{html.escape(source_url, quote=True)}">'
+            f'<img src="{html.escape(image_url, quote=True)}" width="208" height="118" alt="{html.escape(alt, quote=True)}">'
+            "</a>"
+        )
+    label = "Открыть визуальный первоисточник ↗" if lang == "ru" else "Open visual source ↗"
+    pending = "Preview проверяется" if lang == "ru" else "Preview being verified"
+    if source_url:
+        return f'<a href="{html.escape(source_url, quote=True)}">{label}</a><br><sub>{pending}</sub>'
+    return f"<sub>{pending}</sub>"
+
 def software_block(cards, lang):
     entries = software_entries(cards)
     if lang == "ru":
         lines = [
             "Полный индекс программных проектов, ОС, прошивок, плагинных технологий, движков и скриптов формируется из метаданных карточек.",
             "",
-            "Каждый проект показан отдельной карточкой: слева — оригинальная смысловая схема категории, справа — назначение, платформа, reuse и ссылка на первичную карточку.",
+            "Каждый проект — карточка одинаковой ширины: слева проверенный экран или ссылка на его первоисточник, справа — практическое назначение, платформа, reuse и карточка с фактами. В репозитории не хранятся чужие изображения без явного права на распространение.",
             "",
             "**Пилюли:** цветная пилюля обозначает среду; вторая — reuse: A permissive · B copyleft · C mixed/conditional · D reference only · ? не классифицировано.",
         ]
@@ -95,32 +112,31 @@ def software_block(cards, lang):
         lines = [
             "This index of software projects, operating systems, firmware, plug-in technologies, engines and scripts is generated from source-card metadata.",
             "",
-            "Each project is a separate card: an original semantic category preview is on the left; purpose, platform, reuse, and the canonical card are on the right.",
+            "Each project is a fixed-width card: its left side is a verified screen or a link to its visual source; its right side gives practical purpose, platform, reuse and the fact card. The repository does not store third-party images without explicit redistribution rights.",
             "",
             "**Pills:** the coloured pill identifies the platform family; the second is reuse: A permissive · B copyleft · C mixed/conditional · D reference only · ? not classified.",
         ]
-    for group, ru, en, preview in GROUPS:
+    for group, ru, en in GROUPS:
         rows = [x for x in entries if x["group"] == group]
         if not rows:
             continue
         lines += ["", f"### {ru if lang == 'ru' else en}", ""]
         for row in rows:
-            role = row["role_ru"] if lang == "ru" else row["role_en"]
+            role = row.get("summary_ru" if lang == "ru" else "summary_en") or (row["role_ru"] if lang == "ru" else row["role_en"])
             platform = row["platform_ru"] if lang == "ru" else row["platform_en"]
             name = html.escape(row["name"])
             href = html.escape(row["path"], quote=True)
-            preview_alt = html.escape((ru if lang == "ru" else en) + " preview", quote=True)
             role = html.escape(role)
             platform = html.escape(platform)
             reuse_path = {"A": "reuse-a.svg", "B": "reuse-b.svg", "C": "reuse-c.svg", "D": "reuse-d.svg", "?": "reuse-unknown.svg"}[row["reuse"]]
             lines += [
-                "<table>",
+                '<table width="100%">',
                 "<tr>",
-                f'<td width="176" valign="top"><a href="{href}"><img src="{preview}" width="160" alt="{preview_alt}"></a></td>',
+                f'<td width="224" valign="top">{preview_cell(row, lang)}</td>',
                 "<td valign=\"top\">",
                 f'<strong><a href="{href}">{name}</a></strong><br>',
                 f"{role}<br>",
-                f'<img src="assets/tags/{group}.svg" height="22" alt="{preview_alt}"> <img src="assets/tags/{reuse_path}" height="22" alt="Reuse {row["reuse"]}"><br>',
+                f'<img src="assets/tags/{group}.svg" height="22" alt="{html.escape(ru if lang == "ru" else en, quote=True)}"> <img src="assets/tags/{reuse_path}" height="22" alt="Reuse {row["reuse"]}"><br>',
                 f"<code>{platform}</code>",
                 "</td>",
                 "</tr>",
