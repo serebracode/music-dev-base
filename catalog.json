@@ -8067,6 +8067,45 @@
       ]
     },
     {
+      "path": "sources/ui/rackears-catalog.md",
+      "id": "source-ui-rackears-catalog",
+      "title": "Rackears — каталог устройств и пользовательского кода",
+      "url": "https://www.rackears.io/",
+      "source_type": "web-page",
+      "source_status": "active",
+      "evidence": "secondary",
+      "verification": "documented",
+      "checked": "2026-12-03",
+      "version": null,
+      "commit": null,
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Условия повторного использования текста и изображений сайта не установлены; лицензии проектов проверять отдельно в первоисточниках.",
+      "reuse": "D",
+      "devices": [
+        "digitone-ii",
+        "sp-404mkii",
+        "mpc-sample",
+        "mpc-one-g2"
+      ],
+      "topics": [
+        "discovery",
+        "firmware",
+        "ui",
+        "synthesizers"
+      ],
+      "monitor": [
+        {
+          "id": "http:rackears-custom-code",
+          "name": "Rackears: custom code catalogue",
+          "kind": "http",
+          "url": "https://www.rackears.io/patches",
+          "order": 180
+        }
+      ],
+      "software": []
+    },
+    {
       "path": "sources/ui/ratpi--eurorack-panel-designer.md",
       "id": "source-ui-ratpi-eurorack-panel-designer",
       "title": "Eurorack Panel Designer",

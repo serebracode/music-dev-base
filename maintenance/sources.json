@@ -1534,6 +1534,12 @@
         "README.md",
         "LICENSE"
       ]
+    },
+    {
+      "id": "http:rackears-custom-code",
+      "name": "Rackears: custom code catalogue",
+      "kind": "http",
+      "url": "https://www.rackears.io/patches"
     }
   ]
 }

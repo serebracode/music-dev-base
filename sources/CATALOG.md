@@ -222,6 +222,7 @@
 | [Nuklear](ui/immediate-mode-ui--nuklear.md) | repository | primary | 2026-11-17 | A |
 | [Nun4tak SP4T repository](ui/nun4tak--sp4t-repo.md) | repository | primary | 2026-11-18 | B |
 | [Qt for MCUs](ui/qt--qt-for-mcus.md) | web-page | official | 2026-11-17 | C |
+| [Rackears — каталог устройств и пользовательского кода](ui/rackears-catalog.md) | web-page | secondary | 2026-12-03 | D |
 | [SP4T manual](ui/nun4tak--sp4t-manual.md) | documentation | secondary | 2026-11-18 | ? |
 | [Spatial Audio Framework](ui/spatial-audio-framework--repo.md) | repository | primary | 2026-11-18 | C |
 | [VCV Community: GUI libraries](ui/vcv-community--gui-libraries.md) | web-page | secondary | 2026-11-18 | ? |

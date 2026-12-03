@@ -9,7 +9,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 21 November 2026.** README now uses vertical cards: an original preview on the left, purpose and link on the right, plus coloured platform/reuse pills; Frond Grid patterns and DN2 Drive research remain recorded without third-party binaries or assets. Quarterly monitoring covers **165 external sources**.
+> **Updated 3 December 2026.** Added Rackears as a discovery catalogue for firmware, devices and interface research; included it in quarterly monitoring. Quarterly monitoring covers **166 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map

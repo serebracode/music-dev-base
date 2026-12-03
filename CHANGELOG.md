@@ -1,10 +1,14 @@
 ---
-latest_date: "2026-11-21"
-latest_ru: "README переведён на вертикальные карточки: слева оригинальное preview, справа назначение, ссылка и цветные пилюли платформы/reuse; Frond Grid patterns и DN2 Drive-исследования сохранены без чужих бинарников и ассетов."
-latest_en: "README now uses vertical cards: an original preview on the left, purpose and link on the right, plus coloured platform/reuse pills; Frond Grid patterns and DN2 Drive research remain recorded without third-party binaries or assets."
+latest_date: "2026-12-03"
+latest_ru: "Добавлен каталог Rackears: прошивки, устройства и проекты для исследования интерфейсов; каталог включён в квартальный мониторинг."
+latest_en: "Added Rackears as a discovery catalogue for firmware, devices and interface research; included it in quarterly monitoring."
 ---
 
 # Changelog
+
+## 2026-12-03
+
+- Added Rackears as a secondary discovery source, linked existing device research, and registered its Custom Code page for quarterly monitoring.
 
 ## 2026-11-21
 
