@@ -9,7 +9,7 @@
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Обновлено 3 декабря 2026.** Добавлен каталог Rackears: прошивки, устройства и проекты для исследования интерфейсов; каталог включён в квартальный мониторинг. Квартально отслеживаются **166 внешних источников**.
+> **Обновлено 6 декабря 2026.** Добавлен decks4all: DJ-софт и примеры аудиодвижка, waveform, MIDI и handheld UI; источник включён в квартальный мониторинг. Квартально отслеживаются **167 внешних источников**.
 <!-- END GENERATED STATUS -->
 
 ## Карта знаний
@@ -1354,6 +1354,18 @@ Python/PyUI интерфейс, сервисы и приложения для Li
 Минимальный Linux с ядром и драйверами для запуска spruceOS на Brick<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android и appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>TrimUI Brick / Allwinner A133P</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview проверяется</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/kimschultzdev--decks4all.md">decks4all</a></strong><br>
+DJ-плеер на C11/SDL2 для Linux-handheld и desktop: две деки, трёхполосные waveform, beat grid, MIDI learn и раздельный headphone cue. Пример аудиодвижка и UI для малого экрана.<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android и appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>R36 Ultra / ROCKNIX / PortMaster; Windows, macOS, Linux</code>
 </td>
 </tr>
 </table>

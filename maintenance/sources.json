@@ -1540,6 +1540,19 @@
       "name": "Rackears: custom code catalogue",
       "kind": "http",
       "url": "https://www.rackears.io/patches"
+    },
+    {
+      "id": "github:kimschultzdev/decks4all",
+      "name": "GitHub: kimschultzdev/decks4all",
+      "kind": "github",
+      "repo": "kimschultzdev/decks4all",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "THIRD_PARTY.md",
+        "docs/ARCHITECTURE.md",
+        "docs/CHANGELOG.md"
+      ]
     }
   ]
 }

@@ -9,7 +9,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 3 December 2026.** Added Rackears as a discovery catalogue for firmware, devices and interface research; included it in quarterly monitoring. Quarterly monitoring covers **166 external sources**.
+> **Updated 6 December 2026.** Added decks4all: DJ software and audio engine, waveform, MIDI and handheld UI examples; included in quarterly monitoring. Quarterly monitoring covers **167 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
@@ -1354,6 +1354,18 @@ Python/PyUI frontend, services and apps running on oakMOSS base Linux<br>
 Minimal bootable Linux base with kernel and drivers for spruceOS on Brick<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>TrimUI Brick / Allwinner A133P</code>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/kimschultzdev--decks4all.md">decks4all</a></strong><br>
+C11/SDL2 DJ player for Linux handhelds and desktop: two decks, three-band waveforms, beat grids, MIDI learn and separate headphone cue. A small-screen UI and audio-engine reference.<br>
+<img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
+<code>R36 Ultra / ROCKNIX / PortMaster; Windows, macOS, Linux</code>
 </td>
 </tr>
 </table>

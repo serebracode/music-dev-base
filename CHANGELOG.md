@@ -1,10 +1,14 @@
 ---
-latest_date: "2026-12-03"
-latest_ru: "Добавлен каталог Rackears: прошивки, устройства и проекты для исследования интерфейсов; каталог включён в квартальный мониторинг."
-latest_en: "Added Rackears as a discovery catalogue for firmware, devices and interface research; included it in quarterly monitoring."
+latest_date: "2026-12-06"
+latest_ru: "Добавлен decks4all: DJ-софт и примеры аудиодвижка, waveform, MIDI и handheld UI; источник включён в квартальный мониторинг."
+latest_en: "Added decks4all: DJ software and audio engine, waveform, MIDI and handheld UI examples; included in quarterly monitoring."
 ---
 
 # Changelog
+
+## 2026-12-06
+
+- Added decks4all with source-specific architecture, UI, audio, MIDI, licensing and compatibility notes and quarterly monitoring.
 
 ## 2026-12-03
 

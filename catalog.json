@@ -4356,6 +4356,65 @@
       "software": []
     },
     {
+      "path": "sources/platforms/handheld-linux/kimschultzdev--decks4all.md",
+      "id": "source-platforms-handheld-linux-kimschultzdev-decks4all",
+      "title": "decks4all",
+      "url": "https://github.com/kimschultzdev/decks4all",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-06",
+      "version": "1.0",
+      "commit": "2a78312e17a620b8460773d210b49431c5ef3b36",
+      "license": "GPL-3.0-or-later",
+      "license_status": "verified",
+      "license_notes": "GPL-3.0-or-later applies to the project; third-party libraries and the Barlow Condensed font have separate notices in THIRD_PARTY.md. Check obligations for any reused component.",
+      "reuse": "B",
+      "devices": [
+        "r36-ultra"
+      ],
+      "topics": [
+        "handheld-linux",
+        "dj",
+        "sdl2",
+        "waveform",
+        "audio-engine",
+        "midi",
+        "ui"
+      ],
+      "monitor": [
+        {
+          "id": "github:kimschultzdev/decks4all",
+          "name": "GitHub: kimschultzdev/decks4all",
+          "kind": "github",
+          "repo": "kimschultzdev/decks4all",
+          "files": [
+            "README.md",
+            "LICENSE",
+            "THIRD_PARTY.md",
+            "docs/ARCHITECTURE.md",
+            "docs/CHANGELOG.md"
+          ],
+          "order": 190
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 110,
+          "name": "decks4all",
+          "role_ru": "двухдековый DJ-плеер с beat grid, waveform, MIDI и эффектами",
+          "role_en": "two-deck DJ player with beat grids, waveforms, MIDI and effects",
+          "summary_ru": "DJ-плеер на C11/SDL2 для Linux-handheld и desktop: две деки, трёхполосные waveform, beat grid, MIDI learn и раздельный headphone cue. Пример аудиодвижка и UI для малого экрана.",
+          "summary_en": "C11/SDL2 DJ player for Linux handhelds and desktop: two decks, three-band waveforms, beat grids, MIDI learn and separate headphone cue. A small-screen UI and audio-engine reference.",
+          "platform_ru": "R36 Ultra / ROCKNIX / PortMaster; Windows, macOS, Linux",
+          "platform_en": "R36 Ultra / ROCKNIX / PortMaster; Windows, macOS, Linux",
+          "reuse": "B"
+        }
+      ]
+    },
+    {
       "path": "sources/platforms/handheld-linux/knulli--supported-devices.md",
       "id": "source-platforms-handheld-linux-knulli-supported-devices",
       "title": "KNULLI supported devices",

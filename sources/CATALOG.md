@@ -136,6 +136,7 @@
 | [dArkOS RG353V ALSA config](platforms/handheld-linux/darkos--rg353v-asoundrc.md) | source-code | primary | 2026-11-17 | ? |
 | [dArkOS RG353V build](platforms/handheld-linux/darkos--build-rg353v.md) | source-code | primary | 2026-11-17 | ? |
 | [dArkOSRE-R36](platforms/handheld-linux/r36s--darkosre.md) | repository | primary | 2026-11-20 | ? |
+| [decks4all](platforms/handheld-linux/kimschultzdev--decks4all.md) | repository | primary | 2026-12-06 | B |
 | [ECHOFIELD license](platforms/handheld-linux/echofield--license.md) | source-code | primary | 2026-11-20 | A |
 | [ECHOFIELD README](platforms/handheld-linux/echofield--readme.md) | source-code | primary | 2026-11-20 | A |
 | [EUCLIDTRACK](platforms/handheld-linux/euclidtrack--repo.md) | repository | primary | 2026-11-18 | D |
