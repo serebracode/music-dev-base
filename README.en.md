@@ -7,7 +7,6 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Software](#software-catalogue) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
-> [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
 > **Updated 7 December 2026.** README: teasers for the catalogue, knowledge-map and hardware cards; full-width cards with one teaser-cell width. Quarterly monitoring covers **167 external sources**.
 <!-- END GENERATED STATUS -->
