@@ -13,14 +13,18 @@ license: "GPL-3.0-or-later"
 license_status: "verified"
 license_notes: "GPL-3.0-or-later applies to the project; third-party libraries and the Barlow Condensed font have separate notices in THIRD_PARTY.md. Check obligations for any reused component."
 reuse: "B"
-devices: ["r36-ultra"]
+devices: ["r36-ultra", "r36s"]
 topics: ["handheld-linux", "dj", "sdl2", "waveform", "audio-engine", "midi", "ui"]
 monitor: [{"id":"github:kimschultzdev/decks4all","name":"GitHub: kimschultzdev/decks4all","kind":"github","repo":"kimschultzdev/decks4all","files":["README.md","LICENSE","THIRD_PARTY.md","docs/ARCHITECTURE.md","docs/CHANGELOG.md"],"order":190}]
 software: [{"group":"handheld","order":110,"name":"decks4all","role_ru":"двухдековый DJ-плеер с beat grid, waveform, MIDI и эффектами","role_en":"two-deck DJ player with beat grids, waveforms, MIDI and effects","summary_ru":"DJ-плеер на C11/SDL2 для Linux-handheld и desktop: две деки, трёхполосные waveform, beat grid, MIDI learn и раздельный headphone cue. Пример аудиодвижка и UI для малого экрана.","summary_en":"C11/SDL2 DJ player for Linux handhelds and desktop: two decks, three-band waveforms, beat grids, MIDI learn and separate headphone cue. A small-screen UI and audio-engine reference.","platform_ru":"R36 Ultra / ROCKNIX / PortMaster; Windows, macOS, Linux","platform_en":"R36 Ultra / ROCKNIX / PortMaster; Windows, macOS, Linux","reuse":"B"}]
 ---
 # decks4all
 
-Двухдековый DJ-плеер на C11 и SDL2. Автор указывает экран 720×720 и Anbernic R36 Ultra с ROCKNIX как опорную конфигурацию, а также desktop-сборки и пакет PortMaster. Совместимость с RG353V, R36S и TrimUI Brick не подтверждена: проверить архитектуру, ОС, SDL/audio backend, разрешение, входы и маршрутизацию на конкретном устройстве. Приложение и оборудование нами не запускались.
+Двухдековый DJ-плеер на C11 и SDL2. Автор указывает R36 Ultra с ROCKNIX и экраном 720×720 как опорную конфигурацию, а также desktop-сборки и пакет PortMaster. В README автора устройство названо Anbernic R36 Ultra, но производитель не подтверждён.
+
+**R36S — перспективная платформа для проверки**, а не подтверждённая цель: классические R36S и R36 Ultra — разные устройства, обычно с SoC RK3326, при этом у R36S экран 4:3, у Ultra — 1:1. Автор предусматривает масштабирование на другие экраны; PortMaster поддерживает R36S на некоторых прошивках. Это повышает вероятность совместимости, но не подтверждает запуск decks4all на R36S. Проверить конкретную ревизию, прошивку и PortMaster, отображение, кнопки, SDL/audio backend, MIDI и маршрутизацию звука. Совместимость с RG353V и TrimUI Brick также не подтверждена. Приложение и оборудование нами не запускались.
+
+Справка: [поддерживаемые устройства PortMaster](https://portmaster.games/installation/supported-handhelds/), [сведения о R36 Ultra](https://www.handhelds.wiki/R36_Ultra), [сравнение R36S и R36 Ultra](https://r36s-console.com/en-intl/products/r36-ultra).
 
 ## Что изучать
 

@@ -4372,7 +4372,8 @@
       "license_notes": "GPL-3.0-or-later applies to the project; third-party libraries and the Barlow Condensed font have separate notices in THIRD_PARTY.md. Check obligations for any reused component.",
       "reuse": "B",
       "devices": [
-        "r36-ultra"
+        "r36-ultra",
+        "r36s"
       ],
       "topics": [
         "handheld-linux",
