@@ -142,7 +142,7 @@ def software_block(cards, lang):
             reuse_label = ({"A": "Разрешительная лицензия", "B": "Copyleft — открытый код", "C": "Смешанные или особые условия", "D": "Только для изучения", "?": "Условия не классифицированы"} if lang == "ru" else {"A": "Permissive licence", "B": "Copyleft — open source", "C": "Mixed or conditional terms", "D": "Reference only", "?": "Terms not classified"})[row["reuse"]]
             lines += [
                 '<table width="100%"><tr>',
-                f'<td width="176" valign="top">{preview_cell(row, lang)}</td>',
+                f'<td width="176" align="center" valign="middle">{preview_cell(row, lang)}</td>',
                 '<td valign="top">',
                 f'<strong><a href="{href}">{name}</a></strong><br>',
                 f"{role}<br>",
