@@ -29,8 +29,7 @@ GROUPS = [
     ("norns", "monome norns", "monome norns"),
 ]
 
-TEASER_WIDTH, TEASER_HEIGHT = 208, 118
-TEASER_MIN_RATIO, TEASER_MAX_RATIO = 1.65, 1.9
+TEASER_WIDTH, TEASER_HEIGHT = 160, 120
 # GitHub renders README tables as shrink-to-fit blocks, so a wide transparent image in the text
 # cell is what stretches every card to the full content width.
 CARD_SPACER = '<img src="assets/spacer.svg" width="2000" height="1" alt="">'
@@ -88,13 +87,12 @@ def software_entries(cards):
     return sorted(result, key=lambda x: (x["order"], x["name"].casefold(), x["path"]))
 
 def teaser_size(preview):
-    """GitHub forces the width/height ratio onto the picture: keep the 208x118 box only for near-16:9
-    pictures and contain the rest so logos, device photos and 4:3 screens are not stretched."""
+    """Fit images inside the thumbnail bounds without distorting their proportions."""
     width, height = preview.get("width") or 0, preview.get("height") or 0
-    if width and height and not TEASER_MIN_RATIO <= width / height <= TEASER_MAX_RATIO:
+    if width and height:
         scale = min(TEASER_WIDTH / width, TEASER_HEIGHT / height)
         return max(1, round(width * scale)), max(1, round(height * scale))
-    return TEASER_WIDTH, TEASER_HEIGHT
+    return TEASER_WIDTH, None
 
 def preview_cell(row, lang):
     preview = row.get("preview", {})
@@ -103,9 +101,10 @@ def preview_cell(row, lang):
     alt = preview.get("alt_ru" if lang == "ru" else "alt_en") or row["name"]
     if preview.get("status") in {"verified-external", "licensed-local"} and image_url and source_url:
         width, height = teaser_size(preview)
+        dimensions = f'width="{width}"' + (f' height="{height}"' if height else '')
         return (
             f'<a href="{html.escape(source_url, quote=True)}">'
-            f'<img src="{html.escape(image_url, quote=True)}" width="{width}" height="{height}" alt="{html.escape(alt, quote=True)}">'
+            f'<img src="{html.escape(image_url, quote=True)}" {dimensions} alt="{html.escape(alt, quote=True)}">'
             "</a>"
         )
     label = "Открыть визуальный первоисточник ↗" if lang == "ru" else "Open visual source ↗"
@@ -122,7 +121,7 @@ def software_block(cards, lang):
             "",
             "Каждый проект — карточка одинаковой ширины: слева проверенный тизер (экран, логотип или фото) или ссылка на его первоисточник, справа — практическое назначение, платформа, reuse и карточка с фактами. В репозитории не хранятся чужие изображения без явного права на распространение.",
             "",
-            "**Пилюли:** цветная пилюля обозначает среду; вторая — reuse: A permissive · B copyleft · C mixed/conditional · D reference only · ? не классифицировано.",
+            "Цветной тег обозначает среду. Подпись рядом — предварительная категория использования; конкретные условия проверяй в карточке источника.",
         ]
     else:
         lines = [
@@ -130,7 +129,7 @@ def software_block(cards, lang):
             "",
             "Each project is a full-width card: its left side is a verified teaser (screen, logo or photo) or a link to its visual source; its right side gives practical purpose, platform, reuse and the fact card. The repository does not store third-party images without explicit redistribution rights.",
             "",
-            "**Pills:** the coloured pill identifies the platform family; the second is reuse: A permissive · B copyleft · C mixed/conditional · D reference only · ? not classified.",
+            "The coloured tag identifies the platform family. The adjacent label is a preliminary reuse category; check the source card for exact terms.",
         ]
     for group, ru, en in GROUPS:
         rows = [x for x in entries if x["group"] == group]
@@ -144,15 +143,15 @@ def software_block(cards, lang):
             href = html.escape(row["path"], quote=True)
             role = html.escape(role)
             platform = html.escape(platform)
-            reuse_path = {"A": "reuse-a.svg", "B": "reuse-b.svg", "C": "reuse-c.svg", "D": "reuse-d.svg", "?": "reuse-unknown.svg"}[row["reuse"]]
+            reuse_label = ({"A": "Разрешительная лицензия", "B": "Copyleft — открытый код", "C": "Смешанные или особые условия", "D": "Только для изучения", "?": "Условия не классифицированы"} if lang == "ru" else {"A": "Permissive licence", "B": "Copyleft — open source", "C": "Mixed or conditional terms", "D": "Reference only", "?": "Terms not classified"})[row["reuse"]]
             lines += [
                 '<table width="100%">',
                 "<tr>",
-                f'<td width="224" valign="top">{preview_cell(row, lang)}</td>',
+                f'<td width="176" valign="top">{preview_cell(row, lang)}</td>',
                 "<td valign=\"top\">",
                 f'<strong><a href="{href}">{name}</a></strong><br>',
                 f"{role}<br>",
-                f'<img src="assets/tags/{group}.svg" height="22" alt="{html.escape(ru if lang == "ru" else en, quote=True)}"> <img src="assets/tags/{reuse_path}" height="22" alt="Reuse {row["reuse"]}"><br>',
+                f'<img src="assets/tags/{group}.svg" height="22" alt="{html.escape(ru if lang == "ru" else en, quote=True)}"> <strong>{html.escape(reuse_label)}</strong><br>',
                 f"<code>{platform}</code>",
                 CARD_SPACER,
                 "</td>",
