@@ -16,7 +16,7 @@ reuse: "?"
 devices: ["norns"]
 topics: ["ui","hardware-interaction","norns","lua","supercollider"]
 monitor: [{"id":"http:https://monome.org/docs/norns/studies/","name":"monome norns studies","kind":"http","url":"https://monome.org/docs/norns/studies/","order":51}]
-software: [{"group":"norns","order":93,"name":"norns studies","role_ru":"Lua application examples","role_en":"Lua application examples","platform_ru":"norns","platform_en":"norns","reuse":"?"}]
+software: [{"group":"norns","order":93,"name":"norns studies","role_ru":"Lua application examples","role_en":"Lua application examples","platform_ru":"norns","platform_en":"norns","reuse":"?","preview":{"status":"verified-external","source_url":"https://monome.org/docs/norns/","image_url":"https://monome.org/docs/norns/image/norns-grey.jpeg","width":800,"height":533,"alt_ru":"monome norns с grid-контроллером","alt_en":"monome norns with a grid controller","rights":"External source preview only; not stored in this repository."}}]
 ---
 # monome norns studies
 

@@ -16,7 +16,7 @@ reuse: "?"
 devices: []
 topics: ["platforms","handheld-linux","arm64"]
 monitor: [{"id":"github:christianhaitian/arkos","name":"GitHub: christianhaitian/arkos","kind":"github","repo":"christianhaitian/arkos","files":["README.md","CHANGELOG.md","LICENSE"],"order":61}]
-software: [{"group":"handheld","order":67,"name":"ArkOS","role_ru":"handheld Linux OS","role_en":"handheld Linux OS","platform_ru":"Anbernic/RK handhelds","platform_en":"Anbernic/RK handhelds","reuse":"?"}]
+software: [{"group":"handheld","order":67,"name":"ArkOS","role_ru":"handheld Linux OS","role_en":"handheld Linux OS","platform_ru":"Anbernic/RK handhelds","platform_en":"Anbernic/RK handhelds","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/christianhaitian/arkos#readme","image_url":"https://raw.githubusercontent.com/christianhaitian/arkos/HEAD/pics/logo.png","width":640,"height":480,"alt_ru":"Заставка ArkOS на экране handheld","alt_en":"ArkOS boot splash on a handheld screen","rights":"External source preview only; not stored in this repository."}}]
 ---
 # ArkOS repository
 

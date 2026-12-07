@@ -16,7 +16,7 @@ reuse: "C"
 devices: []
 topics: ["ui","vcv-rack","code","api","graphics","trademark"]
 monitor: []
-software: [{"group":"modular-spatial","order":19,"name":"VCV Rack","role_ru":"modular host/SDK","role_en":"modular host/SDK","platform_ru":"Windows, macOS, Linux","platform_en":"Windows, macOS, Linux","reuse":"C"}]
+software: [{"group":"modular-spatial","order":19,"name":"VCV Rack","role_ru":"modular host/SDK","role_en":"modular host/SDK","platform_ru":"Windows, macOS, Linux","platform_en":"Windows, macOS, Linux","reuse":"C","preview":{"status":"verified-external","source_url":"https://vcvrack.com/","image_url":"https://library.vcvrack.com/screenshots/200/SynthesisTechnology/E370.webp","width":1620,"height":760,"alt_ru":"Модуль Synthesis Technology E370 в VCV Rack","alt_en":"Synthesis Technology E370 module in VCV Rack","rights":"External source preview only; not stored in this repository."}}]
 ---
 # VCV Rack licence map
 

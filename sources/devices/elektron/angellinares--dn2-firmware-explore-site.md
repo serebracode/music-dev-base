@@ -16,7 +16,7 @@ reuse: "B"
 devices: ["digitone-ii"]
 topics: ["devices","digitone-ii","browser-firmware-tooling","mod-composer","glyph-editor"]
 monitor: [{"id":"http:https://angellinares.github.io/dn2_firmware_explore/","name":"Digitone II Mods browser tools","kind":"http","url":"https://angellinares.github.io/dn2_firmware_explore/","order":125}]
-software: [{"group":"elektron","order":25,"name":"Digitone II Mods browser tools","role_ru":"local firmware utilities","role_en":"local firmware utilities","platform_ru":"browser","platform_en":"browser","reuse":"B"}]
+software: [{"group":"elektron","order":25,"name":"Digitone II Mods browser tools","role_ru":"local firmware utilities","role_en":"local firmware utilities","platform_ru":"browser","platform_en":"browser","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/angellinares/dn2_firmware_explore#readme","image_url":"https://raw.githubusercontent.com/angellinares/dn2_firmware_explore/HEAD/docs/img/wr-demo-player/hero-desktop.png","width":1030,"height":450,"alt_ru":"Страница документации dnfw: раздел Waverider","alt_en":"dnfw documentation page: Waverider section","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Digitone II Mods browser tools
 

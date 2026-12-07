@@ -16,7 +16,7 @@ reuse: "B"
 devices: ["digitone-ii"]
 topics: ["devices","digitone-ii","os-1-12","machines","inserts","modulation","sequencing"]
 monitor: [{"id":"github:complex-ping/overtone","name":"GitHub: complex-ping/overtone","kind":"github","repo":"complex-ping/overtone","files":["README.md","LICENSE","index.html","patcher/patch.py","patcher/packs/index.json","patcher/packs/Overtone-1.6.json"],"order":17}]
-software: [{"group":"elektron","order":26,"name":"Overtone 1.6","role_ru":"custom firmware: synths, effects, sequencing","role_en":"custom firmware: synths, effects, sequencing","platform_ru":"Digitone II OS 1.12","platform_en":"Digitone II OS 1.12","reuse":"B"}]
+software: [{"group":"elektron","order":26,"name":"Overtone 1.6","role_ru":"custom firmware: synths, effects, sequencing","role_en":"custom firmware: synths, effects, sequencing","platform_ru":"Digitone II OS 1.12","platform_en":"Digitone II OS 1.12","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/complex-ping/overtone#readme","image_url":"https://raw.githubusercontent.com/complex-ping/overtone/HEAD/docs/img/sophie-1.png","width":768,"height":384,"alt_ru":"Страница синтезатора Overtone на экране Digitone II","alt_en":"Overtone synth page on the Digitone II screen","rights":"External source preview only; not stored in this repository."}}]
 ---
 # complex-ping/overtone
 

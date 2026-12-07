@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["digitone-ii"]
 topics: ["devices","elektron","development","protocols","tools"]
 monitor: [{"id":"github:armio/dn2-dt2-firmware-research","name":"GitHub: armio/dn2-dt2-firmware-research","kind":"github","repo":"armio/dn2-dt2-firmware-research","files":["README.md","CHANGELOG.md","LICENSE"],"order":18}]
-software: [{"group":"elektron","order":39,"name":"DN2/DT2 firmware research tools","role_ru":"firmware/USB/storage research","role_en":"firmware/USB/storage research","platform_ru":"Digitone II, Digitakt II","platform_en":"Digitone II, Digitakt II","reuse":"?"}]
+software: [{"group":"elektron","order":39,"name":"DN2/DT2 firmware research tools","role_ru":"firmware/USB/storage research","role_en":"firmware/USB/storage research","platform_ru":"Digitone II, Digitakt II","platform_en":"Digitone II, Digitakt II","reuse":"?","preview":{"status":"verified-external","source_url":"https://commons.wikimedia.org/wiki/File:Digitakt_II.jpg","image_url":"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Digitakt_II.jpg/960px-Digitakt_II.jpg","width":960,"height":720,"alt_ru":"Elektron Digitakt II","alt_en":"Elektron Digitakt II","rights":"CC BY-SA 4.0, Systemtechniker, via Wikimedia Commons; external link only, not stored in this repository."}}]
 ---
 # armio/dn2-dt2-firmware-research
 

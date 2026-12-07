@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["sp-404mkii"]
 topics: ["devices","roland","sp-404mkii","qemu","firmware-research","emulator","vst3"]
 monitor: [{"id":"github:nickpetty/dm-404","name":"GitHub: nickpetty/dm-404","kind":"github","repo":"nickpetty/dm-404","files":["README.md","CHANGELOG.md","LICENSE"],"order":35}]
-software: [{"group":"roland","order":51,"name":"dm-404","role_ru":"firmware emulator and VST3 link","role_en":"firmware emulator and VST3 link","platform_ru":"QEMU, desktop, DAW","platform_en":"QEMU, desktop, DAW","reuse":"?"}]
+software: [{"group":"roland","order":51,"name":"dm-404","role_ru":"firmware emulator and VST3 link","role_en":"firmware emulator and VST3 link","platform_ru":"QEMU, desktop, DAW","platform_en":"QEMU, desktop, DAW","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/nickpetty/dm-404#readme","image_url":"https://raw.githubusercontent.com/nickpetty/dm-404/HEAD/frontend/Resources/icon.png","width":1024,"height":1024,"alt_ru":"Логотип dm-404","alt_en":"dm-404 logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 # nickpetty/dm-404
 

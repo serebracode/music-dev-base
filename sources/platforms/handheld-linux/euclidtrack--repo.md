@@ -16,7 +16,7 @@ reuse: "D"
 devices: ["trimui-brick"]
 topics: ["platforms","trimui-brick","ui","synthesis","sequencer"]
 monitor: [{"id":"github:boorch/euclidtrack-pak","name":"GitHub: boorch/euclidtrack-pak","kind":"github","repo":"boorch/euclidtrack-pak","files":["README.md","CHANGELOG.md","LICENSE"],"order":87}]
-software: [{"group":"handheld","order":84,"name":"EUCLIDTRACK","role_ru":"synth/sequencer/groovebox","role_en":"synth/sequencer/groovebox","platform_ru":"TrimUI Brick Pro","platform_en":"TrimUI Brick Pro","reuse":"D","preview":{"status":"verified-external","source_url":"https://github.com/boorch/euclidtrack-pak#readme","image_url":"https://raw.githubusercontent.com/boorch/euclidtrack-pak/main/.github/screenshots/01.png","alt_ru":"Экран EUCLIDTRACK на handheld","alt_en":"EUCLIDTRACK handheld screen","rights":"External source preview only; not stored in this repository."}}]
+software: [{"group":"handheld","order":84,"name":"EUCLIDTRACK","role_ru":"synth/sequencer/groovebox","role_en":"synth/sequencer/groovebox","platform_ru":"TrimUI Brick Pro","platform_en":"TrimUI Brick Pro","reuse":"D","preview":{"status":"verified-external","source_url":"https://github.com/boorch/euclidtrack-pak#readme","image_url":"https://raw.githubusercontent.com/boorch/euclidtrack-pak/main/.github/screenshots/03.png","width":1024,"height":768,"alt_ru":"Секвенсор EUCLIDTRACK","alt_en":"EUCLIDTRACK sequencer","rights":"External source preview only; not stored in this repository."}}]
 ---
 # EUCLIDTRACK
 

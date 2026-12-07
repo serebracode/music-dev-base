@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["sp-404mkii"]
 topics: ["devices","roland","development","protocols","tools"]
 monitor: [{"id":"github:sp404community/sp-404mk2-shortcuts","name":"GitHub: sp404community/SP-404MK2-shortcuts","kind":"github","repo":"sp404community/SP-404MK2-shortcuts","files":["README.md","CHANGELOG.md","LICENSE"],"order":31}]
-software: [{"group":"roland","order":48,"name":"SP-404MK2 Shortcuts","role_ru":"manual parser/JSON/translation scripts","role_en":"manual parser/JSON/translation scripts","platform_ru":"Python/Web","platform_en":"Python/Web","reuse":"?"}]
+software: [{"group":"roland","order":48,"name":"SP-404MK2 Shortcuts","role_ru":"manual parser/JSON/translation scripts","role_en":"manual parser/JSON/translation scripts","platform_ru":"Python/Web","platform_en":"Python/Web","reuse":"?","preview":{"status":"verified-external","source_url":"https://www.roland.com/global/products/sp-404mk2/","image_url":"https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_1.jpg","width":1600,"height":1200,"alt_ru":"Roland SP-404MKII","alt_en":"Roland SP-404MKII","rights":"Manufacturer image from the official product page; external link only, not stored in this repository."}}]
 ---
 # sp404community/SP-404MK2-shortcuts
 

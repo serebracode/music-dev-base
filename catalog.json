@@ -400,7 +400,17 @@
           "role_en": "plug-in API",
           "platform_ru": "Windows, macOS, Linux",
           "platform_en": "Windows, macOS, Linux",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/free-audio/clap#readme",
+            "image_url": "https://raw.githubusercontent.com/free-audio/clap/main/artwork/clap-full-logo-black.png",
+            "width": 1137,
+            "height": 1200,
+            "alt_ru": "Логотип CLAP",
+            "alt_en": "CLAP logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -508,7 +518,17 @@
           "role_en": "ROM/storage/format research tools",
           "platform_ru": "vintage MPC/S-series",
           "platform_en": "vintage MPC/S-series",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://commons.wikimedia.org/wiki/File:MPC_3000_Limited_Edition_(crop).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/MPC_3000_Limited_Edition_%28crop%29.jpg/960px-MPC_3000_Limited_Edition_%28crop%29.jpg",
+            "width": 960,
+            "height": 920,
+            "alt_ru": "Akai MPC3000 Limited Edition",
+            "alt_en": "Akai MPC3000 Limited Edition",
+            "rights": "CC0, Smithsonian Institution, via Wikimedia Commons; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -562,7 +582,17 @@
           "role_en": "DAW controller script",
           "platform_ru": "Bitwig / JavaScript / MPC One G2",
           "platform_en": "Bitwig / JavaScript / MPC One G2",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.akaipro.com/mpc-one-g2/",
+            "image_url": "https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F59e18b538c224434bd7aac3059d607db?format=webp",
+            "width": 2000,
+            "height": 1000,
+            "alt_ru": "Akai MPC One G2 с подсвеченными пэдами",
+            "alt_en": "Akai MPC One G2 with lit pads",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -630,7 +660,17 @@
           "role_en": "instrument/effect SDK, host simulator and agent skills",
           "platform_ru": "MPC OS, ARM, desktop host",
           "platform_en": "MPC OS, ARM, desktop host",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/inmusic-software/mpc-plugin-builder-sdk#readme",
+            "image_url": "https://raw.githubusercontent.com/inmusic-software/mpc-plugin-builder-sdk/HEAD/ui-kit/preview.png",
+            "width": 940,
+            "height": 600,
+            "alt_ru": "Интерфейс plug-in из MPC Plugin Builder SDK",
+            "alt_en": "Plug-in interface from the MPC Plugin Builder SDK",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -691,10 +731,12 @@
           "reuse": "A",
           "preview": {
             "status": "verified-external",
-            "source_url": "https://github.com/ioma8/mpc-minimod#readme",
-            "image_url": "https://raw.githubusercontent.com/ioma8/mpc-minimod/HEAD/docs/images/autotrim.png",
-            "alt_ru": "Экран AutoTrim из MiniMod",
-            "alt_en": "MiniMod AutoTrim screen",
+            "source_url": "https://github.com/ioma8/mpc-minimod",
+            "image_url": "https://img.youtube.com/vi/bnnkfryecPY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720,
+            "alt_ru": "MPC Sample на столе с экраном AutoTrim из MiniMod",
+            "alt_en": "MPC Sample on a table showing the MiniMod AutoTrim screen",
             "rights": "External source preview only; not stored in this repository."
           }
         }
@@ -766,6 +808,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/jazzyrhythmer/mpc-sample-rhythmer-os#readme",
             "image_url": "https://raw.githubusercontent.com/jazzyrhythmer/mpc-sample-rhythmer-os/HEAD/assets/preview/your-first-groove-v4.jpg",
+            "width": 1280,
+            "height": 720,
             "alt_ru": "Экран создания грува в Rhythmer OS",
             "alt_en": "Rhythmer OS groove-creation screen",
             "rights": "External source preview only; not stored in this repository."
@@ -828,9 +872,11 @@
           "preview": {
             "status": "verified-external",
             "source_url": "https://github.com/keremimo/melodee-sample#readme",
-            "image_url": "https://raw.githubusercontent.com/keremimo/melodee-sample/HEAD/docs/images/melodee-promo.png",
-            "alt_ru": "Промо-экран Melodee",
-            "alt_en": "Melodee interface preview",
+            "image_url": "https://raw.githubusercontent.com/keremimo/melodee-sample/HEAD/docs/images/guide/screen.png",
+            "width": 2320,
+            "height": 1160,
+            "alt_ru": "Melodee: окно с волной и MPC Sample",
+            "alt_en": "Melodee: waveform window and the MPC Sample",
             "rights": "External source preview only; not stored in this repository."
           }
         }
@@ -883,7 +929,17 @@
           "role_en": "XPJ format definitions/analysis",
           "platform_ru": "MPC OS 3.7+",
           "platform_en": "MPC OS 3.7+",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/kurtjcu/MPC-project-file-definitions#readme",
+            "image_url": "https://raw.githubusercontent.com/kurtjcu/MPC-project-file-definitions/HEAD/resources/Drum%20track%20with%20automation.png",
+            "width": 2551,
+            "height": 1213,
+            "alt_ru": "Схема таймлайна проекта MPC",
+            "alt_en": "MPC project timeline diagram",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -935,7 +991,17 @@
           "role_en": "progression/project parser/generator",
           "platform_ru": "MPC family / Python",
           "platform_en": "MPC family / Python",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/liotier/AkaiMPC#readme",
+            "image_url": "https://raw.githubusercontent.com/liotier/AkaiMPC/HEAD/AkaiMPCChordProgressionFinder/20250821%20MPC%20One%20on%20chair%20-%20web%20sized.jpg",
+            "width": 1024,
+            "height": 801,
+            "alt_ru": "Akai MPC с подсвеченными пэдами",
+            "alt_en": "Akai MPC with lit pads",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -988,7 +1054,17 @@
           "role_en": "CLI and Kaitai format tools",
           "platform_ru": "MPC2000XL formats",
           "platform_en": "MPC2000XL formats",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Akai_MPC2000XL.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Akai_MPC2000XL.jpg/960px-Akai_MPC2000XL.jpg",
+            "width": 960,
+            "height": 610,
+            "alt_ru": "Akai MPC2000XL с наушниками",
+            "alt_en": "Akai MPC2000XL with headphones",
+            "rights": "Public domain, user:withe, via Wikimedia Commons; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -1038,7 +1114,17 @@
           "role_en": "SD-card OS/QOL mod, sampler/sequencer/mixer",
           "platform_ru": "MPC Sample 1.3.0.12",
           "platform_en": "MPC Sample 1.3.0.12",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.akaipro.com/mpc-sample/",
+            "image_url": "https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F86d60514dd804e7f85c5c03a7c03aed1?format=webp",
+            "width": 1120,
+            "height": 630,
+            "alt_ru": "Akai MPC Sample сверху",
+            "alt_en": "Akai MPC Sample from above",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -1090,7 +1176,17 @@
           "role_en": "firmware/Linux exploration utilities",
           "platform_ru": "MPC Live/X/Force/One",
           "platform_en": "MPC Live/X/Force/One",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/TheKikGen/MPC-LiveXplore",
+            "image_url": "https://img.youtube.com/vi/Dc77jStsER8/0.jpg",
+            "width": 480,
+            "height": 360,
+            "alt_ru": "Akai MPC в роли контроллера Mac",
+            "alt_en": "Akai MPC used as a Mac controller",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1141,7 +1237,17 @@
           "role_en": "MIDI/ALSA/LD_PRELOAD research tools",
           "platform_ru": "MPC standalone Linux",
           "platform_en": "MPC standalone Linux",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/TheKikGen/MPCLiveXplore-libs",
+            "image_url": "https://img.youtube.com/vi/Dc77jStsER8/0.jpg",
+            "width": 480,
+            "height": 360,
+            "alt_ru": "Akai MPC в роли контроллера Mac",
+            "alt_en": "Akai MPC used as a Mac controller",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1185,7 +1291,17 @@
           "role_en": "firmware toolchain/patcher",
           "platform_ru": "Digitone II OS 1.11+",
           "platform_en": "Digitone II OS 1.11+",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/angellinares/dn2_firmware_explore#readme",
+            "image_url": "https://raw.githubusercontent.com/angellinares/dn2_firmware_explore/HEAD/docs/img/mod-logo-concept.png",
+            "width": 1024,
+            "height": 512,
+            "alt_ru": "Пиксельная иллюстрация проекта dnfw",
+            "alt_en": "dnfw project pixel-art illustration",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1233,7 +1349,17 @@
           "role_en": "local firmware utilities",
           "platform_ru": "browser",
           "platform_en": "browser",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/angellinares/dn2_firmware_explore#readme",
+            "image_url": "https://raw.githubusercontent.com/angellinares/dn2_firmware_explore/HEAD/docs/img/wr-demo-player/hero-desktop.png",
+            "width": 1030,
+            "height": 450,
+            "alt_ru": "Страница документации dnfw: раздел Waverider",
+            "alt_en": "dnfw documentation page: Waverider section",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1287,7 +1413,17 @@
           "role_en": "firmware/USB/storage research",
           "platform_ru": "Digitone II, Digitakt II",
           "platform_en": "Digitone II, Digitakt II",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Digitakt_II.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Digitakt_II.jpg/960px-Digitakt_II.jpg",
+            "width": 960,
+            "height": 720,
+            "alt_ru": "Elektron Digitakt II",
+            "alt_en": "Elektron Digitakt II",
+            "rights": "CC BY-SA 4.0, Systemtechniker, via Wikimedia Commons; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -1340,7 +1476,17 @@
           "role_en": "SysEx librarian",
           "platform_ru": "desktop / MIDI devices",
           "platform_en": "desktop / MIDI devices",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/christofmuc/KnobKraft-orm#readme",
+            "image_url": "https://raw.githubusercontent.com/christofmuc/KnobKraft-orm/HEAD/docs/youtube-screenshot.PNG",
+            "width": 1279,
+            "height": 721,
+            "alt_ru": "Главное окно KnobKraft Orm",
+            "alt_en": "KnobKraft Orm main window",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1398,7 +1544,17 @@
           "role_en": "custom firmware: synths, effects, sequencing",
           "platform_ru": "Digitone II OS 1.12",
           "platform_en": "Digitone II OS 1.12",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/complex-ping/overtone#readme",
+            "image_url": "https://raw.githubusercontent.com/complex-ping/overtone/HEAD/docs/img/sophie-1.png",
+            "width": 768,
+            "height": 384,
+            "alt_ru": "Страница синтезатора Overtone на экране Digitone II",
+            "alt_en": "Overtone synth page on the Digitone II screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1446,7 +1602,17 @@
           "role_en": "local firmware builder",
           "platform_ru": "browser",
           "platform_en": "browser",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/complex-ping/overtone#readme",
+            "image_url": "https://raw.githubusercontent.com/complex-ping/overtone/HEAD/docs/img/md-1.png",
+            "width": 768,
+            "height": 384,
+            "alt_ru": "Страница параметров Overtone: PITCH, DEC, RMP, ADEC",
+            "alt_en": "Overtone parameter page: PITCH, DEC, RMP, ADEC",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1547,7 +1713,17 @@
           "role_en": "unofficial firmware: four drum machines",
           "platform_ru": "Digitone II; заявленная база OS 1.10E",
           "platform_en": "Digitone II; declared OS 1.10E base",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.elektron.se/explore/digitone-ii",
+            "image_url": "https://www.elektron.se/media/2024/10/Digitone-II-machines-600x337.avif",
+            "width": 600,
+            "height": 337,
+            "alt_ru": "Elektron Digitone II",
+            "alt_en": "Elektron Digitone II",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -1596,7 +1772,17 @@
           "role_en": "experimental firmware: Song Mode extensions",
           "platform_ru": "Digitone II; заявленная база OS 1.10E",
           "platform_en": "Digitone II; declared OS 1.10E base",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.elektron.se/explore/digitone-ii",
+            "image_url": "https://www.elektron.se/media/2024/10/Digitone-II-fx-600x337.avif",
+            "width": 600,
+            "height": 337,
+            "alt_ru": "Экран Digitone II со страницей эффектов DIGI DELAY FX",
+            "alt_en": "Digitone II screen showing the DIGI DELAY FX page",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -1686,7 +1872,17 @@
           "role_en": "stock firmware emulator/UI capture",
           "platform_ru": "Digitone II OS 1.12",
           "platform_en": "Digitone II OS 1.12",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/ElekLabs/digikit#readme",
+            "image_url": "https://raw.githubusercontent.com/ElekLabs/digikit/HEAD/docs/images/workbench-emulator-thumb.png",
+            "width": 720,
+            "height": 450,
+            "alt_ru": "Окно эмулятора digikit с Digitone II",
+            "alt_en": "digikit emulator window with a Digitone II",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1747,7 +1943,17 @@
           "role_en": "firmware emulator/headless checker",
           "platform_ru": "Digitakt/Digitone mk1, Models",
           "platform_en": "Digitakt/Digitone mk1, Models",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Elektron_Digitakt_exhibited_in_showcase_-_angled_left_-_2017_NAMM_Show_(2017-01-19_14.12.52_by_Pete_Brown_@_Flickr_32038286460).jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Elektron_Digitakt_exhibited_in_showcase_-_angled_left_-_2017_NAMM_Show_%282017-01-19_14.12.52_by_Pete_Brown_%40_Flickr_32038286460%29.jpg/960px-Elektron_Digitakt_exhibited_in_showcase_-_angled_left_-_2017_NAMM_Show_%282017-01-19_14.12.52_by_Pete_Brown_%40_Flickr_32038286460%29.jpg",
+            "width": 960,
+            "height": 640,
+            "alt_ru": "Elektron Digitakt на выставке NAMM 2017",
+            "alt_en": "Elektron Digitakt at the 2017 NAMM Show",
+            "rights": "CC BY 2.0, Pete Brown, via Wikimedia Commons; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -1788,7 +1994,17 @@
           "role_en": "mod loader/device cores",
           "platform_ru": "Digi devices, experimental DN2",
           "platform_en": "Digi devices, experimental DN2",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/elekloader/elekloader#readme",
+            "image_url": "https://raw.githubusercontent.com/elekloader/elekloader/HEAD/docs/img/dn-modmenu-grid.png",
+            "width": 384,
+            "height": 192,
+            "alt_ru": "Меню Elekloader с плитками TABLES, SYNTH, DIED THO и NOTES",
+            "alt_en": "Elekloader menu with TABLES, SYNTH, DIED THO and NOTES tiles",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1847,6 +2063,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/naturarum/dn2-cfw#readme",
             "image_url": "https://raw.githubusercontent.com/naturarum/dn2-cfw/HEAD/docs/images/patcher-0.3.0-done.png",
+            "width": 2080,
+            "height": 1520,
             "alt_ru": "Экран патчера dn2-cfw",
             "alt_en": "dn2-cfw patcher screen",
             "rights": "External source preview only; not stored in this repository."
@@ -1904,7 +2122,17 @@
           "role_en": "firmware research/patcher",
           "platform_ru": "Digitone II OS 1.12",
           "platform_en": "Digitone II OS 1.12",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/nzimas/digirust#readme",
+            "image_url": "https://raw.githubusercontent.com/nzimas/digirust/HEAD/web/assets/apps/vascular/artwork.jpg",
+            "width": 1024,
+            "height": 500,
+            "alt_ru": "Редактор узлов digirust",
+            "alt_en": "digirust node editor",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -1958,7 +2186,17 @@
           "role_en": "CC/NRPN data/tooling",
           "platform_ru": "Digitone II / MIDI",
           "platform_en": "Digitone II / MIDI",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.elektron.se/explore/digitone-ii",
+            "image_url": "https://www.elektron.se/media/2024/10/Digitone-II-fx-600x337.avif",
+            "width": 600,
+            "height": 337,
+            "alt_ru": "Экран Digitone II со страницей эффектов DIGI DELAY FX",
+            "alt_en": "Digitone II screen showing the DIGI DELAY FX page",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -2012,7 +2250,17 @@
           "role_en": "preset librarian/editor",
           "platform_ru": "Digitone II",
           "platform_en": "Digitone II",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.elektron.se/explore/digitone-ii",
+            "image_url": "https://www.elektron.se/media/2024/10/Digitone-II-filters-600x337.avif",
+            "width": 600,
+            "height": 337,
+            "alt_ru": "Elektron Digitone II",
+            "alt_en": "Elektron Digitone II",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -2066,7 +2314,17 @@
           "role_en": "project/preset/pattern editor",
           "platform_ru": "Web MIDI / Digitone II",
           "platform_en": "Web MIDI / Digitone II",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.elektron.se/explore/digitone-ii",
+            "image_url": "https://www.elektron.se/media/2024/10/Digitone-II-machines-600x337.avif",
+            "width": 600,
+            "height": 337,
+            "alt_ru": "Elektron Digitone II",
+            "alt_en": "Elektron Digitone II",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -2120,7 +2378,17 @@
           "role_en": "pattern/SysEx research tools",
           "platform_ru": "Digitone II",
           "platform_en": "Digitone II",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/zooloo303/digi-roll#readme",
+            "image_url": "https://raw.githubusercontent.com/zooloo303/digi-roll/HEAD/studio/screenshots/drum-steps-0.6.1.png",
+            "width": 1600,
+            "height": 1032,
+            "alt_ru": "Секвенсор digi-roll",
+            "alt_en": "digi-roll sequencer",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -2177,7 +2445,17 @@
           "role_en": "MIDI sequencer/controller firmware",
           "platform_ru": "SP-404MKII",
           "platform_en": "SP-404MKII",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/danielmcc123/doom-os-midi-conductor#readme",
+            "image_url": "https://raw.githubusercontent.com/danielmcc123/doom-os-midi-conductor/HEAD/images/ccmap-range.png",
+            "width": 804,
+            "height": 420,
+            "alt_ru": "Таблица CC MAP в MIDI Conductor",
+            "alt_en": "MIDI Conductor CC MAP table",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -2229,7 +2507,17 @@
           "role_en": "effects/LFO/Euclidean firmware layer",
           "platform_ru": "SP-404MKII",
           "platform_en": "SP-404MKII",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://freakierfirmware.com/sp-404mk2/",
+            "image_url": "https://freakierfirmware.com/og/sp404.jpg",
+            "width": 1200,
+            "height": 630,
+            "alt_ru": "Roland SP-404MKII с прошивкой Side-Piece",
+            "alt_en": "Roland SP-404MKII running Side-Piece",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -2285,7 +2573,17 @@
           "role_en": "USB protocol, backup and format toolkit",
           "platform_ru": "desktop / SP-404MKII",
           "platform_en": "desktop / SP-404MKII",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/iare-digital/open404#readme",
+            "image_url": "https://raw.githubusercontent.com/iare-digital/open404/HEAD/docs/assets/social-preview.jpg",
+            "width": 1280,
+            "height": 640,
+            "alt_ru": "Заставка open404",
+            "alt_en": "open404 title art",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -2344,6 +2642,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/irpina/Sampson-Sample-Manager#readme",
             "image_url": "https://raw.githubusercontent.com/irpina/Sampson-Sample-Manager/HEAD/ui/sampsontransparent2.png",
+            "width": 1125,
+            "height": 223,
             "alt_ru": "Интерфейс Sampson Sample Manager",
             "alt_en": "Sampson Sample Manager interface",
             "rights": "External source preview only; not stored in this repository."
@@ -2404,7 +2704,17 @@
           "role_en": "custom OS: sequencer, instruments, automation",
           "platform_ru": "SP-404MKII 5.52 base",
           "platform_en": "SP-404MKII 5.52 base",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/klangfeld-labs/doom-os#readme",
+            "image_url": "https://raw.githubusercontent.com/klangfeld-labs/doom-os/HEAD/manual/img/doomos-ctrl-cheatsheet.png",
+            "width": 2560,
+            "height": 1440,
+            "alt_ru": "Экран DOOM OS: редактирование нот",
+            "alt_en": "DOOM OS note editing screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -2458,7 +2768,17 @@
           "role_en": "FX-bus Web MIDI controller",
           "platform_ru": "browser / SP-404MKII",
           "platform_en": "browser / SP-404MKII",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.roland.com/global/products/sp-404mk2/",
+            "image_url": "https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_4.jpg",
+            "width": 1600,
+            "height": 900,
+            "alt_ru": "Пэды SP-404MKII крупным планом",
+            "alt_en": "SP-404MKII pads close-up",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -2528,9 +2848,11 @@
           "preview": {
             "status": "verified-external",
             "source_url": "https://github.com/moahbeatlab/404tui#readme",
-            "image_url": "https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png",
-            "alt_ru": "404tui на handheld с pad-интерфейсом",
-            "alt_en": "404tui handheld pad interface",
+            "image_url": "https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/pc-pads.png",
+            "width": 1192,
+            "height": 704,
+            "alt_ru": "Интерфейс 404tui с пэдами",
+            "alt_en": "404tui pads interface",
             "rights": "External source preview only; not stored in this repository."
           }
         },
@@ -2547,6 +2869,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/moahbeatlab/404tui#readme",
             "image_url": "https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png",
+            "width": 640,
+            "height": 480,
             "alt_ru": "404tui на handheld с pad-интерфейсом",
             "alt_en": "404tui handheld pad interface",
             "rights": "External source preview only; not stored in this repository."
@@ -2604,7 +2928,17 @@
           "role_en": "screen reader, hooks, engine/QEMU tools",
           "platform_ru": "SP-404MKII",
           "platform_en": "SP-404MKII",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.roland.com/global/products/sp-404mk2/",
+            "image_url": "https://static.roland.com/assets/images/products/gallery/sp-404mkii_angle_left_waveform_gal.jpg",
+            "width": 1100,
+            "height": 1050,
+            "alt_ru": "Roland SP-404MKII под углом",
+            "alt_en": "Roland SP-404MKII at an angle",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -2660,7 +2994,17 @@
           "role_en": "firmware emulator and VST3 link",
           "platform_ru": "QEMU, desktop, DAW",
           "platform_en": "QEMU, desktop, DAW",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/nickpetty/dm-404#readme",
+            "image_url": "https://raw.githubusercontent.com/nickpetty/dm-404/HEAD/frontend/Resources/icon.png",
+            "width": 1024,
+            "height": 1024,
+            "alt_ru": "Логотип dm-404",
+            "alt_en": "dm-404 logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -2719,6 +3063,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/pauldavisf/sp404-pattern-exporter#readme",
             "image_url": "https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/HEAD/docs/screenshots/interface-en.png",
+            "width": 1440,
+            "height": 1226,
             "alt_ru": "Интерфейс SP404 Pattern Exporter",
             "alt_en": "SP404 Pattern Exporter interface",
             "rights": "External source preview only; not stored in this repository."
@@ -2776,7 +3122,17 @@
           "role_en": "manual parser/JSON/translation scripts",
           "platform_ru": "Python/Web",
           "platform_en": "Python/Web",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.roland.com/global/products/sp-404mk2/",
+            "image_url": "https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_1.jpg",
+            "width": 1600,
+            "height": 1200,
+            "alt_ru": "Roland SP-404MKII",
+            "alt_en": "Roland SP-404MKII",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -2837,7 +3193,17 @@
           "role_en": "sound generator, synth kits, MIDI",
           "platform_ru": "SP-404MKII / DOOM OS",
           "platform_en": "SP-404MKII / DOOM OS",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/tracelistener/SP-ETC#readme",
+            "image_url": "https://raw.githubusercontent.com/tracelistener/SP-ETC/HEAD/manual/img/doomos-ctrl-cheatsheet.png",
+            "width": 2560,
+            "height": 1440,
+            "alt_ru": "Главный экран SP-ETC",
+            "alt_en": "SP-ETC main screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -3047,7 +3413,17 @@
           "role_en": "official firmware/OS",
           "platform_ru": "Digitone II",
           "platform_en": "Digitone II",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.elektron.se/explore/digitone-ii",
+            "image_url": "https://www.elektron.se/media/2024/10/Digitone-II-hero-600x337.avif",
+            "width": 600,
+            "height": 337,
+            "alt_ru": "Elektron Digitone II",
+            "alt_en": "Elektron Digitone II",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -3084,7 +3460,17 @@
           "role_en": "driver, firmware, audio I/O",
           "platform_ru": "Windows, macOS, USB Audio",
           "platform_en": "Windows, macOS, USB Audio",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://motu.com/en-us/products/m-series/",
+            "image_url": "https://cdn-data.motu.com/django_prod/images/products/2020/01/M2.jpg.1800x1400_q85.jpg",
+            "width": 1800,
+            "height": 1400,
+            "alt_ru": "Звуковой интерфейс MOTU M2",
+            "alt_en": "MOTU M2 audio interface",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -3157,7 +3543,17 @@
           "role_en": "official OS/firmware",
           "platform_ru": "MPC One G2 и MPC standalone",
           "platform_en": "MPC One G2 and MPC standalone",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.akaipro.com/mpc-one-g2/",
+            "image_url": "https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F208c8c6116d14dee82ae199622f88981?format=webp&width=2000",
+            "width": 1440,
+            "height": 818,
+            "alt_ru": "Akai MPC One G2",
+            "alt_en": "Akai MPC One G2",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -3230,7 +3626,17 @@
           "role_en": "official firmware",
           "platform_ru": "SP-404MKII",
           "platform_en": "SP-404MKII",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.roland.com/global/products/sp-404mk2/",
+            "image_url": "https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_1.jpg",
+            "width": 1600,
+            "height": 1200,
+            "alt_ru": "Roland SP-404MKII",
+            "alt_en": "Roland SP-404MKII",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -3312,7 +3718,17 @@
           "role_en": "OS/audio input API",
           "platform_ru": "Android handhelds",
           "platform_en": "Android handhelds",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Android_robot_head.png",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Android_robot_head.png/960px-Android_robot_head.png",
+            "width": 960,
+            "height": 542,
+            "alt_ru": "Логотип Android",
+            "alt_en": "Android logo",
+            "rights": "CC BY 3.0, Google Inc, via Wikimedia Commons; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -3361,7 +3777,17 @@
           "role_en": "handheld Linux OS",
           "platform_ru": "Anbernic/RK handhelds",
           "platform_en": "Anbernic/RK handhelds",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/christianhaitian/arkos#readme",
+            "image_url": "https://raw.githubusercontent.com/christianhaitian/arkos/HEAD/pics/logo.png",
+            "width": 640,
+            "height": 480,
+            "alt_ru": "Заставка ArkOS на экране handheld",
+            "alt_en": "ArkOS boot splash on a handheld screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -3524,7 +3950,17 @@
           "role_en": "BrickSampler, BrickLooper, BrickTape, BrickFX, BrickAmbientFX",
           "platform_ru": "TrimUI Brick / KNULLI",
           "platform_en": "TrimUI Brick / KNULLI",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/brickworldhub/brickworldhub.github.io#readme",
+            "image_url": "https://raw.githubusercontent.com/brickworldhub/brickworldhub.github.io/HEAD/trimui-brick-colours.jpg",
+            "width": 1200,
+            "height": 900,
+            "alt_ru": "Три handheld TrimUI Brick разных цветов",
+            "alt_en": "Three TrimUI Brick handhelds in different colours",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -3618,7 +4054,17 @@
           "role_en": "TortOS-derived firmware with PortMaster, PICO-8 and additional gaming services",
           "platform_ru": "TrimUI Brick / Brick Hammer",
           "platform_en": "TrimUI Brick / Brick Hammer",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/SkyWalker541/ChaOS#readme",
+            "image_url": "https://raw.githubusercontent.com/SkyWalker541/ChaOS/HEAD/res/logo/splash.png",
+            "width": 1024,
+            "height": 768,
+            "alt_ru": "Логотип ChaOS",
+            "alt_en": "ChaOS logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -3729,7 +4175,17 @@
           "role_en": "tracker/sampler/recorder",
           "platform_ru": "handheld Linux / SDL",
           "platform_en": "handheld Linux / SDL",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/paiheulevrai/Choochootracker#readme",
+            "image_url": "https://raw.githubusercontent.com/paiheulevrai/Choochootracker/HEAD/tracker/packaging/portmaster/screenshot.png",
+            "width": 640,
+            "height": 480,
+            "alt_ru": "Экран ChooChooTracker",
+            "alt_en": "ChooChooTracker screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -3830,7 +4286,17 @@
           "role_en": "handheld Linux OS/build",
           "platform_ru": "RG353V",
           "platform_en": "RG353V",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/christianhaitian/dArkOS#readme",
+            "image_url": "https://raw.githubusercontent.com/christianhaitian/dArkOS/HEAD/logos/unrotated/dArkos503.png",
+            "width": 960,
+            "height": 544,
+            "alt_ru": "Загрузочный логотип dArkOS",
+            "alt_en": "dArkOS boot logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -4030,6 +4496,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/Philip-Bos/echofield-r36s#readme",
             "image_url": "https://raw.githubusercontent.com/Philip-Bos/echofield-r36s/HEAD/docs/img/screens/edit-sample.png",
+            "width": 640,
+            "height": 480,
             "alt_ru": "Экран редактирования сэмпла ECHOFIELD",
             "alt_en": "ECHOFIELD sample-editing screen",
             "rights": "External source preview only; not stored in this repository."
@@ -4090,9 +4558,11 @@
           "preview": {
             "status": "verified-external",
             "source_url": "https://github.com/boorch/euclidtrack-pak#readme",
-            "image_url": "https://raw.githubusercontent.com/boorch/euclidtrack-pak/main/.github/screenshots/01.png",
-            "alt_ru": "Экран EUCLIDTRACK на handheld",
-            "alt_en": "EUCLIDTRACK handheld screen",
+            "image_url": "https://raw.githubusercontent.com/boorch/euclidtrack-pak/main/.github/screenshots/03.png",
+            "width": 1024,
+            "height": 768,
+            "alt_ru": "Секвенсор EUCLIDTRACK",
+            "alt_en": "EUCLIDTRACK sequencer",
             "rights": "External source preview only; not stored in this repository."
           }
         }
@@ -4148,7 +4618,17 @@
           "role_en": "granular sampler/synth/groovebox",
           "platform_ru": "TrimUI Brick, RG40XXV / KNULLI",
           "platform_en": "TrimUI Brick, RG40XXV / KNULLI",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://trimui.com/pages/trimui-brick",
+            "image_url": "https://trimui.com/cdn/shop/files/EN_TRIMUI_BRICK_01.png?v=1730202877&width=800",
+            "width": 800,
+            "height": 800,
+            "alt_ru": "TrimUI Brick",
+            "alt_en": "TrimUI Brick",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -4272,6 +4752,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/code-beans/handkit#readme",
             "image_url": "https://raw.githubusercontent.com/code-beans/handkit/HEAD/docs/images/demo-gles.png",
+            "width": 1024,
+            "height": 768,
             "alt_ru": "Демонстрация Handkit на устройстве",
             "alt_en": "Handkit device demonstration",
             "rights": "External source preview only; not stored in this repository."
@@ -4411,7 +4893,17 @@
           "summary_en": "C11/SDL2 DJ player for Linux handhelds and desktop: two decks, three-band waveforms, beat grids, MIDI learn and separate headphone cue. A small-screen UI and audio-engine reference.",
           "platform_ru": "R36 Ultra / ROCKNIX / PortMaster; Windows, macOS, Linux",
           "platform_en": "R36 Ultra / ROCKNIX / PortMaster; Windows, macOS, Linux",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/kimschultzdev/decks4all#readme",
+            "image_url": "https://raw.githubusercontent.com/kimschultzdev/decks4all/HEAD/platform/icons/decks4all-1024.png",
+            "width": 1024,
+            "height": 1024,
+            "alt_ru": "Значок decks4all с двумя вертушками",
+            "alt_en": "decks4all icon with two turntables",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -4458,7 +4950,17 @@
           "role_en": "handheld Linux OS",
           "platform_ru": "TrimUI/Anbernic и другие",
           "platform_en": "TrimUI/Anbernic and others",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://knulli.org/",
+            "image_url": "https://raw.githubusercontent.com/knulli-cfw/knulli.org/HEAD/docs/_inc/images/logo-knulli.png",
+            "width": 670,
+            "height": 602,
+            "alt_ru": "Логотип KNULLI со стрекозой",
+            "alt_en": "KNULLI dragonfly logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -4772,7 +5274,17 @@
           "role_en": "handheld OS/runtime",
           "platform_ru": "constrained handhelds",
           "platform_en": "constrained handhelds",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/Zero-Labs-CFW/MinUI-Zero#readme",
+            "image_url": "https://raw.githubusercontent.com/Zero-Labs-CFW/MinUI-Zero/HEAD/docs/img/brickpro-focus-boxart.png",
+            "width": 1024,
+            "height": 768,
+            "alt_ru": "Меню MinUI-Zero: Recently Played",
+            "alt_en": "MinUI-Zero Recently Played menu",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -4823,7 +5335,17 @@
           "role_en": "appliance Linux/BEAM runtime",
           "platform_ru": "RG40XX V",
           "platform_en": "RG40XX V",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/kek/nerves_system_rg40xxv#readme",
+            "image_url": "https://raw.githubusercontent.com/kek/nerves_system_rg40xxv/HEAD/assets/bootlogo/bootlogo.png",
+            "width": 452,
+            "height": 100,
+            "alt_ru": "Логотип системы Nerves: Linux, Erlang, Elixir и Nerves",
+            "alt_en": "Nerves system logo: Linux, Erlang, Elixir and Nerves marks",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -4881,7 +5403,17 @@
           "role_en": "handheld OS/runtime",
           "platform_ru": "TrimUI devices",
           "platform_en": "TrimUI devices",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/LoveRetro/NextUI#readme",
+            "image_url": "https://raw.githubusercontent.com/LoveRetro/NextUI/HEAD/github/logo_outline.png",
+            "width": 1024,
+            "height": 1024,
+            "alt_ru": "Логотип NextUI",
+            "alt_en": "NextUI logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -5002,7 +5534,17 @@
           "role_en": "Minimal bootable Linux base with kernel and drivers for spruceOS on Brick",
           "platform_ru": "TrimUI Brick / Allwinner A133P",
           "platform_en": "TrimUI Brick / Allwinner A133P",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/spruceUI/oakMOSS#readme",
+            "image_url": "https://raw.githubusercontent.com/spruceUI/oakMOSS/HEAD/assets/spruce-tree.png",
+            "width": 88,
+            "height": 152,
+            "alt_ru": "Контурный логотип oakMOSS",
+            "alt_en": "oakMOSS outline logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -5057,7 +5599,17 @@
           "role_en": "Buildroot Linux base: bootloader, kernel and hardware support for TortOS/ChaOS",
           "platform_ru": "TrimUI Brick / Brick Hammer / GKD Pixel 2",
           "platform_en": "TrimUI Brick / Brick Hammer / GKD Pixel 2",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/ericreinsmidt/plastron#readme",
+            "image_url": "https://raw.githubusercontent.com/ericreinsmidt/plastron/HEAD/docs/plastron-card.png",
+            "width": 1280,
+            "height": 640,
+            "alt_ru": "Логотип plastron: A minimal Linux for handhelds",
+            "alt_en": "plastron logo: A minimal Linux for handhelds",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -5108,7 +5660,17 @@
           "role_en": "synthesizer",
           "platform_ru": "R36S / SDL2",
           "platform_en": "R36S / SDL2",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/FrostMiKu/pocket-synth#readme",
+            "image_url": "https://raw.githubusercontent.com/FrostMiKu/pocket-synth/HEAD/docs/drums.png",
+            "width": 640,
+            "height": 480,
+            "alt_ru": "Секвенсор Pocket Synth",
+            "alt_en": "Pocket Synth sequencer",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -5161,7 +5723,17 @@
           "role_en": "tracker/synth/sample workstation",
           "platform_ru": "Brick Pro / NextUI",
           "platform_en": "Brick Pro / NextUI",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/boorch/polybrik-public#readme",
+            "image_url": "https://raw.githubusercontent.com/boorch/polybrik-public/HEAD/platforms/sdl/golden/config.png",
+            "width": 800,
+            "height": 480,
+            "alt_ru": "Файловый браузер PolyBrik",
+            "alt_en": "PolyBrik file browser",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -5213,7 +5785,17 @@
           "role_en": "OS and build tooling",
           "platform_ru": "R36S / Arch Linux ARM",
           "platform_en": "R36S / Arch Linux ARM",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/archr-linux/Arch-R#readme",
+            "image_url": "https://raw.githubusercontent.com/archr-linux/Arch-R/HEAD/distributions/ArchR/splash/splash-1080.png",
+            "width": 1920,
+            "height": 1080,
+            "alt_ru": "Загрузочный логотип Arch R",
+            "alt_en": "Arch R boot logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -5306,7 +5888,17 @@
           "role_en": "DTB and porting tools",
           "platform_ru": "клоны R36S / Linux",
           "platform_en": "R36S clones / Linux",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/lcdyk0517/arkos4clone#readme",
+            "image_url": "https://raw.githubusercontent.com/lcdyk0517/arkos4clone/HEAD/rootfs/dArkOS/opt/kodi/share/kodi/addons/skin.estuary/resources/screenshot-01.jpg",
+            "width": 1280,
+            "height": 720,
+            "alt_ru": "Лаунчер ArkOS4Clone с сеткой игр",
+            "alt_en": "ArkOS4Clone launcher with a game grid",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -5395,7 +5987,17 @@
           "role_en": "firmware and revision matrix",
           "platform_ru": "R36S и клоны",
           "platform_en": "R36S and clones",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/southoz/dArkOSRE-R36#readme",
+            "image_url": "https://raw.githubusercontent.com/southoz/dArkOSRE-R36/HEAD/files/ROOTFS/opt/kodi/share/kodi/addons/pvr.plutotv/resources/screenshots/screenshot-02.jpg",
+            "width": 1280,
+            "height": 720,
+            "alt_ru": "Меню dArkOSRE-R36 с загрузочным логотипом",
+            "alt_en": "dArkOSRE-R36 menu with the boot logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -5534,6 +6136,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/dov/r36s-programming#readme",
             "image_url": "https://raw.githubusercontent.com/dov/r36s-programming/HEAD/images/sdl-screenshot.png",
+            "width": 640,
+            "height": 480,
             "alt_ru": "SDL-пример на R36S",
             "alt_en": "SDL example on R36S",
             "rights": "External source preview only; not stored in this repository."
@@ -5597,6 +6201,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/willbearfruits/r36s-rhythm#readme",
             "image_url": "https://raw.githubusercontent.com/willbearfruits/r36s-rhythm/HEAD/docs/img/pattern.png",
+            "width": 640,
+            "height": 480,
             "alt_ru": "Экран паттерна RHYTHM",
             "alt_en": "RHYTHM pattern screen",
             "rights": "External source preview only; not stored in this repository."
@@ -5914,7 +6520,17 @@
           "role_en": "pocket groovebox/sequencer",
           "platform_ru": "TrimUI Brick",
           "platform_en": "TrimUI Brick",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.reddit.com/r/trimui/comments/1xq2z3j/",
+            "image_url": "https://i.ytimg.com/vi/3xFsfMdAo3o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720,
+            "alt_ru": "Handheld с грид-интерфейсом OZMA",
+            "alt_en": "Handheld showing the OZMA grid interface",
+            "rights": "Thumbnail of the author's demo video linked in the source post; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -6162,7 +6778,17 @@
           "role_en": "music player / USB DAC utility",
           "platform_ru": "TrimUI Brick Pro",
           "platform_en": "TrimUI Brick Pro",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/duyquang6/truepod#readme",
+            "image_url": "https://raw.githubusercontent.com/duyquang6/truepod/HEAD/media/wifi-sync.jpg",
+            "width": 480,
+            "height": 640,
+            "alt_ru": "Экран TruePOD с синхронизацией по Wi-Fi",
+            "alt_en": "TruePOD screen with Wi-Fi sync",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -6211,7 +6837,17 @@
           "role_en": "custom Linux distribution",
           "platform_ru": "RG353V",
           "platform_en": "RG353V",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/bomba5/turborelic-public",
+            "image_url": "https://raw.githubusercontent.com/bomba5/turborelic-public/HEAD/assets/images/screenshots/deck-streaming-menu.png",
+            "width": 1251,
+            "height": 1257,
+            "alt_ru": "Постер TurboRelic: handheld с заставкой",
+            "alt_en": "TurboRelic poster: handheld showing the boot logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -6255,7 +6891,17 @@
           "role_en": "mainline-oriented handheld OS",
           "platform_ru": "RG353 family",
           "platform_en": "RG353 family",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://rocknix.org/",
+            "image_url": "https://raw.githubusercontent.com/ROCKNIX/distribution/next/distributions/ROCKNIX/logos/rocknix-logo.png",
+            "width": 1284,
+            "height": 228,
+            "alt_ru": "Логотип ROCKNIX",
+            "alt_en": "ROCKNIX logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -6315,7 +6961,17 @@
           "role_en": "handheld OS/runtime",
           "platform_ru": "TrimUI Brick Pro",
           "platform_en": "TrimUI Brick Pro",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/spruceUI/spruceOS#readme",
+            "image_url": "https://github.com/user-attachments/assets/ee3ce8fa-87f2-455a-adf6-c071f7ce4e7a",
+            "width": 310,
+            "height": 310,
+            "alt_ru": "Логотип spruceOS",
+            "alt_en": "spruceOS logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -6358,7 +7014,17 @@
           "role_en": "Python/PyUI frontend, services and apps running on oakMOSS base Linux",
           "platform_ru": "TrimUI Brick (через oakMOSS) и другие handheld",
           "platform_en": "TrimUI Brick (via oakMOSS) and other handhelds",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/spruceUI/spruceOS#readme",
+            "image_url": "https://raw.githubusercontent.com/spruceUI/spruceOS/HEAD/App/BootLogo/Imgs/GBA%20Health%20Safety%20720x480.png",
+            "width": 720,
+            "height": 480,
+            "alt_ru": "Загрузочный экран spruceOS с предупреждением о здоровье и безопасности",
+            "alt_en": "spruceOS boot screen with the health and safety warning",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -6411,7 +7077,17 @@
           "role_en": "Buildroot OS and installer",
           "platform_ru": "TrimUI Brick",
           "platform_en": "TrimUI Brick",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/ericreinsmidt/TortOS-Installer#readme",
+            "image_url": "https://raw.githubusercontent.com/ericreinsmidt/TortOS-Installer/HEAD/ui/mark.svg",
+            "width": 211,
+            "height": 113,
+            "alt_ru": "Логотип TortOS",
+            "alt_en": "TortOS logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -6466,7 +7142,17 @@
           "role_en": "Minimal gaming Linux OS with Muse player; microSD boot",
           "platform_ru": "TrimUI Brick / Brick Hammer / GKD Pixel 2",
           "platform_en": "TrimUI Brick / Brick Hammer / GKD Pixel 2",
-          "reuse": "B"
+          "reuse": "B",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/ericreinsmidt/TortOS#readme",
+            "image_url": "https://raw.githubusercontent.com/ericreinsmidt/TortOS/HEAD/res/readme/turtle.png",
+            "width": 571,
+            "height": 416,
+            "alt_ru": "Логотип TortOS",
+            "alt_en": "TortOS logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -6520,6 +7206,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/kidbee85-beep/TrackWerk#readme",
             "image_url": "https://raw.githubusercontent.com/kidbee85-beep/TrackWerk/HEAD/docs/site/assets/screens/scene-39.png",
+            "width": 640,
+            "height": 480,
             "alt_ru": "Экран TrackWerk",
             "alt_en": "TrackWerk screen",
             "rights": "External source preview only; not stored in this repository."
@@ -6577,7 +7265,17 @@
           "role_en": "USB audio routing scripts",
           "platform_ru": "TrimUI Brick",
           "platform_en": "TrimUI Brick",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://trimui.com/pages/trimui-brick",
+            "image_url": "https://trimui.com/cdn/shop/files/EN_TRIMUI_BRICK_01.png?v=1730202877&width=800",
+            "width": 800,
+            "height": 800,
+            "alt_ru": "TrimUI Brick",
+            "alt_en": "TrimUI Brick",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -6628,7 +7326,17 @@
           "role_en": "device integration/scripts",
           "platform_ru": "TrimUI Brick",
           "platform_en": "TrimUI Brick",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://trimui.com/pages/trimui-brick",
+            "image_url": "https://trimui.com/cdn/shop/files/EN_TRIMUI_BRICK_01.png?v=1730202877&width=800",
+            "width": 800,
+            "height": 800,
+            "alt_ru": "TrimUI Brick",
+            "alt_en": "TrimUI Brick",
+            "rights": "Manufacturer image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -7102,7 +7810,17 @@
           "role_en": "synth/sequencer modules",
           "platform_ru": "VCV Rack",
           "platform_en": "VCV Rack",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/AriaSalvatrice/AriaModules#readme",
+            "image_url": "https://raw.githubusercontent.com/AriaSalvatrice/AriaModules/HEAD/doc/collection.jpg",
+            "width": 1620,
+            "height": 760,
+            "alt_ru": "Патч в VCV Rack с модулями Aria Salvatrice",
+            "alt_en": "VCV Rack patch with Aria Salvatrice modules",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7150,7 +7868,17 @@
           "role_en": "audio UI/visualization",
           "platform_ru": "iOS, macOS",
           "platform_en": "iOS, macOS",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/AudioKit/AudioKitUI",
+            "image_url": "https://github.com/AudioKit/Cookbook/raw/main/Cookbook/Cookbook/Assets.xcassets/audiokit-icon.imageset/audiokit-icon.png",
+            "width": 466,
+            "height": 466,
+            "alt_ru": "Логотип AudioKit (AK)",
+            "alt_en": "AudioKit (AK) logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7204,9 +7932,11 @@
           "preview": {
             "status": "verified-external",
             "source_url": "https://github.com/AudioKit/Controls#readme",
-            "image_url": "https://user-images.githubusercontent.com/13122/189456340-a5e263e7-c922-4deb-9504-e523a8aef821.png",
-            "alt_ru": "Демонстрация ручек, слайдеров и XY pad из AudioKit Controls",
-            "alt_en": "AudioKit Controls demo with knobs, sliders and XY pad",
+            "image_url": "https://raw.githubusercontent.com/AudioKit/Controls/HEAD/Sources/Controls/Controls.docc/Resources/demo.png",
+            "width": 1447,
+            "height": 641,
+            "alt_ru": "Демо AudioKit Controls: ручки FIL, RES, PAN, VOL, XY pad и клавиатура",
+            "alt_en": "AudioKit Controls demo: FIL, RES, PAN and VOL knobs, XY pad and keyboard",
             "rights": "External source preview only; not stored in this repository."
           }
         }
@@ -7327,7 +8057,17 @@
           "role_en": "visual audio-plugin UI designer",
           "platform_ru": "JUCE WebView / desktop",
           "platform_en": "JUCE WebView / desktop",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://marketplace.juce.com/products/faceplate_ui_designer",
+            "image_url": "https://api.juce.com/api/v1/images/69831d4b33e43537dc0e576a?v=0",
+            "width": 250,
+            "height": 250,
+            "alt_ru": "Логотип Faceplate",
+            "alt_en": "Faceplate logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7550,6 +8290,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/g200kg/webaudio-controls#readme",
             "image_url": "https://raw.githubusercontent.com/g200kg/webaudio-controls/HEAD/img/demo.png",
+            "width": 527,
+            "height": 251,
             "alt_ru": "Демонстрация webaudio-controls",
             "alt_en": "webaudio-controls demonstration",
             "rights": "External source preview only; not stored in this repository."
@@ -7591,7 +8333,17 @@
           "role_en": "panel generator",
           "platform_ru": "Web/SVG/VCV",
           "platform_en": "Web/SVG/VCV",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/gabriel-roth/vcv-panel-gen#readme",
+            "image_url": "https://raw.githubusercontent.com/gabriel-roth/vcv-panel-gen/HEAD/tests/fixtures/robotboy/reference/Loooop.svg",
+            "width": 193,
+            "height": 128,
+            "alt_ru": "Сгенерированные панели Eurorack: LOGOLOOP",
+            "alt_en": "Generated Eurorack panels: LOGOLOOP",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7645,10 +8397,12 @@
           "reuse": "A",
           "preview": {
             "status": "verified-external",
-            "source_url": "https://github.com/Immediate-Mode-UI/Nuklear#gallery",
-            "image_url": "https://cloud.githubusercontent.com/assets/8057201/11761525/ae06f0ca-a0c6-11e5-819d-5610b25f6ef4.gif",
-            "alt_ru": "Официальная gallery Nuklear",
-            "alt_en": "Official Nuklear gallery example",
+            "source_url": "https://github.com/Immediate-Mode-UI/Nuklear",
+            "image_url": "https://cloud.githubusercontent.com/assets/8057201/13538243/b04acd4c-e249-11e5-8fd2-ad7744a5b446.png",
+            "width": 1200,
+            "height": 800,
+            "alt_ru": "Демо-интерфейс Nuklear с красными панелями",
+            "alt_en": "Nuklear demo interface with red panels",
             "rights": "External source preview only; not stored in this repository."
           }
         }
@@ -7699,7 +8453,17 @@
           "role_en": "app/plug-in framework",
           "platform_ru": "desktop, mobile, web",
           "platform_en": "desktop, mobile, web",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/iPlug2/iPlug2#readme",
+            "image_url": "https://raw.githubusercontent.com/iPlug2/iPlug2/HEAD/Dependencies/IGraphics/NanoVG/example/screenshot-02.png",
+            "width": 1016,
+            "height": 638,
+            "alt_ru": "Окно примера plug-in на iPlug2",
+            "alt_en": "iPlug2 example plug-in window",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7748,7 +8512,17 @@
           "role_en": "app/plug-in framework",
           "platform_ru": "desktop, mobile, plug-in hosts",
           "platform_en": "desktop, mobile, plug-in hosts",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/juce-framework/JUCE",
+            "image_url": "https://assets.juce.com/juce/JUCE_banner_github.png",
+            "width": 928,
+            "height": 355,
+            "alt_ru": "Логотип JUCE: цветное колесо и надпись",
+            "alt_en": "JUCE logo: coloured wheel and wordmark",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7801,10 +8575,12 @@
           "reuse": "A",
           "preview": {
             "status": "verified-external",
-            "source_url": "https://github.com/lvgl/lvgl#examples",
-            "image_url": "https://github.com/user-attachments/assets/965e8b8b-d240-45ed-9744-bdd81785967d",
-            "alt_ru": "Официальный пример LVGL на встраиваемом дисплее",
-            "alt_en": "Official LVGL embedded-display example",
+            "source_url": "https://github.com/lvgl/lvgl#readme",
+            "image_url": "https://raw.githubusercontent.com/lvgl/lvgl/HEAD/demos/keypad_encoder/screenshot1.png",
+            "width": 800,
+            "height": 480,
+            "alt_ru": "Демо-интерфейс LVGL со слайдерами и списком",
+            "alt_en": "LVGL demo interface with sliders and a list",
             "rights": "External source preview only; not stored in this repository."
           }
         }
@@ -7854,7 +8630,17 @@
           "role_en": "Lua application examples",
           "platform_ru": "norns",
           "platform_en": "norns",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://monome.org/docs/norns/",
+            "image_url": "https://monome.org/docs/norns/image/norns-grey.jpeg",
+            "width": 800,
+            "height": 533,
+            "alt_ru": "monome norns с grid-контроллером",
+            "alt_en": "monome norns with a grid controller",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -7900,7 +8686,17 @@
           "role_en": "device-native UI toolkit",
           "platform_ru": "norns / Lua",
           "platform_en": "norns / Lua",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://monome.org/docs/norns/reference/lib/ui",
+            "image_url": "https://monome.org/docs/norns/image/norns-grey.jpeg",
+            "width": 800,
+            "height": 533,
+            "alt_ru": "monome norns с grid-контроллером",
+            "alt_en": "monome norns with a grid controller",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -8026,6 +8822,8 @@
             "status": "verified-external",
             "source_url": "https://github.com/nun4tak/sp4t-vcv-plugin#readme",
             "image_url": "https://raw.githubusercontent.com/nun4tak/sp4t-vcv-plugin/HEAD/doc/images/sp4t-modules-20261010.png",
+            "width": 1449,
+            "height": 1596,
             "alt_ru": "Модули SP4T для VCV Rack",
             "alt_en": "SP4T modules for VCV Rack",
             "rights": "External source preview only; not stored in this repository."
@@ -8078,7 +8876,17 @@
           "role_en": "immediate-mode engineering UI",
           "platform_ru": "C++ desktop/tools",
           "platform_en": "C++ desktop/tools",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/ocornut/imgui",
+            "image_url": "https://user-images.githubusercontent.com/8225057/190203358-6988b846-0686-480e-8663-1311fbd18abd.jpg",
+            "width": 1280,
+            "height": 713,
+            "alt_ru": "Демо-окно Dear ImGui поверх игровой сцены",
+            "alt_en": "Dear ImGui demo window over a game scene",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -8122,7 +8930,17 @@
           "role_en": "firmware UI framework",
           "platform_ru": "MCU / embedded display",
           "platform_en": "MCU / embedded display",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://www.qt.io/qt-for-mcus",
+            "image_url": "https://www.qt.io/hubfs/Qt-for-MCUs-GUI-two-wheelers-music-black.png",
+            "width": 800,
+            "height": 480,
+            "alt_ru": "Демо-плеер, сделанный на Qt for MCUs",
+            "alt_en": "Music player demo built with Qt for MCUs",
+            "rights": "Qt Group image from the official product page; external link only, not stored in this repository."
+          }
         }
       ]
     },
@@ -8217,9 +9035,11 @@
           "preview": {
             "status": "verified-external",
             "source_url": "https://github.com/ratpi-studio/Eurorack-Panel-Designer#readme",
-            "image_url": "https://raw.githubusercontent.com/ratpi-studio/Eurorack-Panel-Designer/HEAD/public/images/demo.gif",
-            "alt_ru": "Демонстрация Eurorack Panel Designer",
-            "alt_en": "Eurorack Panel Designer demonstration",
+            "image_url": "https://raw.githubusercontent.com/ratpi-studio/Eurorack-Panel-Designer/HEAD/public/images/og.png",
+            "width": 1200,
+            "height": 630,
+            "alt_ru": "Карточка Eurorack Panel Designer с местами под ручки",
+            "alt_en": "Eurorack Panel Designer intro card with knob placeholders",
             "rights": "External source preview only; not stored in this repository."
           }
         }
@@ -8308,7 +9128,17 @@
           "role_en": "spatial DSP engine",
           "platform_ru": "C / desktop/embedded",
           "platform_en": "C / desktop/embedded",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/leomccormack/Spatial_Audio_Framework#readme",
+            "image_url": "https://raw.githubusercontent.com/leomccormack/Spatial_Audio_Framework/HEAD/saf.svg",
+            "width": 826.0,
+            "height": 400.0,
+            "alt_ru": "Заголовок блок-схемы Spatial Audio Framework",
+            "alt_en": "Spatial Audio Framework block diagram header",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -8357,7 +9187,17 @@
           "role_en": "plug-in UI toolkit",
           "platform_ru": "VST/AU/AAX hosts",
           "platform_en": "VST/AU/AAX hosts",
-          "reuse": "A"
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/steinbergmedia/vstgui#readme",
+            "image_url": "https://raw.githubusercontent.com/steinbergmedia/vstgui/HEAD/vstgui/doxygen/screenshots/editVST3.png",
+            "width": 769,
+            "height": 542,
+            "alt_ru": "Окно редактора на VSTGUI",
+            "alt_en": "VSTGUI editor window",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -8477,7 +9317,17 @@
           "role_en": "UI assets/components",
           "platform_ru": "VCV Rack/SVG",
           "platform_en": "VCV Rack/SVG",
-          "reuse": "D"
+          "reuse": "D",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://library.vcvrack.com/",
+            "image_url": "https://library.vcvrack.com/screenshots/100/DeadAir/AudioCue.webp",
+            "width": 480,
+            "height": 380,
+            "alt_ru": "Панель модуля AUDIO CUE из VCV Component Library",
+            "alt_en": "AUDIO CUE module panel from the VCV Component Library",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -8516,7 +9366,17 @@
           "role_en": "modular host/SDK",
           "platform_ru": "Windows, macOS, Linux",
           "platform_en": "Windows, macOS, Linux",
-          "reuse": "C"
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://vcvrack.com/",
+            "image_url": "https://library.vcvrack.com/screenshots/200/SynthesisTechnology/E370.webp",
+            "width": 1620,
+            "height": 760,
+            "alt_ru": "Модуль Synthesis Technology E370 в VCV Rack",
+            "alt_en": "Synthesis Technology E370 module in VCV Rack",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     },
@@ -8599,7 +9459,17 @@
           "role_en": "browser plug-in API",
           "platform_ru": "Web Audio",
           "platform_en": "Web Audio",
-          "reuse": "?"
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/webaudiomodules/api#readme",
+            "image_url": "https://raw.githubusercontent.com/webaudiomodules/api/HEAD/docs/typedoc/assets/icons.png",
+            "width": 238,
+            "height": 204,
+            "alt_ru": "Знак Web Audio Modules",
+            "alt_en": "Web Audio Modules mark",
+            "rights": "External source preview only; not stored in this repository."
+          }
         }
       ]
     }

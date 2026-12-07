@@ -258,6 +258,14 @@
                 "type": ["string", "null"],
                 "format": "uri"
               },
+              "width": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1
+              },
               "alt_ru": {
                 "type": "string"
               },

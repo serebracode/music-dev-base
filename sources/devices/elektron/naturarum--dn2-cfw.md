@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["digitone-ii"]
 topics: ["devices","elektron","development","protocols","tools"]
 monitor: [{"id":"github:naturarum/dn2-cfw","name":"GitHub: naturarum/dn2-cfw","kind":"github","repo":"naturarum/dn2-cfw","files":["README.md","CHANGELOG.md","LICENSE"],"order":16}]
-software: [{"group":"elektron","order":28,"name":"Digiwerk / dn2-cfw","role_ru":"custom firmware/DSP patches","role_en":"custom firmware/DSP patches","platform_ru":"Digitone II","platform_en":"Digitone II","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/naturarum/dn2-cfw#readme","image_url":"https://raw.githubusercontent.com/naturarum/dn2-cfw/HEAD/docs/images/patcher-0.3.0-done.png","alt_ru":"Экран патчера dn2-cfw","alt_en":"dn2-cfw patcher screen","rights":"External source preview only; not stored in this repository."}}]
+software: [{"group":"elektron","order":28,"name":"Digiwerk / dn2-cfw","role_ru":"custom firmware/DSP patches","role_en":"custom firmware/DSP patches","platform_ru":"Digitone II","platform_en":"Digitone II","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/naturarum/dn2-cfw#readme","image_url":"https://raw.githubusercontent.com/naturarum/dn2-cfw/HEAD/docs/images/patcher-0.3.0-done.png","width":2080,"height":1520,"alt_ru":"Экран патчера dn2-cfw","alt_en":"dn2-cfw patcher screen","rights":"External source preview only; not stored in this repository."}}]
 ---
 # naturarum/dn2-cfw
 

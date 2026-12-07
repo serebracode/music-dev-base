@@ -16,7 +16,7 @@ reuse: "D"
 devices: ["sp-404mkii"]
 topics: ["devices","roland","sp-404mkii","firmware","effects","lfo","eq","ducker","euclidean-sequencing"]
 monitor: [{"id":"http:https://freakierfirmware.com/sp-404mk2/","name":"Freakier Firmware: Side-Piece","kind":"http","url":"https://freakierfirmware.com/sp-404mk2/","order":12}]
-software: [{"group":"roland","order":44,"name":"Side-Piece","role_ru":"effects/LFO/Euclidean firmware layer","role_en":"effects/LFO/Euclidean firmware layer","platform_ru":"SP-404MKII","platform_en":"SP-404MKII","reuse":"D"}]
+software: [{"group":"roland","order":44,"name":"Side-Piece","role_ru":"effects/LFO/Euclidean firmware layer","role_en":"effects/LFO/Euclidean firmware layer","platform_ru":"SP-404MKII","platform_en":"SP-404MKII","reuse":"D","preview":{"status":"verified-external","source_url":"https://freakierfirmware.com/sp-404mk2/","image_url":"https://freakierfirmware.com/og/sp404.jpg","width":1200,"height":630,"alt_ru":"Roland SP-404MKII с прошивкой Side-Piece","alt_en":"Roland SP-404MKII running Side-Piece","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Freakier Firmware / Side-Piece
 

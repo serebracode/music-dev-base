@@ -17,7 +17,7 @@ reuse: "B"
 devices: ["trimui-brick","trimui-brick-hammer"]
 topics: ["platforms","trimui-brick","handheld-linux","operating-system","sd-boot","emmc-research"]
 monitor: [{"id":"github:ericreinsmidt/tortos","name":"GitHub: ericreinsmidt/TortOS","kind":"github","repo":"ericreinsmidt/TortOS","files":["README.md","LICENSE"],"order":161}]
-software: [{"group":"handheld","order":99,"name":"TortOS","role_ru":"Минимальная игровая Linux-ОС с музыкальным плеером Muse; загрузка с microSD","role_en":"Minimal gaming Linux OS with Muse player; microSD boot","platform_ru":"TrimUI Brick / Brick Hammer / GKD Pixel 2","platform_en":"TrimUI Brick / Brick Hammer / GKD Pixel 2","reuse":"B"}]
+software: [{"group":"handheld","order":99,"name":"TortOS","role_ru":"Минимальная игровая Linux-ОС с музыкальным плеером Muse; загрузка с microSD","role_en":"Minimal gaming Linux OS with Muse player; microSD boot","platform_ru":"TrimUI Brick / Brick Hammer / GKD Pixel 2","platform_en":"TrimUI Brick / Brick Hammer / GKD Pixel 2","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/ericreinsmidt/TortOS#readme","image_url":"https://raw.githubusercontent.com/ericreinsmidt/TortOS/HEAD/res/readme/turtle.png","width":571,"height":416,"alt_ru":"Логотип TortOS","alt_en":"TortOS logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 
 # TortOS

@@ -16,7 +16,7 @@ reuse: "?"
 devices: ["digitone-ii"]
 topics: ["devices","firmware-emulator","module-runtime","elektron","dn2","dt2","coldfire","sharc"]
 monitor: []
-software: [{"group":"elektron","order":32,"name":"ElekLabs/digikit","role_ru":"stock firmware emulator/UI capture","role_en":"stock firmware emulator/UI capture","platform_ru":"Digitone II OS 1.12","platform_en":"Digitone II OS 1.12","reuse":"?"}]
+software: [{"group":"elektron","order":32,"name":"ElekLabs/digikit","role_ru":"stock firmware emulator/UI capture","role_en":"stock firmware emulator/UI capture","platform_ru":"Digitone II OS 1.12","platform_en":"Digitone II OS 1.12","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/ElekLabs/digikit#readme","image_url":"https://raw.githubusercontent.com/ElekLabs/digikit/HEAD/docs/images/workbench-emulator-thumb.png","width":720,"height":450,"alt_ru":"Окно эмулятора digikit с Digitone II","alt_en":"digikit emulator window with a Digitone II","rights":"External source preview only; not stored in this repository."}}]
 ---
 # ElekLabs/digikit
 

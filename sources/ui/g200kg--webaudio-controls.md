@@ -16,7 +16,7 @@ reuse: "?"
 devices: []
 topics: ["ui","web"]
 monitor: [{"id":"github:g200kg/webaudio-controls","name":"GitHub: g200kg/webaudio-controls","kind":"github","repo":"g200kg/webaudio-controls","files":["README.md","CHANGELOG.md","LICENSE"],"order":48}]
-software: [{"group":"desktop-ui","order":9,"name":"webaudio-controls","role_ru":"audio Web Components","role_en":"audio Web Components","platform_ru":"browser","platform_en":"browser","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/g200kg/webaudio-controls#readme","image_url":"https://raw.githubusercontent.com/g200kg/webaudio-controls/HEAD/img/demo.png","alt_ru":"Демонстрация webaudio-controls","alt_en":"webaudio-controls demonstration","rights":"External source preview only; not stored in this repository."}}]
+software: [{"group":"desktop-ui","order":9,"name":"webaudio-controls","role_ru":"audio Web Components","role_en":"audio Web Components","platform_ru":"browser","platform_en":"browser","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/g200kg/webaudio-controls#readme","image_url":"https://raw.githubusercontent.com/g200kg/webaudio-controls/HEAD/img/demo.png","width":527,"height":251,"alt_ru":"Демонстрация webaudio-controls","alt_en":"webaudio-controls demonstration","rights":"External source preview only; not stored in this repository."}}]
 ---
 # webaudio-controls
 

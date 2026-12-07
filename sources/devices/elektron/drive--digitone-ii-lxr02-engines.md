@@ -17,7 +17,7 @@ reuse: "D"
 devices: ["digitone-ii"]
 topics: ["firmware","digitone-ii","synthesizer","drum-synthesis","reverse-engineering"]
 monitor: [{"id":"http:drive-digitone-ii-lxr02-engines","name":"Google Drive: Digitone II LXR-02 Engines","kind":"http","url":"https://drive.google.com/drive/folders/1K0pqZJYtcNvYrEzG1dU0sNei9aRC2uOd","order":157}]
-software: [{"group":"elektron","order":40,"name":"DN2 LXR-02 Engines v1.0","role_ru":"неофициальная firmware: четыре drum machines","role_en":"unofficial firmware: four drum machines","platform_ru":"Digitone II; заявленная база OS 1.10E","platform_en":"Digitone II; declared OS 1.10E base","reuse":"D"}]
+software: [{"group":"elektron","order":40,"name":"DN2 LXR-02 Engines v1.0","role_ru":"неофициальная firmware: четыре drum machines","role_en":"unofficial firmware: four drum machines","platform_ru":"Digitone II; заявленная база OS 1.10E","platform_en":"Digitone II; declared OS 1.10E base","reuse":"D","preview":{"status":"verified-external","source_url":"https://www.elektron.se/explore/digitone-ii","image_url":"https://www.elektron.se/media/2024/10/Digitone-II-machines-600x337.avif","width":600,"height":337,"alt_ru":"Elektron Digitone II","alt_en":"Elektron Digitone II","rights":"Manufacturer image from the official product page; external link only, not stored in this repository."}}]
 ---
 # Digitone II OS 1.10E LXR-02 Engines v1.0
 

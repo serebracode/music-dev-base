@@ -17,7 +17,7 @@ reuse: "?"
 devices: []
 topics: ["devices","akai","development","protocols","tools"]
 monitor: [{"id":"github:thekikgen/mpc-livexplore","name":"GitHub: TheKikGen/MPC-LiveXplore","kind":"github","repo":"TheKikGen/MPC-LiveXplore","files":["README.md","CHANGELOG.md","LICENSE"],"order":23}]
-software: [{"group":"akai","order":60,"name":"MPC-LiveXplore","role_ru":"firmware/Linux exploration utilities","role_en":"firmware/Linux exploration utilities","platform_ru":"MPC Live/X/Force/One","platform_en":"MPC Live/X/Force/One","reuse":"?"}]
+software: [{"group":"akai","order":60,"name":"MPC-LiveXplore","role_ru":"firmware/Linux exploration utilities","role_en":"firmware/Linux exploration utilities","platform_ru":"MPC Live/X/Force/One","platform_en":"MPC Live/X/Force/One","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/TheKikGen/MPC-LiveXplore","image_url":"https://img.youtube.com/vi/Dc77jStsER8/0.jpg","width":480,"height":360,"alt_ru":"Akai MPC в роли контроллера Mac","alt_en":"Akai MPC used as a Mac controller","rights":"External source preview only; not stored in this repository."}}]
 ---
 # TheKikGen/MPC-LiveXplore
 

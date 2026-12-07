@@ -16,7 +16,7 @@ reuse: "?"
 devices: []
 topics: ["platforms","handheld-linux","arm64"]
 monitor: [{"id":"http:https://rocknix.org/devices/anbernic/rg353pmvvs/","name":"ROCKNIX RG353 P/M/V/VS","kind":"http","url":"https://rocknix.org/devices/anbernic/rg353pmvvs/","order":69}]
-software: [{"group":"handheld","order":69,"name":"ROCKNIX","role_ru":"mainline-oriented handheld OS","role_en":"mainline-oriented handheld OS","platform_ru":"RG353 family","platform_en":"RG353 family","reuse":"?"}]
+software: [{"group":"handheld","order":69,"name":"ROCKNIX","role_ru":"mainline-oriented handheld OS","role_en":"mainline-oriented handheld OS","platform_ru":"RG353 family","platform_en":"RG353 family","reuse":"?","preview":{"status":"verified-external","source_url":"https://rocknix.org/","image_url":"https://raw.githubusercontent.com/ROCKNIX/distribution/next/distributions/ROCKNIX/logos/rocknix-logo.png","width":1284,"height":228,"alt_ru":"Логотип ROCKNIX","alt_en":"ROCKNIX logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 # ROCKNIX RG353 P/M/V/VS
 

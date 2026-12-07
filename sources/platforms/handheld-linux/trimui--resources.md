@@ -16,7 +16,7 @@ reuse: "D"
 devices: ["trimui-brick"]
 topics: ["platforms","handheld-linux","arm64"]
 monitor: [{"id":"github:sydilaxe/trimui-brick-resources","name":"GitHub: sydilaxe/Trimui-Brick-Resources","kind":"github","repo":"sydilaxe/Trimui-Brick-Resources","files":["README.md","CHANGELOG.md","LICENSE"],"order":65}]
-software: [{"group":"handheld","order":90,"name":"TrimUI Brick Resources / brickio","role_ru":"device integration/scripts","role_en":"device integration/scripts","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"D"}]
+software: [{"group":"handheld","order":90,"name":"TrimUI Brick Resources / brickio","role_ru":"device integration/scripts","role_en":"device integration/scripts","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"D","preview":{"status":"verified-external","source_url":"https://trimui.com/pages/trimui-brick","image_url":"https://trimui.com/cdn/shop/files/EN_TRIMUI_BRICK_01.png?v=1730202877&width=800","width":800,"height":800,"alt_ru":"TrimUI Brick","alt_en":"TrimUI Brick","rights":"Manufacturer image from the official product page; external link only, not stored in this repository."}}]
 ---
 # TrimUI Brick Resources
 

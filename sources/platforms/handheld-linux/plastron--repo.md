@@ -17,7 +17,7 @@ reuse: "B"
 devices: ["trimui-brick","trimui-brick-hammer"]
 topics: ["platforms","trimui-brick","handheld-linux","operating-system","sd-boot","emmc-research"]
 monitor: [{"id":"github:ericreinsmidt/plastron","name":"GitHub: ericreinsmidt/plastron","kind":"github","repo":"ericreinsmidt/plastron","files":["README.md","LICENSE"],"order":162}]
-software: [{"group":"handheld","order":100,"name":"plastron","role_ru":"Buildroot Linux: загрузчик, ядро, аппаратная база TortOS и ChaOS","role_en":"Buildroot Linux base: bootloader, kernel and hardware support for TortOS/ChaOS","platform_ru":"TrimUI Brick / Brick Hammer / GKD Pixel 2","platform_en":"TrimUI Brick / Brick Hammer / GKD Pixel 2","reuse":"B"}]
+software: [{"group":"handheld","order":100,"name":"plastron","role_ru":"Buildroot Linux: загрузчик, ядро, аппаратная база TortOS и ChaOS","role_en":"Buildroot Linux base: bootloader, kernel and hardware support for TortOS/ChaOS","platform_ru":"TrimUI Brick / Brick Hammer / GKD Pixel 2","platform_en":"TrimUI Brick / Brick Hammer / GKD Pixel 2","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/ericreinsmidt/plastron#readme","image_url":"https://raw.githubusercontent.com/ericreinsmidt/plastron/HEAD/docs/plastron-card.png","width":1280,"height":640,"alt_ru":"Логотип plastron: A minimal Linux for handhelds","alt_en":"plastron logo: A minimal Linux for handhelds","rights":"External source preview only; not stored in this repository."}}]
 ---
 
 # plastron

@@ -17,7 +17,7 @@ reuse: "C"
 devices: ["trimui-brick"]
 topics: ["platforms","trimui-brick","handheld-linux","operating-system","sd-boot","emmc-research"]
 monitor: [{"id":"github:spruceui/oakmoss","name":"GitHub: spruceUI/oakMOSS","kind":"github","repo":"spruceUI/oakMOSS","files":["README.md","LICENSE"],"order":164}]
-software: [{"group":"handheld","order":103,"name":"oakMOSS","role_ru":"Минимальный Linux с ядром и драйверами для запуска spruceOS на Brick","role_en":"Minimal bootable Linux base with kernel and drivers for spruceOS on Brick","platform_ru":"TrimUI Brick / Allwinner A133P","platform_en":"TrimUI Brick / Allwinner A133P","reuse":"C"}]
+software: [{"group":"handheld","order":103,"name":"oakMOSS","role_ru":"Минимальный Linux с ядром и драйверами для запуска spruceOS на Brick","role_en":"Minimal bootable Linux base with kernel and drivers for spruceOS on Brick","platform_ru":"TrimUI Brick / Allwinner A133P","platform_en":"TrimUI Brick / Allwinner A133P","reuse":"C","preview":{"status":"verified-external","source_url":"https://github.com/spruceUI/oakMOSS#readme","image_url":"https://raw.githubusercontent.com/spruceUI/oakMOSS/HEAD/assets/spruce-tree.png","width":88,"height":152,"alt_ru":"Контурный логотип oakMOSS","alt_en":"oakMOSS outline logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 
 # oakMOSS

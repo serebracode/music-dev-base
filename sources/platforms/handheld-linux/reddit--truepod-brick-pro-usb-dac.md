@@ -16,7 +16,7 @@ reuse: "?"
 devices: ["trimui-brick"]
 topics: ["platforms","brick-pro","usb-dac","stock-os","spruceos","community-evidence"]
 monitor: [{"id":"http:https://www.reddit.com/r/trimui/comments/1wwo0ri/truepod_a_music_player_support_dac_with_high/","name":"Reddit: TruePOD USB DAC on Brick Pro","kind":"http","url":"https://www.reddit.com/r/trimui/comments/1wwo0ri/truepod_a_music_player_support_dac_with_high/","order":103}]
-software: [{"group":"handheld","order":89,"name":"TruePOD","role_ru":"music player / USB DAC utility","role_en":"music player / USB DAC utility","platform_ru":"TrimUI Brick Pro","platform_en":"TrimUI Brick Pro","reuse":"?"}]
+software: [{"group":"handheld","order":89,"name":"TruePOD","role_ru":"music player / USB DAC utility","role_en":"music player / USB DAC utility","platform_ru":"TrimUI Brick Pro","platform_en":"TrimUI Brick Pro","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/duyquang6/truepod#readme","image_url":"https://raw.githubusercontent.com/duyquang6/truepod/HEAD/media/wifi-sync.jpg","width":480,"height":640,"alt_ru":"Экран TruePOD с синхронизацией по Wi-Fi","alt_en":"TruePOD screen with Wi-Fi sync","rights":"External source preview only; not stored in this repository."}}]
 ---
 # TruePOD USB DAC report on Brick Pro
 

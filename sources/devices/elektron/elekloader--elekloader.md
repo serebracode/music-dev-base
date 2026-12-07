@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["digitone-ii"]
 topics: ["devices","elektron","development","protocols","tools"]
 monitor: []
-software: [{"group":"elektron","order":30,"name":"Elekloader","role_ru":"mod loader/device cores","role_en":"mod loader/device cores","platform_ru":"Digi devices, experimental DN2","platform_en":"Digi devices, experimental DN2","reuse":"?"}]
+software: [{"group":"elektron","order":30,"name":"Elekloader","role_ru":"mod loader/device cores","role_en":"mod loader/device cores","platform_ru":"Digi devices, experimental DN2","platform_en":"Digi devices, experimental DN2","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/elekloader/elekloader#readme","image_url":"https://raw.githubusercontent.com/elekloader/elekloader/HEAD/docs/img/dn-modmenu-grid.png","width":384,"height":192,"alt_ru":"Меню Elekloader с плитками TABLES, SYNTH, DIED THO и NOTES","alt_en":"Elekloader menu with TABLES, SYNTH, DIED THO and NOTES tiles","rights":"External source preview only; not stored in this repository."}}]
 ---
 # elekloader/elekloader
 

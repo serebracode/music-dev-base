@@ -16,7 +16,7 @@ reuse: "A"
 devices: []
 topics: ["ui","vcv-rack","metamodule","svg","agent-workflow"]
 monitor: []
-software: [{"group":"modular-spatial","order":21,"name":"vcv-panel-gen","role_ru":"panel generator","role_en":"panel generator","platform_ru":"Web/SVG/VCV","platform_en":"Web/SVG/VCV","reuse":"A"}]
+software: [{"group":"modular-spatial","order":21,"name":"vcv-panel-gen","role_ru":"panel generator","role_en":"panel generator","platform_ru":"Web/SVG/VCV","platform_en":"Web/SVG/VCV","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/gabriel-roth/vcv-panel-gen#readme","image_url":"https://raw.githubusercontent.com/gabriel-roth/vcv-panel-gen/HEAD/tests/fixtures/robotboy/reference/Loooop.svg","width":193,"height":128,"alt_ru":"Сгенерированные панели Eurorack: LOGOLOOP","alt_en":"Generated Eurorack panels: LOGOLOOP","rights":"External source preview only; not stored in this repository."}}]
 ---
 # vcv-panel-gen
 

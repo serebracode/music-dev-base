@@ -16,7 +16,7 @@ reuse: "A"
 devices: ["rg353v"]
 topics: ["platforms","handheld-linux","arm64"]
 monitor: [{"id":"github:frostmiku/pocket-synth","name":"GitHub: FrostMiKu/pocket-synth","kind":"github","repo":"FrostMiKu/pocket-synth","files":["README.md","CHANGELOG.md","LICENSE"],"order":63}]
-software: [{"group":"handheld","order":83,"name":"Pocket Synth","role_ru":"synthesizer","role_en":"synthesizer","platform_ru":"R36S / SDL2","platform_en":"R36S / SDL2","reuse":"A"}]
+software: [{"group":"handheld","order":83,"name":"Pocket Synth","role_ru":"synthesizer","role_en":"synthesizer","platform_ru":"R36S / SDL2","platform_en":"R36S / SDL2","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/FrostMiKu/pocket-synth#readme","image_url":"https://raw.githubusercontent.com/FrostMiKu/pocket-synth/HEAD/docs/drums.png","width":640,"height":480,"alt_ru":"Секвенсор Pocket Synth","alt_en":"Pocket Synth sequencer","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Pocket Synth README
 

@@ -16,7 +16,7 @@ reuse: "?"
 devices: ["rg353v"]
 topics: ["platforms","handheld-linux","arm64"]
 monitor: [{"id":"github:kek/nerves_system_rg40xxv","name":"GitHub: kek/nerves_system_rg40xxv","kind":"github","repo":"kek/nerves_system_rg40xxv","files":["README.md","CHANGELOG.md","LICENSE"],"order":66}]
-software: [{"group":"handheld","order":76,"name":"Nerves image","role_ru":"appliance Linux/BEAM runtime","role_en":"appliance Linux/BEAM runtime","platform_ru":"RG40XX V","platform_en":"RG40XX V","reuse":"?"}]
+software: [{"group":"handheld","order":76,"name":"Nerves image","role_ru":"appliance Linux/BEAM runtime","role_en":"appliance Linux/BEAM runtime","platform_ru":"RG40XX V","platform_en":"RG40XX V","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/kek/nerves_system_rg40xxv#readme","image_url":"https://raw.githubusercontent.com/kek/nerves_system_rg40xxv/HEAD/assets/bootlogo/bootlogo.png","width":452,"height":100,"alt_ru":"Логотип системы Nerves: Linux, Erlang, Elixir и Nerves","alt_en":"Nerves system logo: Linux, Erlang, Elixir and Nerves marks","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Nerves RG40XX V
 

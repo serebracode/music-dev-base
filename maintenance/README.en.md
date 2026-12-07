@@ -33,6 +33,6 @@ A detected change is a review signal, not proof of a new compatible version. Che
 
 ## Preview candidates
 
-Run `python maintenance/collect_previews.py` to inspect every public GitHub source card for image links in its README. The generated `preview-candidates.json` is an audit queue: it records external origins only and does not download, copy or approve images. Promote a real screen only after checking that it identifies the project, is not a logo/badge, and its display or storage is permitted; then add it to that source card's `software[].preview` metadata.
+Run `python maintenance/collect_previews.py` to inspect every public GitHub source card for image links in its README. The generated `preview-candidates.json` is an audit queue: it records external origins only and does not download, copy or approve images. Promote a teaser only after checking it: a platform or OS gets its logo, a device or firmware gets a device photo or screen capture, an interface or application gets a real screenshot; badges, avatars and GitHub-generated cards are not used. The teaser must clearly belong to the subject of the card, load without authorisation and be permitted for display; record its natural size in `width`/`height` so that the card does not stretch a picture with a different aspect ratio; then add it to that source card's `software[].preview` metadata.
 
 [Metadata schema](SCHEMA.md) · [Migration report](MIGRATION_REPORT.md)

@@ -16,7 +16,7 @@ reuse: "?"
 devices: []
 topics: ["platforms","nextui","alsa","usb-midi","usb-audio"]
 monitor: [{"id":"github:loveretro/nextui","name":"GitHub: LoveRetro/NextUI","kind":"github","repo":"LoveRetro/NextUI","files":["README.md","CHANGELOG.md","LICENSE"],"order":93},{"id":"http:https://github.com/LoveRetro/NextUI/issues/891","name":"NextUI issue #891: MIDI-only device detected as DAC","kind":"http","url":"https://github.com/LoveRetro/NextUI/issues/891","order":96}]
-software: [{"group":"handheld","order":71,"name":"NextUI","role_ru":"handheld OS/runtime","role_en":"handheld OS/runtime","platform_ru":"TrimUI devices","platform_en":"TrimUI devices","reuse":"?"}]
+software: [{"group":"handheld","order":71,"name":"NextUI","role_ru":"handheld OS/runtime","role_en":"handheld OS/runtime","platform_ru":"TrimUI devices","platform_en":"TrimUI devices","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/LoveRetro/NextUI#readme","image_url":"https://raw.githubusercontent.com/LoveRetro/NextUI/HEAD/github/logo_outline.png","width":1024,"height":1024,"alt_ru":"Логотип NextUI","alt_en":"NextUI logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 # NextUI #891: MIDI-only controller misdetected as DAC
 

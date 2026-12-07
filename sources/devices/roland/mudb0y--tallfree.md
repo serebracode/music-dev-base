@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["sp-404mkii"]
 topics: ["devices","roland","development","protocols","tools"]
 monitor: [{"id":"github:mudb0y/tallfree","name":"GitHub: Mudb0y/tallfree","kind":"github","repo":"Mudb0y/tallfree","files":["README.md","CHANGELOG.md","LICENSE"],"order":32}]
-software: [{"group":"roland","order":49,"name":"Tallfree","role_ru":"screen reader, hooks, engine/QEMU tools","role_en":"screen reader, hooks, engine/QEMU tools","platform_ru":"SP-404MKII","platform_en":"SP-404MKII","reuse":"?"}]
+software: [{"group":"roland","order":49,"name":"Tallfree","role_ru":"screen reader, hooks, engine/QEMU tools","role_en":"screen reader, hooks, engine/QEMU tools","platform_ru":"SP-404MKII","platform_en":"SP-404MKII","reuse":"?","preview":{"status":"verified-external","source_url":"https://www.roland.com/global/products/sp-404mk2/","image_url":"https://static.roland.com/assets/images/products/gallery/sp-404mkii_angle_left_waveform_gal.jpg","width":1100,"height":1050,"alt_ru":"Roland SP-404MKII под углом","alt_en":"Roland SP-404MKII at an angle","rights":"Manufacturer image from the official product page; external link only, not stored in this repository."}}]
 ---
 # Mudb0y/tallfree
 

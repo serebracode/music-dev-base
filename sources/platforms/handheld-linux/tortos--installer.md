@@ -16,7 +16,7 @@ reuse: "B"
 devices: ["trimui-brick"]
 topics: ["platforms","trimui-brick","buildroot-based-os","deployment"]
 monitor: [{"id":"github:ericreinsmidt/tortos-installer","name":"GitHub: ericreinsmidt/TortOS-Installer","kind":"github","repo":"ericreinsmidt/TortOS-Installer","files":["README.md","CHANGELOG.md","LICENSE","THIRD-PARTY.md"],"order":92}]
-software: [{"group":"handheld","order":74,"name":"TortOS / Installer","role_ru":"Buildroot OS and installer","role_en":"Buildroot OS and installer","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"B"}]
+software: [{"group":"handheld","order":74,"name":"TortOS / Installer","role_ru":"Buildroot OS and installer","role_en":"Buildroot OS and installer","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/ericreinsmidt/TortOS-Installer#readme","image_url":"https://raw.githubusercontent.com/ericreinsmidt/TortOS-Installer/HEAD/ui/mark.svg","width":211,"height":113,"alt_ru":"Логотип TortOS","alt_en":"TortOS logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 # TortOS Installer
 

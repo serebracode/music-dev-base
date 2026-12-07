@@ -16,7 +16,7 @@ reuse: "A"
 devices: []
 topics: ["ui","eurorack","svg","kicad","stl","physical-panels"]
 monitor: [{"id":"github:ratpi-studio/eurorack-panel-designer","name":"GitHub: ratpi-studio/Eurorack-Panel-Designer","kind":"github","repo":"ratpi-studio/Eurorack-Panel-Designer","files":["README.md","LICENSE","package.json"],"order":114}]
-software: [{"group":"modular-spatial","order":22,"name":"Eurorack Panel Designer","role_ru":"panel generator","role_en":"panel generator","platform_ru":"Web/SVG","platform_en":"Web/SVG","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/ratpi-studio/Eurorack-Panel-Designer#readme","image_url":"https://raw.githubusercontent.com/ratpi-studio/Eurorack-Panel-Designer/HEAD/public/images/demo.gif","alt_ru":"Демонстрация Eurorack Panel Designer","alt_en":"Eurorack Panel Designer demonstration","rights":"External source preview only; not stored in this repository."}}]
+software: [{"group":"modular-spatial","order":22,"name":"Eurorack Panel Designer","role_ru":"panel generator","role_en":"panel generator","platform_ru":"Web/SVG","platform_en":"Web/SVG","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/ratpi-studio/Eurorack-Panel-Designer#readme","image_url":"https://raw.githubusercontent.com/ratpi-studio/Eurorack-Panel-Designer/HEAD/public/images/og.png","width":1200,"height":630,"alt_ru":"Карточка Eurorack Panel Designer с местами под ручки","alt_en":"Eurorack Panel Designer intro card with knob placeholders","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Eurorack Panel Designer
 

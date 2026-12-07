@@ -16,7 +16,7 @@ reuse: "A"
 devices: ["mpc-one-g2","mpc-sample"]
 topics: ["devices"]
 monitor: [{"id":"github:ioma8/mpc-minimod","name":"GitHub: ioma8/mpc-minimod","kind":"github","repo":"ioma8/mpc-minimod","files":["README.md","LICENSE","DESIGN.md","PRODUCT.md","HANDOFF.md","HYPOTHESES.csv","RELEASE-NOTES.md","docs/RUST-PORT.md","converter/docs/DEVICE-PROBE.md","converter/docs/FINDINGS.md","converter/docs/FORMAT.md"],"order":146}]
-software: [{"group":"akai","order":57,"name":"MiniMod","role_ru":"Rust mod, DSP/sample utility, converter/research","role_en":"Rust mod, DSP/sample utility and converter/research","platform_ru":"MPC Sample","platform_en":"MPC Sample","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/ioma8/mpc-minimod#readme","image_url":"https://raw.githubusercontent.com/ioma8/mpc-minimod/HEAD/docs/images/autotrim.png","alt_ru":"Экран AutoTrim из MiniMod","alt_en":"MiniMod AutoTrim screen","rights":"External source preview only; not stored in this repository."}}]
+software: [{"group":"akai","order":57,"name":"MiniMod","role_ru":"Rust mod, DSP/sample utility, converter/research","role_en":"Rust mod, DSP/sample utility and converter/research","platform_ru":"MPC Sample","platform_en":"MPC Sample","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/ioma8/mpc-minimod","image_url":"https://img.youtube.com/vi/bnnkfryecPY/maxresdefault.jpg","width":1280,"height":720,"alt_ru":"MPC Sample на столе с экраном AutoTrim из MiniMod","alt_en":"MPC Sample on a table showing the MiniMod AutoTrim screen","rights":"External source preview only; not stored in this repository."}}]
 ---
 # ioma8/mpc-minimod
 

@@ -16,7 +16,7 @@ reuse: "D"
 devices: []
 topics: ["ui","juce","webview","source-preservation"]
 monitor: []
-software: [{"group":"desktop-ui","order":15,"name":"Faceplate","role_ru":"visual audio-plugin UI designer","role_en":"visual audio-plugin UI designer","platform_ru":"JUCE WebView / desktop","platform_en":"JUCE WebView / desktop","reuse":"D"}]
+software: [{"group":"desktop-ui","order":15,"name":"Faceplate","role_ru":"visual audio-plugin UI designer","role_en":"visual audio-plugin UI designer","platform_ru":"JUCE WebView / desktop","platform_en":"JUCE WebView / desktop","reuse":"D","preview":{"status":"verified-external","source_url":"https://marketplace.juce.com/products/faceplate_ui_designer","image_url":"https://api.juce.com/api/v1/images/69831d4b33e43537dc0e576a?v=0","width":250,"height":250,"alt_ru":"Логотип Faceplate","alt_en":"Faceplate logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Faceplate GitHub repository (unavailable)
 

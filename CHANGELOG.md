@@ -1,11 +1,15 @@
 ---
-latest_date: "2026-12-06"
-latest_ru: "Добавлен decks4all: DJ-софт и примеры аудиодвижка, waveform, MIDI и handheld UI; источник включён в квартальный мониторинг."
-latest_en: "Added decks4all: DJ software and audio engine, waveform, MIDI and handheld UI examples; included in quarterly monitoring."
+latest_date: "2026-12-07"
+latest_ru: "README: тизеры для карточек каталога, карты знаний и устройств; карточки во всю ширину с тизерной ячейкой одной ширины."
+latest_en: "README: teasers for the catalogue, knowledge-map and hardware cards; full-width cards with one teaser-cell width."
 ---
 
 # Changelog
 
+## 2026-12-07
+
+- Selected verified teasers for the software catalogue and for the knowledge-map and hardware rows: a logo for platforms, a device photo or screen capture for devices and firmware, a real screenshot for interfaces; every link was checked through GitHub's image proxy and a browser request, natural sizes are recorded in `software[].preview` so pictures with another aspect ratio are contained instead of stretched.
+- Made every README card span the full content width with one teaser-cell width; the generator adds a transparent local spacer because GitHub renders README tables as shrink-to-fit blocks.
 ## 2026-12-06
 
 - Added decks4all with source-specific architecture, UI, audio, MIDI, licensing and compatibility notes and quarterly monitoring.

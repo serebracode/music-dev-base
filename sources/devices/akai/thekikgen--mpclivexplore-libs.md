@@ -17,7 +17,7 @@ reuse: "?"
 devices: []
 topics: ["devices","akai","formats","research"]
 monitor: [{"id":"github:thekikgen/mpclivexplore-libs","name":"GitHub: TheKikGen/MPCLiveXplore-libs","kind":"github","repo":"TheKikGen/MPCLiveXplore-libs","files":["README.md","CHANGELOG.md","LICENSE"],"order":26}]
-software: [{"group":"akai","order":61,"name":"MPCLiveXplore-libs","role_ru":"MIDI/ALSA/LD_PRELOAD research tools","role_en":"MIDI/ALSA/LD_PRELOAD research tools","platform_ru":"MPC standalone Linux","platform_en":"MPC standalone Linux","reuse":"?"}]
+software: [{"group":"akai","order":61,"name":"MPCLiveXplore-libs","role_ru":"MIDI/ALSA/LD_PRELOAD research tools","role_en":"MIDI/ALSA/LD_PRELOAD research tools","platform_ru":"MPC standalone Linux","platform_en":"MPC standalone Linux","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/TheKikGen/MPCLiveXplore-libs","image_url":"https://img.youtube.com/vi/Dc77jStsER8/0.jpg","width":480,"height":360,"alt_ru":"Akai MPC в роли контроллера Mac","alt_en":"Akai MPC used as a Mac controller","rights":"External source preview only; not stored in this repository."}}]
 ---
 # TheKikGen/MPCLiveXplore-libs
 

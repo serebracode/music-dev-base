@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["digitone-ii"]
 topics: ["devices","elektron","development","protocols","tools"]
 monitor: [{"id":"github:nzimas/digirust","name":"GitHub: nzimas/digirust","kind":"github","repo":"nzimas/digirust","files":["README.md","CHANGELOG.md","LICENSE"],"order":15}]
-software: [{"group":"elektron","order":29,"name":"digirust","role_ru":"firmware research/patcher","role_en":"firmware research/patcher","platform_ru":"Digitone II OS 1.12","platform_en":"Digitone II OS 1.12","reuse":"?"}]
+software: [{"group":"elektron","order":29,"name":"digirust","role_ru":"firmware research/patcher","role_en":"firmware research/patcher","platform_ru":"Digitone II OS 1.12","platform_en":"Digitone II OS 1.12","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/nzimas/digirust#readme","image_url":"https://raw.githubusercontent.com/nzimas/digirust/HEAD/web/assets/apps/vascular/artwork.jpg","width":1024,"height":500,"alt_ru":"Редактор узлов digirust","alt_en":"digirust node editor","rights":"External source preview only; not stored in this repository."}}]
 ---
 # nzimas/digirust
 

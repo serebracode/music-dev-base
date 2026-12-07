@@ -16,7 +16,7 @@ reuse: "A"
 devices: []
 topics: ["ui","immediate-mode","debug"]
 monitor: [{"id":"github:ocornut/imgui","name":"GitHub: ocornut/imgui","kind":"github","repo":"ocornut/imgui","files":["README.md","CHANGELOG.md","LICENSE"],"order":45}]
-software: [{"group":"desktop-ui","order":11,"name":"Dear ImGui","role_ru":"immediate-mode engineering UI","role_en":"immediate-mode engineering UI","platform_ru":"C++ desktop/tools","platform_en":"C++ desktop/tools","reuse":"A"}]
+software: [{"group":"desktop-ui","order":11,"name":"Dear ImGui","role_ru":"immediate-mode engineering UI","role_en":"immediate-mode engineering UI","platform_ru":"C++ desktop/tools","platform_en":"C++ desktop/tools","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/ocornut/imgui","image_url":"https://user-images.githubusercontent.com/8225057/190203358-6988b846-0686-480e-8663-1311fbd18abd.jpg","width":1280,"height":713,"alt_ru":"Демо-окно Dear ImGui поверх игровой сцены","alt_en":"Dear ImGui demo window over a game scene","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Dear ImGui
 

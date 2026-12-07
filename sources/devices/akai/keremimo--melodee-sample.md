@@ -16,7 +16,7 @@ reuse: "B"
 devices: ["mpc-one-g2","mpc-sample"]
 topics: ["devices"]
 monitor: [{"id":"github:keremimo/melodee-sample","name":"GitHub: keremimo/melodee-sample","kind":"github","repo":"keremimo/melodee-sample","files":["README.md","LICENSE","THIRD_PARTY.md","AGENTS.md","docs/GUIDE.md","docs/MELODEE.md","docs/LOOPER.md","docs/MIDI_TRACKS.md"],"order":144}]
-software: [{"group":"akai","order":55,"name":"Melodee","role_ru":"groovebox, sampler, synth/plug-in host, sequencer","role_en":"groovebox, sampler, synth/plug-in host and sequencer","platform_ru":"MPC Sample 1.3.0.12","platform_en":"MPC Sample 1.3.0.12","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/keremimo/melodee-sample#readme","image_url":"https://raw.githubusercontent.com/keremimo/melodee-sample/HEAD/docs/images/melodee-promo.png","alt_ru":"Промо-экран Melodee","alt_en":"Melodee interface preview","rights":"External source preview only; not stored in this repository."}}]
+software: [{"group":"akai","order":55,"name":"Melodee","role_ru":"groovebox, sampler, synth/plug-in host, sequencer","role_en":"groovebox, sampler, synth/plug-in host and sequencer","platform_ru":"MPC Sample 1.3.0.12","platform_en":"MPC Sample 1.3.0.12","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/keremimo/melodee-sample#readme","image_url":"https://raw.githubusercontent.com/keremimo/melodee-sample/HEAD/docs/images/guide/screen.png","width":2320,"height":1160,"alt_ru":"Melodee: окно с волной и MPC Sample","alt_en":"Melodee: waveform window and the MPC Sample","rights":"External source preview only; not stored in this repository."}}]
 ---
 # keremimo/melodee-sample
 

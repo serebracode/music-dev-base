@@ -16,7 +16,7 @@ reuse: "D"
 devices: ["trimui-brick"]
 topics: ["platforms","trimui-brick","nextui","alsa","sdl","usb-dac"]
 monitor: [{"id":"github:jaezdev/trimui-fixes","name":"GitHub: jaezdev/trimui-fixes","kind":"github","repo":"jaezdev/trimui-fixes","files":["README.md","CHANGELOG.md","LICENSE"],"order":90}]
-software: [{"group":"handheld","order":91,"name":"trimui-fixes","role_ru":"USB audio routing scripts","role_en":"USB audio routing scripts","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"D"}]
+software: [{"group":"handheld","order":91,"name":"trimui-fixes","role_ru":"USB audio routing scripts","role_en":"USB audio routing scripts","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"D","preview":{"status":"verified-external","source_url":"https://trimui.com/pages/trimui-brick","image_url":"https://trimui.com/cdn/shop/files/EN_TRIMUI_BRICK_01.png?v=1730202877&width=800","width":800,"height":800,"alt_ru":"TrimUI Brick","alt_en":"TrimUI Brick","rights":"Manufacturer image from the official product page; external link only, not stored in this repository."}}]
 ---
 # trimui-fixes: NextUI USB DAC routing
 

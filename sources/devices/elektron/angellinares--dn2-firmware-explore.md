@@ -16,7 +16,7 @@ reuse: "B"
 devices: ["digitone-ii"]
 topics: ["devices","elektron","digitone-ii","dn1","ele3","coldfire-v4e","sharc","sysex","mods"]
 monitor: []
-software: [{"group":"elektron","order":24,"name":"dn2_firmware_explore / dnfw","role_ru":"firmware toolchain/patcher","role_en":"firmware toolchain/patcher","platform_ru":"Digitone II OS 1.11+","platform_en":"Digitone II OS 1.11+","reuse":"B"}]
+software: [{"group":"elektron","order":24,"name":"dn2_firmware_explore / dnfw","role_ru":"firmware toolchain/patcher","role_en":"firmware toolchain/patcher","platform_ru":"Digitone II OS 1.11+","platform_en":"Digitone II OS 1.11+","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/angellinares/dn2_firmware_explore#readme","image_url":"https://raw.githubusercontent.com/angellinares/dn2_firmware_explore/HEAD/docs/img/mod-logo-concept.png","width":1024,"height":512,"alt_ru":"Пиксельная иллюстрация проекта dnfw","alt_en":"dnfw project pixel-art illustration","rights":"External source preview only; not stored in this repository."}}]
 ---
 # angellinares/dn2_firmware_explore
 

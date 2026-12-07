@@ -16,7 +16,7 @@ reuse: "A"
 devices: []
 topics: ["ui","apple-native"]
 monitor: [{"id":"github:audiokit/audiokitui","name":"GitHub: AudioKit/AudioKitUI","kind":"github","repo":"AudioKit/AudioKitUI","files":["README.md","CHANGELOG.md","LICENSE"],"order":42}]
-software: [{"group":"desktop-ui","order":6,"name":"AudioKitUI","role_ru":"audio UI/visualization","role_en":"audio UI/visualization","platform_ru":"iOS, macOS","platform_en":"iOS, macOS","reuse":"A"}]
+software: [{"group":"desktop-ui","order":6,"name":"AudioKitUI","role_ru":"audio UI/visualization","role_en":"audio UI/visualization","platform_ru":"iOS, macOS","platform_en":"iOS, macOS","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/AudioKit/AudioKitUI","image_url":"https://github.com/AudioKit/Cookbook/raw/main/Cookbook/Cookbook/Assets.xcassets/audiokit-icon.imageset/audiokit-icon.png","width":466,"height":466,"alt_ru":"Логотип AudioKit (AK)","alt_en":"AudioKit (AK) logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 # AudioKitUI
 

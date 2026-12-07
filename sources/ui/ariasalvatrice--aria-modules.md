@@ -16,7 +16,7 @@ reuse: "C"
 devices: []
 topics: ["ui","custom-modular-ui","controls","graphics"]
 monitor: [{"id":"github:ariasalvatrice/ariamodules","name":"GitHub: AriaSalvatrice/AriaModules","kind":"github","repo":"AriaSalvatrice/AriaModules","files":["README.md","LICENSE.txt","plugin.json"],"order":113}]
-software: [{"group":"modular-spatial","order":18,"name":"AriaModules","role_ru":"synth/sequencer modules","role_en":"synth/sequencer modules","platform_ru":"VCV Rack","platform_en":"VCV Rack","reuse":"C"}]
+software: [{"group":"modular-spatial","order":18,"name":"AriaModules","role_ru":"synth/sequencer modules","role_en":"synth/sequencer modules","platform_ru":"VCV Rack","platform_en":"VCV Rack","reuse":"C","preview":{"status":"verified-external","source_url":"https://github.com/AriaSalvatrice/AriaModules#readme","image_url":"https://raw.githubusercontent.com/AriaSalvatrice/AriaModules/HEAD/doc/collection.jpg","width":1620,"height":760,"alt_ru":"Патч в VCV Rack с модулями Aria Salvatrice","alt_en":"VCV Rack patch with Aria Salvatrice modules","rights":"External source preview only; not stored in this repository."}}]
 ---
 # AriaModules
 

@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["sp-404mkii"]
 topics: ["devices","roland","development","protocols","tools"]
 monitor: [{"id":"github:pauldavisf/sp404-pattern-exporter","name":"GitHub: pauldavisf/sp404-pattern-exporter","kind":"github","repo":"pauldavisf/sp404-pattern-exporter","files":["README.md","CHANGELOG.md","LICENSE"],"order":30}]
-software: [{"group":"roland","order":46,"name":"SP404 Pattern Exporter","role_ru":"pattern/stem exporter","role_en":"pattern/stem exporter","platform_ru":"Windows, macOS / USB","platform_en":"Windows, macOS / USB","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/pauldavisf/sp404-pattern-exporter#readme","image_url":"https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/HEAD/docs/screenshots/interface-en.png","alt_ru":"Интерфейс SP404 Pattern Exporter","alt_en":"SP404 Pattern Exporter interface","rights":"External source preview only; not stored in this repository."}}]
+software: [{"group":"roland","order":46,"name":"SP404 Pattern Exporter","role_ru":"pattern/stem exporter","role_en":"pattern/stem exporter","platform_ru":"Windows, macOS / USB","platform_en":"Windows, macOS / USB","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/pauldavisf/sp404-pattern-exporter#readme","image_url":"https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/HEAD/docs/screenshots/interface-en.png","width":1440,"height":1226,"alt_ru":"Интерфейс SP404 Pattern Exporter","alt_en":"SP404 Pattern Exporter interface","rights":"External source preview only; not stored in this repository."}}]
 ---
 # pauldavisf/sp404-pattern-exporter
 

@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["mpc-one-g2"]
 topics: ["devices","akai","formats","research"]
 monitor: [{"id":"github:p3r7/mpc-tools","name":"GitHub: p3r7/mpc-tools","kind":"github","repo":"p3r7/mpc-tools","files":["README.md","CHANGELOG.md","LICENSE"],"order":27}]
-software: [{"group":"akai","order":64,"name":"mpc-tools","role_ru":"CLI and Kaitai format tools","role_en":"CLI and Kaitai format tools","platform_ru":"MPC2000XL formats","platform_en":"MPC2000XL formats","reuse":"?"}]
+software: [{"group":"akai","order":64,"name":"mpc-tools","role_ru":"CLI and Kaitai format tools","role_en":"CLI and Kaitai format tools","platform_ru":"MPC2000XL formats","platform_en":"MPC2000XL formats","reuse":"?","preview":{"status":"verified-external","source_url":"https://commons.wikimedia.org/wiki/File:Akai_MPC2000XL.jpg","image_url":"https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Akai_MPC2000XL.jpg/960px-Akai_MPC2000XL.jpg","width":960,"height":610,"alt_ru":"Akai MPC2000XL с наушниками","alt_en":"Akai MPC2000XL with headphones","rights":"Public domain, user:withe, via Wikimedia Commons; external link only, not stored in this repository."}}]
 ---
 # p3r7/mpc-tools
 

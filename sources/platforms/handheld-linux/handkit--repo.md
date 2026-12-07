@@ -16,7 +16,7 @@ reuse: "A"
 devices: ["trimui-brick"]
 topics: ["platforms","handheld-linux","sdl3","toolchain","packaging"]
 monitor: [{"id":"github:code-beans/handkit","name":"GitHub: code-beans/handkit","kind":"github","repo":"code-beans/handkit","files":["README.md","CHANGELOG.md","LICENSE","docs/platforms.md"],"order":86}]
-software: [{"group":"handheld","order":77,"name":"Handkit","role_ru":"SDK/toolchain/packaging","role_en":"SDK/toolchain/packaging","platform_ru":"Brick Pro/NextUI, ARM64","platform_en":"Brick Pro/NextUI, ARM64","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/code-beans/handkit#readme","image_url":"https://raw.githubusercontent.com/code-beans/handkit/HEAD/docs/images/demo-gles.png","alt_ru":"Демонстрация Handkit на устройстве","alt_en":"Handkit device demonstration","rights":"External source preview only; not stored in this repository."}}]
+software: [{"group":"handheld","order":77,"name":"Handkit","role_ru":"SDK/toolchain/packaging","role_en":"SDK/toolchain/packaging","platform_ru":"Brick Pro/NextUI, ARM64","platform_en":"Brick Pro/NextUI, ARM64","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/code-beans/handkit#readme","image_url":"https://raw.githubusercontent.com/code-beans/handkit/HEAD/docs/images/demo-gles.png","width":1024,"height":768,"alt_ru":"Демонстрация Handkit на устройстве","alt_en":"Handkit device demonstration","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Handkit
 

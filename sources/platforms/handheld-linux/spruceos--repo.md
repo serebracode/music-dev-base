@@ -17,7 +17,7 @@ reuse: "C"
 devices: ["trimui-brick","trimui-brick-pro"]
 topics: ["platforms","trimui-brick","handheld-linux","operating-system","sd-boot","emmc-research"]
 monitor: []
-software: [{"group":"handheld","order":102,"name":"spruceOS","role_ru":"Python/PyUI интерфейс, сервисы и приложения для Linux-базы oakMOSS","role_en":"Python/PyUI frontend, services and apps running on oakMOSS base Linux","platform_ru":"TrimUI Brick (через oakMOSS) и другие handheld","platform_en":"TrimUI Brick (via oakMOSS) and other handhelds","reuse":"C"}]
+software: [{"group":"handheld","order":102,"name":"spruceOS","role_ru":"Python/PyUI интерфейс, сервисы и приложения для Linux-базы oakMOSS","role_en":"Python/PyUI frontend, services and apps running on oakMOSS base Linux","platform_ru":"TrimUI Brick (через oakMOSS) и другие handheld","platform_en":"TrimUI Brick (via oakMOSS) and other handhelds","reuse":"C","preview":{"status":"verified-external","source_url":"https://github.com/spruceUI/spruceOS#readme","image_url":"https://raw.githubusercontent.com/spruceUI/spruceOS/HEAD/App/BootLogo/Imgs/GBA%20Health%20Safety%20720x480.png","width":720,"height":480,"alt_ru":"Загрузочный экран spruceOS с предупреждением о здоровье и безопасности","alt_en":"spruceOS boot screen with the health and safety warning","rights":"External source preview only; not stored in this repository."}}]
 ---
 
 # spruceOS

@@ -16,7 +16,7 @@ reuse: "?"
 devices: ["digitone-ii"]
 topics: ["devices","digitone-ii","sysex","pattern-format","web-midi"]
 monitor: [{"id":"github:zooloo303/digi-roll","name":"GitHub: zooloo303/digi-roll","kind":"github","repo":"zooloo303/digi-roll","files":["README.md","LICENSE","docs/dn2-pattern-format.md","docs/elektron-sysex-protocol.md"],"order":138}]
-software: [{"group":"elektron","order":33,"name":"digi-roll","role_ru":"pattern/SysEx research tools","role_en":"pattern/SysEx research tools","platform_ru":"Digitone II","platform_en":"Digitone II","reuse":"?"}]
+software: [{"group":"elektron","order":33,"name":"digi-roll","role_ru":"pattern/SysEx research tools","role_en":"pattern/SysEx research tools","platform_ru":"Digitone II","platform_en":"Digitone II","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/zooloo303/digi-roll#readme","image_url":"https://raw.githubusercontent.com/zooloo303/digi-roll/HEAD/studio/screenshots/drum-steps-0.6.1.png","width":1600,"height":1032,"alt_ru":"Секвенсор digi-roll","alt_en":"digi-roll sequencer","rights":"External source preview only; not stored in this repository."}}]
 ---
 # zooloo303/digi-roll
 

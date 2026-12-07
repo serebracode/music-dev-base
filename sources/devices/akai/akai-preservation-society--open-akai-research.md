@@ -17,7 +17,7 @@ reuse: "?"
 devices: []
 topics: ["devices","akai","formats","research"]
 monitor: [{"id":"github:akai-preservation-society/open-akai-research","name":"GitHub: Akai-Preservation-Society/open-akai-research","kind":"github","repo":"Akai-Preservation-Society/open-akai-research","files":["README.md","CHANGELOG.md","LICENSE"],"order":28}]
-software: [{"group":"akai","order":65,"name":"open-akai-research","role_ru":"ROM/storage/format research tools","role_en":"ROM/storage/format research tools","platform_ru":"vintage MPC/S-series","platform_en":"vintage MPC/S-series","reuse":"?"}]
+software: [{"group":"akai","order":65,"name":"open-akai-research","role_ru":"ROM/storage/format research tools","role_en":"ROM/storage/format research tools","platform_ru":"vintage MPC/S-series","platform_en":"vintage MPC/S-series","reuse":"?","preview":{"status":"verified-external","source_url":"https://commons.wikimedia.org/wiki/File:MPC_3000_Limited_Edition_(crop).jpg","image_url":"https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/MPC_3000_Limited_Edition_%28crop%29.jpg/960px-MPC_3000_Limited_Edition_%28crop%29.jpg","width":960,"height":920,"alt_ru":"Akai MPC3000 Limited Edition","alt_en":"Akai MPC3000 Limited Edition","rights":"CC0, Smithsonian Institution, via Wikimedia Commons; external link only, not stored in this repository."}}]
 ---
 # Akai-Preservation-Society/open-akai-research
 

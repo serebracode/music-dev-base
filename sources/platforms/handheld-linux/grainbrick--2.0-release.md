@@ -16,7 +16,7 @@ reuse: "D"
 devices: ["trimui-brick"]
 topics: ["platforms","handheld-linux","knulli","granular-synthesis","rhythm","midi"]
 monitor: [{"id":"github:etrnliam/grainbrick","name":"GitHub: ETRNLIAM/GrainBrick","kind":"github","repo":"ETRNLIAM/GrainBrick","files":["README.md","CHANGELOG.md","LICENSE"],"order":59}]
-software: [{"group":"handheld","order":79,"name":"GrainBrick 2.0","role_ru":"granular sampler/synth/groovebox","role_en":"granular sampler/synth/groovebox","platform_ru":"TrimUI Brick, RG40XXV / KNULLI","platform_en":"TrimUI Brick, RG40XXV / KNULLI","reuse":"D"}]
+software: [{"group":"handheld","order":79,"name":"GrainBrick 2.0","role_ru":"granular sampler/synth/groovebox","role_en":"granular sampler/synth/groovebox","platform_ru":"TrimUI Brick, RG40XXV / KNULLI","platform_en":"TrimUI Brick, RG40XXV / KNULLI","reuse":"D","preview":{"status":"verified-external","source_url":"https://trimui.com/pages/trimui-brick","image_url":"https://trimui.com/cdn/shop/files/EN_TRIMUI_BRICK_01.png?v=1730202877&width=800","width":800,"height":800,"alt_ru":"TrimUI Brick","alt_en":"TrimUI Brick","rights":"Manufacturer image from the official product page; external link only, not stored in this repository."}}]
 ---
 # GrainBrick Beta 2.0 release
 

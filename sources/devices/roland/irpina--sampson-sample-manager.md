@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["sp-404mkii"]
 topics: ["devices","roland","development","protocols","tools"]
 monitor: [{"id":"github:irpina/sampson-sample-manager","name":"GitHub: irpina/Sampson-Sample-Manager","kind":"github","repo":"irpina/Sampson-Sample-Manager","files":["README.md","CHANGELOG.md","LICENSE"],"order":33}]
-software: [{"group":"roland","order":52,"name":"Sampson Sample Manager","role_ru":"sample manager/converter","role_en":"sample manager/converter","platform_ru":"desktop / SP-404MKII, MPC","platform_en":"desktop / SP-404MKII, MPC","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/irpina/Sampson-Sample-Manager#readme","image_url":"https://raw.githubusercontent.com/irpina/Sampson-Sample-Manager/HEAD/ui/sampsontransparent2.png","alt_ru":"Интерфейс Sampson Sample Manager","alt_en":"Sampson Sample Manager interface","rights":"External source preview only; not stored in this repository."}}]
+software: [{"group":"roland","order":52,"name":"Sampson Sample Manager","role_ru":"sample manager/converter","role_en":"sample manager/converter","platform_ru":"desktop / SP-404MKII, MPC","platform_en":"desktop / SP-404MKII, MPC","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/irpina/Sampson-Sample-Manager#readme","image_url":"https://raw.githubusercontent.com/irpina/Sampson-Sample-Manager/HEAD/ui/sampsontransparent2.png","width":1125,"height":223,"alt_ru":"Интерфейс Sampson Sample Manager","alt_en":"Sampson Sample Manager interface","rights":"External source preview only; not stored in this repository."}}]
 ---
 # irpina/Sampson-Sample-Manager
 

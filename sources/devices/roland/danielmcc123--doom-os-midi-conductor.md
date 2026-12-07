@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["sp-404mkii"]
 topics: ["devices","roland","sp-404mkii","doom-os","midi","cc","sequencer","routing"]
 monitor: [{"id":"github:danielmcc123/doom-os-midi-conductor","name":"GitHub: danielmcc123/doom-os-midi-conductor","kind":"github","repo":"danielmcc123/doom-os-midi-conductor","files":["README.md","CHANGELOG.md","LICENSE"],"order":38}]
-software: [{"group":"roland","order":43,"name":"MIDI Conductor","role_ru":"MIDI sequencer/controller firmware","role_en":"MIDI sequencer/controller firmware","platform_ru":"SP-404MKII","platform_en":"SP-404MKII","reuse":"?"}]
+software: [{"group":"roland","order":43,"name":"MIDI Conductor","role_ru":"MIDI sequencer/controller firmware","role_en":"MIDI sequencer/controller firmware","platform_ru":"SP-404MKII","platform_en":"SP-404MKII","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/danielmcc123/doom-os-midi-conductor#readme","image_url":"https://raw.githubusercontent.com/danielmcc123/doom-os-midi-conductor/HEAD/images/ccmap-range.png","width":804,"height":420,"alt_ru":"Таблица CC MAP в MIDI Conductor","alt_en":"MIDI Conductor CC MAP table","rights":"External source preview only; not stored in this repository."}}]
 ---
 # danielmcc123/doom-os-midi-conductor
 

@@ -16,7 +16,7 @@ reuse: "C"
 devices: []
 topics: ["ui","spatial-audio","ambisonics","hrtf","vbap","room-simulation"]
 monitor: [{"id":"github:leomccormack/spatial_audio_framework","name":"GitHub: leomccormack/Spatial_Audio_Framework","kind":"github","repo":"leomccormack/Spatial_Audio_Framework","files":["README.md","LICENSE.md","CMakeLists.txt"],"order":110}]
-software: [{"group":"modular-spatial","order":17,"name":"Spatial Audio Framework","role_ru":"spatial DSP engine","role_en":"spatial DSP engine","platform_ru":"C / desktop/embedded","platform_en":"C / desktop/embedded","reuse":"C"}]
+software: [{"group":"modular-spatial","order":17,"name":"Spatial Audio Framework","role_ru":"spatial DSP engine","role_en":"spatial DSP engine","platform_ru":"C / desktop/embedded","platform_en":"C / desktop/embedded","reuse":"C","preview":{"status":"verified-external","source_url":"https://github.com/leomccormack/Spatial_Audio_Framework#readme","image_url":"https://raw.githubusercontent.com/leomccormack/Spatial_Audio_Framework/HEAD/saf.svg","width":826.0,"height":400.0,"alt_ru":"Заголовок блок-схемы Spatial Audio Framework","alt_en":"Spatial Audio Framework block diagram header","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Spatial Audio Framework
 

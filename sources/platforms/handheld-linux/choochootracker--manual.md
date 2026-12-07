@@ -16,7 +16,7 @@ reuse: "?"
 devices: ["rg353v"]
 topics: ["platforms","handheld-linux","arm64"]
 monitor: []
-software: [{"group":"handheld","order":80,"name":"ChooChooTracker","role_ru":"tracker/sampler/recorder","role_en":"tracker/sampler/recorder","platform_ru":"handheld Linux / SDL","platform_en":"handheld Linux / SDL","reuse":"?"}]
+software: [{"group":"handheld","order":80,"name":"ChooChooTracker","role_ru":"tracker/sampler/recorder","role_en":"tracker/sampler/recorder","platform_ru":"handheld Linux / SDL","platform_en":"handheld Linux / SDL","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/paiheulevrai/Choochootracker#readme","image_url":"https://raw.githubusercontent.com/paiheulevrai/Choochootracker/HEAD/tracker/packaging/portmaster/screenshot.png","width":640,"height":480,"alt_ru":"Экран ChooChooTracker","alt_en":"ChooChooTracker screen","rights":"External source preview only; not stored in this repository."}}]
 ---
 # ChooChooTracker manual
 

@@ -16,7 +16,7 @@ reuse: "?"
 devices: ["sp-404mkii"]
 topics: ["devices","roland","sp-404mkii","usb-cdc-acm","project","sample","midi","reverse-engineering"]
 monitor: [{"id":"github:iare-digital/open404","name":"GitHub: iare-digital/open404","kind":"github","repo":"iare-digital/open404","files":["README.md","CHANGELOG.md","LICENSE"],"order":34}]
-software: [{"group":"roland","order":50,"name":"open404","role_ru":"USB protocol, backup and format toolkit","role_en":"USB protocol, backup and format toolkit","platform_ru":"desktop / SP-404MKII","platform_en":"desktop / SP-404MKII","reuse":"?"}]
+software: [{"group":"roland","order":50,"name":"open404","role_ru":"USB protocol, backup and format toolkit","role_en":"USB protocol, backup and format toolkit","platform_ru":"desktop / SP-404MKII","platform_en":"desktop / SP-404MKII","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/iare-digital/open404#readme","image_url":"https://raw.githubusercontent.com/iare-digital/open404/HEAD/docs/assets/social-preview.jpg","width":1280,"height":640,"alt_ru":"Заставка open404","alt_en":"open404 title art","rights":"External source preview only; not stored in this repository."}}]
 ---
 # iare-digital/open404
 

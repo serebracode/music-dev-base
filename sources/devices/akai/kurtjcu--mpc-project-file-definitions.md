@@ -17,7 +17,7 @@ reuse: "?"
 devices: []
 topics: ["devices","akai","formats","research"]
 monitor: [{"id":"github:kurtjcu/mpc-project-file-definitions","name":"GitHub: kurtjcu/MPC-project-file-definitions","kind":"github","repo":"kurtjcu/MPC-project-file-definitions","files":["README.md","CHANGELOG.md","LICENSE"],"order":25}]
-software: [{"group":"akai","order":63,"name":"MPC project definitions","role_ru":"XPJ format definitions/analysis","role_en":"XPJ format definitions/analysis","platform_ru":"MPC OS 3.7+","platform_en":"MPC OS 3.7+","reuse":"?"}]
+software: [{"group":"akai","order":63,"name":"MPC project definitions","role_ru":"XPJ format definitions/analysis","role_en":"XPJ format definitions/analysis","platform_ru":"MPC OS 3.7+","platform_en":"MPC OS 3.7+","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/kurtjcu/MPC-project-file-definitions#readme","image_url":"https://raw.githubusercontent.com/kurtjcu/MPC-project-file-definitions/HEAD/resources/Drum%20track%20with%20automation.png","width":2551,"height":1213,"alt_ru":"Схема таймлайна проекта MPC","alt_en":"MPC project timeline diagram","rights":"External source preview only; not stored in this repository."}}]
 ---
 # kurtjcu/MPC-project-file-definitions
 

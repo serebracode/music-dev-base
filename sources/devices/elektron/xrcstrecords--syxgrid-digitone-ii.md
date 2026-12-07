@@ -17,7 +17,7 @@ reuse: "?"
 devices: ["digitone-ii"]
 topics: ["devices","elektron","development","protocols","tools"]
 monitor: [{"id":"github:xrcstrecords/syxgrid-digitone-ii","name":"GitHub: xrcstrecords/syxgrid-digitone-ii","kind":"github","repo":"xrcstrecords/syxgrid-digitone-ii","files":["README.md","CHANGELOG.md","LICENSE"],"order":13}]
-software: [{"group":"elektron","order":34,"name":"SyxGrid Digitone II","role_ru":"project/preset/pattern editor","role_en":"project/preset/pattern editor","platform_ru":"Web MIDI / Digitone II","platform_en":"Web MIDI / Digitone II","reuse":"?"}]
+software: [{"group":"elektron","order":34,"name":"SyxGrid Digitone II","role_ru":"project/preset/pattern editor","role_en":"project/preset/pattern editor","platform_ru":"Web MIDI / Digitone II","platform_en":"Web MIDI / Digitone II","reuse":"?","preview":{"status":"verified-external","source_url":"https://www.elektron.se/explore/digitone-ii","image_url":"https://www.elektron.se/media/2024/10/Digitone-II-machines-600x337.avif","width":600,"height":337,"alt_ru":"Elektron Digitone II","alt_en":"Elektron Digitone II","rights":"Manufacturer image from the official product page; external link only, not stored in this repository."}}]
 ---
 # xrcstrecords/syxgrid-digitone-ii
 

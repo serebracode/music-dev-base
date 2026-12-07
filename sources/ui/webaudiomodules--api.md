@@ -16,7 +16,7 @@ reuse: "?"
 devices: []
 topics: ["ui","web-plugin-api"]
 monitor: [{"id":"github:webaudiomodules/api","name":"GitHub: webaudiomodules/api","kind":"github","repo":"webaudiomodules/api","files":["README.md","CHANGELOG.md","LICENSE"],"order":49}]
-software: [{"group":"desktop-ui","order":10,"name":"Web Audio Modules API","role_ru":"browser plug-in API","role_en":"browser plug-in API","platform_ru":"Web Audio","platform_en":"Web Audio","reuse":"?"}]
+software: [{"group":"desktop-ui","order":10,"name":"Web Audio Modules API","role_ru":"browser plug-in API","role_en":"browser plug-in API","platform_ru":"Web Audio","platform_en":"Web Audio","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/webaudiomodules/api#readme","image_url":"https://raw.githubusercontent.com/webaudiomodules/api/HEAD/docs/typedoc/assets/icons.png","width":238,"height":204,"alt_ru":"Знак Web Audio Modules","alt_en":"Web Audio Modules mark","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Web Audio Modules API
 

@@ -9,31 +9,31 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 
 > [!NOTE]
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 6 December 2026.** Added decks4all: DJ software and audio engine, waveform, MIDI and handheld UI examples; included in quarterly monitoring. Quarterly monitoring covers **167 external sources**.
+> **Updated 7 December 2026.** README: teasers for the catalogue, knowledge-map and hardware cards; full-width cards with one teaser-cell width. Quarterly monitoring covers **167 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
 
-<table><tr><td width="176"><img src="assets/previews/desktop-ui.svg" width="160" alt="Research preview"></td><td><strong><a href="docs/research/README.en.md">Research</a></strong><br>Timbre, perception, language, audio models and datasets.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/desktop-ui.svg" width="160" alt="DSP preview"></td><td><strong><a href="sources/dsp/README.en.md">Audio &amp; DSP</a></strong><br>Synthesis, sampling, effects and audio I/O.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/timeline.svg" width="160" alt="MIDI preview"></td><td><strong><a href="sources/midi-sysex/README.en.md">MIDI / SysEx</a></strong><br>Protocols, messages and parameter exchange.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/desktop-ui.svg" width="160" alt="Framework preview"></td><td><strong><a href="sources/audio-frameworks/README.en.md">Frameworks</a></strong><br>Plug-in APIs, app frameworks and audio backends.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="Hardware preview"></td><td><strong><a href="docs/devices/README.en.md">Hardware</a></strong><br>Firmware, specifications and protocols.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/handheld.svg" width="160" alt="Platform preview"></td><td><strong><a href="docs/platforms/handheld-linux/README.en.md">Platforms</a></strong><br>OS, runtime, ARM64 and ALSA/SDL.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/desktop-ui.svg" width="160" alt="Interface preview"></td><td><strong><a href="docs/ui/README.en.md">Interfaces</a></strong><br>Desktop, touch, web, firmware and modular UI.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/network.svg" width="160" alt="Agent skills preview"></td><td><strong><a href="docs/agent-skills/README.en.md">Agent skills</a></strong><br>Software, Web Audio and interface-development skills.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/timeline.svg" width="160" alt="Software preview"></td><td><strong><a href="docs/software-examples/README.en.md">Software</a></strong><br>Applications, examples and licensing.</td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://commons.wikimedia.org/wiki/File:Spectrogram_of_close_front_unrounded_vowel_(IPA_i).png"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Spectrogram_of_close_front_unrounded_vowel_%28IPA_i%29.png/960px-Spectrogram_of_close_front_unrounded_vowel_%28IPA_i%29.png" width="208" height="118" alt="Spectrogram of the vowel [i]"></a></td><td valign="top"><strong><a href="docs/research/README.en.md">Research</a></strong><br>Timbre, perception, language, audio models and datasets.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://commons.wikimedia.org/wiki/File:Waveforms.png"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Waveforms.png/960px-Waveforms.png" width="159" height="118" alt="Waveforms: sine, square, triangle, sawtooth"></a></td><td valign="top"><strong><a href="sources/dsp/README.en.md">Audio &amp; DSP</a></strong><br>Synthesis, sampling, effects and audio I/O.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://commons.wikimedia.org/wiki/File:Midi_ports_and_cable.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Midi_ports_and_cable.jpg" width="172" height="118" alt="MIDI ports and a DIN cable"></a></td><td valign="top"><strong><a href="sources/midi-sysex/README.en.md">MIDI / SysEx</a></strong><br>Protocols, messages and parameter exchange.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://github.com/juce-framework/JUCE#readme"><img src="https://assets.juce.com/juce/JUCE_banner_github.png" width="208" height="80" alt="JUCE logo: coloured wheel and wordmark"></a></td><td valign="top"><strong><a href="sources/audio-frameworks/README.en.md">Frameworks</a></strong><br>Plug-in APIs, app frameworks and audio backends.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://www.roland.com/global/products/sp-404mk2/"><img src="https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_1.jpg" width="157" height="118" alt="Roland SP-404MKII"></a></td><td valign="top"><strong><a href="docs/devices/README.en.md">Hardware</a></strong><br>Firmware, specifications and protocols.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://rocknix.org/devices/anbernic/rg353pmvvs/"><img src="https://rocknix.org/_inc/images/devices/anbernic-rg353.png" width="208" height="105" alt="Anbernic RG353V in the centre with the RG353PS and RG353M"></a></td><td valign="top"><strong><a href="docs/platforms/handheld-linux/README.en.md">Platforms</a></strong><br>OS, runtime, ARM64 and ALSA/SDL.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://github.com/ocornut/imgui#readme"><img src="https://user-images.githubusercontent.com/8225057/190203358-6988b846-0686-480e-8663-1311fbd18abd.jpg" width="208" height="118" alt="Dear ImGui demo window over a game scene"></a></td><td valign="top"><strong><a href="docs/ui/README.en.md">Interfaces</a></strong><br>Desktop, touch, web, firmware and modular UI.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://agentskills.io/"><img src="https://agentskills.io/mintlify-assets/_mintlify/favicons/agent-skills/YI_e806pMNwgtBx4/_generated/favicon/android-chrome-192x192.png" width="118" height="118" alt="Agent Skills standard icon"></a></td><td valign="top"><strong><a href="docs/agent-skills/README.en.md">Agent skills</a></strong><br>Software, Web Audio and interface-development skills.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://github.com/moahbeatlab/404tui#readme"><img src="https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/pc-pads.png" width="208" height="118" alt="404tui pads interface"></a></td><td valign="top"><strong><a href="docs/software-examples/README.en.md">Software</a></strong><br>Applications, examples and licensing.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
 
 ## Hardware and runtimes
 
-<table><tr><td width="176"><img src="assets/previews/network.svg" width="160" alt="Digitone II preview"></td><td><strong><a href="docs/devices/digitone-ii/README.en.md">Elektron Digitone II</a></strong><br>Manuals, MIDI/SysEx, tools and firmware research.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="MPC Sample preview"></td><td><strong><a href="docs/devices/mpc-sample/README.en.md">Akai MPC Sample</a></strong><br>Rhythmer OS, Melodee, SampQOL OS, MiniMod, plug-in hosting and workflow/format research.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="MPC One G2 preview"></td><td><strong><a href="docs/devices/mpc-one-g2/README.en.md">Akai MPC One G2</a></strong><br>MPC OS, MIDI, projects and external VST2 SDK.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="SP-404MKII preview"></td><td><strong><a href="docs/devices/sp-404mkii/README.en.md">Roland SP-404MKII</a></strong><br>MIDI, projects, DOOM OS, SP-ETC, 404tui and performance replay.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/handheld.svg" width="160" alt="RG353V preview"></td><td><strong><a href="docs/platforms/handheld-linux/rg353v.md">Anbernic RG353V</a></strong><br>Linux/Android, ALSA and microphone path.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/handheld.svg" width="160" alt="TrimUI preview"></td><td><strong><a href="docs/platforms/handheld-linux/trimui-brick-development.md">TrimUI Brick / Brick Pro</a></strong><br>SDKs, audio/MIDI architecture, apps, known failures and test plan.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="MOTU M2 preview"></td><td><strong><a href="docs/devices/motu-m2/README.en.md">MOTU M2</a></strong><br>USB audio and measurement layer.</td></tr></table>
-<table><tr><td width="176"><img src="assets/previews/device.svg" width="160" alt="norns preview"></td><td><strong><a href="docs/ui/norns-patterns.md">monome norns</a></strong><br>Lua, scripts and UI patterns.</td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://www.elektron.se/explore/digitone-ii"><img src="https://www.elektron.se/media/2024/10/Digitone-II-hero-600x337.avif" width="208" height="118" alt="Elektron Digitone II"></a></td><td valign="top"><strong><a href="docs/devices/digitone-ii/README.en.md">Elektron Digitone II</a></strong><br>Manuals, MIDI/SysEx, tools and firmware research.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://www.akaipro.com/mpc-sample/"><img src="https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F86d60514dd804e7f85c5c03a7c03aed1?format=webp" width="208" height="118" alt="Akai MPC Sample from above"></a></td><td valign="top"><strong><a href="docs/devices/mpc-sample/README.en.md">Akai MPC Sample</a></strong><br>Rhythmer OS, Melodee, SampQOL OS, MiniMod, plug-in hosting and workflow/format research.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://www.akaipro.com/mpc-one-g2/"><img src="https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F208c8c6116d14dee82ae199622f88981?format=webp&width=2000" width="208" height="118" alt="Akai MPC One G2"></a></td><td valign="top"><strong><a href="docs/devices/mpc-one-g2/README.en.md">Akai MPC One G2</a></strong><br>MPC OS, MIDI, projects and external VST2 SDK.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://www.roland.com/global/products/sp-404mk2/"><img src="https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_1.jpg" width="157" height="118" alt="Roland SP-404MKII"></a></td><td valign="top"><strong><a href="docs/devices/sp-404mkii/README.en.md">Roland SP-404MKII</a></strong><br>MIDI, projects, DOOM OS, SP-ETC, 404tui and performance replay.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://rocknix.org/devices/anbernic/rg353pmvvs/"><img src="https://rocknix.org/_inc/images/devices/anbernic-rg353.png" width="208" height="105" alt="Anbernic RG353V in the centre with the RG353PS and RG353M"></a></td><td valign="top"><strong><a href="docs/platforms/handheld-linux/rg353v.md">Anbernic RG353V</a></strong><br>Linux/Android, ALSA and microphone path.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://trimui.com/pages/trimui-brick"><img src="https://trimui.com/cdn/shop/files/EN_TRIMUI_BRICK_01.png?v=1730202877&width=800" width="118" height="118" alt="TrimUI Brick"></a></td><td valign="top"><strong><a href="docs/platforms/handheld-linux/trimui-brick-development.md">TrimUI Brick / Brick Pro</a></strong><br>SDKs, audio/MIDI architecture, apps, known failures and test plan.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://motu.com/en-us/products/m-series/"><img src="https://cdn-data.motu.com/django_prod/images/products/2020/01/M2.jpg.1800x1400_q85.jpg" width="152" height="118" alt="MOTU M2 audio interface"></a></td><td valign="top"><strong><a href="docs/devices/motu-m2/README.en.md">MOTU M2</a></strong><br>USB audio and measurement layer.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
+<table width="100%"><tr><td width="224" valign="top"><a href="https://monome.org/docs/norns/"><img src="https://monome.org/docs/norns/image/norns-grey.jpeg" width="177" height="118" alt="monome norns with a grid controller"></a></td><td valign="top"><strong><a href="docs/ui/norns-patterns.md">monome norns</a></strong><br>Lua, scripts and UI patterns.<img src="assets/spacer.svg" width="2000" height="1" alt=""></td></tr></table>
 
 
 ## Software catalogue
@@ -41,7 +41,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 <!-- BEGIN GENERATED SOFTWARE CATALOG -->
 This index of software projects, operating systems, firmware, plug-in technologies, engines and scripts is generated from source-card metadata.
 
-Each project is a fixed-width card: its left side is a verified screen or a link to its visual source; its right side gives practical purpose, platform, reuse and the fact card. The repository does not store third-party images without explicit redistribution rights.
+Each project is a full-width card: its left side is a verified teaser (screen, logo or photo) or a link to its visual source; its right side gives practical purpose, platform, reuse and the fact card. The repository does not store third-party images without explicit redistribution rights.
 
 **Pills:** the coloured pill identifies the platform family; the second is reuse: A permissive · B copyleft · C mixed/conditional · D reference only · ? not classified.
 
@@ -49,48 +49,52 @@ Each project is a fixed-width card: its left side is a verified screen or a link
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://motu.com/en-us/products/m-series/"><img src="https://cdn-data.motu.com/django_prod/images/products/2020/01/M2.jpg.1800x1400_q85.jpg" width="152" height="118" alt="MOTU M2 audio interface"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/motu-m2/official-software.md">MOTU M-Series software</a></strong><br>
 driver, firmware, audio I/O<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Windows, macOS, USB Audio</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/free-audio/clap#readme"><img src="https://raw.githubusercontent.com/free-audio/clap/main/artwork/clap-full-logo-black.png" width="112" height="118" alt="CLAP logo"></a></td>
 <td valign="top">
 <strong><a href="sources/audio-frameworks/clap.md">CLAP</a></strong><br>
 plug-in API<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>Windows, macOS, Linux</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/juce-framework/JUCE"><img src="https://assets.juce.com/juce/JUCE_banner_github.png" width="208" height="80" alt="JUCE logo: coloured wheel and wordmark"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/juce-framework--juce.md">JUCE</a></strong><br>
 app/plug-in framework<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>desktop, mobile, plug-in hosts</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/iPlug2/iPlug2#readme"><img src="https://raw.githubusercontent.com/iPlug2/iPlug2/HEAD/Dependencies/IGraphics/NanoVG/example/screenshot-02.png" width="188" height="118" alt="iPlug2 example plug-in window"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/iplug2--iplug2.md">iPlug2</a></strong><br>
 app/plug-in framework<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>desktop, mobile, web</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -103,42 +107,46 @@ app/plug-in framework<br>
 audio I/O API<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Windows, macOS, Linux</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/steinbergmedia/vstgui#readme"><img src="https://raw.githubusercontent.com/steinbergmedia/vstgui/HEAD/vstgui/doxygen/screenshots/editVST3.png" width="167" height="118" alt="VSTGUI editor window"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/steinbergmedia--vstgui.md">VSTGUI</a></strong><br>
 plug-in UI toolkit<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>VST/AU/AAX hosts</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/AudioKit/AudioKitUI"><img src="https://github.com/AudioKit/Cookbook/raw/main/Cookbook/Cookbook/Assets.xcassets/audiokit-icon.imageset/audiokit-icon.png" width="118" height="118" alt="AudioKit (AK) logo"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/audiokit--audiokit-ui.md">AudioKitUI</a></strong><br>
 audio UI/visualization<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>iOS, macOS</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/AudioKit/Controls#readme"><img src="https://user-images.githubusercontent.com/13122/189456340-a5e263e7-c922-4deb-9504-e523a8aef821.png" width="208" height="118" alt="AudioKit Controls demo with knobs, sliders and XY pad"></a></td>
+<td width="224" valign="top"><a href="https://github.com/AudioKit/Controls#readme"><img src="https://raw.githubusercontent.com/AudioKit/Controls/HEAD/Sources/Controls/Controls.docc/Resources/demo.png" width="208" height="92" alt="AudioKit Controls demo: FIL, RES, PAN and VOL knobs, XY pad and keyboard"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/audiokit--controls.md">AudioKit Controls</a></strong><br>
 SwiftUI controls for music apps: knobs, sliders and an XY pad. Useful as an Apple-native reference, not as a general web kit.<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>SwiftUI / Apple</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -151,90 +159,98 @@ SwiftUI controls for music apps: knobs, sliders and an XY pad. Useful as an Appl
 accessible audio controls<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>React, Vue, Svelte, Web</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/g200kg/webaudio-controls#readme"><img src="https://raw.githubusercontent.com/g200kg/webaudio-controls/HEAD/img/demo.png" width="208" height="118" alt="webaudio-controls demonstration"></a></td>
+<td width="224" valign="top"><a href="https://github.com/g200kg/webaudio-controls#readme"><img src="https://raw.githubusercontent.com/g200kg/webaudio-controls/HEAD/img/demo.png" width="208" height="99" alt="webaudio-controls demonstration"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/g200kg--webaudio-controls.md">webaudio-controls</a></strong><br>
 audio Web Components<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>browser</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/webaudiomodules/api#readme"><img src="https://raw.githubusercontent.com/webaudiomodules/api/HEAD/docs/typedoc/assets/icons.png" width="138" height="118" alt="Web Audio Modules mark"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/webaudiomodules--api.md">Web Audio Modules API</a></strong><br>
 browser plug-in API<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Web Audio</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/ocornut/imgui"><img src="https://user-images.githubusercontent.com/8225057/190203358-6988b846-0686-480e-8663-1311fbd18abd.jpg" width="208" height="118" alt="Dear ImGui demo window over a game scene"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/ocornut--imgui.md">Dear ImGui</a></strong><br>
 immediate-mode engineering UI<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>C++ desktop/tools</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/Immediate-Mode-UI/Nuklear#gallery"><img src="https://cloud.githubusercontent.com/assets/8057201/11761525/ae06f0ca-a0c6-11e5-819d-5610b25f6ef4.gif" width="208" height="118" alt="Official Nuklear gallery example"></a></td>
+<td width="224" valign="top"><a href="https://github.com/Immediate-Mode-UI/Nuklear"><img src="https://cloud.githubusercontent.com/assets/8057201/13538243/b04acd4c-e249-11e5-8fd2-ad7744a5b446.png" width="177" height="118" alt="Nuklear demo interface with red panels"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/immediate-mode-ui--nuklear.md">Nuklear</a></strong><br>
 Minimal immediate-mode C UI with few dependencies. Fits tools, prototypes and constrained systems where predictable resource use matters.<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>C / embedded/desktop</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/lvgl/lvgl#examples"><img src="https://github.com/user-attachments/assets/965e8b8b-d240-45ed-9744-bdd81785967d" width="208" height="118" alt="Official LVGL embedded-display example"></a></td>
+<td width="224" valign="top"><a href="https://github.com/lvgl/lvgl#readme"><img src="https://raw.githubusercontent.com/lvgl/lvgl/HEAD/demos/keypad_encoder/screenshot1.png" width="208" height="118" alt="LVGL demo interface with sliders and a list"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/lvgl--lvgl.md">LVGL</a></strong><br>
 UI library for MCUs and constrained displays. Relevant to firmware interfaces: widgets, themes, memory control and small-screen rendering.<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>MCU / embedded display</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.qt.io/qt-for-mcus"><img src="https://www.qt.io/hubfs/Qt-for-MCUs-GUI-two-wheelers-music-black.png" width="208" height="118" alt="Music player demo built with Qt for MCUs"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/qt--qt-for-mcus.md">Qt for MCUs</a></strong><br>
 firmware UI framework<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>MCU / embedded display</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://marketplace.juce.com/products/faceplate_ui_designer"><img src="https://api.juce.com/api/v1/images/69831d4b33e43537dc0e576a?v=0" width="118" height="118" alt="Faceplate logo"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/faceplate--github-unavailable.md">Faceplate</a></strong><br>
 visual audio-plugin UI designer<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>JUCE WebView / desktop</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -247,6 +263,7 @@ visual audio-plugin UI designer<br>
 Note Grid tracker/sequencer (closed beta reference)<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>macOS Apple Silicon / Bitwig Studio 6.1–6.1.5</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -259,6 +276,7 @@ Note Grid tracker/sequencer (closed beta reference)<br>
 Closed plug-ins that display musical state as maps, curves, orbits and simulations. A reference for visualization semantics, not a source of code, graphics or terminology.<br>
 <img src="assets/tags/desktop-ui.svg" height="22" alt="Desktop, mobile, web and embedded UI"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>macOS/Windows, AU/VST3/standalone (varies by product)</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -268,84 +286,91 @@ Closed plug-ins that display musical state as maps, curves, orbits and simulatio
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/nun4tak/sp4t-vcv-plugin#readme"><img src="https://raw.githubusercontent.com/nun4tak/sp4t-vcv-plugin/HEAD/doc/images/sp4t-modules-20261010.png" width="208" height="118" alt="SP4T modules for VCV Rack"></a></td>
+<td width="224" valign="top"><a href="https://github.com/nun4tak/sp4t-vcv-plugin#readme"><img src="https://raw.githubusercontent.com/nun4tak/sp4t-vcv-plugin/HEAD/doc/images/sp4t-modules-20261010.png" width="107" height="118" alt="SP4T modules for VCV Rack"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/nun4tak--sp4t-repo.md">SP4T</a></strong><br>
 Ambisonics modules/effects<br>
 <img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>VCV Rack</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/leomccormack/Spatial_Audio_Framework#readme"><img src="https://raw.githubusercontent.com/leomccormack/Spatial_Audio_Framework/HEAD/saf.svg" width="208" height="101" alt="Spatial Audio Framework block diagram header"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/spatial-audio-framework--repo.md">Spatial Audio Framework</a></strong><br>
 spatial DSP engine<br>
 <img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>C / desktop/embedded</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/AriaSalvatrice/AriaModules#readme"><img src="https://raw.githubusercontent.com/AriaSalvatrice/AriaModules/HEAD/doc/collection.jpg" width="208" height="98" alt="VCV Rack patch with Aria Salvatrice modules"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/ariasalvatrice--aria-modules.md">AriaModules</a></strong><br>
 synth/sequencer modules<br>
 <img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>VCV Rack</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://vcvrack.com/"><img src="https://library.vcvrack.com/screenshots/200/SynthesisTechnology/E370.webp" width="208" height="98" alt="Synthesis Technology E370 module in VCV Rack"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/vcvrack--license.md">VCV Rack</a></strong><br>
 modular host/SDK<br>
 <img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>Windows, macOS, Linux</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://library.vcvrack.com/"><img src="https://library.vcvrack.com/screenshots/100/DeadAir/AudioCue.webp" width="149" height="118" alt="AUDIO CUE module panel from the VCV Component Library"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/vcvrack--component-library.md">VCV Component Library</a></strong><br>
 UI assets/components<br>
 <img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>VCV Rack/SVG</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/gabriel-roth/vcv-panel-gen#readme"><img src="https://raw.githubusercontent.com/gabriel-roth/vcv-panel-gen/HEAD/tests/fixtures/robotboy/reference/Loooop.svg" width="178" height="118" alt="Generated Eurorack panels: LOGOLOOP"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/gabriel-roth--vcv-panel-gen.md">vcv-panel-gen</a></strong><br>
 panel generator<br>
 <img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>Web/SVG/VCV</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/ratpi-studio/Eurorack-Panel-Designer#readme"><img src="https://raw.githubusercontent.com/ratpi-studio/Eurorack-Panel-Designer/HEAD/public/images/demo.gif" width="208" height="118" alt="Eurorack Panel Designer demonstration"></a></td>
+<td width="224" valign="top"><a href="https://github.com/ratpi-studio/Eurorack-Panel-Designer#readme"><img src="https://raw.githubusercontent.com/ratpi-studio/Eurorack-Panel-Designer/HEAD/public/images/og.png" width="208" height="109" alt="Eurorack Panel Designer intro card with knob placeholders"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/ratpi--eurorack-panel-designer.md">Eurorack Panel Designer</a></strong><br>
 panel generator<br>
 <img src="assets/tags/modular-spatial.svg" height="22" alt="Modular, spatial audio and panel tooling"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>Web/SVG</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -355,168 +380,182 @@ panel generator<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.elektron.se/explore/digitone-ii"><img src="https://www.elektron.se/media/2024/10/Digitone-II-hero-600x337.avif" width="208" height="118" alt="Elektron Digitone II"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/official-digitone-ii-docs.md">Digitone II OS</a></strong><br>
 official firmware/OS<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>Digitone II</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/angellinares/dn2_firmware_explore#readme"><img src="https://raw.githubusercontent.com/angellinares/dn2_firmware_explore/HEAD/docs/img/mod-logo-concept.png" width="208" height="104" alt="dnfw project pixel-art illustration"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/angellinares--dn2-firmware-explore.md">dn2_firmware_explore / dnfw</a></strong><br>
 firmware toolchain/patcher<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>Digitone II OS 1.11+</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/angellinares/dn2_firmware_explore#readme"><img src="https://raw.githubusercontent.com/angellinares/dn2_firmware_explore/HEAD/docs/img/wr-demo-player/hero-desktop.png" width="208" height="91" alt="dnfw documentation page: Waverider section"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/angellinares--dn2-firmware-explore-site.md">Digitone II Mods browser tools</a></strong><br>
 local firmware utilities<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>browser</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/complex-ping/overtone#readme"><img src="https://raw.githubusercontent.com/complex-ping/overtone/HEAD/docs/img/sophie-1.png" width="208" height="104" alt="Overtone synth page on the Digitone II screen"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/complex-ping--overtone.md">Overtone 1.6</a></strong><br>
 custom firmware: synths, effects, sequencing<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>Digitone II OS 1.12</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/complex-ping/overtone#readme"><img src="https://raw.githubusercontent.com/complex-ping/overtone/HEAD/docs/img/md-1.png" width="208" height="104" alt="Overtone parameter page: PITCH, DEC, RMP, ADEC"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/complex-ping--overtone-site.md">Overtone Builder</a></strong><br>
 local firmware builder<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>browser</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/naturarum/dn2-cfw#readme"><img src="https://raw.githubusercontent.com/naturarum/dn2-cfw/HEAD/docs/images/patcher-0.3.0-done.png" width="208" height="118" alt="dn2-cfw patcher screen"></a></td>
+<td width="224" valign="top"><a href="https://github.com/naturarum/dn2-cfw#readme"><img src="https://raw.githubusercontent.com/naturarum/dn2-cfw/HEAD/docs/images/patcher-0.3.0-done.png" width="161" height="118" alt="dn2-cfw patcher screen"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/naturarum--dn2-cfw.md">Digiwerk / dn2-cfw</a></strong><br>
 custom firmware/DSP patches<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Digitone II</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/nzimas/digirust#readme"><img src="https://raw.githubusercontent.com/nzimas/digirust/HEAD/web/assets/apps/vascular/artwork.jpg" width="208" height="102" alt="digirust node editor"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/nzimas--digirust.md">digirust</a></strong><br>
 firmware research/patcher<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Digitone II OS 1.12</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/elekloader/elekloader#readme"><img src="https://raw.githubusercontent.com/elekloader/elekloader/HEAD/docs/img/dn-modmenu-grid.png" width="208" height="104" alt="Elekloader menu with TABLES, SYNTH, DIED THO and NOTES tiles"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/elekloader--elekloader.md">Elekloader</a></strong><br>
 mod loader/device cores<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Digi devices, experimental DN2</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://commons.wikimedia.org/wiki/File:Elektron_Digitakt_exhibited_in_showcase_-_angled_left_-_2017_NAMM_Show_(2017-01-19_14.12.52_by_Pete_Brown_@_Flickr_32038286460).jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Elektron_Digitakt_exhibited_in_showcase_-_angled_left_-_2017_NAMM_Show_%282017-01-19_14.12.52_by_Pete_Brown_%40_Flickr_32038286460%29.jpg/960px-Elektron_Digitakt_exhibited_in_showcase_-_angled_left_-_2017_NAMM_Show_%282017-01-19_14.12.52_by_Pete_Brown_%40_Flickr_32038286460%29.jpg" width="177" height="118" alt="Elektron Digitakt at the 2017 NAMM Show"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/elekloader--digiemu.md">digiemu</a></strong><br>
 firmware emulator/headless checker<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>Digitakt/Digitone mk1, Models</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/ElekLabs/digikit#readme"><img src="https://raw.githubusercontent.com/ElekLabs/digikit/HEAD/docs/images/workbench-emulator-thumb.png" width="189" height="118" alt="digikit emulator window with a Digitone II"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/eleklabs--digikit.md">ElekLabs/digikit</a></strong><br>
 stock firmware emulator/UI capture<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Digitone II OS 1.12</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/zooloo303/digi-roll#readme"><img src="https://raw.githubusercontent.com/zooloo303/digi-roll/HEAD/studio/screenshots/drum-steps-0.6.1.png" width="183" height="118" alt="digi-roll sequencer"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/zooloo303--digi-roll.md">digi-roll</a></strong><br>
 pattern/SysEx research tools<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Digitone II</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.elektron.se/explore/digitone-ii"><img src="https://www.elektron.se/media/2024/10/Digitone-II-machines-600x337.avif" width="208" height="118" alt="Elektron Digitone II"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/xrcstrecords--syxgrid-digitone-ii.md">SyxGrid Digitone II</a></strong><br>
 project/preset/pattern editor<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Web MIDI / Digitone II</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/christofmuc/KnobKraft-orm#readme"><img src="https://raw.githubusercontent.com/christofmuc/KnobKraft-orm/HEAD/docs/youtube-screenshot.PNG" width="208" height="118" alt="KnobKraft Orm main window"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/christofmuc--knobkraft-orm.md">KnobKraft Orm</a></strong><br>
 SysEx librarian<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>desktop / MIDI devices</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.elektron.se/explore/digitone-ii"><img src="https://www.elektron.se/media/2024/10/Digitone-II-filters-600x337.avif" width="208" height="118" alt="Elektron Digitone II"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/prestonjames3--dn2-preset-manager.md">DN2 Preset Manager</a></strong><br>
 preset librarian/editor<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Digitone II</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -529,54 +568,59 @@ preset librarian/editor<br>
 SysEx parser/library<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Python / Digitone mk1</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.elektron.se/explore/digitone-ii"><img src="https://www.elektron.se/media/2024/10/Digitone-II-fx-600x337.avif" width="208" height="118" alt="Digitone II screen showing the DIGI DELAY FX page"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/pencilresearch--midi.md">Pencil Research MIDI map</a></strong><br>
 CC/NRPN data/tooling<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Digitone II / MIDI</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://commons.wikimedia.org/wiki/File:Digitakt_II.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Digitakt_II.jpg/960px-Digitakt_II.jpg" width="157" height="118" alt="Elektron Digitakt II"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/armio--dn2-dt2-firmware-research.md">DN2/DT2 firmware research tools</a></strong><br>
 firmware/USB/storage research<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Digitone II, Digitakt II</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.elektron.se/explore/digitone-ii"><img src="https://www.elektron.se/media/2024/10/Digitone-II-machines-600x337.avif" width="208" height="118" alt="Elektron Digitone II"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/drive--digitone-ii-lxr02-engines.md">DN2 LXR-02 Engines v1.0</a></strong><br>
 unofficial firmware: four drum machines<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>Digitone II; declared OS 1.10E base</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.elektron.se/explore/digitone-ii"><img src="https://www.elektron.se/media/2024/10/Digitone-II-fx-600x337.avif" width="208" height="118" alt="Digitone II screen showing the DIGI DELAY FX page"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/elektron/drive--digitone-ii-song-mode-augmented.md">DN2 Song Mode Augmented</a></strong><br>
 experimental firmware: Song Mode extensions<br>
 <img src="assets/tags/elektron.svg" height="22" alt="Elektron Digitone II and Digi"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>Digitone II; declared OS 1.10E base</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -586,156 +630,169 @@ experimental firmware: Song Mode extensions<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.roland.com/global/products/sp-404mk2/"><img src="https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_1.jpg" width="157" height="118" alt="Roland SP-404MKII"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/official-sp-404mkii-docs.md">SP-404MKII System Program</a></strong><br>
 official firmware<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>SP-404MKII</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/klangfeld-labs/doom-os#readme"><img src="https://raw.githubusercontent.com/klangfeld-labs/doom-os/HEAD/manual/img/doomos-ctrl-cheatsheet.png" width="208" height="118" alt="DOOM OS note editing screen"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/klangfeld-labs--doom-os.md">DOOM OS</a></strong><br>
 custom OS: sequencer, instruments, automation<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>SP-404MKII 5.52 base</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/tracelistener/SP-ETC#readme"><img src="https://raw.githubusercontent.com/tracelistener/SP-ETC/HEAD/manual/img/doomos-ctrl-cheatsheet.png" width="208" height="118" alt="SP-ETC main screen"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/tracelistener--sp-etc.md">SP-ETC</a></strong><br>
 sound generator, synth kits, MIDI<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>SP-404MKII / DOOM OS</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/danielmcc123/doom-os-midi-conductor#readme"><img src="https://raw.githubusercontent.com/danielmcc123/doom-os-midi-conductor/HEAD/images/ccmap-range.png" width="208" height="109" alt="MIDI Conductor CC MAP table"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/danielmcc123--doom-os-midi-conductor.md">MIDI Conductor</a></strong><br>
 MIDI sequencer/controller firmware<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>SP-404MKII</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://freakierfirmware.com/sp-404mk2/"><img src="https://freakierfirmware.com/og/sp404.jpg" width="208" height="109" alt="Roland SP-404MKII running Side-Piece"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/freakier-firmware--side-piece.md">Side-Piece</a></strong><br>
 effects/LFO/Euclidean firmware layer<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>SP-404MKII</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.roland.com/global/products/sp-404mk2/"><img src="https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_4.jpg" width="208" height="118" alt="SP-404MKII pads close-up"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/littletools404--404busdriver.md">404busdriver</a></strong><br>
 FX-bus Web MIDI controller<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>browser / SP-404MKII</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/pauldavisf/sp404-pattern-exporter#readme"><img src="https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/HEAD/docs/screenshots/interface-en.png" width="208" height="118" alt="SP404 Pattern Exporter interface"></a></td>
+<td width="224" valign="top"><a href="https://github.com/pauldavisf/sp404-pattern-exporter#readme"><img src="https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/HEAD/docs/screenshots/interface-en.png" width="139" height="118" alt="SP404 Pattern Exporter interface"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/pauldavisf--sp404-pattern-exporter.md">SP404 Pattern Exporter</a></strong><br>
 pattern/stem exporter<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Windows, macOS / USB</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/moahbeatlab/404tui#readme"><img src="https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png" width="208" height="118" alt="404tui handheld pad interface"></a></td>
+<td width="224" valign="top"><a href="https://github.com/moahbeatlab/404tui#readme"><img src="https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/pc-pads.png" width="208" height="118" alt="404tui pads interface"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/moahbeatlab--404tui.md">404tui</a></strong><br>
 project editor, sequencer, sampler tools, replay<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>desktop, browser, R36S / USB</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.roland.com/global/products/sp-404mk2/"><img src="https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_1.jpg" width="157" height="118" alt="Roland SP-404MKII"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/sp404community--sp-404mk2-shortcuts.md">SP-404MK2 Shortcuts</a></strong><br>
 manual parser/JSON/translation scripts<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Python/Web</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.roland.com/global/products/sp-404mk2/"><img src="https://static.roland.com/assets/images/products/gallery/sp-404mkii_angle_left_waveform_gal.jpg" width="124" height="118" alt="Roland SP-404MKII at an angle"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/mudb0y--tallfree.md">Tallfree</a></strong><br>
 screen reader, hooks, engine/QEMU tools<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>SP-404MKII</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/iare-digital/open404#readme"><img src="https://raw.githubusercontent.com/iare-digital/open404/HEAD/docs/assets/social-preview.jpg" width="208" height="104" alt="open404 title art"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/iare-digital--open404.md">open404</a></strong><br>
 USB protocol, backup and format toolkit<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>desktop / SP-404MKII</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/nickpetty/dm-404#readme"><img src="https://raw.githubusercontent.com/nickpetty/dm-404/HEAD/frontend/Resources/icon.png" width="118" height="118" alt="dm-404 logo"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/nickpetty--dm-404.md">dm-404</a></strong><br>
 firmware emulator and VST3 link<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>QEMU, desktop, DAW</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/irpina/Sampson-Sample-Manager#readme"><img src="https://raw.githubusercontent.com/irpina/Sampson-Sample-Manager/HEAD/ui/sampsontransparent2.png" width="208" height="118" alt="Sampson Sample Manager interface"></a></td>
+<td width="224" valign="top"><a href="https://github.com/irpina/Sampson-Sample-Manager#readme"><img src="https://raw.githubusercontent.com/irpina/Sampson-Sample-Manager/HEAD/ui/sampsontransparent2.png" width="208" height="41" alt="Sampson Sample Manager interface"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/irpina--sampson-sample-manager.md">Sampson Sample Manager</a></strong><br>
 sample manager/converter<br>
 <img src="assets/tags/roland.svg" height="22" alt="Roland SP-404MKII"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>desktop / SP-404MKII, MPC</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -745,60 +802,65 @@ sample manager/converter<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.akaipro.com/mpc-one-g2/"><img src="https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F208c8c6116d14dee82ae199622f88981?format=webp&amp;width=2000" width="208" height="118" alt="Akai MPC One G2"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/official-mpc-one-g2-docs.md">MPC OS</a></strong><br>
 official OS/firmware<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>MPC One G2 and MPC standalone</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/inmusic-software/mpc-plugin-builder-sdk#readme"><img src="https://raw.githubusercontent.com/inmusic-software/mpc-plugin-builder-sdk/HEAD/ui-kit/preview.png" width="185" height="118" alt="Plug-in interface from the MPC Plugin Builder SDK"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/inmusic-software--mpc-plugin-builder-sdk.md">MPC Plugin Builder SDK</a></strong><br>
 instrument/effect SDK, host simulator and agent skills<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>MPC OS, ARM, desktop host</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/keremimo/melodee-sample#readme"><img src="https://raw.githubusercontent.com/keremimo/melodee-sample/HEAD/docs/images/melodee-promo.png" width="208" height="118" alt="Melodee interface preview"></a></td>
+<td width="224" valign="top"><a href="https://github.com/keremimo/melodee-sample#readme"><img src="https://raw.githubusercontent.com/keremimo/melodee-sample/HEAD/docs/images/guide/screen.png" width="208" height="104" alt="Melodee: waveform window and the MPC Sample"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/keremimo--melodee-sample.md">Melodee</a></strong><br>
 groovebox, sampler, synth/plug-in host and sequencer<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>MPC Sample 1.3.0.12</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.akaipro.com/mpc-sample/"><img src="https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F86d60514dd804e7f85c5c03a7c03aed1?format=webp" width="208" height="118" alt="Akai MPC Sample from above"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/snarebes--sampqol-os.md">SampQOL OS</a></strong><br>
 SD-card OS/QOL mod, sampler/sequencer/mixer<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>MPC Sample 1.3.0.12</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/ioma8/mpc-minimod#readme"><img src="https://raw.githubusercontent.com/ioma8/mpc-minimod/HEAD/docs/images/autotrim.png" width="208" height="118" alt="MiniMod AutoTrim screen"></a></td>
+<td width="224" valign="top"><a href="https://github.com/ioma8/mpc-minimod"><img src="https://img.youtube.com/vi/bnnkfryecPY/maxresdefault.jpg" width="208" height="118" alt="MPC Sample on a table showing the MiniMod AutoTrim screen"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/ioma8--mpc-minimod.md">MiniMod</a></strong><br>
 Rust mod, DSP/sample utility and converter/research<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>MPC Sample</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -811,90 +873,98 @@ Rust mod, DSP/sample utility and converter/research<br>
 groovebox, synth/sampler engines, generative sequencing<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>MPC Sample</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.akaipro.com/mpc-one-g2/"><img src="https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F59e18b538c224434bd7aac3059d607db?format=webp" width="208" height="104" alt="Akai MPC One G2 with lit pads"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/fannon--mpc-one-g2-qfg-bitwig-controller.md">MPC One G2 Bitwig controller</a></strong><br>
 DAW controller script<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Bitwig / JavaScript / MPC One G2</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/TheKikGen/MPC-LiveXplore"><img src="https://img.youtube.com/vi/Dc77jStsER8/0.jpg" width="157" height="118" alt="Akai MPC used as a Mac controller"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/thekikgen--mpc-livexplore.md">MPC-LiveXplore</a></strong><br>
 firmware/Linux exploration utilities<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>MPC Live/X/Force/One</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/TheKikGen/MPCLiveXplore-libs"><img src="https://img.youtube.com/vi/Dc77jStsER8/0.jpg" width="157" height="118" alt="Akai MPC used as a Mac controller"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/thekikgen--mpclivexplore-libs.md">MPCLiveXplore-libs</a></strong><br>
 MIDI/ALSA/LD_PRELOAD research tools<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>MPC standalone Linux</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/liotier/AkaiMPC#readme"><img src="https://raw.githubusercontent.com/liotier/AkaiMPC/HEAD/AkaiMPCChordProgressionFinder/20250821%20MPC%20One%20on%20chair%20-%20web%20sized.jpg" width="151" height="118" alt="Akai MPC with lit pads"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/liotier--akaimpc.md">AkaiMPC</a></strong><br>
 progression/project parser/generator<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>MPC family / Python</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/kurtjcu/MPC-project-file-definitions#readme"><img src="https://raw.githubusercontent.com/kurtjcu/MPC-project-file-definitions/HEAD/resources/Drum%20track%20with%20automation.png" width="208" height="99" alt="MPC project timeline diagram"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/kurtjcu--mpc-project-file-definitions.md">MPC project definitions</a></strong><br>
 XPJ format definitions/analysis<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>MPC OS 3.7+</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://commons.wikimedia.org/wiki/File:Akai_MPC2000XL.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Akai_MPC2000XL.jpg/960px-Akai_MPC2000XL.jpg" width="186" height="118" alt="Akai MPC2000XL with headphones"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/p3r7--mpc-tools.md">mpc-tools</a></strong><br>
 CLI and Kaitai format tools<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>MPC2000XL formats</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://commons.wikimedia.org/wiki/File:MPC_3000_Limited_Edition_(crop).jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/MPC_3000_Limited_Edition_%28crop%29.jpg/960px-MPC_3000_Limited_Edition_%28crop%29.jpg" width="123" height="118" alt="Akai MPC3000 Limited Edition"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/akai/akai-preservation-society--open-akai-research.md">open-akai-research</a></strong><br>
 ROM/storage/format research tools<br>
 <img src="assets/tags/akai.svg" height="22" alt="Akai MPC"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>vintage MPC/S-series</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -904,240 +974,260 @@ ROM/storage/format research tools<br>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://commons.wikimedia.org/wiki/File:Android_robot_head.png"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Android_robot_head.png/960px-Android_robot_head.png" width="208" height="118" alt="Android logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/android--audio-input.md">Android audio stack</a></strong><br>
 OS/audio input API<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>Android handhelds</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/christianhaitian/arkos#readme"><img src="https://raw.githubusercontent.com/christianhaitian/arkos/HEAD/pics/logo.png" width="157" height="118" alt="ArkOS boot splash on a handheld screen"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/arkos--repo.md">ArkOS</a></strong><br>
 handheld Linux OS<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>Anbernic/RK handhelds</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/christianhaitian/dArkOS#readme"><img src="https://raw.githubusercontent.com/christianhaitian/dArkOS/HEAD/logos/unrotated/dArkos503.png" width="208" height="118" alt="dArkOS boot logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/darkos--build-rg353v.md">dArkOS</a></strong><br>
 handheld Linux OS/build<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>RG353V</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://rocknix.org/"><img src="https://raw.githubusercontent.com/ROCKNIX/distribution/next/distributions/ROCKNIX/logos/rocknix-logo.png" width="208" height="37" alt="ROCKNIX logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/rocknix--rg353.md">ROCKNIX</a></strong><br>
 mainline-oriented handheld OS<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>RG353 family</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://knulli.org/"><img src="https://raw.githubusercontent.com/knulli-cfw/knulli.org/HEAD/docs/_inc/images/logo-knulli.png" width="131" height="118" alt="KNULLI dragonfly logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/knulli--supported-devices.md">KNULLI</a></strong><br>
 handheld Linux OS<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>TrimUI/Anbernic and others</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/LoveRetro/NextUI#readme"><img src="https://raw.githubusercontent.com/LoveRetro/NextUI/HEAD/github/logo_outline.png" width="118" height="118" alt="NextUI logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/nextui--issue-891-midi-as-dac.md">NextUI</a></strong><br>
 handheld OS/runtime<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>TrimUI devices</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/Zero-Labs-CFW/MinUI-Zero#readme"><img src="https://raw.githubusercontent.com/Zero-Labs-CFW/MinUI-Zero/HEAD/docs/img/brickpro-focus-boxart.png" width="157" height="118" alt="MinUI-Zero Recently Played menu"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/minui-zero--audio-latency.md">MinUI-Zero</a></strong><br>
 handheld OS/runtime<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>constrained handhelds</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/spruceUI/spruceOS#readme"><img src="https://github.com/user-attachments/assets/ee3ce8fa-87f2-455a-adf6-c071f7ce4e7a" width="118" height="118" alt="spruceOS logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/spruceos--issue-1616-audio-noise.md">spruceOS</a></strong><br>
 handheld OS/runtime<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>TrimUI Brick Pro</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/ericreinsmidt/TortOS-Installer#readme"><img src="https://raw.githubusercontent.com/ericreinsmidt/TortOS-Installer/HEAD/ui/mark.svg" width="208" height="118" alt="TortOS logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/tortos--installer.md">TortOS / Installer</a></strong><br>
 Buildroot OS and installer<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>TrimUI Brick</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/bomba5/turborelic-public"><img src="https://raw.githubusercontent.com/bomba5/turborelic-public/HEAD/assets/images/screenshots/deck-streaming-menu.png" width="117" height="118" alt="TurboRelic poster: handheld showing the boot logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/reddit--turborelic-yocto.md">TurboRelic / Yocto</a></strong><br>
 custom Linux distribution<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>RG353V</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/kek/nerves_system_rg40xxv#readme"><img src="https://raw.githubusercontent.com/kek/nerves_system_rg40xxv/HEAD/assets/bootlogo/bootlogo.png" width="208" height="46" alt="Nerves system logo: Linux, Erlang, Elixir and Nerves marks"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/nerves--rg40xxv.md">Nerves image</a></strong><br>
 appliance Linux/BEAM runtime<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>RG40XX V</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/code-beans/handkit#readme"><img src="https://raw.githubusercontent.com/code-beans/handkit/HEAD/docs/images/demo-gles.png" width="208" height="118" alt="Handkit device demonstration"></a></td>
+<td width="224" valign="top"><a href="https://github.com/code-beans/handkit#readme"><img src="https://raw.githubusercontent.com/code-beans/handkit/HEAD/docs/images/demo-gles.png" width="157" height="118" alt="Handkit device demonstration"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/handkit--repo.md">Handkit</a></strong><br>
 SDK/toolchain/packaging<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>Brick Pro/NextUI, ARM64</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/brickworldhub/brickworldhub.github.io#readme"><img src="https://raw.githubusercontent.com/brickworldhub/brickworldhub.github.io/HEAD/trimui-brick-colours.jpg" width="157" height="118" alt="Three TrimUI Brick handhelds in different colours"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/brickworld--github.md">BrickWorld suite</a></strong><br>
 BrickSampler, BrickLooper, BrickTape, BrickFX, BrickAmbientFX<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>TrimUI Brick / KNULLI</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://trimui.com/pages/trimui-brick"><img src="https://trimui.com/cdn/shop/files/EN_TRIMUI_BRICK_01.png?v=1730202877&amp;width=800" width="118" height="118" alt="TrimUI Brick"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/grainbrick--2.0-release.md">GrainBrick 2.0</a></strong><br>
 granular sampler/synth/groovebox<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>TrimUI Brick, RG40XXV / KNULLI</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/paiheulevrai/Choochootracker#readme"><img src="https://raw.githubusercontent.com/paiheulevrai/Choochootracker/HEAD/tracker/packaging/portmaster/screenshot.png" width="157" height="118" alt="ChooChooTracker screen"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/choochootracker--manual.md">ChooChooTracker</a></strong><br>
 tracker/sampler/recorder<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>handheld Linux / SDL</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/Philip-Bos/echofield-r36s#readme"><img src="https://raw.githubusercontent.com/Philip-Bos/echofield-r36s/HEAD/docs/img/screens/edit-sample.png" width="208" height="118" alt="ECHOFIELD sample-editing screen"></a></td>
+<td width="224" valign="top"><a href="https://github.com/Philip-Bos/echofield-r36s#readme"><img src="https://raw.githubusercontent.com/Philip-Bos/echofield-r36s/HEAD/docs/img/screens/edit-sample.png" width="157" height="118" alt="ECHOFIELD sample-editing screen"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/echofield--readme.md">ECHOFIELD</a></strong><br>
 granular sampler/effect<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>R36S / SDL2/ALSA</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/kidbee85-beep/TrackWerk#readme"><img src="https://raw.githubusercontent.com/kidbee85-beep/TrackWerk/HEAD/docs/site/assets/screens/scene-39.png" width="208" height="118" alt="TrackWerk screen"></a></td>
+<td width="224" valign="top"><a href="https://github.com/kidbee85-beep/TrackWerk#readme"><img src="https://raw.githubusercontent.com/kidbee85-beep/TrackWerk/HEAD/docs/site/assets/screens/scene-39.png" width="157" height="118" alt="TrackWerk screen"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/trackwerk--readme.md">TrackWerk</a></strong><br>
 multitrack workstation<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>KNULLI/Android targets</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/FrostMiKu/pocket-synth#readme"><img src="https://raw.githubusercontent.com/FrostMiKu/pocket-synth/HEAD/docs/drums.png" width="157" height="118" alt="Pocket Synth sequencer"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/pocket-synth--readme.md">Pocket Synth</a></strong><br>
 synthesizer<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>R36S / SDL2</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/boorch/euclidtrack-pak#readme"><img src="https://raw.githubusercontent.com/boorch/euclidtrack-pak/main/.github/screenshots/01.png" width="208" height="118" alt="EUCLIDTRACK handheld screen"></a></td>
+<td width="224" valign="top"><a href="https://github.com/boorch/euclidtrack-pak#readme"><img src="https://raw.githubusercontent.com/boorch/euclidtrack-pak/main/.github/screenshots/03.png" width="157" height="118" alt="EUCLIDTRACK sequencer"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/euclidtrack--repo.md">EUCLIDTRACK</a></strong><br>
 synth/sequencer/groovebox<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>TrimUI Brick Pro</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/boorch/polybrik-public#readme"><img src="https://raw.githubusercontent.com/boorch/polybrik-public/HEAD/platforms/sdl/golden/config.png" width="208" height="118" alt="PolyBrik file browser"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/polybrik--repo.md">PolyBrik</a></strong><br>
 tracker/synth/sample workstation<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>Brick Pro / NextUI</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -1150,18 +1240,20 @@ tracker/synth/sample workstation<br>
 multichannel recorder<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>handheld Linux</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://www.reddit.com/r/trimui/comments/1xq2z3j/"><img src="https://i.ytimg.com/vi/3xFsfMdAo3o/maxresdefault.jpg" width="208" height="118" alt="Handheld showing the OZMA grid interface"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/reddit--ozma-groovebox.md">OZMA</a></strong><br>
 pocket groovebox/sequencer<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>TrimUI Brick</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -1174,90 +1266,98 @@ pocket groovebox/sequencer<br>
 launcher/toolbox<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>TrimUI Brick</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/duyquang6/truepod#readme"><img src="https://raw.githubusercontent.com/duyquang6/truepod/HEAD/media/wifi-sync.jpg" width="88" height="118" alt="TruePOD screen with Wi-Fi sync"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/reddit--truepod-brick-pro-usb-dac.md">TruePOD</a></strong><br>
 music player / USB DAC utility<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>TrimUI Brick Pro</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://trimui.com/pages/trimui-brick"><img src="https://trimui.com/cdn/shop/files/EN_TRIMUI_BRICK_01.png?v=1730202877&amp;width=800" width="118" height="118" alt="TrimUI Brick"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/trimui--resources.md">TrimUI Brick Resources / brickio</a></strong><br>
 device integration/scripts<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>TrimUI Brick</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://trimui.com/pages/trimui-brick"><img src="https://trimui.com/cdn/shop/files/EN_TRIMUI_BRICK_01.png?v=1730202877&amp;width=800" width="118" height="118" alt="TrimUI Brick"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/trimui-fixes--usb-dac.md">trimui-fixes</a></strong><br>
 USB audio routing scripts<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-d.svg" height="22" alt="Reuse D"><br>
 <code>TrimUI Brick</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/moahbeatlab/404tui#readme"><img src="https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png" width="208" height="118" alt="404tui handheld pad interface"></a></td>
+<td width="224" valign="top"><a href="https://github.com/moahbeatlab/404tui#readme"><img src="https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/handheld-pads.png" width="157" height="118" alt="404tui handheld pad interface"></a></td>
 <td valign="top">
 <strong><a href="sources/devices/roland/moahbeatlab--404tui.md">404tui / sp404h</a></strong><br>
 SP-404 editor/sequencer frontend<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>R36S / ArkOS</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/archr-linux/Arch-R#readme"><img src="https://raw.githubusercontent.com/archr-linux/Arch-R/HEAD/distributions/ArchR/splash/splash-1080.png" width="208" height="118" alt="Arch R boot logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/r36s--arch-r.md">Arch R</a></strong><br>
 OS and build tooling<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>R36S / Arch Linux ARM</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/lcdyk0517/arkos4clone#readme"><img src="https://raw.githubusercontent.com/lcdyk0517/arkos4clone/HEAD/rootfs/dArkOS/opt/kodi/share/kodi/addons/skin.estuary/resources/screenshot-01.jpg" width="208" height="118" alt="ArkOS4Clone launcher with a game grid"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/r36s--arkos4clone.md">ArkOS4Clone</a></strong><br>
 DTB and porting tools<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>R36S clones / Linux</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/southoz/dArkOSRE-R36#readme"><img src="https://raw.githubusercontent.com/southoz/dArkOSRE-R36/HEAD/files/ROOTFS/opt/kodi/share/kodi/addons/pvr.plutotv/resources/screenshots/screenshot-02.jpg" width="208" height="118" alt="dArkOSRE-R36 menu with the boot logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/r36s--darkosre.md">dArkOSRE-R36</a></strong><br>
 firmware and revision matrix<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>R36S and clones</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -1270,102 +1370,111 @@ firmware and revision matrix<br>
 sample synthesizer and USB-MIDI bridge<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>R36S / ArkOS / Godot 3.5</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/dov/r36s-programming#readme"><img src="https://raw.githubusercontent.com/dov/r36s-programming/HEAD/images/sdl-screenshot.png" width="208" height="118" alt="SDL example on R36S"></a></td>
+<td width="224" valign="top"><a href="https://github.com/dov/r36s-programming#readme"><img src="https://raw.githubusercontent.com/dov/r36s-programming/HEAD/images/sdl-screenshot.png" width="157" height="118" alt="SDL example on R36S"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/r36s--programming.md">Programming the R36S</a></strong><br>
 SDL2/ALSA tutorial and examples<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-a.svg" height="22" alt="Reuse A"><br>
 <code>R36S / ArkOS-like Linux</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><a href="https://github.com/willbearfruits/r36s-rhythm#readme"><img src="https://raw.githubusercontent.com/willbearfruits/r36s-rhythm/HEAD/docs/img/pattern.png" width="208" height="118" alt="RHYTHM pattern screen"></a></td>
+<td width="224" valign="top"><a href="https://github.com/willbearfruits/r36s-rhythm#readme"><img src="https://raw.githubusercontent.com/willbearfruits/r36s-rhythm/HEAD/docs/img/pattern.png" width="157" height="118" alt="RHYTHM pattern screen"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/r36s--rhythm.md">RHYTHM</a></strong><br>
 drum machine and sampler<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>R36S / ArkOS / Linux</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/ericreinsmidt/TortOS#readme"><img src="https://raw.githubusercontent.com/ericreinsmidt/TortOS/HEAD/res/readme/turtle.png" width="162" height="118" alt="TortOS logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/tortos--repo.md">TortOS</a></strong><br>
 Minimal gaming Linux OS with Muse player; microSD boot<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>TrimUI Brick / Brick Hammer / GKD Pixel 2</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/ericreinsmidt/plastron#readme"><img src="https://raw.githubusercontent.com/ericreinsmidt/plastron/HEAD/docs/plastron-card.png" width="208" height="104" alt="plastron logo: A minimal Linux for handhelds"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/plastron--repo.md">plastron</a></strong><br>
 Buildroot Linux base: bootloader, kernel and hardware support for TortOS/ChaOS<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>TrimUI Brick / Brick Hammer / GKD Pixel 2</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/SkyWalker541/ChaOS#readme"><img src="https://raw.githubusercontent.com/SkyWalker541/ChaOS/HEAD/res/logo/splash.png" width="157" height="118" alt="ChaOS logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/chaos--repo.md">ChaOS</a></strong><br>
 TortOS-derived firmware with PortMaster, PICO-8 and additional gaming services<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>TrimUI Brick / Brick Hammer</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/spruceUI/spruceOS#readme"><img src="https://raw.githubusercontent.com/spruceUI/spruceOS/HEAD/App/BootLogo/Imgs/GBA%20Health%20Safety%20720x480.png" width="177" height="118" alt="spruceOS boot screen with the health and safety warning"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/spruceos--repo.md">spruceOS</a></strong><br>
 Python/PyUI frontend, services and apps running on oakMOSS base Linux<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>TrimUI Brick (via oakMOSS) and other handhelds</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/spruceUI/oakMOSS#readme"><img src="https://raw.githubusercontent.com/spruceUI/oakMOSS/HEAD/assets/spruce-tree.png" width="68" height="118" alt="oakMOSS outline logo"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/oakmoss--repo.md">oakMOSS</a></strong><br>
 Minimal bootable Linux base with kernel and drivers for spruceOS on Brick<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-c.svg" height="22" alt="Reuse C"><br>
 <code>TrimUI Brick / Allwinner A133P</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://github.com/kimschultzdev/decks4all#readme"><img src="https://raw.githubusercontent.com/kimschultzdev/decks4all/HEAD/platform/icons/decks4all-1024.png" width="118" height="118" alt="decks4all icon with two turntables"></a></td>
 <td valign="top">
 <strong><a href="sources/platforms/handheld-linux/kimschultzdev--decks4all.md">decks4all</a></strong><br>
 C11/SDL2 DJ player for Linux handhelds and desktop: two decks, three-band waveforms, beat grids, MIDI learn and separate headphone cue. A small-screen UI and audio-engine reference.<br>
 <img src="assets/tags/handheld.svg" height="22" alt="Handheld Linux, Android and appliance OS"> <img src="assets/tags/reuse-b.svg" height="22" alt="Reuse B"><br>
 <code>R36 Ultra / ROCKNIX / PortMaster; Windows, macOS, Linux</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -1375,24 +1484,26 @@ C11/SDL2 DJ player for Linux handhelds and desktop: two decks, three-band wavefo
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://monome.org/docs/norns/"><img src="https://monome.org/docs/norns/image/norns-grey.jpeg" width="177" height="118" alt="monome norns with a grid controller"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/monome--norns-studies.md">norns studies</a></strong><br>
 Lua application examples<br>
 <img src="assets/tags/norns.svg" height="22" alt="monome norns"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>norns</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="224" valign="top"><sub>Preview being verified</sub></td>
+<td width="224" valign="top"><a href="https://monome.org/docs/norns/reference/lib/ui"><img src="https://monome.org/docs/norns/image/norns-grey.jpeg" width="177" height="118" alt="monome norns with a grid controller"></a></td>
 <td valign="top">
 <strong><a href="sources/ui/monome--norns-ui.md">norns UI library</a></strong><br>
 device-native UI toolkit<br>
 <img src="assets/tags/norns.svg" height="22" alt="monome norns"> <img src="assets/tags/reuse-unknown.svg" height="22" alt="Reuse ?"><br>
 <code>norns / Lua</code>
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td>
 </tr>
 </table>

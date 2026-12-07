@@ -16,7 +16,7 @@ reuse: "?"
 devices: ["trimui-brick"]
 topics: ["platforms","trimui-brick","ui","sequencer","community-evidence"]
 monitor: [{"id":"http:https://www.reddit.com/r/trimui/comments/1xq2z3j/ozma_a_pocket_groovebox_for_the_trimui_brick_wip/","name":"Reddit: OZMA pocket groovebox WIP","kind":"http","url":"https://www.reddit.com/r/trimui/comments/1xq2z3j/ozma_a_pocket_groovebox_for_the_trimui_brick_wip/","order":100}]
-software: [{"group":"handheld","order":87,"name":"OZMA","role_ru":"pocket groovebox/sequencer","role_en":"pocket groovebox/sequencer","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"?"}]
+software: [{"group":"handheld","order":87,"name":"OZMA","role_ru":"pocket groovebox/sequencer","role_en":"pocket groovebox/sequencer","platform_ru":"TrimUI Brick","platform_en":"TrimUI Brick","reuse":"?","preview":{"status":"verified-external","source_url":"https://www.reddit.com/r/trimui/comments/1xq2z3j/","image_url":"https://i.ytimg.com/vi/3xFsfMdAo3o/maxresdefault.jpg","width":1280,"height":720,"alt_ru":"Handheld с грид-интерфейсом OZMA","alt_en":"Handheld showing the OZMA grid interface","rights":"Thumbnail of the author's demo video linked in the source post; external link only, not stored in this repository."}}]
 ---
 # OZMA pocket groovebox WIP
 

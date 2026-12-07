@@ -16,7 +16,7 @@ reuse: "?"
 devices: ["rg353v"]
 topics: ["platforms","handheld-linux","arm64"]
 monitor: []
-software: [{"group":"handheld","order":68,"name":"dArkOS","role_ru":"handheld Linux OS/build","role_en":"handheld Linux OS/build","platform_ru":"RG353V","platform_en":"RG353V","reuse":"?"}]
+software: [{"group":"handheld","order":68,"name":"dArkOS","role_ru":"handheld Linux OS/build","role_en":"handheld Linux OS/build","platform_ru":"RG353V","platform_en":"RG353V","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/christianhaitian/dArkOS#readme","image_url":"https://raw.githubusercontent.com/christianhaitian/dArkOS/HEAD/logos/unrotated/dArkos503.png","width":960,"height":544,"alt_ru":"Загрузочный логотип dArkOS","alt_en":"dArkOS boot logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 # dArkOS RG353V build
 

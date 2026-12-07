@@ -17,7 +17,7 @@ reuse: "A"
 devices: ["r36s"]
 topics: ["platforms","handheld-linux","firmware","dtb"]
 monitor: [{"id":"github:lcdyk0517/arkos4clone","name":"GitHub: lcdyk0517/arkos4clone","kind":"github","repo":"lcdyk0517/arkos4clone","files":["README.md","LICENSE"],"order":149}]
-software: [{"group":"handheld","order":94,"name":"ArkOS4Clone","role_ru":"инструменты DTB и портирования","role_en":"DTB and porting tools","platform_ru":"клоны R36S / Linux","platform_en":"R36S clones / Linux","reuse":"A"}]
+software: [{"group":"handheld","order":94,"name":"ArkOS4Clone","role_ru":"инструменты DTB и портирования","role_en":"DTB and porting tools","platform_ru":"клоны R36S / Linux","platform_en":"R36S clones / Linux","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/lcdyk0517/arkos4clone#readme","image_url":"https://raw.githubusercontent.com/lcdyk0517/arkos4clone/HEAD/rootfs/dArkOS/opt/kodi/share/kodi/addons/skin.estuary/resources/screenshot-01.jpg","width":1280,"height":720,"alt_ru":"Лаунчер ArkOS4Clone с сеткой игр","alt_en":"ArkOS4Clone launcher with a game grid","rights":"External source preview only; not stored in this repository."}}]
 ---
 # ArkOS4Clone
 

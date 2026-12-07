@@ -17,7 +17,7 @@ reuse: "?"
 devices: []
 topics: ["devices","akai","development","protocols","tools"]
 monitor: [{"id":"github:liotier/akaimpc","name":"GitHub: liotier/AkaiMPC","kind":"github","repo":"liotier/AkaiMPC","files":["README.md","CHANGELOG.md","LICENSE"],"order":24}]
-software: [{"group":"akai","order":62,"name":"AkaiMPC","role_ru":"progression/project parser/generator","role_en":"progression/project parser/generator","platform_ru":"MPC family / Python","platform_en":"MPC family / Python","reuse":"?"}]
+software: [{"group":"akai","order":62,"name":"AkaiMPC","role_ru":"progression/project parser/generator","role_en":"progression/project parser/generator","platform_ru":"MPC family / Python","platform_en":"MPC family / Python","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/liotier/AkaiMPC#readme","image_url":"https://raw.githubusercontent.com/liotier/AkaiMPC/HEAD/AkaiMPCChordProgressionFinder/20250821%20MPC%20One%20on%20chair%20-%20web%20sized.jpg","width":1024,"height":801,"alt_ru":"Akai MPC с подсвеченными пэдами","alt_en":"Akai MPC with lit pads","rights":"External source preview only; not stored in this repository."}}]
 ---
 # liotier/AkaiMPC
 

@@ -17,7 +17,7 @@ reuse: "B"
 devices: ["trimui-brick","trimui-brick-hammer"]
 topics: ["platforms","trimui-brick","handheld-linux","operating-system","sd-boot","emmc-research"]
 monitor: [{"id":"github:skywalker541/chaos","name":"GitHub: SkyWalker541/ChaOS","kind":"github","repo":"SkyWalker541/ChaOS","files":["README.md","LICENSE"],"order":163}]
-software: [{"group":"handheld","order":101,"name":"ChaOS","role_ru":"Расширение TortOS: PortMaster, PICO-8 и дополнительные игровые сервисы","role_en":"TortOS-derived firmware with PortMaster, PICO-8 and additional gaming services","platform_ru":"TrimUI Brick / Brick Hammer","platform_en":"TrimUI Brick / Brick Hammer","reuse":"B"}]
+software: [{"group":"handheld","order":101,"name":"ChaOS","role_ru":"Расширение TortOS: PortMaster, PICO-8 и дополнительные игровые сервисы","role_en":"TortOS-derived firmware with PortMaster, PICO-8 and additional gaming services","platform_ru":"TrimUI Brick / Brick Hammer","platform_en":"TrimUI Brick / Brick Hammer","reuse":"B","preview":{"status":"verified-external","source_url":"https://github.com/SkyWalker541/ChaOS#readme","image_url":"https://raw.githubusercontent.com/SkyWalker541/ChaOS/HEAD/res/logo/splash.png","width":1024,"height":768,"alt_ru":"Логотип ChaOS","alt_en":"ChaOS logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 
 # ChaOS

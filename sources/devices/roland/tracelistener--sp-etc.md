@@ -16,7 +16,7 @@ reuse: "?"
 devices: ["sp-404mkii"]
 topics: ["devices","roland","sp-404mkii","doom-os","synth","kits","guitar-synth","midi","effects"]
 monitor: [{"id":"github:tracelistener/sp-etc","name":"GitHub: tracelistener/SP-ETC","kind":"github","repo":"tracelistener/SP-ETC","files":["README.md","CHANGELOG.md","LICENSE","THIRD-PARTY-NOTICES.md","synth/GUITAR_SYNTH.md","synth/KITS_MIDI.md","synth/FX_DEEP_EDIT.md"],"order":37}]
-software: [{"group":"roland","order":42,"name":"SP-ETC","role_ru":"sound generator, synth kits, MIDI","role_en":"sound generator, synth kits, MIDI","platform_ru":"SP-404MKII / DOOM OS","platform_en":"SP-404MKII / DOOM OS","reuse":"?"}]
+software: [{"group":"roland","order":42,"name":"SP-ETC","role_ru":"sound generator, synth kits, MIDI","role_en":"sound generator, synth kits, MIDI","platform_ru":"SP-404MKII / DOOM OS","platform_en":"SP-404MKII / DOOM OS","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/tracelistener/SP-ETC#readme","image_url":"https://raw.githubusercontent.com/tracelistener/SP-ETC/HEAD/manual/img/doomos-ctrl-cheatsheet.png","width":2560,"height":1440,"alt_ru":"Главный экран SP-ETC","alt_en":"SP-ETC main screen","rights":"External source preview only; not stored in this repository."}}]
 ---
 # tracelistener/SP-ETC
 

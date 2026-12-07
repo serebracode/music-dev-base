@@ -17,7 +17,7 @@ reuse: "C"
 devices: ["r36s"]
 topics: ["platforms","handheld-linux","operating-system","arm64"]
 monitor: [{"id":"github:archr-linux/arch-r","name":"GitHub: archr-linux/Arch-R","kind":"github","repo":"archr-linux/Arch-R","files":["README.md","LICENSE"],"order":147}]
-software: [{"group":"handheld","order":93,"name":"Arch R","role_ru":"ОС и build tooling","role_en":"OS and build tooling","platform_ru":"R36S / Arch Linux ARM","platform_en":"R36S / Arch Linux ARM","reuse":"C"}]
+software: [{"group":"handheld","order":93,"name":"Arch R","role_ru":"ОС и build tooling","role_en":"OS and build tooling","platform_ru":"R36S / Arch Linux ARM","platform_en":"R36S / Arch Linux ARM","reuse":"C","preview":{"status":"verified-external","source_url":"https://github.com/archr-linux/Arch-R#readme","image_url":"https://raw.githubusercontent.com/archr-linux/Arch-R/HEAD/distributions/ArchR/splash/splash-1080.png","width":1920,"height":1080,"alt_ru":"Загрузочный логотип Arch R","alt_en":"Arch R boot logo","rights":"External source preview only; not stored in this repository."}}]
 ---
 # Arch R
 

@@ -16,7 +16,7 @@ reuse: "A"
 devices: []
 topics: ["ui","desktop","plugin"]
 monitor: [{"id":"github:steinbergmedia/vstgui","name":"GitHub: steinbergmedia/vstgui","kind":"github","repo":"steinbergmedia/vstgui","files":["README.md","CHANGELOG.md","LICENSE"],"order":41}]
-software: [{"group":"desktop-ui","order":5,"name":"VSTGUI","role_ru":"plug-in UI toolkit","role_en":"plug-in UI toolkit","platform_ru":"VST/AU/AAX hosts","platform_en":"VST/AU/AAX hosts","reuse":"A"}]
+software: [{"group":"desktop-ui","order":5,"name":"VSTGUI","role_ru":"plug-in UI toolkit","role_en":"plug-in UI toolkit","platform_ru":"VST/AU/AAX hosts","platform_en":"VST/AU/AAX hosts","reuse":"A","preview":{"status":"verified-external","source_url":"https://github.com/steinbergmedia/vstgui#readme","image_url":"https://raw.githubusercontent.com/steinbergmedia/vstgui/HEAD/vstgui/doxygen/screenshots/editVST3.png","width":769,"height":542,"alt_ru":"Окно редактора на VSTGUI","alt_en":"VSTGUI editor window","rights":"External source preview only; not stored in this repository."}}]
 ---
 # VSTGUI
 

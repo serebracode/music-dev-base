@@ -17,7 +17,7 @@ reuse: "D"
 devices: ["digitone-ii"]
 topics: ["firmware","digitone-ii","song-mode","sequencer","midi"]
 monitor: [{"id":"http:drive-digitone-ii-song-mode-augmented","name":"Google Drive: Digitone II Song Mode Augmented","kind":"http","url":"https://drive.google.com/drive/folders/1lHITVQyN-6WfukuyOpDpTe7YVhacoBhM","order":158}]
-software: [{"group":"elektron","order":41,"name":"DN2 Song Mode Augmented","role_ru":"экспериментальная firmware: расширения Song Mode","role_en":"experimental firmware: Song Mode extensions","platform_ru":"Digitone II; заявленная база OS 1.10E","platform_en":"Digitone II; declared OS 1.10E base","reuse":"D"}]
+software: [{"group":"elektron","order":41,"name":"DN2 Song Mode Augmented","role_ru":"экспериментальная firmware: расширения Song Mode","role_en":"experimental firmware: Song Mode extensions","platform_ru":"Digitone II; заявленная база OS 1.10E","platform_en":"Digitone II; declared OS 1.10E base","reuse":"D","preview":{"status":"verified-external","source_url":"https://www.elektron.se/explore/digitone-ii","image_url":"https://www.elektron.se/media/2024/10/Digitone-II-fx-600x337.avif","width":600,"height":337,"alt_ru":"Экран Digitone II со страницей эффектов DIGI DELAY FX","alt_en":"Digitone II screen showing the DIGI DELAY FX page","rights":"Manufacturer image from the official product page; external link only, not stored in this repository."}}]
 ---
 # Digitone II Song Mode Augmented
 

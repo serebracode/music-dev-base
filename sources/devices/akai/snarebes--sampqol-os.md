@@ -16,7 +16,7 @@ reuse: "D"
 devices: ["mpc-sample"]
 topics: ["devices"]
 monitor: [{"id":"github:snarebes/sampqol-os","name":"GitHub: snarebes/SampQOL-OS","kind":"github","repo":"snarebes/SampQOL-OS","files":["README.md","LICENSE","CHANGELOG.md","index.html"],"order":145}]
-software: [{"group":"akai","order":56,"name":"SampQOL OS","role_ru":"SD-card OS/QOL mod, sampler/sequencer/mixer","role_en":"SD-card OS/QOL mod, sampler/sequencer/mixer","platform_ru":"MPC Sample 1.3.0.12","platform_en":"MPC Sample 1.3.0.12","reuse":"D"}]
+software: [{"group":"akai","order":56,"name":"SampQOL OS","role_ru":"SD-card OS/QOL mod, sampler/sequencer/mixer","role_en":"SD-card OS/QOL mod, sampler/sequencer/mixer","platform_ru":"MPC Sample 1.3.0.12","platform_en":"MPC Sample 1.3.0.12","reuse":"D","preview":{"status":"verified-external","source_url":"https://www.akaipro.com/mpc-sample/","image_url":"https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F86d60514dd804e7f85c5c03a7c03aed1?format=webp","width":1120,"height":630,"alt_ru":"Akai MPC Sample сверху","alt_en":"Akai MPC Sample from above","rights":"Manufacturer image from the official product page; external link only, not stored in this repository."}}]
 ---
 # snarebes/SampQOL-OS
 
