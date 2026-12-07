@@ -1,7 +1,7 @@
 # music-dev-base
 
 [Русский](README.md) · [English](README.en.md)  
-**Владелец и maintainer:** [Denis Serebryakov (@serebracode)](https://github.com/serebracode)
+**Куратор:** [Denis Serebryakov (@serebracode)](https://github.com/serebracode)
 
 Техническая база по DSP, MIDI, плагинам, интерфейсам и программируемым музыкальным устройствам.
 
