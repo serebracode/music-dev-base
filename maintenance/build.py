@@ -30,8 +30,7 @@ GROUPS = [
 ]
 
 TEASER_WIDTH, TEASER_HEIGHT = 160, 120
-# GitHub renders README tables as shrink-to-fit blocks, so a wide transparent image in the text
-# cell is what stretches every card to the full content width.
+CARD_SPACER = '<img src="assets/spacer.svg" width="2000" height="1" alt="">'
 
 def split_frontmatter(path: Path):
     text = path.read_text(encoding="utf-8")
@@ -103,14 +102,12 @@ def preview_cell(row, lang):
         dimensions = f'width="{width}"' + (f' height="{height}"' if height else '')
         return (
             f'<a href="{html.escape(source_url, quote=True)}">'
-            f'<img src="{html.escape(image_url, quote=True)}" {dimensions} align="left" alt="{html.escape(alt, quote=True)}">'
+            f'<img src="{html.escape(image_url, quote=True)}" {dimensions} alt="{html.escape(alt, quote=True)}">'
             "</a>"
         )
-    label = "Открыть визуальный первоисточник ↗" if lang == "ru" else "Open visual source ↗"
-    pending = "Preview проверяется" if lang == "ru" else "Preview being verified"
-    if source_url:
-        return f'<a href="{html.escape(source_url, quote=True)}">{label}</a><br><sub>{pending}</sub>'
-    return f"<sub>{pending}</sub>"
+    pending = "Тизер пока не найден" if lang == "ru" else "Preview not available"
+    target = source_url or row["path"]
+    return f'<a href="{html.escape(target, quote=True)}"><img src="assets/previews/preview-pending.svg" width="160" height="120" alt="{pending}"></a>'
 
 def software_block(cards, lang):
     entries = software_entries(cards)
@@ -144,13 +141,16 @@ def software_block(cards, lang):
             platform = html.escape(platform)
             reuse_label = ({"A": "Разрешительная лицензия", "B": "Copyleft — открытый код", "C": "Смешанные или особые условия", "D": "Только для изучения", "?": "Условия не классифицированы"} if lang == "ru" else {"A": "Permissive licence", "B": "Copyleft — open source", "C": "Mixed or conditional terms", "D": "Reference only", "?": "Terms not classified"})[row["reuse"]]
             lines += [
-                preview_cell(row, lang),
+                '<table width="100%"><tr>',
+                f'<td width="176" valign="top">{preview_cell(row, lang)}</td>',
+                '<td valign="top">',
                 f'<strong><a href="{href}">{name}</a></strong><br>',
                 f"{role}<br>",
-                f'<img src="assets/tags/{group}.svg" height="22" alt="{html.escape(ru if lang == "ru" else en, quote=True)}"> '
+                f'<img src="https://img.shields.io/badge/{quote(group.replace("-", "--"), safe="")}-2563eb?style=flat" alt="{html.escape(ru if lang == "ru" else en, quote=True)}"> '
                 f'<img src="https://img.shields.io/badge/{quote(reuse_label.replace("-", "--"), safe="")}-555555?style=flat" alt="{html.escape(reuse_label, quote=True)}"> '
                 f'<img src="https://img.shields.io/badge/{quote((row["platform_ru"] if lang == "ru" else row["platform_en"]).replace("-", "--"), safe="")}-64748b?style=flat" alt="{platform}">',
-                '<br clear="all">',
+                CARD_SPACER,
+                '</td></tr></table>',
                 "",
             ]
     return "\n".join(lines).rstrip()
