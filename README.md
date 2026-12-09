@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [ПО](#каталог-по) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 <!-- BEGIN GENERATED STATUS -->
-> **Обновлено 7 декабря 2026.** README: тизеры для карточек каталога, карты знаний и устройств; карточки во всю ширину с тизерной ячейкой одной ширины. Квартально отслеживаются **167 внешних источников**.
+> **Обновлено 9 декабря 2026.** Добавлен Jammr: PortMaster-инструмент, лупер, лицензия MIT и квартальный мониторинг. Квартально отслеживаются **168 внешних источников**.
 <!-- END GENERATED STATUS -->
 
 ## Карта знаний
@@ -1042,6 +1042,15 @@ DJ-плеер на C11/SDL2 для Linux-handheld и desktop: две деки, �
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
 
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://github.com/benwager/jammr/blob/680cd83460d72fed947a81bf69d58f1b785e31fc/docs/screenshots/play.png"><img src="https://raw.githubusercontent.com/benwager/jammr/680cd83460d72fed947a81bf69d58f1b785e31fc/docs/screenshots/play.png" width="160" height="120" alt="Экран Live Play Jammr"></a></td>
+<td valign="top">
+<strong><a href="sources/platforms/handheld-linux/benwager--jammr.md">Jammr</a></strong><br>
+Карманный инструмент для джема: синтез, 10-дорожечный overdub-лупер, управление кнопками, экспорт WAV.<br>
+<img src="https://img.shields.io/badge/handheld-2563eb?style=flat" alt="Handheld Linux, Android и appliance OS"> <img src="https://img.shields.io/badge/%D0%A0%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-555555?style=flat" alt="Разрешительная лицензия"> <img src="https://img.shields.io/badge/PortMaster%20%2F%20Linux%20ARM64%20%2F%20640%C3%97480-64748b?style=flat" alt="PortMaster / Linux ARM64 / 640×480">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
 
 ### monome norns
 

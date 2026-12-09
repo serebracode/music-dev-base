@@ -1553,6 +1553,21 @@
         "docs/ARCHITECTURE.md",
         "docs/CHANGELOG.md"
       ]
+    },
+    {
+      "id": "github:benwager/jammr",
+      "name": "GitHub: benwager/jammr",
+      "kind": "github",
+      "repo": "benwager/jammr",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE",
+        "assets/NOTICE",
+        "third_party/README.md",
+        "Makefile",
+        "portmaster/README.md"
+      ]
     }
   ]
 }

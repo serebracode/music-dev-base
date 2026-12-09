@@ -15,6 +15,7 @@
 
 ## Apps и device reports
 
+- [Jammr — Pocket Jam Station](benwager--jammr.md)
 - [RHYTHM](r36s--rhythm.md), [PocketSynth (Harmonic Systems)](r36s--pocketsynth-harmonicsystems.md), [R36S programming guide](r36s--programming.md)
 - [ChooChooTracker manual](choochootracker--manual.md), [SDL capture](choochootracker--sdl-capture.md), [Brick Pro issue](choochootracker--brick-pro-issue.md), [license](choochootracker--license.md)
 - [BrickWorld site](brickworld--site.md), [GitHub/source](brickworld--github.md)

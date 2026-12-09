@@ -147,6 +147,7 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [Handkit](platforms/handheld-linux/handkit--repo.md) | repository | primary | 2026-11-18 | A |
 | [iFixit RG353V circuit-board replacement](platforms/handheld-linux/ifixit--rg353v-board.md) | documentation | secondary | 2026-11-17 | ? |
 | [iFixit RG353V speaker replacement](platforms/handheld-linux/ifixit--rg353v-speaker.md) | documentation | secondary | 2026-11-17 | ? |
+| [Jammr — Pocket Jam Station](platforms/handheld-linux/benwager--jammr.md) | repository | primary | 2026-12-09 | A |
 | [KNULLI supported devices](platforms/handheld-linux/knulli--supported-devices.md) | web-page | secondary | 2026-11-17 | ? |
 | [KNULLI TrimUI Brick documentation](platforms/handheld-linux/knulli--trimui-brick.md) | source-code | primary | 2026-11-17 | ? |
 | [Linux ALSA PCM documentation](platforms/handheld-linux/linux--alsa-pcm.md) | documentation | official | 2026-11-17 | ? |

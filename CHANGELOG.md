@@ -1,10 +1,14 @@
 ---
-latest_date: "2026-12-07"
-latest_ru: "README: тизеры для карточек каталога, карты знаний и устройств; карточки во всю ширину с тизерной ячейкой одной ширины."
-latest_en: "README: teasers for the catalogue, knowledge-map and hardware cards; full-width cards with one teaser-cell width."
+latest_date: "2026-12-09"
+latest_ru: "Добавлен Jammr: PortMaster-инструмент, лупер, лицензия MIT и квартальный мониторинг."
+latest_en: "Added Jammr: PortMaster instrument, looper, MIT licence and quarterly monitoring."
 ---
 
 # Changelog
+
+## 2026-12-09
+
+- Added Jammr v1.0 as a canonical handheld Linux source: documented controls, looper, PortMaster packaging, MIT core and third-party licence boundaries; registered quarterly monitoring and an external screenshot.
 
 ## 2026-12-07
 

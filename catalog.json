@@ -3846,6 +3846,78 @@
       "software": []
     },
     {
+      "path": "sources/platforms/handheld-linux/benwager--jammr.md",
+      "id": "source-platforms-handheld-linux-benwager-jammr",
+      "title": "Jammr — Pocket Jam Station",
+      "url": "https://github.com/benwager/jammr",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-09",
+      "version": "v1.0 (2026-11-29); inspected default-branch HEAD",
+      "commit": "680cd83460d72fed947a81bf69d58f1b785e31fc",
+      "license": "MIT",
+      "license_status": "verified",
+      "license_notes": "Root LICENSE: MIT, Ben Wager (2026); preserve copyright and permission notice. assets/NOTICE: Space Mono (OFL-1.1), DejaVu Sans (embedded Bitstream Vera/DejaVu terms); SDL2/SDL2_ttf (zlib, dependency notices). Review individual files, bundled samples/assets and release payload before reuse; no external assets copied.",
+      "reuse": "A",
+      "devices": [
+        "anbernic-rg35xx-plus",
+        "anbernic-rg35xx-h",
+        "anbernic-rg35xx-2024"
+      ],
+      "topics": [
+        "handheld-linux",
+        "portmaster",
+        "sdl2",
+        "c99",
+        "looper",
+        "synthesis",
+        "performance-ui",
+        "sequencer"
+      ],
+      "monitor": [
+        {
+          "id": "github:benwager/jammr",
+          "name": "GitHub: benwager/jammr",
+          "kind": "github",
+          "repo": "benwager/jammr",
+          "files": [
+            "README.md",
+            "CHANGELOG.md",
+            "LICENSE",
+            "assets/NOTICE",
+            "third_party/README.md",
+            "Makefile",
+            "portmaster/README.md"
+          ],
+          "order": 191
+        }
+      ],
+      "software": [
+        {
+          "group": "handheld",
+          "order": 111,
+          "name": "Jammr",
+          "role_ru": "Карманный инструмент для джема: синтез, 10-дорожечный overdub-лупер, управление кнопками, экспорт WAV.",
+          "role_en": "Pocket jam instrument: synthesis, 10-lane overdub looper, button-first controls, WAV export.",
+          "platform_ru": "PortMaster / Linux ARM64 / 640×480",
+          "platform_en": "PortMaster / Linux ARM64 / 640×480",
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/benwager/jammr/blob/680cd83460d72fed947a81bf69d58f1b785e31fc/docs/screenshots/play.png",
+            "image_url": "https://raw.githubusercontent.com/benwager/jammr/680cd83460d72fed947a81bf69d58f1b785e31fc/docs/screenshots/play.png",
+            "width": 640,
+            "height": 480,
+            "alt_ru": "Экран Live Play Jammr",
+            "alt_en": "Jammr Live Play screen",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
       "path": "sources/platforms/handheld-linux/brickpro--firmware-issue-4.md",
       "id": "source-platforms-handheld-linux-brickpro-firmware-issue-4",
       "title": "Brick Pro firmware #4: Wi-Fi freezes/reboots",
