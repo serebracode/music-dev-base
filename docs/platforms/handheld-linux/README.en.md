@@ -6,6 +6,8 @@ This is a **development-platform** section, not a game-console catalog. Its shar
 
 ## Material
 
+- [TrimUI Brick: hardware capabilities, sensors and diagnostic plan](trimui-brick-hardware-capabilities.md) (Russian)
+
 - [R36S: experimental music-platform profile](r36s.md) (Russian; technical identifiers are preserved)
 - [R36S: Linux, toolchains and delivery](r36s-development.md) (Russian)
 - [R36S: hardware variants, clones and DTB](r36s-hardware-variants.md) (Russian)
