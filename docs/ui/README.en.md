@@ -4,6 +4,12 @@
 
 This section classifies interfaces by their **interaction environment**, not visual decoration. A desktop/mobile application or plug-in and an embedded hardware firmware UI have distinct input models, screen constraints, memory budgets and musician expectations.
 
+## Design systems
+
+[![Audio UI System — original component library](audio-design-system/preview.svg)](audio-design-system/README.md)
+
+[**Audio UI System**](audio-design-system/README.md) — brand-neutral design system for music software: tokens, components, HTML specimen and interaction rules. Independent implementation, no borrowed assets.
+
 ## Map
 
 - [Sound visualization: measurement, semantics and state](../research/sound-visualization.en.md)
