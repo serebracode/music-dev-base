@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 32789)
-Total output lines: 1132
-
 # music-dev-base
 
 [Русский](README.md) · [English](README.en.md)  
@@ -477,7 +474,109 @@ custom OS: sequencer, instruments, automation<br>
 <td valign="top">
 <strong><a href="sources/devices/roland/tracelistener--sp-etc.md">SP-ETC</a></strong><br>
 sound generator, synth kits, MIDI<br>
-<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%…2789 tokens truncated…D0%B8%20MPC%20standalone-64748b?style=flat" alt="MPC One G2 и MPC standalone">
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-555555?style=flat" alt="Условия не классифицированы"> <img src="https://img.shields.io/badge/SP--404MKII%20%2F%20DOOM%20OS-64748b?style=flat" alt="SP-404MKII / DOOM OS">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://github.com/danielmcc123/doom-os-midi-conductor#readme"><img src="https://raw.githubusercontent.com/danielmcc123/doom-os-midi-conductor/HEAD/images/ccmap-range.png" width="160" height="84" alt="Таблица CC MAP в MIDI Conductor"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/danielmcc123--doom-os-midi-conductor.md">MIDI Conductor</a></strong><br>
+MIDI sequencer/controller firmware<br>
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-555555?style=flat" alt="Условия не классифицированы"> <img src="https://img.shields.io/badge/SP--404MKII-64748b?style=flat" alt="SP-404MKII">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://freakierfirmware.com/sp-404mk2/"><img src="https://freakierfirmware.com/og/sp404.jpg" width="160" height="84" alt="Roland SP-404MKII с прошивкой Side-Piece"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/freakier-firmware--side-piece.md">Side-Piece</a></strong><br>
+effects/LFO/Euclidean firmware layer<br>
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A2%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%B7%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-555555?style=flat" alt="Только для изучения"> <img src="https://img.shields.io/badge/SP--404MKII-64748b?style=flat" alt="SP-404MKII">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://www.roland.com/global/products/sp-404mk2/"><img src="https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_4.jpg" width="160" height="90" alt="Пэды SP-404MKII крупным планом"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/littletools404--404busdriver.md">404busdriver</a></strong><br>
+FX-bus Web MIDI controller<br>
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-555555?style=flat" alt="Условия не классифицированы"> <img src="https://img.shields.io/badge/browser%20%2F%20SP--404MKII-64748b?style=flat" alt="browser / SP-404MKII">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://github.com/pauldavisf/sp404-pattern-exporter#readme"><img src="https://raw.githubusercontent.com/pauldavisf/sp404-pattern-exporter/HEAD/docs/screenshots/interface-en.png" width="141" height="120" alt="Интерфейс SP404 Pattern Exporter"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/pauldavisf--sp404-pattern-exporter.md">SP404 Pattern Exporter</a></strong><br>
+pattern/stem exporter<br>
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-555555?style=flat" alt="Условия не классифицированы"> <img src="https://img.shields.io/badge/Windows%2C%20macOS%20%2F%20USB-64748b?style=flat" alt="Windows, macOS / USB">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://github.com/moahbeatlab/404tui#readme"><img src="https://raw.githubusercontent.com/moahbeatlab/404tui/HEAD/docs/img/pc-pads.png" width="160" height="94" alt="Интерфейс 404tui с пэдами"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/moahbeatlab--404tui.md">404tui</a></strong><br>
+project editor, sequencer, sampler tools, replay<br>
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/Copyleft%20%E2%80%94%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%B4-555555?style=flat" alt="Copyleft — открытый код"> <img src="https://img.shields.io/badge/desktop%2C%20browser%2C%20R36S%20%2F%20USB-64748b?style=flat" alt="desktop, browser, R36S / USB">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://www.roland.com/global/products/sp-404mk2/"><img src="https://static.roland.com/products/sp-404mk2/images/sp-404mk2_section_1.jpg" width="160" height="120" alt="Roland SP-404MKII"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/sp404community--sp-404mk2-shortcuts.md">SP-404MK2 Shortcuts</a></strong><br>
+manual parser/JSON/translation scripts<br>
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-555555?style=flat" alt="Условия не классифицированы"> <img src="https://img.shields.io/badge/Python%2FWeb-64748b?style=flat" alt="Python/Web">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://www.roland.com/global/products/sp-404mk2/"><img src="https://static.roland.com/assets/images/products/gallery/sp-404mkii_angle_left_waveform_gal.jpg" width="126" height="120" alt="Roland SP-404MKII под углом"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/mudb0y--tallfree.md">Tallfree</a></strong><br>
+screen reader, hooks, engine/QEMU tools<br>
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-555555?style=flat" alt="Условия не классифицированы"> <img src="https://img.shields.io/badge/SP--404MKII-64748b?style=flat" alt="SP-404MKII">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://github.com/iare-digital/open404#readme"><img src="https://raw.githubusercontent.com/iare-digital/open404/HEAD/docs/assets/social-preview.jpg" width="160" height="80" alt="Заставка open404"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/iare-digital--open404.md">open404</a></strong><br>
+USB protocol, backup and format toolkit<br>
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-555555?style=flat" alt="Условия не классифицированы"> <img src="https://img.shields.io/badge/desktop%20%2F%20SP--404MKII-64748b?style=flat" alt="desktop / SP-404MKII">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://github.com/nickpetty/dm-404#readme"><img src="https://raw.githubusercontent.com/nickpetty/dm-404/HEAD/frontend/Resources/icon.png" width="120" height="120" alt="Логотип dm-404"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/nickpetty--dm-404.md">dm-404</a></strong><br>
+firmware emulator and VST3 link<br>
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-555555?style=flat" alt="Условия не классифицированы"> <img src="https://img.shields.io/badge/QEMU%2C%20desktop%2C%20DAW-64748b?style=flat" alt="QEMU, desktop, DAW">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://github.com/irpina/Sampson-Sample-Manager#readme"><img src="https://raw.githubusercontent.com/irpina/Sampson-Sample-Manager/HEAD/ui/sampsontransparent2.png" width="160" height="32" alt="Интерфейс Sampson Sample Manager"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/roland/irpina--sampson-sample-manager.md">Sampson Sample Manager</a></strong><br>
+sample manager/converter<br>
+<img src="https://img.shields.io/badge/roland-2563eb?style=flat" alt="Roland SP-404MKII"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-555555?style=flat" alt="Условия не классифицированы"> <img src="https://img.shields.io/badge/desktop%20%2F%20SP--404MKII%2C%20MPC-64748b?style=flat" alt="desktop / SP-404MKII, MPC">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+
+### Akai MPC
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://www.akaipro.com/mpc-one-g2/"><img src="https://cdn.builder.io/api/v1/image/assets%2F47c5d023e7b3451a86ac03602c65dce8%2F208c8c6116d14dee82ae199622f88981?format=webp&amp;width=2000" width="160" height="91" alt="Akai MPC One G2"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/official-mpc-one-g2-docs.md">MPC OS</a></strong><br>
+official OS/firmware<br>
+<img src="https://img.shields.io/badge/akai-2563eb?style=flat" alt="Akai MPC"> <img src="https://img.shields.io/badge/%D0%A2%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%B7%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-555555?style=flat" alt="Только для изучения"> <img src="https://img.shields.io/badge/MPC%20One%20G2%20%D0%B8%20MPC%20standalone-64748b?style=flat" alt="MPC One G2 и MPC standalone">
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
 
