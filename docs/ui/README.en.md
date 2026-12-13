@@ -6,9 +6,9 @@ This section classifies interfaces by their **interaction environment**, not vis
 
 ## Design systems
 
-[![Audio UI System — original component library](audio-design-system/preview.svg)](audio-design-system/README.md)
+[![Music-software visual-language atlas](audio-design-system/preview.svg)](audio-design-system/README.md)
 
-[**Audio UI System**](audio-design-system/README.md) — brand-neutral design system for music software: tokens, components, HTML specimen and interaction rules. Independent implementation, no borrowed assets.
+[**Audio interface visual-language atlas**](audio-design-system/README.md) — research and an independent library of three graphic families: score field, instrument field and technical display. SVG constructions, tokens, atlas and interactive specimen; no borrowed assets.
 
 ## Map
 

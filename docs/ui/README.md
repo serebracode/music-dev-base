@@ -6,9 +6,9 @@
 
 ## Дизайн-системы
 
-[![Audio UI System — оригинальная библиотека компонентов](audio-design-system/preview.svg)](audio-design-system/README.md)
+[![Атлас визуальных языков музыкальных интерфейсов](audio-design-system/preview.svg)](audio-design-system/README.md)
 
-[**Audio UI System**](audio-design-system/README.md) — нейтральная дизайн-система музыкального ПО: токены, компоненты, HTML-витрина и правила взаимодействия. Самостоятельная реализация, без заимствованных ассетов.
+[**Audio interface visual-language atlas**](audio-design-system/README.md) — исследование и самостоятельная библиотека трёх графических семейств: score field, instrument field и technical display. SVG-конструкции, tokens, атлас и интерактивная витрина; без заимствованных ассетов.
 
 ## Карта
 

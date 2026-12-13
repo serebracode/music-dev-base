@@ -1042,7 +1042,6 @@ C11/SDL2 DJ player for Linux handhelds and desktop: two decks, three-band wavefo
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
 
-
 <table width="100%"><tr>
 <td width="176" align="center" valign="middle"><a href="https://github.com/benwager/jammr/blob/680cd83460d72fed947a81bf69d58f1b785e31fc/docs/screenshots/play.png"><img src="https://raw.githubusercontent.com/benwager/jammr/680cd83460d72fed947a81bf69d58f1b785e31fc/docs/screenshots/play.png" width="160" height="120" alt="Jammr Live Play screen"></a></td>
 <td valign="top">
@@ -1051,6 +1050,7 @@ Pocket jam instrument: synthesis, 10-lane overdub looper, button-first controls,
 <img src="https://img.shields.io/badge/handheld-2563eb?style=flat" alt="Handheld Linux, Android and appliance OS"> <img src="https://img.shields.io/badge/Permissive%20licence-555555?style=flat" alt="Permissive licence"> <img src="https://img.shields.io/badge/PortMaster%20%2F%20Linux%20ARM64%20%2F%20640%C3%97480-64748b?style=flat" alt="PortMaster / Linux ARM64 / 640×480">
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
+
 
 ### monome norns
 
