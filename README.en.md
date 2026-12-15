@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Software](#software-catalogue) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 9 December 2026.** Added Jammr: PortMaster instrument, looper, MIT licence and quarterly monitoring. Quarterly monitoring covers **168 external sources**.
+> **Updated 9 December 2026.** Added Jammr: PortMaster instrument, looper, MIT licence and quarterly monitoring. Quarterly monitoring covers **195 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
@@ -1133,4 +1133,5 @@ Monitoring reports changes but does not install software or update knowledge aut
 [Monitoring details](maintenance/README.en.md)
 
 </details>
+
 
