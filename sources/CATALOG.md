@@ -292,4 +292,3 @@
 | [SP4T author announcement on Reddit](ui/nun4tak--sp4t-reddit.md) | 2026-11-18 | — |
 | [TruePOD USB DAC report on Brick Pro](platforms/handheld-linux/reddit--truepod-brick-pro-usb-dac.md) | 2026-11-18 | trimui-brick |
 | [TurboRelic Yocto distro for RG353V](platforms/handheld-linux/reddit--turborelic-yocto.md) | 2026-11-18 | rg353v |
-
