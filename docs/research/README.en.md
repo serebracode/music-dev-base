@@ -40,3 +40,8 @@ Store audio checksum and capture settings; device, firmware and machine; synthes
 The 448 unreviewed search hits, discussion stream, low-value mirrors, DigiTool branch history and 42 unresolved citation markers remain research leads rather than confirmed knowledge.
 
 [Primary-source cards](../../sources/research-audio/README.en.md) · [Digitone II](../devices/digitone-ii/README.en.md)
+
+
+## Biodata Sonification / Biofeedback
+
+[Full research](biodata-sonification/README.en.md) — hardware paths, DSP, protocols, TrimUI Brick, integrations and source matrix.
