@@ -13,11 +13,12 @@ verification_ref: "README and repository structure reviewed; detailed function-l
 license: "NOASSERTION"
 license_status: "unknown"
 license_notes: "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse."
+order: 317
 reuse: "?"
 devices: []
 topics: ["biodata","sonification","biofeedback","firmware","dsp","midi"]
-monitor: [{"id":"github:RominaSR/SonicPlants","name":"GitHub: RominaSR/SonicPlants","kind":"github","repo":"RominaSR/SonicPlants","files":["README.md","LICENSE"]}]
-software: [{"group":"biodata-sonification","order":10,"name":"RominaSR/SonicPlants","role_ru":"UDP biosignal receiver, moving-window visualization, CSV and MIDI","role_en":"UDP biosignal receiver, moving-window visualization, CSV and MIDI","summary_ru":"UDP biosignal receiver, moving-window visualization, CSV and MIDI. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.","summary_en":"UDP biosignal receiver, moving-window visualization, CSV and MIDI. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.","platform_ru":"микроконтроллер/desktop по README; уточнить на pinned commit","platform_en":"microcontroller/desktop per README; verify at pinned commit","reuse":"?","preview":{"status":"pending","source_url":"https://github.com/RominaSR/SonicPlants","image_url":null,"alt_ru":"Тизер SonicPlants пока не проверен","alt_en":"SonicPlants teaser pending","rights":"No image copied; inspect a rights-cleared preview before adding one."}}]
+monitor: [{"id":"github:RominaSR/SonicPlants","name":"GitHub: RominaSR/SonicPlants","kind":"github","repo":"RominaSR/SonicPlants","files":["README.md","LICENSE"],"order":517}]
+software: [{"group":"biodata-sonification","order":10,"name":"RominaSR/SonicPlants","role_ru":"UDP biosignal receiver, moving-window visualization, CSV and MIDI","role_en":"UDP biosignal receiver, moving-window visualization, CSV and MIDI","summary_ru":"UDP biosignal receiver, moving-window visualization, CSV and MIDI. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.","summary_en":"UDP biosignal receiver, moving-window visualization, CSV and MIDI. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.","platform_ru":"микроконтроллер/desktop по README; уточнить на pinned commit","platform_en":"microcontroller/desktop per README; verify at pinned commit","reuse":"?","preview":{"status":"pending","source_url":"https://github.com/RominaSR/SonicPlants","image_url":null,"alt_ru":"Тизер SonicPlants пока не проверен","alt_en":"SonicPlants teaser pending","rights":"No image copied; inspect a rights-cleared preview before adding one.","order":518}}]
 ---
 
 # RominaSR/SonicPlants
