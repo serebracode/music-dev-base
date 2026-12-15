@@ -13,11 +13,12 @@ verification_ref: "README and repository structure reviewed; detailed function-l
 license: "NOASSERTION"
 license_status: "unknown"
 license_notes: "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse."
+order: 308
 reuse: "?"
 devices: []
 topics: ["biodata","sonification","biofeedback","firmware","dsp","midi"]
-monitor: [{"id":"github:Lessnullvoid/Pulsum-Plantae","name":"GitHub: Lessnullvoid/Pulsum-Plantae","kind":"github","repo":"Lessnullvoid/Pulsum-Plantae","files":["README.md","LICENSE"]}]
-software: [{"group":"biodata-sonification","order":10,"name":"Lessnullvoid/Pulsum-Plantae","role_ru":"Analog plant signal path, OSC and granular synthesis reference","role_en":"Analog plant signal path, OSC and granular synthesis reference","summary_ru":"Analog plant signal path, OSC and granular synthesis reference. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.","summary_en":"Analog plant signal path, OSC and granular synthesis reference. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.","platform_ru":"микроконтроллер/desktop по README; уточнить на pinned commit","platform_en":"microcontroller/desktop per README; verify at pinned commit","reuse":"?","preview":{"status":"pending","source_url":"https://github.com/Lessnullvoid/Pulsum-Plantae","image_url":null,"alt_ru":"Тизер Pulsum-Plantae пока не проверен","alt_en":"Pulsum-Plantae teaser pending","rights":"No image copied; inspect a rights-cleared preview before adding one."}}]
+monitor: [{"id":"github:Lessnullvoid/Pulsum-Plantae","name":"GitHub: Lessnullvoid/Pulsum-Plantae","kind":"github","repo":"Lessnullvoid/Pulsum-Plantae","files":["README.md","LICENSE"],"order":508}]
+software: [{"group":"biodata-sonification","order":10,"name":"Lessnullvoid/Pulsum-Plantae","role_ru":"Analog plant signal path, OSC and granular synthesis reference","role_en":"Analog plant signal path, OSC and granular synthesis reference","summary_ru":"Analog plant signal path, OSC and granular synthesis reference. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.","summary_en":"Analog plant signal path, OSC and granular synthesis reference. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.","platform_ru":"микроконтроллер/desktop по README; уточнить на pinned commit","platform_en":"microcontroller/desktop per README; verify at pinned commit","reuse":"?","preview":{"status":"pending","source_url":"https://github.com/Lessnullvoid/Pulsum-Plantae","image_url":null,"alt_ru":"Тизер Pulsum-Plantae пока не проверен","alt_en":"Pulsum-Plantae teaser pending","rights":"No image copied; inspect a rights-cleared preview before adding one.","order":509}}]
 ---
 
 # Lessnullvoid/Pulsum-Plantae
