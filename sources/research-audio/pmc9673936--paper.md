@@ -13,7 +13,6 @@ verification_ref: "Registered from Issue #11; full methods and claims must be re
 license: "NOASSERTION"
 license_status: "unknown"
 license_notes: "Do not copy article text, figures or commercial assets. Cite and summarize within applicable limits."
-order: 312
 reuse: "?"
 devices: []
 topics: ["biodata","electrophysiology","sonification","scientific-control"]
