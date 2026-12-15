@@ -15,10 +15,22 @@
       "url": "https://www.elektron.se/wp-content/uploads/2025/10/Digitone-2-User-Manual_ENG_OS1.10D_251022.pdf"
     },
     {
+      "id": "http:ghidra-sre",
+      "name": "Ghidra official site",
+      "kind": "http",
+      "url": "https://ghidra-sre.org/"
+    },
+    {
       "id": "http:https://www.akaipro.com/mpc-one-g2/",
       "name": "Akai MPC One G2 / MPC OS: MPC One G2",
       "kind": "http",
       "url": "https://www.akaipro.com/mpc-one-g2/"
+    },
+    {
+      "id": "http:imhex",
+      "name": "ImHex official site",
+      "kind": "http",
+      "url": "https://imhex.werwolv.net/"
     },
     {
       "id": "http:https://support.akaipro.com/en/support/solutions/articles/69000879145-mpc-one-g2-frequently-asked-questions",
@@ -173,6 +185,30 @@
         "CHANGELOG.md",
         "LICENSE"
       ]
+    },
+    {
+      "id": "http:pmc11995700--paper",
+      "name": "Scientific control: PMC11995700",
+      "kind": "http",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995700/"
+    },
+    {
+      "id": "http:pmc9673936--paper",
+      "name": "Scientific control: PMC9673936",
+      "kind": "http",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9673936/"
+    },
+    {
+      "id": "http:pocketscion--official",
+      "name": "Pocket SCION official",
+      "kind": "http",
+      "url": "https://pocketscion.com/"
+    },
+    {
+      "id": "http:sciencedirect--s2589004225017456",
+      "name": "Scientific control: S2589004225017456",
+      "kind": "http",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2589004225017456"
     },
     {
       "id": "github:inmusic-software/mpc-plugin-builder-sdk",
@@ -1568,6 +1604,224 @@
         "Makefile",
         "portmaster/README.md"
       ]
+    },
+    {
+      "id": "github:aarongrando/JamesOS",
+      "name": "GitHub: aarongrando/JamesOS",
+      "kind": "github",
+      "repo": "aarongrando/JamesOS",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE",
+        "docs/BUILD.md",
+        "docs/legal/THIRD-PARTY-NOTICES.md"
+      ]
+    },
+    {
+      "id": "github:aarongrando/jamesos-plaits",
+      "name": "GitHub: aarongrando/jamesos-plaits",
+      "kind": "github",
+      "repo": "aarongrando/jamesos-plaits",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:Alchemist77/fungi-robot-control",
+      "name": "GitHub: Alchemist77/fungi-robot-control",
+      "kind": "github",
+      "repo": "Alchemist77/fungi-robot-control",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:aarongrando/jamesos-cli",
+      "name": "GitHub: aarongrando/jamesos-cli",
+      "kind": "github",
+      "repo": "aarongrando/jamesos-cli",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:dianeschuh/myceliumgarden",
+      "name": "GitHub: dianeschuh/myceliumgarden",
+      "kind": "github",
+      "repo": "dianeschuh/myceliumgarden",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:electricityforprogress/BiodataFeather",
+      "name": "GitHub: electricityforprogress/BiodataFeather",
+      "kind": "github",
+      "repo": "electricityforprogress/BiodataFeather",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:electricityforprogress/BiodataSonificationBreadboardKit",
+      "name": "GitHub: electricityforprogress/BiodataSonificationBreadboardKit",
+      "kind": "github",
+      "repo": "electricityforprogress/BiodataSonificationBreadboardKit",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:electricityforprogress/MIDIsprout",
+      "name": "GitHub: electricityforprogress/MIDIsprout",
+      "kind": "github",
+      "repo": "electricityforprogress/MIDIsprout",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:hook-365/plantpulse-hardware",
+      "name": "GitHub: hook-365/plantpulse-hardware",
+      "kind": "github",
+      "repo": "hook-365/plantpulse-hardware",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:leetronics/midi-biodata",
+      "name": "GitHub: leetronics/midi-biodata",
+      "kind": "github",
+      "repo": "leetronics/midi-biodata",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:Lessnullvoid/Pulsum-Plantae",
+      "name": "GitHub: Lessnullvoid/Pulsum-Plantae",
+      "kind": "github",
+      "repo": "Lessnullvoid/Pulsum-Plantae",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:luminis-foundation/mycosense",
+      "name": "GitHub: luminis-foundation/mycosense",
+      "kind": "github",
+      "repo": "luminis-foundation/mycosense",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:matsunaaa/plant-synth",
+      "name": "GitHub: matsunaaa/plant-synth",
+      "kind": "github",
+      "repo": "matsunaaa/plant-synth",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:QuinnFreedman/modular",
+      "name": "GitHub: QuinnFreedman/modular",
+      "kind": "github",
+      "repo": "QuinnFreedman/modular",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:rohitbams/Plant-Synthesiser",
+      "name": "GitHub: rohitbams/Plant-Synthesiser",
+      "kind": "github",
+      "repo": "rohitbams/Plant-Synthesiser",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:RominaSR/arduino-raspberrypi-plant-sonification",
+      "name": "GitHub: RominaSR/arduino-raspberrypi-plant-sonification",
+      "kind": "github",
+      "repo": "RominaSR/arduino-raspberrypi-plant-sonification",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:RominaSR/SonicPlants",
+      "name": "GitHub: RominaSR/SonicPlants",
+      "kind": "github",
+      "repo": "RominaSR/SonicPlants",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:toonhuysmans/pocket-scion-synth",
+      "name": "GitHub: toonhuysmans/pocket-scion-synth",
+      "kind": "github",
+      "repo": "toonhuysmans/pocket-scion-synth",
+      "files": [
+        "README.md",
+        "LICENSE"
+      ]
+    },
+    {
+      "id": "github:NationalSecurityAgency/ghidra",
+      "name": "GitHub: NationalSecurityAgency/ghidra",
+      "kind": "github",
+      "repo": "NationalSecurityAgency/ghidra",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "Ghidra/Features"
+      ]
+    },
+    {
+      "id": "github:ReFirmLabs/binwalk",
+      "name": "GitHub: ReFirmLabs/binwalk",
+      "kind": "github",
+      "repo": "ReFirmLabs/binwalk",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "Cargo.toml"
+      ]
+    },
+    {
+      "id": "github:WerWolv/ImHex",
+      "name": "GitHub: WerWolv/ImHex",
+      "kind": "github",
+      "repo": "WerWolv/ImHex",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "resources",
+        "plugins"
+      ]
     }
   ]
 }
+
