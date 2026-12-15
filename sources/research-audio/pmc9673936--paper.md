@@ -23,3 +23,4 @@ software: []
 # Scientific control: PMC9673936
 
 peer-reviewed control source for plant/fungal electrophysiology context. Registered as a control source, not as implementation evidence. Extract only claims supported by methods, controls and reproducible data.
+
