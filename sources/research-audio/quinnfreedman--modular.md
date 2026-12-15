@@ -13,11 +13,12 @@ verification_ref: "README and repository structure reviewed; detailed function-l
 license: "NOASSERTION"
 license_status: "unknown"
 license_notes: "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse."
+order: 314
 reuse: "?"
 devices: []
 topics: ["biodata","sonification","biofeedback","firmware","dsp","midi"]
-monitor: [{"id":"github:QuinnFreedman/modular","name":"GitHub: QuinnFreedman/modular","kind":"github","repo":"QuinnFreedman/modular","files":["README.md","LICENSE"]}]
-software: [{"group":"biodata-sonification","order":10,"name":"QuinnFreedman/modular","role_ru":"Free Modular Biodata Eurorack CV/gate module, PCB and BOM","role_en":"Free Modular Biodata Eurorack CV/gate module, PCB and BOM","summary_ru":"Free Modular Biodata Eurorack CV/gate module, PCB and BOM. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.","summary_en":"Free Modular Biodata Eurorack CV/gate module, PCB and BOM. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.","platform_ru":"микроконтроллер/desktop по README; уточнить на pinned commit","platform_en":"microcontroller/desktop per README; verify at pinned commit","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/QuinnFreedman/modular#readme","image_url":"https://raw.githubusercontent.com/QuinnFreedman/modular/master/images/logo_black.svg","alt_ru":"Превью modular","alt_en":"modular preview","rights":"External source preview only; not stored in this repository."}}]
+monitor: [{"id":"github:QuinnFreedman/modular","name":"GitHub: QuinnFreedman/modular","kind":"github","repo":"QuinnFreedman/modular","files":["README.md","LICENSE"],"order":514}]
+software: [{"group":"biodata-sonification","order":10,"name":"QuinnFreedman/modular","role_ru":"Free Modular Biodata Eurorack CV/gate module, PCB and BOM","role_en":"Free Modular Biodata Eurorack CV/gate module, PCB and BOM","summary_ru":"Free Modular Biodata Eurorack CV/gate module, PCB and BOM. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.","summary_en":"Free Modular Biodata Eurorack CV/gate module, PCB and BOM. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.","platform_ru":"микроконтроллер/desktop по README; уточнить на pinned commit","platform_en":"microcontroller/desktop per README; verify at pinned commit","reuse":"?","preview":{"status":"verified-external","source_url":"https://github.com/QuinnFreedman/modular#readme","image_url":"https://raw.githubusercontent.com/QuinnFreedman/modular/master/images/logo_black.svg","alt_ru":"Превью modular","alt_en":"modular preview","rights":"External source preview only; not stored in this repository.","order":515}}]
 ---
 
 # QuinnFreedman/modular
