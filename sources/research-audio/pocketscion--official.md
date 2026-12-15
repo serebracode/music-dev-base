@@ -23,3 +23,4 @@ software: []
 # Pocket SCION official
 
 commercial product reference; keep separate from clean-room firmware. Registered as a control source, not as implementation evidence. Extract only claims supported by methods, controls and reproducible data.
+
