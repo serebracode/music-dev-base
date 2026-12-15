@@ -70,6 +70,12 @@
 | [xrcstrecords/syxgrid-digitone-ii](devices/elektron/xrcstrecords--syxgrid-digitone-ii.md) | repository | primary | 2026-11-17 | ? |
 | [zooloo303/digi-roll](devices/elektron/zooloo303--digi-roll.md) | repository | primary | 2026-11-19 | ? |
 
+## devices/m-vave
+
+| Карточка | Тип | Свидетельство | Проверено | Reuse |
+| --- | --- | --- | --- | --- |
+| [aarongrando/JamesOS](devices/m-vave/aarongrando--jamesos.md) | repository | primary | 2026-12-15 | C |
+
 ## devices/motu-m2
 
 | Карточка | Тип | Свидетельство | Проверено | Reuse |
@@ -184,16 +190,43 @@
 
 | Карточка | Тип | Свидетельство | Проверено | Reuse |
 | --- | --- | --- | --- | --- |
+| [Alchemist77/fungi-robot-control](research-audio/alchemist77--fungi-robot-control.md) | repository | primary | 2026-12-15 | ? |
 | [Audio Commons Audio Extractor](research-audio/audiocommons-extractor.md) | paper | primary | 2026-11-19 | ? |
 | [Chowning — The Synthesis of Complex Audio Spectra by Means of Frequency Modulation](research-audio/chowning-1973-fm.md) | paper | primary | 2026-11-19 | ? |
+| [dianeschuh/myceliumgarden](research-audio/dianeschuh--myceliumgarden.md) | repository | primary | 2026-12-15 | ? |
+| [electricityforprogress/BiodataFeather](research-audio/electricityforprogress--biodatafeather.md) | repository | primary | 2026-12-15 | ? |
+| [electricityforprogress/BiodataSonificationBreadboardKit](research-audio/electricityforprogress--biodatasonificationbreadboardkit.md) | repository | primary | 2026-12-15 | ? |
+| [electricityforprogress/MIDIsprout](research-audio/electricityforprogress--midisprout.md) | repository | primary | 2026-12-15 | ? |
+| [hook-365/plantpulse-hardware](research-audio/hook-365--plantpulse-hardware.md) | repository | primary | 2026-12-15 | ? |
+| [leetronics/midi-biodata](research-audio/leetronics--midi-biodata.md) | repository | primary | 2026-12-15 | ? |
+| [Lessnullvoid/Pulsum-Plantae](research-audio/lessnullvoid--pulsum-plantae.md) | repository | primary | 2026-12-15 | ? |
+| [luminis-foundation/mycosense](research-audio/luminis-foundation--mycosense.md) | repository | primary | 2026-12-15 | ? |
+| [matsunaaa/plant-synth](research-audio/matsunaaa--plant-synth.md) | repository | primary | 2026-12-15 | ? |
 | [McAdams et al. — Perceptual scaling of synthesized musical timbres](research-audio/mcadams-1995-timbre-space.md) | paper | primary | 2026-11-19 | ? |
 | [MTG-Jamendo Dataset](research-audio/mtg-jamendo.md) | dataset | primary | 2026-11-19 | ? |
 | [MuLan — A Joint Embedding of Music Audio and Natural Language](research-audio/mulan.md) | paper | primary | 2026-11-19 | ? |
 | [Peeters et al. — The Timbre Toolbox](research-audio/peeters-2011-timbre-toolbox.md) | paper | primary | 2026-11-19 | ? |
+| [Pocket SCION official](research-audio/pocketscion--official.md) | web-page | secondary | 2026-12-15 | ? |
+| [QuinnFreedman/modular](research-audio/quinnfreedman--modular.md) | repository | primary | 2026-12-15 | ? |
+| [rohitbams/Plant-Synthesiser](research-audio/rohitbams--plant-synthesiser.md) | repository | primary | 2026-12-15 | ? |
+| [RominaSR/arduino-raspberrypi-plant-sonification](research-audio/rominasr--arduino-raspberrypi-plant-sonification.md) | repository | primary | 2026-12-15 | ? |
+| [RominaSR/SonicPlants](research-audio/rominasr--sonicplants.md) | repository | primary | 2026-12-15 | ? |
+| [Scientific control: PMC11995700](research-audio/pmc11995700--paper.md) | web-page | secondary | 2026-12-15 | ? |
+| [Scientific control: PMC9673936](research-audio/pmc9673936--paper.md) | web-page | secondary | 2026-12-15 | ? |
+| [Scientific control: S2589004225017456](research-audio/sciencedirect--s2589004225017456.md) | web-page | secondary | 2026-12-15 | ? |
 | [Smalley — Spectromorphology: explaining sound-shapes](research-audio/smalley-1997-spectromorphology.md) | paper | primary | 2026-11-19 | ? |
 | [The Song Describer Dataset](research-audio/song-describer-dataset.md) | dataset | primary | 2026-11-19 | ? |
 | [Timbre Toolbox R2021a](research-audio/timbre-toolbox-r2021a.md) | repository | primary | 2026-11-19 | ? |
+| [toonhuysmans/pocket-scion-synth](research-audio/toonhuysmans--pocket-scion-synth.md) | repository | primary | 2026-12-15 | ? |
 | [Zacharakis, Pastiadis & Reiss — An Interlanguage Study of Musical Timbre Semantic Dimensions](research-audio/zacharakis-2014-interlanguage.md) | paper | primary | 2026-11-19 | ? |
+
+## reverse-engineering
+
+| Карточка | Тип | Свидетельство | Проверено | Reuse |
+| --- | --- | --- | --- | --- |
+| [NationalSecurityAgency/ghidra](reverse-engineering/nationalsecurityagency--ghidra.md) | repository | primary | 2026-12-15 | A |
+| [ReFirmLabs/binwalk](reverse-engineering/refirmlabs--binwalk.md) | repository | primary | 2026-12-15 | A |
+| [WerWolv/ImHex](reverse-engineering/werwolv--imhex.md) | repository | primary | 2026-12-15 | C |
 
 ## root
 
@@ -259,3 +292,4 @@
 | [SP4T author announcement on Reddit](ui/nun4tak--sp4t-reddit.md) | 2026-11-18 | — |
 | [TruePOD USB DAC report on Brick Pro](platforms/handheld-linux/reddit--truepod-brick-pro-usb-dac.md) | 2026-11-18 | trimui-brick |
 | [TurboRelic Yocto distro for RG353V](platforms/handheld-linux/reddit--turborelic-yocto.md) | 2026-11-18 | rg353v |
+
