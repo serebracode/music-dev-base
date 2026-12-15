@@ -1087,6 +1087,10 @@ device-native UI toolkit<br>
 > [!IMPORTANT]
 > Source availability is not permission to copy. Inspect the LICENSE at a pinned commit, file headers, dependencies, fonts, samples and assets.
 
+## Research: Biodata Sonification / Biofeedback
+
+Hardware paths, DSP, protocols and TrimUI Brick feasibility: [open research](docs/research/biodata-sonification/README.en.md).
+
 ## Research queue
 
 | ID | Evidence | Progress | Next action |
