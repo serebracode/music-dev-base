@@ -13,12 +13,11 @@ verification_ref: "README and repository structure reviewed; detailed function-l
 license: "MIT/CC0"
 license_status: "unknown"
 license_notes: "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse."
-order: 307
 reuse: "?"
 devices: []
 topics: ["biodata","sonification","biofeedback","firmware","dsp","midi"]
 monitor: [{"id":"github:leetronics/midi-biodata","name":"GitHub: leetronics/midi-biodata","kind":"github","repo":"leetronics/midi-biodata","files":["README.md","LICENSE"],"order":507}]
-software: [{"group":"biodata-sonification","order":10,"name":"leetronics/midi-biodata","role_ru":"KiCad/Gerber/FreeCAD hardware and firmware derivative","role_en":"KiCad/Gerber/FreeCAD hardware and firmware derivative","summary_ru":"KiCad/Gerber/FreeCAD hardware and firmware derivative. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.","summary_en":"KiCad/Gerber/FreeCAD hardware and firmware derivative. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.","platform_ru":"микроконтроллер/desktop по README; уточнить на pinned commit","platform_en":"microcontroller/desktop per README; verify at pinned commit","reuse":"?","preview":{"status":"pending","source_url":"https://github.com/leetronics/midi-biodata","image_url":null,"alt_ru":"Тизер midi-biodata пока не проверен","alt_en":"midi-biodata teaser pending","rights":"No image copied; inspect a rights-cleared preview before adding one.","order":508}}]
+software: [{"order":307,"group":"biodata-sonification","order":10,"name":"leetronics/midi-biodata","role_ru":"KiCad/Gerber/FreeCAD hardware and firmware derivative","role_en":"KiCad/Gerber/FreeCAD hardware and firmware derivative","summary_ru":"KiCad/Gerber/FreeCAD hardware and firmware derivative. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.","summary_en":"KiCad/Gerber/FreeCAD hardware and firmware derivative. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.","platform_ru":"микроконтроллер/desktop по README; уточнить на pinned commit","platform_en":"microcontroller/desktop per README; verify at pinned commit","reuse":"?","preview":{"status":"pending","source_url":"https://github.com/leetronics/midi-biodata","image_url":null,"alt_ru":"Тизер midi-biodata пока не проверен","alt_en":"midi-biodata teaser pending","rights":"No image copied; inspect a rights-cleared preview before adding one.","order":508}}]
 ---
 
 # leetronics/midi-biodata
