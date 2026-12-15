@@ -8,14 +8,16 @@ This repository is a knowledge base for the owner and AI agents.
 - `docs/` contains synthesis, conclusions, workflows and research derived from cited cards.
 - `catalog.json`, `maintenance/sources.json`, `sources/CATALOG*.md` and generated README blocks are outputs. Do not edit them by hand.
 - One external source has one canonical card. Facet cards must set `canonical` to that card's id.
+- Every new source card must include a teaser in its `software.preview` metadata: use a rights-cleared local preview when allowed, otherwise an external preview URL or `preview-pending.svg` placeholder with a clear reason. Never copy a project's image without checking redistribution rights.
 
 ## Required workflow
 
 1. Read the nearest `AGENTS.md`.
 2. Edit or add source cards and analytical documents.
-3. Run `python maintenance/build.py`.
-4. Run `python maintenance/validate.py`.
-5. Review the diff, especially licence/reuse, device scope and generated changes.
+3. Add or verify a teaser for every new catalog entry.
+4. Run `python maintenance/build.py`.
+5. Run `python maintenance/validate.py`.
+6. Review the diff, especially teaser source/rights, licence/reuse, device scope and generated changes.
 
 CI repeats these checks on every push and pull request.
 
