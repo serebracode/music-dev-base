@@ -1087,6 +1087,10 @@ device-native UI toolkit<br>
 > [!IMPORTANT]
 > Наличие исходников не означает разрешение на перенос. Проверяются LICENSE на pinned commit, file headers, dependencies, fonts, samples и assets.
 
+## Исследование: Biodata Sonification / Biofeedback
+
+Аппаратные тракты, DSP, протоколы и проверка применимости к TrimUI Brick: [открыть исследование](docs/research/biodata-sonification/README.md).
+
 ## Очередь исследований
 
 | ID | Evidence | Progress | Следующее действие |
