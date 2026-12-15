@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 103724)
+Total output lines: 10920
+
 {
   "schema_version": 1,
   "generated_from": "sources/**/*.md frontmatter",
@@ -2387,6 +2390,101 @@
             "height": 1032,
             "alt_ru": "Секвенсор digi-roll",
             "alt_en": "digi-roll sequencer",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/devices/m-vave/aarongrando--jamesos.md",
+      "id": "source-devices-m-vave-aarongrando-jamesos",
+      "title": "aarongrando/JamesOS",
+      "url": "https://github.com/aarongrando/JamesOS",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "JamesOS 1.0.1, Build 3597 (2026-12-08)",
+      "commit": null,
+      "verification_ref": "README, release notes, build instructions, LICENSE and third-party notices reviewed; release v1.0.1",
+      "license": "GPL-3.0-only",
+      "license_status": "verified",
+      "license_notes": "Firmware is GPL-3.0-only. Plaits/Braids/stmlib files retain their own MIT notices; m-bootloader is MIT; fonts and other third-party components have separate notices. Preserve notices and satisfy GPL source/distribution requirements.",
+      "reuse": "C",
+      "devices": [
+        "m-vave-fm-1",
+        "m-vave-smk-37"
+      ],
+      "topics": [
+        "devices",
+        "firmware",
+        "groovebox",
+        "synthesizer",
+        "drum-machine",
+        "sequencer",
+        "midi",
+        "mpe",
+        "plaits",
+        "accessibility",
+        "ui"
+      ],
+      "monitor": [
+        {
+          "id": "github:aarongrando/JamesOS",
+          "name": "GitHub: aarongrando/JamesOS",
+          "kind": "github",
+          "repo": "aarongrando/JamesOS",
+          "files": [
+            "README.md",
+            "CHANGELOG.md",
+            "LICENSE",
+            "docs/BUILD.md",
+            "docs/legal/THIRD-PARTY-NOTICES.md"
+          ],
+          "order": 500
+        },
+        {
+          "id": "github:aarongrando/jamesos-plaits",
+          "name": "GitHub: aarongrando/jamesos-plaits",
+          "kind": "github",
+          "repo": "aarongrando/jamesos-plaits",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 501
+        },
+        {
+          "id": "github:aarongrando/jamesos-cli",
+          "name": "GitHub: aarongrando/jamesos-cli",
+          "kind": "github",
+          "repo": "aarongrando/jamesos-cli",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 502
+        }
+      ],
+      "software": [
+        {
+          "group": "firmware",
+          "order": 17,
+          "name": "JamesOS / JamesOS-K",
+          "role_ru": "открытая прошивка groovebox: синтезаторы, драм-машина, sequencer и song arranger",
+          "role_en": "open groovebox firmware: synths, drum kit, sequencer and song arranger",
+          "summary_ru": "GPL-3.0-only прошивка для M-VAVE FM-1 и семейства SMK-37: 24 Plaits engines, полифония, chords, MPE, LFO, эффекты, MIDI-протокол JCP, экранные кривые и screen-reader. Полезна как открытый донор firmware/audio/UI-архитектуры при соблюдении copyleft и notices.",
+          "summary_en": "GPL-3.0-only firmware for M-VAVE FM-1 and SMK-37 family: 24 Plaits engines, polyphony, chords, MPE, LFOs, effects, JCP MIDI protocol, display curves and screen-reader support. A useful open firmware/audio/UI reference and donor subject to copyleft and notices.",
+          "platform_ru": "M-VAVE FM-1; SMK-37 Pro и совместимые SMK-37; USB MIDI; browser editor",
+          "platform_en": "M-VAVE FM-1; SMK-37 Pro and compatible SMK-37; USB MIDI; browser editor",
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/aarongrando/JamesOS#screens",
+            "image_url": "https://raw.githubusercontent.com/aarongrando/JamesOS/main/docs/images/1.0/fm1-block.png",
+            "alt_ru": "Экран arranger BLOCK в JamesOS на FM-1",
+            "alt_en": "JamesOS FM-1 arranger BLOCK screen",
             "rights": "External source preview only; not stored in this repository."
           }
         }
@@ -5200,422 +5298,7 @@
         "rg353v"
       ],
       "topics": [
-        "platforms",
-        "handheld-linux",
-        "arm64"
-      ],
-      "monitor": [],
-      "software": []
-    },
-    {
-      "path": "sources/platforms/handheld-linux/linux-rockchip--rg353v-vs-patch.md",
-      "id": "source-platforms-handheld-linux-linux-rockchip-rg353v-vs-patch",
-      "title": "Linux Rockchip RG353V/VS patch",
-      "url": "https://lists.infradead.org/pipermail/linux-rockchip/2022-October/035264.html",
-      "source_type": "web-page",
-      "source_status": "unknown",
-      "evidence": "secondary",
-      "verification": "documented",
-      "checked": "2026-11-17",
-      "version": "не применимо или живая страница",
-      "commit": null,
-      "license": "NOASSERTION",
-      "license_status": "unknown",
-      "license_notes": "не копировать фото, текст или code без отдельной проверки прав; для Reddit-фото права на републикацию не установлены.",
-      "reuse": "?",
-      "devices": [
-        "rg353v"
-      ],
-      "topics": [
-        "platforms",
-        "handheld-linux",
-        "rg353v",
-        "microphone",
-        "pcb",
-        "alsa"
-      ],
-      "monitor": [
-        {
-          "id": "http:https://lists.infradead.org/pipermail/linux-rockchip/2022-October/035264.html",
-          "name": "Linux Rockchip RG353V/VS patch",
-          "kind": "http",
-          "url": "https://lists.infradead.org/pipermail/linux-rockchip/2022-October/035264.html",
-          "order": 82
-        }
-      ],
-      "software": []
-    },
-    {
-      "path": "sources/platforms/handheld-linux/m8tape--repo.md",
-      "id": "source-platforms-handheld-linux-m8tape-repo",
-      "title": "M8Tape",
-      "url": "https://github.com/romainguerif/M8Tape",
-      "source_type": "repository",
-      "source_status": "active",
-      "evidence": "primary",
-      "verification": "documented",
-      "checked": "2026-11-18",
-      "version": "commit 1b9a0749f2826bad3c465ef5943880bb20a32354",
-      "commit": "1b9a0749f2826bad3c465ef5943880bb20a32354",
-      "license": "NOASSERTION",
-      "license_status": "missing",
-      "license_notes": "LICENSE в корне не найден 2026-11-18",
-      "reuse": "D",
-      "devices": [
-        "trimui-brick"
-      ],
-      "topics": [
-        "platforms",
-        "trimui-brick",
-        "usb-audio",
-        "multichannel-recording"
-      ],
-      "monitor": [
-        {
-          "id": "github:romainguerif/m8tape",
-          "name": "GitHub: romainguerif/M8Tape",
-          "kind": "github",
-          "repo": "romainguerif/M8Tape",
-          "files": [
-            "README.md",
-            "CHANGELOG.md",
-            "LICENSE"
-          ],
-          "order": 89
-        }
-      ],
-      "software": [
-        {
-          "group": "handheld",
-          "order": 86,
-          "name": "M8Tape",
-          "role_ru": "multichannel recorder",
-          "role_en": "multichannel recorder",
-          "platform_ru": "handheld Linux",
-          "platform_en": "handheld Linux",
-          "reuse": "D"
-        }
-      ]
-    },
-    {
-      "path": "sources/platforms/handheld-linux/minui-zero--audio-latency.md",
-      "id": "source-platforms-handheld-linux-minui-zero-audio-latency",
-      "title": "MinUI-Zero audio latency decisions",
-      "url": "https://github.com/Zero-Labs-CFW/MinUI-Zero/blob/main/docs/DECISIONS.md",
-      "source_type": "source-code",
-      "source_status": "active",
-      "evidence": "primary",
-      "verification": "documented",
-      "checked": "2026-11-18",
-      "version": "commit 297d3b6eeb81fc834748ad272659501b8086a610",
-      "commit": "297d3b6eeb81fc834748ad272659501b8086a610",
-      "license": "NOASSERTION",
-      "license_status": "missing",
-      "license_notes": "LICENSE в корне не найден при проверке 2026-11-18",
-      "reuse": "B",
-      "devices": [
-        "trimui-brick"
-      ],
-      "topics": [
-        "platforms",
-        "trimui-brick",
-        "brick-pro",
-        "playback-latency"
-      ],
-      "monitor": [
-        {
-          "id": "github:zero-labs-cfw/minui-zero",
-          "name": "GitHub: Zero-Labs-CFW/MinUI-Zero",
-          "kind": "github",
-          "repo": "Zero-Labs-CFW/MinUI-Zero",
-          "files": [
-            "README.md",
-            "CHANGELOG.md",
-            "LICENSE",
-            "docs/DECISIONS.md"
-          ],
-          "order": 91
-        }
-      ],
-      "software": [
-        {
-          "group": "handheld",
-          "order": 72,
-          "name": "MinUI-Zero",
-          "role_ru": "handheld OS/runtime",
-          "role_en": "handheld OS/runtime",
-          "platform_ru": "constrained handhelds",
-          "platform_en": "constrained handhelds",
-          "reuse": "B",
-          "preview": {
-            "status": "verified-external",
-            "source_url": "https://github.com/Zero-Labs-CFW/MinUI-Zero#readme",
-            "image_url": "https://raw.githubusercontent.com/Zero-Labs-CFW/MinUI-Zero/HEAD/docs/img/brickpro-focus-boxart.png",
-            "width": 1024,
-            "height": 768,
-            "alt_ru": "Меню MinUI-Zero: Recently Played",
-            "alt_en": "MinUI-Zero Recently Played menu",
-            "rights": "External source preview only; not stored in this repository."
-          }
-        }
-      ]
-    },
-    {
-      "path": "sources/platforms/handheld-linux/nerves--rg40xxv.md",
-      "id": "source-platforms-handheld-linux-nerves-rg40xxv",
-      "title": "Nerves RG40XX V",
-      "url": "https://github.com/kek/nerves_system_rg40xxv",
-      "source_type": "repository",
-      "source_status": "unknown",
-      "evidence": "primary",
-      "verification": "documented",
-      "checked": "2026-11-17",
-      "version": "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.",
-      "commit": null,
-      "license": "NOASSERTION",
-      "license_status": "unknown",
-      "license_notes": "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.",
-      "reuse": "?",
-      "devices": [
-        "rg353v"
-      ],
-      "topics": [
-        "platforms",
-        "handheld-linux",
-        "arm64"
-      ],
-      "monitor": [
-        {
-          "id": "github:kek/nerves_system_rg40xxv",
-          "name": "GitHub: kek/nerves_system_rg40xxv",
-          "kind": "github",
-          "repo": "kek/nerves_system_rg40xxv",
-          "files": [
-            "README.md",
-            "CHANGELOG.md",
-            "LICENSE"
-          ],
-          "order": 66
-        }
-      ],
-      "software": [
-        {
-          "group": "handheld",
-          "order": 76,
-          "name": "Nerves image",
-          "role_ru": "appliance Linux/BEAM runtime",
-          "role_en": "appliance Linux/BEAM runtime",
-          "platform_ru": "RG40XX V",
-          "platform_en": "RG40XX V",
-          "reuse": "?",
-          "preview": {
-            "status": "verified-external",
-            "source_url": "https://github.com/kek/nerves_system_rg40xxv#readme",
-            "image_url": "https://raw.githubusercontent.com/kek/nerves_system_rg40xxv/HEAD/assets/bootlogo/bootlogo.png",
-            "width": 452,
-            "height": 100,
-            "alt_ru": "Логотип системы Nerves: Linux, Erlang, Elixir и Nerves",
-            "alt_en": "Nerves system logo: Linux, Erlang, Elixir and Nerves marks",
-            "rights": "External source preview only; not stored in this repository."
-          }
-        }
-      ]
-    },
-    {
-      "path": "sources/platforms/handheld-linux/nextui--issue-891-midi-as-dac.md",
-      "id": "source-platforms-handheld-linux-nextui-issue-891-midi-as-dac",
-      "title": "NextUI #891: MIDI-only controller misdetected as DAC",
-      "url": "https://github.com/LoveRetro/NextUI/issues/891",
-      "source_type": "issue",
-      "source_status": "active",
-      "evidence": "secondary",
-      "verification": "external-report",
-      "checked": "2026-11-18",
-      "version": "NextUI 20261013-0, commit 39a06de; issue проверен 2026-11-18",
-      "commit": null,
-      "license": "NOASSERTION",
-      "license_status": "unknown",
-      "license_notes": "Условия репозитория NextUI проверять отдельно; issue используется как технический отчёт",
-      "reuse": "?",
-      "devices": [],
-      "topics": [
-        "platforms",
-        "nextui",
-        "alsa",
-        "usb-midi",
-        "usb-audio"
-      ],
-      "monitor": [
-        {
-          "id": "github:loveretro/nextui",
-          "name": "GitHub: LoveRetro/NextUI",
-          "kind": "github",
-          "repo": "LoveRetro/NextUI",
-          "files": [
-            "README.md",
-            "CHANGELOG.md",
-            "LICENSE"
-          ],
-          "order": 93
-        },
-        {
-          "id": "http:https://github.com/LoveRetro/NextUI/issues/891",
-          "name": "NextUI issue #891: MIDI-only device detected as DAC",
-          "kind": "http",
-          "url": "https://github.com/LoveRetro/NextUI/issues/891",
-          "order": 96
-        }
-      ],
-      "software": [
-        {
-          "group": "handheld",
-          "order": 71,
-          "name": "NextUI",
-          "role_ru": "handheld OS/runtime",
-          "role_en": "handheld OS/runtime",
-          "platform_ru": "TrimUI devices",
-          "platform_en": "TrimUI devices",
-          "reuse": "?",
-          "preview": {
-            "status": "verified-external",
-            "source_url": "https://github.com/LoveRetro/NextUI#readme",
-            "image_url": "https://raw.githubusercontent.com/LoveRetro/NextUI/HEAD/github/logo_outline.png",
-            "width": 1024,
-            "height": 1024,
-            "alt_ru": "Логотип NextUI",
-            "alt_en": "NextUI logo",
-            "rights": "External source preview only; not stored in this repository."
-          }
-        }
-      ]
-    },
-    {
-      "path": "sources/platforms/handheld-linux/norns--ui.md",
-      "id": "source-platforms-handheld-linux-norns-ui",
-      "title": "monome norns UI library",
-      "url": "https://monome.org/docs/norns/reference/lib/ui",
-      "source_type": "documentation",
-      "source_status": "unknown",
-      "evidence": "official",
-      "verification": "documented",
-      "checked": "2026-11-17",
-      "version": "подвижная ветка/страница, если не указано иное; для воспроизводимого опыта нужен pin SHA.",
-      "commit": null,
-      "license": "NOASSERTION",
-      "license_status": "unknown",
-      "license_notes": "не выводить из названия проекта; проверить конкретный LICENSE/SPDX перед переносом кода или ассетов.",
-      "reuse": "?",
-      "devices": [
-        "rg353v",
-        "norns"
-      ],
-      "topics": [
-        "platforms",
-        "handheld-linux",
-        "arm64"
-      ],
-      "canonical": "source-ui-monome-norns-ui",
-      "monitor": [],
-      "software": []
-    },
-    {
-      "path": "sources/platforms/handheld-linux/nuxnik--rg353v-disassembly.md",
-      "id": "source-platforms-handheld-linux-nuxnik-rg353v-disassembly",
-      "title": "Nuxnik RG353V disassembly",
-      "url": "https://nuxnik.com/anbernic-rg353v-disassembly-and-modifications/",
-      "source_type": "web-page",
-      "source_status": "unknown",
-      "evidence": "secondary",
-      "verification": "documented",
-      "checked": "2026-11-17",
-      "version": "не применимо или живая страница",
-      "commit": null,
-      "license": "NOASSERTION",
-      "license_status": "unknown",
-      "license_notes": "не копировать фото, текст или code без отдельной проверки прав; для Reddit-фото права на републикацию не установлены.",
-      "reuse": "?",
-      "devices": [
-        "rg353v"
-      ],
-      "topics": [
-        "platforms",
-        "handheld-linux",
-        "rg353v",
-        "microphone",
-        "pcb",
-        "alsa"
-      ],
-      "monitor": [
-        {
-          "id": "http:https://nuxnik.com/anbernic-rg353v-disassembly-and-modifications/",
-          "name": "Nuxnik RG353V disassembly",
-          "kind": "http",
-          "url": "https://nuxnik.com/anbernic-rg353v-disassembly-and-modifications/",
-          "order": 79
-        }
-      ],
-      "software": []
-    },
-    {
-      "path": "sources/platforms/handheld-linux/oakmoss--repo.md",
-      "id": "source-platforms-handheld-linux-oakmoss-repo",
-      "title": "oakMOSS",
-      "url": "https://github.com/spruceUI/oakMOSS",
-      "source_type": "repository",
-      "source_status": "active",
-      "evidence": "primary",
-      "verification": "documented",
-      "checked": "2026-11-21",
-      "version": "v0.7.0-beta.1 (2026-11-04)",
-      "commit": null,
-      "verification_ref": null,
-      "license": "LicenseRef-Mixed",
-      "license_status": "mixed",
-      "license_notes": "Project-owned scripts/configs/docs are CC BY-NC 4.0; other sources have GPL, LGPL, ISC and third-party terms; built Brick image contains vendor components including proprietary PowerVR and trimui_inputd. Commercial reuse is restricted.",
-      "reuse": "C",
-      "devices": [
-        "trimui-brick"
-      ],
-      "topics": [
-        "platforms",
-        "trimui-brick",
-        "handheld-linux",
-        "operating-system",
-        "sd-boot",
-        "emmc-research"
-      ],
-      "monitor": [
-        {
-          "id": "github:spruceui/oakmoss",
-          "name": "GitHub: spruceUI/oakMOSS",
-          "kind": "github",
-          "repo": "spruceUI/oakMOSS",
-          "files": [
-            "README.md",
-            "LICENSE"
-          ],
-          "order": 164
-        }
-      ],
-      "software": [
-        {
-          "group": "handheld",
-          "order": 103,
-          "name": "oakMOSS",
-          "role_ru": "Минимальный Linux с ядром и драйверами для запуска spruceOS на Brick",
-          "role_en": "Minimal bootable Linux base with kernel and drivers for spruceOS on Brick",
-          "platform_ru": "TrimUI Brick / Allwinner A133P",
-          "platform_en": "TrimUI Brick / Allwinner A133P",
-          "reuse": "C",
-          "preview": {
-            "status": "verified-external",
-            "source_url": "https://github.com/spruceUI/oakMOSS#readme",
-            "image_url": "https://raw.githubusercontent.com/spruceUI/oakMOSS/HEAD/assets/spruce-tree.png",
-            "width": 88,
-            "height": 152,
-            "alt_ru": "Контурный логотип oakMOSS",
-            "alt_en": "oakMOSS outline logo",
-            "rights": "External source preview only; not stored in this repository."
+    …3724 tokens truncated…s": "External source preview only; not stored in this repository."
           }
         }
       ]
@@ -7480,6 +7163,68 @@
       "software": []
     },
     {
+      "path": "sources/research-audio/alchemist77--fungi-robot-control.md",
+      "id": "source-research-audio-alchemist77--fungi-robot-control",
+      "title": "Alchemist77/fungi-robot-control",
+      "url": "https://github.com/Alchemist77/fungi-robot-control",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:Alchemist77/fungi-robot-control",
+          "name": "GitHub: Alchemist77/fungi-robot-control",
+          "kind": "github",
+          "repo": "Alchemist77/fungi-robot-control",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 501
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "Alchemist77/fungi-robot-control",
+          "role_ru": "Fungal electrophysiology acquisition, event detection and rhythmic robot control",
+          "role_en": "Fungal electrophysiology acquisition, event detection and rhythmic robot control",
+          "summary_ru": "Fungal electrophysiology acquisition, event detection and rhythmic robot control. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "Fungal electrophysiology acquisition, event detection and rhythmic robot control. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "pending",
+            "source_url": "https://github.com/Alchemist77/fungi-robot-control",
+            "image_url": null,
+            "alt_ru": "Тизер fungi-robot-control пока не проверен",
+            "alt_en": "fungi-robot-control teaser pending",
+            "rights": "No image copied; inspect a rights-cleared preview before adding one."
+          }
+        }
+      ]
+    },
+    {
       "path": "sources/research-audio/audiocommons-extractor.md",
       "id": "source-research-audio-audiocommons-extractor",
       "title": "Audio Commons Audio Extractor",
@@ -7548,6 +7293,564 @@
         }
       ],
       "software": []
+    },
+    {
+      "path": "sources/research-audio/dianeschuh--myceliumgarden.md",
+      "id": "source-research-audio-dianeschuh--myceliumgarden",
+      "title": "dianeschuh/myceliumgarden",
+      "url": "https://github.com/dianeschuh/myceliumgarden",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:dianeschuh/myceliumgarden",
+          "name": "GitHub: dianeschuh/myceliumgarden",
+          "kind": "github",
+          "repo": "dianeschuh/myceliumgarden",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 502
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "dianeschuh/myceliumgarden",
+          "role_ru": "Mycelium sound installation with Max, simulation and ambisonic/WFS",
+          "role_en": "Mycelium sound installation with Max, simulation and ambisonic/WFS",
+          "summary_ru": "Mycelium sound installation with Max, simulation and ambisonic/WFS. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "Mycelium sound installation with Max, simulation and ambisonic/WFS. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/dianeschuh/myceliumgarden#readme",
+            "image_url": "https://github.com/user-attachments/assets/76bf5a94-7102-4c6d-adef-09c99d4ec1b6",
+            "alt_ru": "Превью myceliumgarden",
+            "alt_en": "myceliumgarden preview",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/electricityforprogress--biodatafeather.md",
+      "id": "source-research-audio-electricityforprogress--biodatafeather",
+      "title": "electricityforprogress/BiodataFeather",
+      "url": "https://github.com/electricityforprogress/BiodataFeather",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "MIT",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:electricityforprogress/BiodataFeather",
+          "name": "GitHub: electricityforprogress/BiodataFeather",
+          "kind": "github",
+          "repo": "electricityforprogress/BiodataFeather",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 503
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "electricityforprogress/BiodataFeather",
+          "role_ru": "ESP32 Feather biodata device with BLE MIDI and Wi-Fi RTP-MIDI",
+          "role_en": "ESP32 Feather biodata device with BLE MIDI and Wi-Fi RTP-MIDI",
+          "summary_ru": "ESP32 Feather biodata device with BLE MIDI and Wi-Fi RTP-MIDI. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "ESP32 Feather biodata device with BLE MIDI and Wi-Fi RTP-MIDI. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/electricityforprogress/BiodataFeather#readme",
+            "image_url": "https://raw.githubusercontent.com/electricityforprogress/BiodataFeather/master/images/BiodataFeather.jpg",
+            "alt_ru": "Превью BiodataFeather",
+            "alt_en": "BiodataFeather preview",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/electricityforprogress--biodatasonificationbreadboardkit.md",
+      "id": "source-research-audio-electricityforprogress--biodatasonificationbreadboardkit",
+      "title": "electricityforprogress/BiodataSonificationBreadboardKit",
+      "url": "https://github.com/electricityforprogress/BiodataSonificationBreadboardKit",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:electricityforprogress/BiodataSonificationBreadboardKit",
+          "name": "GitHub: electricityforprogress/BiodataSonificationBreadboardKit",
+          "kind": "github",
+          "repo": "electricityforprogress/BiodataSonificationBreadboardKit",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 504
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "electricityforprogress/BiodataSonificationBreadboardKit",
+          "role_ru": "Arduino Uno breadboard shield, BOM and biodata analysis reference",
+          "role_en": "Arduino Uno breadboard shield, BOM and biodata analysis reference",
+          "summary_ru": "Arduino Uno breadboard shield, BOM and biodata analysis reference. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "Arduino Uno breadboard shield, BOM and biodata analysis reference. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "pending",
+            "source_url": "https://github.com/electricityforprogress/BiodataSonificationBreadboardKit",
+            "image_url": null,
+            "alt_ru": "Тизер BiodataSonificationBreadboardKit пока не проверен",
+            "alt_en": "BiodataSonificationBreadboardKit teaser pending",
+            "rights": "No image copied; inspect a rights-cleared preview before adding one."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/electricityforprogress--midisprout.md",
+      "id": "source-research-audio-electricityforprogress--midisprout",
+      "title": "electricityforprogress/MIDIsprout",
+      "url": "https://github.com/electricityforprogress/MIDIsprout",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "MIT",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:electricityforprogress/MIDIsprout",
+          "name": "GitHub: electricityforprogress/MIDIsprout",
+          "kind": "github",
+          "repo": "electricityforprogress/MIDIsprout",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 505
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "electricityforprogress/MIDIsprout",
+          "role_ru": "Arduino active conductance / pulse-timing biodata MIDI controller",
+          "role_en": "Arduino active conductance / pulse-timing biodata MIDI controller",
+          "summary_ru": "Arduino active conductance / pulse-timing biodata MIDI controller. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "Arduino active conductance / pulse-timing biodata MIDI controller. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/electricityforprogress/MIDIsprout#readme",
+            "image_url": "https://raw.githubusercontent.com/electricityforprogress/MIDIsprout/master/MIDIsprout.jpg",
+            "alt_ru": "Превью MIDIsprout",
+            "alt_en": "MIDIsprout preview",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/hook-365--plantpulse-hardware.md",
+      "id": "source-research-audio-hook-365--plantpulse-hardware",
+      "title": "hook-365/plantpulse-hardware",
+      "url": "https://github.com/hook-365/plantpulse-hardware",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:hook-365/plantpulse-hardware",
+          "name": "GitHub: hook-365/plantpulse-hardware",
+          "kind": "github",
+          "repo": "hook-365/plantpulse-hardware",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 506
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "hook-365/plantpulse-hardware",
+          "role_ru": "ESP32 + ADS1115 differential millivolt sensor and MQTT raw stream",
+          "role_en": "ESP32 + ADS1115 differential millivolt sensor and MQTT raw stream",
+          "summary_ru": "ESP32 + ADS1115 differential millivolt sensor and MQTT raw stream. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "ESP32 + ADS1115 differential millivolt sensor and MQTT raw stream. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/hook-365/plantpulse-hardware#readme",
+            "image_url": "https://raw.githubusercontent.com/hook-365/plantpulse-hardware/main/images/plantpulse-diagram.png",
+            "alt_ru": "Превью plantpulse-hardware",
+            "alt_en": "plantpulse-hardware preview",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/leetronics--midi-biodata.md",
+      "id": "source-research-audio-leetronics--midi-biodata",
+      "title": "leetronics/midi-biodata",
+      "url": "https://github.com/leetronics/midi-biodata",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "MIT/CC0",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:leetronics/midi-biodata",
+          "name": "GitHub: leetronics/midi-biodata",
+          "kind": "github",
+          "repo": "leetronics/midi-biodata",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 507
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "leetronics/midi-biodata",
+          "role_ru": "KiCad/Gerber/FreeCAD hardware and firmware derivative",
+          "role_en": "KiCad/Gerber/FreeCAD hardware and firmware derivative",
+          "summary_ru": "KiCad/Gerber/FreeCAD hardware and firmware derivative. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "KiCad/Gerber/FreeCAD hardware and firmware derivative. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "pending",
+            "source_url": "https://github.com/leetronics/midi-biodata",
+            "image_url": null,
+            "alt_ru": "Тизер midi-biodata пока не проверен",
+            "alt_en": "midi-biodata teaser pending",
+            "rights": "No image copied; inspect a rights-cleared preview before adding one."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/lessnullvoid--pulsum-plantae.md",
+      "id": "source-research-audio-lessnullvoid--pulsum-plantae",
+      "title": "Lessnullvoid/Pulsum-Plantae",
+      "url": "https://github.com/Lessnullvoid/Pulsum-Plantae",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:Lessnullvoid/Pulsum-Plantae",
+          "name": "GitHub: Lessnullvoid/Pulsum-Plantae",
+          "kind": "github",
+          "repo": "Lessnullvoid/Pulsum-Plantae",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 508
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "Lessnullvoid/Pulsum-Plantae",
+          "role_ru": "Analog plant signal path, OSC and granular synthesis reference",
+          "role_en": "Analog plant signal path, OSC and granular synthesis reference",
+          "summary_ru": "Analog plant signal path, OSC and granular synthesis reference. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "Analog plant signal path, OSC and granular synthesis reference. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "pending",
+            "source_url": "https://github.com/Lessnullvoid/Pulsum-Plantae",
+            "image_url": null,
+            "alt_ru": "Тизер Pulsum-Plantae пока не проверен",
+            "alt_en": "Pulsum-Plantae teaser pending",
+            "rights": "No image copied; inspect a rights-cleared preview before adding one."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/luminis-foundation--mycosense.md",
+      "id": "source-research-audio-luminis-foundation--mycosense",
+      "title": "luminis-foundation/mycosense",
+      "url": "https://github.com/luminis-foundation/mycosense",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:luminis-foundation/mycosense",
+          "name": "GitHub: luminis-foundation/mycosense",
+          "kind": "github",
+          "repo": "luminis-foundation/mycosense",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 509
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "luminis-foundation/mycosense",
+          "role_ru": "ESP32/Pi monitoring scaffold with rolling windows, FFT, entropy and dashboard",
+          "role_en": "ESP32/Pi monitoring scaffold with rolling windows, FFT, entropy and dashboard",
+          "summary_ru": "ESP32/Pi monitoring scaffold with rolling windows, FFT, entropy and dashboard. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "ESP32/Pi monitoring scaffold with rolling windows, FFT, entropy and dashboard. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "pending",
+            "source_url": "https://github.com/luminis-foundation/mycosense",
+            "image_url": null,
+            "alt_ru": "Тизер mycosense пока не проверен",
+            "alt_en": "mycosense teaser pending",
+            "rights": "No image copied; inspect a rights-cleared preview before adding one."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/matsunaaa--plant-synth.md",
+      "id": "source-research-audio-matsunaaa--plant-synth",
+      "title": "matsunaaa/plant-synth",
+      "url": "https://github.com/matsunaaa/plant-synth",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:matsunaaa/plant-synth",
+          "name": "GitHub: matsunaaa/plant-synth",
+          "kind": "github",
+          "repo": "matsunaaa/plant-synth",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 510
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "matsunaaa/plant-synth",
+          "role_ru": "ESP32-S3 plant/organic input, smoothing, OLED and USB MIDI",
+          "role_en": "ESP32-S3 plant/organic input, smoothing, OLED and USB MIDI",
+          "summary_ru": "ESP32-S3 plant/organic input, smoothing, OLED and USB MIDI. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "ESP32-S3 plant/organic input, smoothing, OLED and USB MIDI. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/matsunaaa/plant-synth#readme",
+            "image_url": "https://github.com/user-attachments/assets/768f448e-a5ef-4002-80d6-ed0364faa79b",
+            "alt_ru": "Превью plant-synth",
+            "alt_en": "plant-synth preview",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
     },
     {
       "path": "sources/research-audio/mcadams-1995-timbre-space.md",
@@ -7693,6 +7996,394 @@
       "software": []
     },
     {
+      "path": "sources/research-audio/pmc11995700--paper.md",
+      "id": "source-research-audio-pmc11995700--paper",
+      "title": "Scientific control: PMC11995700",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995700/",
+      "source_type": "web-page",
+      "source_status": "active",
+      "evidence": "secondary",
+      "verification": "unverified",
+      "checked": "2026-12-15",
+      "version": "requires full-text/method review",
+      "commit": null,
+      "verification_ref": "Registered from Issue #11; full methods and claims must be reviewed before use",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Do not copy article text, figures or commercial assets. Cite and summarize within applicable limits.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "electrophysiology",
+        "sonification",
+        "scientific-control"
+      ],
+      "monitor": [
+        {
+          "id": "http:pmc11995700--paper",
+          "name": "Scientific control: PMC11995700",
+          "kind": "http",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995700/",
+          "order": 20
+        }
+      ],
+      "software": []
+    },
+    {
+      "path": "sources/research-audio/pmc9673936--paper.md",
+      "id": "source-research-audio-pmc9673936--paper",
+      "title": "Scientific control: PMC9673936",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9673936/",
+      "source_type": "web-page",
+      "source_status": "active",
+      "evidence": "secondary",
+      "verification": "unverified",
+      "checked": "2026-12-15",
+      "version": "requires full-text/method review",
+      "commit": null,
+      "verification_ref": "Registered from Issue #11; full methods and claims must be reviewed before use",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Do not copy article text, figures or commercial assets. Cite and summarize within applicable limits.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "electrophysiology",
+        "sonification",
+        "scientific-control"
+      ],
+      "monitor": [
+        {
+          "id": "http:pmc9673936--paper",
+          "name": "Scientific control: PMC9673936",
+          "kind": "http",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9673936/",
+          "order": 20
+        }
+      ],
+      "software": []
+    },
+    {
+      "path": "sources/research-audio/pocketscion--official.md",
+      "id": "source-research-audio-pocketscion--official",
+      "title": "Pocket SCION official",
+      "url": "https://pocketscion.com/",
+      "source_type": "web-page",
+      "source_status": "active",
+      "evidence": "secondary",
+      "verification": "unverified",
+      "checked": "2026-12-15",
+      "version": "requires full-text/method review",
+      "commit": null,
+      "verification_ref": "Registered from Issue #11; full methods and claims must be reviewed before use",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Do not copy article text, figures or commercial assets. Cite and summarize within applicable limits.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "electrophysiology",
+        "sonification",
+        "scientific-control"
+      ],
+      "monitor": [
+        {
+          "id": "http:pocketscion--official",
+          "name": "Pocket SCION official",
+          "kind": "http",
+          "url": "https://pocketscion.com/",
+          "order": 20
+        }
+      ],
+      "software": []
+    },
+    {
+      "path": "sources/research-audio/quinnfreedman--modular.md",
+      "id": "source-research-audio-quinnfreedman--modular",
+      "title": "QuinnFreedman/modular",
+      "url": "https://github.com/QuinnFreedman/modular",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:QuinnFreedman/modular",
+          "name": "GitHub: QuinnFreedman/modular",
+          "kind": "github",
+          "repo": "QuinnFreedman/modular",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 514
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "QuinnFreedman/modular",
+          "role_ru": "Free Modular Biodata Eurorack CV/gate module, PCB and BOM",
+          "role_en": "Free Modular Biodata Eurorack CV/gate module, PCB and BOM",
+          "summary_ru": "Free Modular Biodata Eurorack CV/gate module, PCB and BOM. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "Free Modular Biodata Eurorack CV/gate module, PCB and BOM. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/QuinnFreedman/modular#readme",
+            "image_url": "https://raw.githubusercontent.com/QuinnFreedman/modular/master/images/logo_black.svg",
+            "alt_ru": "Превью modular",
+            "alt_en": "modular preview",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/rohitbams--plant-synthesiser.md",
+      "id": "source-research-audio-rohitbams--plant-synthesiser",
+      "title": "rohitbams/Plant-Synthesiser",
+      "url": "https://github.com/rohitbams/Plant-Synthesiser",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:rohitbams/Plant-Synthesiser",
+          "name": "GitHub: rohitbams/Plant-Synthesiser",
+          "kind": "github",
+          "repo": "rohitbams/Plant-Synthesiser",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 515
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "rohitbams/Plant-Synthesiser",
+          "role_ru": "555/Arduino galvanic conductance interface with statistics and MIDI",
+          "role_en": "555/Arduino galvanic conductance interface with statistics and MIDI",
+          "summary_ru": "555/Arduino galvanic conductance interface with statistics and MIDI. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "555/Arduino galvanic conductance interface with statistics and MIDI. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/rohitbams/Plant-Synthesiser#readme",
+            "image_url": "https://raw.githubusercontent.com/rohitbams/Plant-Synthesiser/main/images/main.png",
+            "alt_ru": "Превью Plant-Synthesiser",
+            "alt_en": "Plant-Synthesiser preview",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/rominasr--arduino-raspberrypi-plant-sonification.md",
+      "id": "source-research-audio-rominasr--arduino-raspberrypi-plant-sonification",
+      "title": "RominaSR/arduino-raspberrypi-plant-sonification",
+      "url": "https://github.com/RominaSR/arduino-raspberrypi-plant-sonification",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:RominaSR/arduino-raspberrypi-plant-sonification",
+          "name": "GitHub: RominaSR/arduino-raspberrypi-plant-sonification",
+          "kind": "github",
+          "repo": "RominaSR/arduino-raspberrypi-plant-sonification",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 516
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "RominaSR/arduino-raspberrypi-plant-sonification",
+          "role_ru": "Arduino sensor separated from Raspberry Pi/RNBO audio host",
+          "role_en": "Arduino sensor separated from Raspberry Pi/RNBO audio host",
+          "summary_ru": "Arduino sensor separated from Raspberry Pi/RNBO audio host. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "Arduino sensor separated from Raspberry Pi/RNBO audio host. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "pending",
+            "source_url": "https://github.com/RominaSR/arduino-raspberrypi-plant-sonification",
+            "image_url": null,
+            "alt_ru": "Тизер arduino-raspberrypi-plant-sonification пока не проверен",
+            "alt_en": "arduino-raspberrypi-plant-sonification teaser pending",
+            "rights": "No image copied; inspect a rights-cleared preview before adding one."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/rominasr--sonicplants.md",
+      "id": "source-research-audio-rominasr--sonicplants",
+      "title": "RominaSR/SonicPlants",
+      "url": "https://github.com/RominaSR/SonicPlants",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:RominaSR/SonicPlants",
+          "name": "GitHub: RominaSR/SonicPlants",
+          "kind": "github",
+          "repo": "RominaSR/SonicPlants",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 517
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "RominaSR/SonicPlants",
+          "role_ru": "UDP biosignal receiver, moving-window visualization, CSV and MIDI",
+          "role_en": "UDP biosignal receiver, moving-window visualization, CSV and MIDI",
+          "summary_ru": "UDP biosignal receiver, moving-window visualization, CSV and MIDI. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "UDP biosignal receiver, moving-window visualization, CSV and MIDI. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "pending",
+            "source_url": "https://github.com/RominaSR/SonicPlants",
+            "image_url": null,
+            "alt_ru": "Тизер SonicPlants пока не проверен",
+            "alt_en": "SonicPlants teaser pending",
+            "rights": "No image copied; inspect a rights-cleared preview before adding one."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/research-audio/sciencedirect--s2589004225017456.md",
+      "id": "source-research-audio-sciencedirect--s2589004225017456",
+      "title": "Scientific control: S2589004225017456",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2589004225017456",
+      "source_type": "web-page",
+      "source_status": "active",
+      "evidence": "secondary",
+      "verification": "unverified",
+      "checked": "2026-12-15",
+      "version": "requires full-text/method review",
+      "commit": null,
+      "verification_ref": "Registered from Issue #11; full methods and claims must be reviewed before use",
+      "license": "NOASSERTION",
+      "license_status": "unknown",
+      "license_notes": "Do not copy article text, figures or commercial assets. Cite and summarize within applicable limits.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "electrophysiology",
+        "sonification",
+        "scientific-control"
+      ],
+      "monitor": [
+        {
+          "id": "http:sciencedirect--s2589004225017456",
+          "name": "Scientific control: S2589004225017456",
+          "kind": "http",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2589004225017456",
+          "order": 20
+        }
+      ],
+      "software": []
+    },
+    {
       "path": "sources/research-audio/smalley-1997-spectromorphology.md",
       "id": "source-research-audio-smalley-1997-spectromorphology",
       "title": "Smalley — Spectromorphology: explaining sound-shapes",
@@ -7802,6 +8493,68 @@
       "software": []
     },
     {
+      "path": "sources/research-audio/toonhuysmans--pocket-scion-synth.md",
+      "id": "source-research-audio-toonhuysmans--pocket-scion-synth",
+      "title": "toonhuysmans/pocket-scion-synth",
+      "url": "https://github.com/toonhuysmans/pocket-scion-synth",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "upstream repository reviewed; pin commit before reuse",
+      "commit": null,
+      "verification_ref": "README and repository structure reviewed; detailed function-level audit remains open",
+      "license": "MIT",
+      "license_status": "unknown",
+      "license_notes": "Verify LICENSE, file headers, dependencies, hardware/assets/data terms at a pinned commit before reuse.",
+      "reuse": "?",
+      "devices": [],
+      "topics": [
+        "biodata",
+        "sonification",
+        "biofeedback",
+        "firmware",
+        "dsp",
+        "midi"
+      ],
+      "monitor": [
+        {
+          "id": "github:toonhuysmans/pocket-scion-synth",
+          "name": "GitHub: toonhuysmans/pocket-scion-synth",
+          "kind": "github",
+          "repo": "toonhuysmans/pocket-scion-synth",
+          "files": [
+            "README.md",
+            "LICENSE"
+          ],
+          "order": 519
+        }
+      ],
+      "software": [
+        {
+          "group": "biodata-sonification",
+          "order": 10,
+          "name": "toonhuysmans/pocket-scion-synth",
+          "role_ru": "RP2040 clean-room sensor-driven polyphonic synth with Euclidean lanes, PRA32-U and PIO/DMA",
+          "role_en": "RP2040 clean-room sensor-driven polyphonic synth with Euclidean lanes, PRA32-U and PIO/DMA",
+          "summary_ru": "RP2040 clean-room sensor-driven polyphonic synth with Euclidean lanes, PRA32-U and PIO/DMA. Источник для сравнения аппаратуры, DSP и mapping; не переносить код без проверки лицензии и provenance.",
+          "summary_en": "RP2040 clean-room sensor-driven polyphonic synth with Euclidean lanes, PRA32-U and PIO/DMA. Use to compare hardware, DSP and mapping; do not copy code without licence and provenance review.",
+          "platform_ru": "микроконтроллер/desktop по README; уточнить на pinned commit",
+          "platform_en": "microcontroller/desktop per README; verify at pinned commit",
+          "reuse": "?",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/toonhuysmans/pocket-scion-synth#readme",
+            "image_url": "https://img.youtube.com/vi/5qdIYkmIK2Y/maxresdefault.jpg",
+            "alt_ru": "Превью pocket-scion-synth",
+            "alt_en": "pocket-scion-synth preview",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
       "path": "sources/research-audio/zacharakis-2014-interlanguage.md",
       "id": "source-research-audio-zacharakis-2014-interlanguage",
       "title": "Zacharakis, Pastiadis & Reiss — An Interlanguage Study of Musical Timbre Semantic Dimensions",
@@ -7835,6 +8588,211 @@
         }
       ],
       "software": []
+    },
+    {
+      "path": "sources/reverse-engineering/nationalsecurityagency--ghidra.md",
+      "id": "source-reverse-engineering-nationalsecurityagency-ghidra",
+      "title": "NationalSecurityAgency/ghidra",
+      "url": "https://ghidra-sre.org/",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "current upstream documentation and repository",
+      "commit": null,
+      "verification_ref": "official site, upstream README and Apache LICENSE reviewed",
+      "license": "Apache-2.0",
+      "license_status": "verified",
+      "license_notes": "Ghidra is Apache-2.0; extensions, bundled components and analyzed third-party binaries keep their own terms.",
+      "reuse": "A",
+      "devices": [],
+      "topics": [
+        "firmware",
+        "reverse-engineering",
+        "disassembly",
+        "decompilation",
+        "scripting",
+        "java",
+        "python"
+      ],
+      "monitor": [
+        {
+          "id": "github:NationalSecurityAgency/ghidra",
+          "name": "GitHub: NationalSecurityAgency/ghidra",
+          "kind": "github",
+          "repo": "NationalSecurityAgency/ghidra",
+          "files": [
+            "README.md",
+            "LICENSE",
+            "Ghidra/Features"
+          ],
+          "order": 520
+        },
+        {
+          "id": "http:ghidra-sre",
+          "name": "Ghidra official site",
+          "kind": "http",
+          "url": "https://ghidra-sre.org/",
+          "order": 1
+        }
+      ],
+      "software": [
+        {
+          "group": "firmware-analysis",
+          "order": 2,
+          "name": "Ghidra",
+          "role_ru": "дизассемблер, декомпилятор, графы, скрипты и анализ архитектур прошивки",
+          "role_en": "disassembler, decompiler, graphing, scripting and firmware architecture analysis",
+          "summary_ru": "Apache-2.0 SRE-фреймворк NSA для интерактивного и автоматизированного анализа Windows/macOS/Linux-бинарников и разных instruction sets. Полезен после Binwalk для функций, графов вызовов, структур и скриптов Java/Python.",
+          "summary_en": "Apache-2.0 NSA SRE framework for interactive and automated analysis of binaries across platforms and instruction sets. After Binwalk it provides functions, call graphs, structures and Java/Python scripting.",
+          "platform_ru": "Windows/macOS/Linux; JDK 25; Java/Python extensions",
+          "platform_en": "Windows/macOS/Linux; JDK 25; Java/Python extensions",
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/NationalSecurityAgency/ghidra#readme",
+            "image_url": "https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Features/Base/src/main/resources/images/GHIDRA_3.png",
+            "alt_ru": "Интерфейс Ghidra Software Reverse Engineering Framework",
+            "alt_en": "Ghidra Software Reverse Engineering Framework interface",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/reverse-engineering/refirmlabs--binwalk.md",
+      "id": "source-reverse-engineering-refirmlabs-binwalk",
+      "title": "ReFirmLabs/binwalk",
+      "url": "https://github.com/ReFirmLabs/binwalk",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "Binwalk v3 (Rust rewrite)",
+      "commit": null,
+      "verification_ref": "README and LICENSE reviewed",
+      "license": "MIT",
+      "license_status": "verified",
+      "license_notes": "Repository code is MIT; verify dependencies and signatures separately.",
+      "reuse": "A",
+      "devices": [],
+      "topics": [
+        "firmware",
+        "reverse-engineering",
+        "binary-analysis",
+        "extraction",
+        "entropy",
+        "rust"
+      ],
+      "monitor": [
+        {
+          "id": "github:ReFirmLabs/binwalk",
+          "name": "GitHub: ReFirmLabs/binwalk",
+          "kind": "github",
+          "repo": "ReFirmLabs/binwalk",
+          "files": [
+            "README.md",
+            "LICENSE",
+            "Cargo.toml"
+          ],
+          "order": 521
+        }
+      ],
+      "software": [
+        {
+          "group": "firmware-analysis",
+          "order": 1,
+          "name": "Binwalk v3",
+          "role_ru": "идентификация, извлечение и entropy-анализ вложенных данных прошивки",
+          "role_en": "firmware embedded-data identification, extraction and entropy analysis",
+          "summary_ru": "Rust-инструмент для сигнатурного поиска и извлечения файлов/данных из образов прошивок; entropy помогает находить сжатые или зашифрованные области. MIT, пригоден как CLI/library donor.",
+          "summary_en": "Rust tool for signature scanning and extracting files/data from firmware images; entropy analysis helps locate compressed or encrypted regions. MIT-licensed and usable as a CLI/library donor.",
+          "platform_ru": "macOS/Linux/Windows через Rust, Cargo или Docker",
+          "platform_en": "macOS/Linux/Windows via Rust, Cargo or Docker",
+          "reuse": "A",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://github.com/ReFirmLabs/binwalk#readme",
+            "image_url": "https://raw.githubusercontent.com/ReFirmLabs/binwalk/master/images/binwalk_animated.svg",
+            "alt_ru": "Анимация Binwalk v3",
+            "alt_en": "Binwalk v3 animation",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
+    },
+    {
+      "path": "sources/reverse-engineering/werwolv--imhex.md",
+      "id": "source-reverse-engineering-werwolv-imhex",
+      "title": "WerWolv/ImHex",
+      "url": "https://imhex.werwolv.net/",
+      "source_type": "repository",
+      "source_status": "active",
+      "evidence": "primary",
+      "verification": "documented",
+      "checked": "2026-12-15",
+      "version": "current upstream documentation and repository",
+      "commit": null,
+      "verification_ref": "official site, upstream README and GPL LICENSE reviewed",
+      "license": "GPL-2.0-only",
+      "license_status": "verified",
+      "license_notes": "Core repository is GPL-2.0-only; bundled libraries, patterns, plugins and signatures may have separate terms.",
+      "reuse": "C",
+      "devices": [],
+      "topics": [
+        "firmware",
+        "reverse-engineering",
+        "hex-editor",
+        "binary-analysis",
+        "patterns",
+        "visualization"
+      ],
+      "monitor": [
+        {
+          "id": "github:WerWolv/ImHex",
+          "name": "GitHub: WerWolv/ImHex",
+          "kind": "github",
+          "repo": "WerWolv/ImHex",
+          "files": [
+            "README.md",
+            "LICENSE",
+            "resources",
+            "plugins"
+          ],
+          "order": 522
+        },
+        {
+          "id": "http:imhex",
+          "name": "ImHex official site",
+          "kind": "http",
+          "url": "https://imhex.werwolv.net/",
+          "order": 2
+        }
+      ],
+      "software": [
+        {
+          "group": "firmware-analysis",
+          "order": 3,
+          "name": "ImHex",
+          "role_ru": "hex-редактор и интерактивный binary-analysis инструмент",
+          "role_en": "hex editor and interactive binary-analysis tool",
+          "summary_ru": "GPL-2.0-only hex editor для reverse engineers: просмотр и разметка бинарных данных, pattern language, визуализация структур и интерактивное исследование образа. Силен для ручного сопоставления offsets, fields и hardware formats после Binwalk.",
+          "summary_en": "GPL-2.0-only hex editor for reverse engineers: binary inspection, pattern language, structure visualization and interactive image exploration. Useful for mapping offsets, fields and hardware formats after Binwalk.",
+          "platform_ru": "Windows/Linux/macOS; desktop GUI",
+          "platform_en": "Windows/Linux/macOS; desktop GUI",
+          "reuse": "C",
+          "preview": {
+            "status": "verified-external",
+            "source_url": "https://imhex.werwolv.net/",
+            "image_url": "https://raw.githubusercontent.com/WerWolv/ImHex/master/resources/dist/common/logo/ImHexLogoSVGBG.svg",
+            "alt_ru": "Логотип ImHex",
+            "alt_en": "ImHex logo",
+            "rights": "External source preview only; not stored in this repository."
+          }
+        }
+      ]
     },
     {
       "path": "sources/ui/ariasalvatrice--aria-modules.md",
@@ -9547,3 +10505,4 @@
     }
   ]
 }
+
