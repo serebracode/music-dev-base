@@ -9,7 +9,6 @@
 - [JUCE](juce-framework--juce.md)
 - [iPlug2](iplug2--iplug2.md)
 - [VSTGUI](steinbergmedia--vstgui.md)
-- [Frond Grid interface reference](frond-grid.md)
 
 ## Apple
 

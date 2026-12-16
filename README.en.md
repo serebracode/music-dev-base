@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Software](#software-catalogue) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 9 December 2026.** Added Jammr: PortMaster instrument, looper, MIT licence and quarterly monitoring. Quarterly monitoring covers **195 external sources**.
+> **Updated 9 December 2026.** Added Jammr: PortMaster instrument, looper, MIT licence and quarterly monitoring. Quarterly monitoring covers **193 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
@@ -196,15 +196,6 @@ visual audio-plugin UI designer<br>
 <strong><a href="sources/devices/elektron/drive--tracker-16-beta.md">Tracker 16 beta</a></strong><br>
 Note Grid tracker/sequencer (closed beta reference)<br>
 <img src="https://img.shields.io/badge/desktop--ui-2563eb?style=flat" alt="Desktop, mobile, web and embedded UI"> <img src="https://img.shields.io/badge/Reference%20only-555555?style=flat" alt="Reference only"> <img src="https://img.shields.io/badge/macOS%20Apple%20Silicon%20%2F%20Bitwig%20Studio%206.1%E2%80%936.1.5-64748b?style=flat" alt="macOS Apple Silicon / Bitwig Studio 6.1–6.1.5">
-<img src="assets/spacer.svg" width="2000" height="1" alt="">
-</td></tr></table>
-
-<table width="100%"><tr>
-<td width="176" align="center" valign="middle"><a href="https://frondgrid.com/relay/#screens"><img src="assets/previews/preview-pending.svg" width="160" height="120" alt="Preview not available"></a></td>
-<td valign="top">
-<strong><a href="sources/ui/frond-grid.md">Frond Grid plug-ins</a></strong><br>
-Closed plug-ins that display musical state as maps, curves, orbits and simulations. A reference for visualization semantics, not a source of code, graphics or terminology.<br>
-<img src="https://img.shields.io/badge/desktop--ui-2563eb?style=flat" alt="Desktop, mobile, web and embedded UI"> <img src="https://img.shields.io/badge/Reference%20only-555555?style=flat" alt="Reference only"> <img src="https://img.shields.io/badge/macOS%2FWindows%2C%20AU%2FVST3%2Fstandalone%20%28varies%20by%20product%29-64748b?style=flat" alt="macOS/Windows, AU/VST3/standalone (varies by product)">
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
 

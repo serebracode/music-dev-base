@@ -1,6 +1,6 @@
 # Frond Grid: working patterns for musical-state visualization
 
-Source: [Frond Grid card](../../sources/ui/frond-grid.md). Reviewed 2026-11-21 from public product pages and the EULA. This analyses observed interface techniques; no code, artwork, or assets are extracted.
+Source: [official Frond Grid site](https://frondgrid.com/). Reviewed 2026-11-21 from public product pages and the EULA. This analyses observed interface techniques; no code, artwork, or assets are extracted.
 
 ## Core principle
 

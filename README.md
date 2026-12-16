@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [ПО](#каталог-по) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 <!-- BEGIN GENERATED STATUS -->
-> **Обновлено 9 декабря 2026.** Добавлен Jammr: PortMaster-инструмент, лупер, лицензия MIT и квартальный мониторинг. Квартально отслеживаются **195 внешних источников**.
+> **Обновлено 9 декабря 2026.** Добавлен Jammr: PortMaster-инструмент, лупер, лицензия MIT и квартальный мониторинг. Квартально отслеживаются **193 внешних источников**.
 <!-- END GENERATED STATUS -->
 
 ## Карта знаний
@@ -196,15 +196,6 @@ visual audio-plugin UI designer<br>
 <strong><a href="sources/devices/elektron/drive--tracker-16-beta.md">Tracker 16 beta</a></strong><br>
 Note Grid tracker/sequencer (справочный закрытый beta-проект)<br>
 <img src="https://img.shields.io/badge/desktop--ui-2563eb?style=flat" alt="Desktop, mobile, web и embedded UI"> <img src="https://img.shields.io/badge/%D0%A2%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%B7%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-555555?style=flat" alt="Только для изучения"> <img src="https://img.shields.io/badge/macOS%20Apple%20Silicon%20%2F%20Bitwig%20Studio%206.1%E2%80%936.1.5-64748b?style=flat" alt="macOS Apple Silicon / Bitwig Studio 6.1–6.1.5">
-<img src="assets/spacer.svg" width="2000" height="1" alt="">
-</td></tr></table>
-
-<table width="100%"><tr>
-<td width="176" align="center" valign="middle"><a href="https://frondgrid.com/relay/#screens"><img src="assets/previews/preview-pending.svg" width="160" height="120" alt="Тизер пока не найден"></a></td>
-<td valign="top">
-<strong><a href="sources/ui/frond-grid.md">Frond Grid plug-ins</a></strong><br>
-Набор закрытых plug-ins, где музыкальное состояние показано через карту, кривые, орбиты и симуляции. Это reference для семантики визуализации; не донор кода, графики или терминов.<br>
-<img src="https://img.shields.io/badge/desktop--ui-2563eb?style=flat" alt="Desktop, mobile, web и embedded UI"> <img src="https://img.shields.io/badge/%D0%A2%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%B7%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-555555?style=flat" alt="Только для изучения"> <img src="https://img.shields.io/badge/macOS%2FWindows%2C%20AU%2FVST3%2Fstandalone%20%28%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D1%82%20%D0%BE%D1%82%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B0%29-64748b?style=flat" alt="macOS/Windows, AU/VST3/standalone (зависит от продукта)">
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
 

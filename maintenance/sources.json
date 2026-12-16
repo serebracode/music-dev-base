@@ -1520,18 +1520,6 @@
       "url": "https://drive.google.com/drive/folders/1lHITVQyN-6WfukuyOpDpTe7YVhacoBhM"
     },
     {
-      "id": "http:frond-grid",
-      "name": "Frond Grid: product and interface reference",
-      "kind": "http",
-      "url": "https://frondgrid.com/"
-    },
-    {
-      "id": "http:frond-grid-eula",
-      "name": "Frond Grid: EULA",
-      "kind": "http",
-      "url": "https://frondgrid.com/legal/eula/"
-    },
-    {
       "id": "github:ericreinsmidt/tortos",
       "name": "GitHub: ericreinsmidt/TortOS",
       "kind": "github",
