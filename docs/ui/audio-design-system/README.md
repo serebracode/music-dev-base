@@ -1,36 +1,30 @@
-# Audio interface visual-language atlas
+# Signal Lattice
 
-Version 0.2 · visual research and independent reconstruction · 2026-12-13
+Дизайн-система музыкальных интерфейсов: разметка экрана, компоненты, состояния и правила, по которым можно собрать новый инструмент. Не тема оформления и не галерея исходных скриншотов.
 
-This is not a generic UI kit. It is a portable atlas of **three observed families of musical-interface graphics**: diagrammatic score, instrument field, and technical signal display. The families were derived from a direct visual review of the public Frond Grid catalogue and product screens, then reconstructed with original geometry, synthetic data and neutral terminology.
+[Открыть интерактивный стенд](index.html) · [Превью](preview.svg) · [Измерения и источники](measurements.md) · [Сборка в Figma и задание агенту](figma-agent.md)
 
-[Open the interactive atlas](index.html) · [Preview](preview.svg) · [Tokens](tokens/tokens.json) · [Research](research/visual-audit.md)
+> Скачайте и откройте `index.html` в браузере: страница самодостаточна. Просмотр исходника HTML на GitHub не запускает интерактив. Стенд показывает управление, но не синтезирует звук.
 
-## How to use it
+| Материал | Что брать |
+| --- | --- |
+| [Токены](tokens.json) | 4 палитры, размеры, шаг делений, типографические роли |
+| [Контракты компонентов](components.json) | 16 компонентов: части, размеры, варианты и состояние |
+| [Композиции](layouts.json) | 4 собранных экрана и 3 дополнительные схемы, пропорции и компактные варианты |
+| [Редактируемые примитивы](parts.svg) | Линии, узлы, деления, бегунок, ячейки, индикаторы, дуга и карта фрагментов |
+| [Интерактивный стенд](index.html) | Готовые Patch Field, Contour Phrase, Step Matrix и Resonance Monitor; смена пресетов, выбор режимов, управление полем |
+| [Полевой аудит](research/visual-audit.md) | Предыдущее исследование; для происхождения приёмов, не для новых размеров |
 
-1. Pick the primary musical state first: path, event, material, topology, trajectory, or signal.
-2. Pick a family because that state needs it — not because the interface wants a fashionable dark background.
-3. Compose a state surface, a nearby inspector and a compact transport/status strip.
-4. Reuse SVG primitives and token groups; do not merge families into a fictional house style.
+## Как получить нужную эстетику
 
-## Atlas
+1. **Начать с музыкального действия.** Маршруты рисуются на карте, нотное движение на траектории, события в шагах, энергия на шкале. Не вешать визуализатор поверх формы, если он ничего не объясняет и не меняет.
+2. **Выбрать грамматику, не просто цвет.** Paper — тонкая карта на тёплой бумаге, красный означает действие. Chalk — мягкая сетка, спокойная типографика, траектория важнее обводок. Slate — плотная холодная нотная сетка, светлый прямоугольник является событием. Ember — тёмная приборная панель, малый тёплый акцент на значении или линии. Не превращать четыре экрана в один экран с переключателем темы.
+3. **Сначала поле, затем управление.** Поле занимает 65–74% рабочего ряда на широком макете; справа параметры выбора. Команды и пресеты сверху, локальная операция под полем, статус внизу. У шкал и значений общие базовые линии. Фоны непрерывные, границы тонкие: не разбивать каждый контрол декоративной карточкой.
+4. **Развести четыре состояния.** Пустой — фон; ожидающий — контур; звучащий — заполняемая метка/курсор; выбранный — дополнительный контур. Если убрать цвет, грамматика должна остаться понятной.
+5. **Адаптация — не уменьшение всего экрана.** На компактном экране сохранить действие, значение и Play/Stop; свести параметры выбранного объекта в компактный блок. Для настоящего портативного устройства использовать отдельный пресет, проверять навигацию физическими клавишами. Совместимость с TrimUI Brick не заявлена.
 
-| Family | Good at | Primary marks | Components |
-| --- | --- | --- | --- |
-| **Score field** | editable timing, voice movement, source/destination | thin rules, lanes, bars, trajectories | [trajectory](components/visualization/trajectory.svg), [event grid](components/sequencers/event-grid.svg), [mapping](components/routing/source-destination.svg) |
-| **Instrument field** | a physical or gestural process that is itself playable | sparse points, orbits, cells, force lines | [orbit surface](components/visualization/orbit-surface.svg), [node field](components/routing/node-field.svg) |
-| **Technical display** | dense parameter control and diagnostics | small type, rulers, traces, compact panels | [meter/ruler](components/displays/meter-ruler.svg), [value strip](components/controls/value-strip.svg) |
+Стандарт: собственные формы, данные, код, типографика и название. Исходные изображения не входят в библиотеку. Это перенос визуальных правил, не клон продукта. Канонический внешний источник остаётся [Frond Grid](../../../sources/ui/frond-grid.md), а этот каталог — отдельный внутренний результат. Старые `foundations/`, `tokens/`, `atlas/`, `components/` сохранены как архив исследования v0.2; новые контракты лежат в корне этого раздела.
 
-The first two require direct manipulation. The third is intentionally more compact; it must never pretend to be a toy piano with a spectrum pasted on top.
+## Проверка и обновление
 
-## Evidence and boundaries
-
-Observed values are marked `observed`; screen-derived proportions without a calibration target are `estimated`; all reusable values are `reconstructed`. No screen captures, proprietary fonts, names, preset data, code or graphic assets are included. The source is retained in [sources](research/sources.md); the canonical repository card remains [Frond Grid](../../../sources/ui/frond-grid.md), reuse `D`.
-
-## Portability
-
-SVG files describe geometry, CSS custom properties expose visual roles, and JSON provides implementation-neutral tokens. For JUCE/iPlug2/Canvas/SDL: map a token role to a paint primitive, retain the semantic IDs in component metadata, and render the same state model. For Figma: import SVGs as construction diagrams, not final branded assets.
-
-## Verification
-
-The HTML specimen contains generated data only. It was checked at desktop and narrow-width layouts; controls expose a visible alternate to pointer dragging. The SVGs are original and do not reconstruct a whole Frond Grid interface.
+Из этой папки: `python scripts/build_specimen.py` пересобирает HTML из токенов, компонентов и схем; `python scripts/build_specimen.py --check` проверяет синхронизацию. `node scripts/smoke.cjs` с установленным Playwright проверяет настоящие UI-события в Chromium. При изменении правил обновить соответствующий JSON, а не только отдельный экран. Проверка описана в [QA](qa.md). Настоящая библиотека Figma не создавалась: материалы рассчитаны на воспроизводимую сборку по инструкции.

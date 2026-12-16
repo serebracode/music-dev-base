@@ -1,0 +1,22 @@
+{
+  "schemaVersion":1,
+  "stateLegend":{"rest":"neutral label and fine outline","selected":"accent marker plus thicker or double outline","playing":"filled head or moving cursor","queued":"unfilled or dashed glyph","disabled":"muted plus unavailable semantics"},
+  "components":[
+    {"id":"transport","part":"command","modes":["paper","chalk","slate","ember"],"anatomy":["play/stop","beat","clock","running state"],"variants":{"State":["Stopped","Playing"],"Density":["Desk","Compact"]},"sizing":"Hug controls; clock is tabular; fixed baseline."},
+    {"id":"preset","part":"command","anatomy":["previous","slot index","name","next"],"variants":{"State":["Default","Changed"]},"sizing":"Name fills remaining slot; arrows stay square."},
+    {"id":"segments","part":"command","anatomy":["group label","two to six options"],"variants":{"Shape":["Square","Pill"],"State":["Default","Active","Disabled"]},"sizing":"One shared 22px baseline; no heavy filled strip."},
+    {"id":"panel","part":"structure","anatomy":["caption strip","local tools","field","legend"],"variants":{"Density":["Desk","Compact"],"Slot":["Primary","Inspector","Diagnostic"]},"sizing":"Vertical stack; content fills; caption hugs; 1px separator."},
+    {"id":"ruler","part":"control","anatomy":["uppercase label","number","unit","hairline","major/minor ticks","position marker"],"variants":{"State":["Default","Selected","Disabled"],"Density":["Readout","Compact"]},"sizing":"Number and unit share baseline; ticks retain pitch; track fills."},
+    {"id":"readout","part":"control","anatomy":["micro-label","tabular value","unit"],"variants":{"Size":["Compact","Large"],"State":["Default","Warning"]},"sizing":"Use fixed numeric columns without filling the panel with cards."},
+    {"id":"route-node","part":"mark","anatomy":["disc","selection ring","identity","trigger halo"],"variants":{"State":["Idle","Selected","Firing","Disabled"],"Type":["Source","Junction"]},"sizing":"4px rest radius; scale space rather than mark size; standalone touch target."},
+    {"id":"route-edge","part":"mark","anatomy":["connection","delay ticks","direction"],"variants":{"State":["Idle","Selected","Firing","Queued"]},"sizing":"Ticks perpendicular to path; do not make route a thick cable."},
+    {"id":"curve","part":"surface","anatomy":["axes","guides","editable path","control points","cursor"],"variants":{"State":["Rest","Selected","Playing"],"Axis":["PitchTime","ParameterTime"]},"sizing":"Plot fills; axis gutter stays fixed; clip data but not labels."},
+    {"id":"event-cell","part":"mark","anatomy":["timing cell","event bar","accent head"],"variants":{"State":["Empty","Queued","Active","Current"]},"sizing":"Bars span lane cells; playhead independent of event length."},
+    {"id":"orbit","part":"surface","anatomy":["origin","axes","path","point","travel ghost"],"variants":{"State":["Idle","Held","Recording"]},"sizing":"Square internal coordinates preserve aspect even in wide panel."},
+    {"id":"slice-map","part":"surface","anatomy":["source row","destination row","index markers","routes","waveform"],"variants":{"State":["Rest","Selected","Playing"]},"sizing":"Align source/destination to shared column grid; redraw route only."},
+    {"id":"scope","part":"surface","anatomy":["trace","zero line","scale","units","cursor"],"variants":{"Kind":["Waveform","Spectrum","Envelope"],"State":["Live","Held","Clipped"]},"sizing":"Retain zero-line and scale; only plot stretches."},
+    {"id":"keyboard","part":"structure","anatomy":["white/black key pattern","octave labels","active key"],"variants":{"Range":["OneOctave","TwoOctaves"],"State":["Rest","Held"]},"sizing":"Black keys overlap; use an event row instead if not playing notes."},
+    {"id":"process-strip","part":"structure","anatomy":["rule cells","small diagrams","short labels"],"variants":{"Density":["Desk","Scroll"],"State":["Default","Selected"]},"sizing":"Even cells; diagrams share optical baseline; avoid wrapping text."},
+    {"id":"status","part":"structure","anatomy":["mode","selection","transport","notice"],"variants":{"State":["Ready","Running","Warning"]},"sizing":"Visible without hover; wrap on compact rather than hiding state."}
+  ]
+}

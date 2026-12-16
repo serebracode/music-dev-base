@@ -24,6 +24,10 @@ software: [{"group":"desktop-ui","order":16,"name":"Frond Grid plug-ins","role_r
 
 Карточка отражает аудит последнего исследования от 13 декабря 2026 года. Frond Grid используется только как наблюдаемый reference для проектирования музыкальных интерфейсов; это не донор кода, графики, шрифтов, терминов или bundled assets.
 
+## Прикладной результат
+
+[Signal Lattice](../../docs/ui/audio-design-system/README.md) — самостоятельная дизайн-система: измерения по 11 публичным экранам, переиспользуемые компоненты, четыре схемы сборки и инструкция для Figma. Исходная карточка остаётся канонической записью об источнике; отдельная копия внешнего источника не создаётся.
+
 ## Что проверено
 
 Публичный каталог и экраны 21 продуктов: **RECURRENCE, WEFT, PULSARET, GEAR FLOOR, BUBBLE STUDIO, PSI, RELAY, FLOW, CUT, HALT, COLONY, SPRIG, MOSAIC, MACH ORBIT, MERGER, ODD PARTS, STIPPLE, FIELD, MAGMA, BUTTERFLY, SIX MATERIALS**. Выборочно просмотрены product pages и browser demo; отдельно проверена EULA.

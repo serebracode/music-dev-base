@@ -6,9 +6,9 @@
 
 ## Дизайн-системы
 
-[![Атлас визуальных языков музыкальных интерфейсов](audio-design-system/preview.svg)](audio-design-system/README.md)
+[![Signal Lattice: четыре схемы музыкального интерфейса](audio-design-system/preview.svg)](audio-design-system/README.md)
 
-[**Audio interface visual-language atlas**](audio-design-system/README.md) — исследование и самостоятельная библиотека трёх графических семейств: score field, instrument field и technical display. SVG-конструкции, tokens, атлас и интерактивная витрина; без заимствованных ассетов.
+[**Signal Lattice**](audio-design-system/README.md) — дизайн-система музыкальных интерфейсов по измеренным референсам: 16 компонентов, четыре экранные композиции, токены и векторные примитивы. [Интерактивный стенд](audio-design-system/index.html) · [Инструкция для Figma и агентов](audio-design-system/figma-agent.md).
 
 ## Карта
 

@@ -1,0 +1,16 @@
+{
+  "schemaVersion":1,
+  "breakpoints":{"desktopMin":840,"compactMin":650,"handheldBelow":650},
+  "verticalRhythm":{"toolbar":34,"statusMin":25,"caption":28,"desktopPrimaryMin":300,"rowGap":8},
+  "layouts":[
+    {"id":"patch-field","mode":"paper","name":"Patch field","goal":"Edit routes between pulse sources","columns":[74,26],"primary":"routes","primaryComponent":"route-node","inspector":["Probability","Delay","Feedback","Tempo"],"strip":"process","components":["transport","preset","segments","panel","route-node","route-edge","ruler","process-strip","status"],"mobile":"Field first, inspector below; retain selected node and transport."},
+    {"id":"contour-phrase","mode":"chalk","name":"Contour phrase","goal":"Draw trajectories across a chord sequence","columns":[70,30],"primary":"curve","primaryComponent":"curve","inspector":["Slew","Bias","Spread","Tempo"],"strip":"phrase","components":["transport","preset","segments","panel","curve","ruler","status"],"mobile":"Show one editable lane with point controls; wrap chord strip."},
+    {"id":"step-matrix","mode":"slate","name":"Step matrix","goal":"Program timed accents and pitches","columns":[72,28],"primary":"events","primaryComponent":"event-cell","inspector":["Density","Gate","Swing","Tempo"],"strip":"keys","components":["transport","preset","segments","panel","event-cell","ruler","keyboard","status"],"mobile":"Page the step columns; preserve row names and active beat."},
+    {"id":"resonance-monitor","mode":"ember","name":"Resonance monitor","goal":"Read and shape the energy of a resonator","columns":[65,35],"primary":"scope","primaryComponent":"scope","inspector":["Drive","Damping","Mix","Tempo"],"strip":"diagnostic","components":["transport","preset","segments","panel","scope","ruler","readout","status"],"mobile":"Keep trace and peak readout above secondary diagnostics."}
+  ],
+  "compositions":[
+    {"id":"slice-inspector","mode":"paper","columns":[72,28],"primaryComponent":"slice-map","goal":"Order incoming slices; keep source and destination rows locked to a shared horizontal grid."},
+    {"id":"gesture-voice","mode":"chalk","columns":[59,41],"primaryComponent":"orbit","goal":"Play a two-axis motion; keep the orbit square and place held-note controls beside it."},
+    {"id":"portable-recorder","mode":"ember","columns":[100,0],"primaryComponent":"scope","goal":"One waveform and a transport/status line; no miniature desktop inspector."}
+  ]
+}

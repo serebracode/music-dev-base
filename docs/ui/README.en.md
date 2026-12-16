@@ -6,9 +6,9 @@ This section classifies interfaces by their **interaction environment**, not vis
 
 ## Design systems
 
-[![Music-software visual-language atlas](audio-design-system/preview.svg)](audio-design-system/README.md)
+[![Signal Lattice music-interface design system](audio-design-system/preview.svg)](audio-design-system/README.en.md)
 
-[**Audio interface visual-language atlas**](audio-design-system/README.md) — research and an independent library of three graphic families: score field, instrument field and technical display. SVG constructions, tokens, atlas and interactive specimen; no borrowed assets.
+[**Signal Lattice**](audio-design-system/README.en.md) is a measured-reference design system for music software: 16 component contracts, four screen recipes, tokens, editable vector primitives, an [interactive specimen](audio-design-system/index.html) and a [Figma and agent playbook](audio-design-system/figma-agent.md).
 
 ## Map
 
