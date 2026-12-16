@@ -6,6 +6,8 @@
 
 ## Hardware, kernel и ОС
 
+- TrimUI Brick: [Device Tree](trimui--shauninman-device-tree.md), [hardware testing](trimui--hardware-testing.md), [per-LED research](nextui--brick-per-led-research.md), [Altstrument music index](altstrument--trimui-brick.md)
+
 - [Anbernic RG353V/RG353VS](anbernic--rg353v-rg353vs.md), [PCB report](reddit--rg353v-pcb-mic.md), [Nuxnik teardown](nuxnik--rg353v-disassembly.md), [iFixit speaker](ifixit--rg353v-speaker.md), [iFixit board](ifixit--rg353v-board.md), [Linux patch](linux-rockchip--rg353v-vs-patch.md)
 - [Linux RG353V DTS](linux--rg353v-dts.md), [RG353x DTSI](linux--rg353x-dtsi.md), [RK817 codec](linux--rk817-codec.md), [ALSA PCM](linux--alsa-pcm.md)
 - [dArkOS build](darkos--build-rg353v.md), [DTS](darkos-kernel--rg353v-dts.md), [codec](darkos-kernel--rk817-codec.md), [state](darkos--asound-state-rk3566.md), [install](darkos--finishing-touches-rk3566.md), [asoundrc](darkos--rg353v-asoundrc.md)

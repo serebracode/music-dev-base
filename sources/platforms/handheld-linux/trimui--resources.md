@@ -27,3 +27,7 @@ software: [{"group":"handheld","order":90,"name":"TrimUI Brick Resources / brick
 ## Ограничения и следующий шаг
 
 Перед практическим применением сверить текущую версию/commit, лицензию и результат на конкретной модели + OS build. Не копировать чужие code, firmware, binary, assets или документацию целиком без отдельного разрешения.
+
+## Дополнение 2026-11-30: аппаратные интерфейсы
+
+Проверен [docs/hardware.md](https://github.com/sydilaxe/Trimui-Brick-Resources/blob/bac5585e3fc95728de7e35f4ba60a2710b687878/docs/hardware.md) (тот же pinned commit). Описаны GPIO 227 (rumble), GPIO 243 (side switch), AXP2202 battery/charger, framebuffer blank, цветовая температура дисплея, thermal sysfs и USB roles. Для исследованного MustardOS Brick (kernel 4.9.191 #535, 2024-10-09) заявлены FunctionFS, mass storage, MTP и PTP gadget; kernel UAC1/UAC2 и MIDI gadget отсутствуют. Одно isochronous направление bind прошло, двунаправленное — нет; реальная передача audio не подтверждена. Vendor FunctionFS clock link — отдельный, работающий у автора протокол. Не переносить выводы на KNULLI или другой kernel без проверки. Подробнее: [аппаратный профиль](../../../docs/platforms/handheld-linux/trimui-brick-hardware-capabilities.md).

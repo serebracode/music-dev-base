@@ -6,6 +6,8 @@
 
 ## Материалы
 
+- [TrimUI Brick: аппаратные возможности, датчики и план диагностики](trimui-brick-hardware-capabilities.md)
+
 - [R36S: профиль экспериментальной музыкальной платформы](r36s.md)
 - [R36S: Linux, toolchains и доставка приложений](r36s-development.md)
 - [R36S: аппаратные ревизии, клоны и DTB](r36s-hardware-variants.md)
