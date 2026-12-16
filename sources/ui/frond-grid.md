@@ -78,4 +78,4 @@ software: [{"group":"desktop-ui","order":16,"name":"Frond Grid plug-ins","role_r
 
 EULA запрещает reverse engineering/decompiling/modifying, распространение software и извлечение bundled assets. Не копировать код, SVG, шрифты, изображения, sound/preset assets или интерфейс пиксель-в-пиксель. Собственная реализация должна иметь независимые code, graphics и terminology.
 
-Подробные версии: [RU-исследование](../../docs/ui/frond-grid-state-visualization.md) · [EN-исследование](../../docs/ui/frond-grid-state-visualization.en.md) · [визуальный аудит и атлас](../../docs/ui/audio-design-system/research/visual-audit.md).
+Подробные версии: [RU-исследование](../../docs/ui/frond-grid-state-visualization.md) · [EN-исследование](../../docs/ui/frond-grid-state-visualization.en.md).
