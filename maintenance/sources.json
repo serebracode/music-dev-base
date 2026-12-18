@@ -21,6 +21,12 @@
       "url": "https://ghidra-sre.org/"
     },
     {
+      "id": "http:8bitcn",
+      "name": "8bitcn/ui documentation",
+      "kind": "http",
+      "url": "https://www.8bitcn.com/docs"
+    },
+    {
       "id": "http:https://www.akaipro.com/mpc-one-g2/",
       "name": "Akai MPC One G2 / MPC OS: MPC One G2",
       "kind": "http",
@@ -162,6 +168,18 @@
         "README.md",
         "CHANGELOG.md",
         "LICENSE"
+      ]
+    },
+    {
+      "id": "github:TheOrcDev/8bitcn-ui",
+      "name": "GitHub: TheOrcDev/8bitcn-ui",
+      "kind": "github",
+      "repo": "TheOrcDev/8bitcn-ui",
+      "files": [
+        "README.md",
+        "license.md",
+        "components",
+        "registry.json"
       ]
     },
     {
@@ -1794,21 +1812,3 @@
       "repo": "ReFirmLabs/binwalk",
       "files": [
         "README.md",
-        "LICENSE",
-        "Cargo.toml"
-      ]
-    },
-    {
-      "id": "github:WerWolv/ImHex",
-      "name": "GitHub: WerWolv/ImHex",
-      "kind": "github",
-      "repo": "WerWolv/ImHex",
-      "files": [
-        "README.md",
-        "LICENSE",
-        "resources",
-        "plugins"
-      ]
-    }
-  ]
-}
