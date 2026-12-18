@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Software](#software-catalogue) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 9 December 2026.** Added Jammr: PortMaster instrument, looper, MIT licence and quarterly monitoring. Quarterly monitoring covers **193 external sources**.
+> **Updated 9 December 2026.** Added Jammr: PortMaster instrument, looper, MIT licence and quarterly monitoring. Quarterly monitoring covers **195 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
@@ -196,6 +196,15 @@ visual audio-plugin UI designer<br>
 <strong><a href="sources/devices/elektron/drive--tracker-16-beta.md">Tracker 16 beta</a></strong><br>
 Note Grid tracker/sequencer (closed beta reference)<br>
 <img src="https://img.shields.io/badge/desktop--ui-2563eb?style=flat" alt="Desktop, mobile, web and embedded UI"> <img src="https://img.shields.io/badge/Reference%20only-555555?style=flat" alt="Reference only"> <img src="https://img.shields.io/badge/macOS%20Apple%20Silicon%20%2F%20Bitwig%20Studio%206.1%E2%80%936.1.5-64748b?style=flat" alt="macOS Apple Silicon / Bitwig Studio 6.1–6.1.5">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://www.8bitcn.com/"><img src="https://raw.githubusercontent.com/TheOrcDev/8bitcn-ui/main/public/og.png" width="160" alt="8bitcn/ui retro components"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/theorcdev--8bitcn-ui.md">8bitcn/ui</a></strong><br>
+Copy-paste components and blocks: pixel typography, buttons, panels, tabs, sliders, charts, bars, menus and an agent guide. The code targets web/React; for TrimUI, port the visual grammar into a native implementation rather than shipping the React runtime.<br>
+<img src="https://img.shields.io/badge/desktop--ui-2563eb?style=flat" alt="Desktop, mobile, web and embedded UI"> <img src="https://img.shields.io/badge/Permissive%20licence-555555?style=flat" alt="Permissive licence"> <img src="https://img.shields.io/badge/Web%2FReact%2Fshadcn%3B%20adaptable%20to%20SDL%2FLVGL%2Fanother%20native%20UI%20layer%20on%20TrimUI-64748b?style=flat" alt="Web/React/shadcn; adaptable to SDL/LVGL/another native UI layer on TrimUI">
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
 
@@ -1116,13 +1125,4 @@ One URL means one source card. Record date, verification method, version and lic
 
 <details>
 <summary><strong>Quarterly monitoring</strong></summary>
-
-Software and documentation are checked on 17 February, May, August and November: repositories, releases/tags, LICENSE, README, CHANGELOG, manuals, firmware/download pages and project sites.
-
-Monitoring reports changes but does not install software or update knowledge automatically.
-
-[Monitoring details](maintenance/README.en.md)
-
-</details>
-
 
