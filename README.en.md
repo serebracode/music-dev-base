@@ -1126,3 +1126,12 @@ One URL means one source card. Record date, verification method, version and lic
 <details>
 <summary><strong>Quarterly monitoring</strong></summary>
 
+Software and documentation are checked on 17 February, May, August and November: repositories, releases/tags, LICENSE, README, CHANGELOG, manuals, firmware/download pages and project sites.
+
+Monitoring reports changes but does not install software or update knowledge automatically.
+
+[Monitoring details](maintenance/README.en.md)
+
+</details>
+
+
