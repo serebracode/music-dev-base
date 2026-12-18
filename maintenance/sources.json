@@ -1812,3 +1812,21 @@
       "repo": "ReFirmLabs/binwalk",
       "files": [
         "README.md",
+        "LICENSE",
+        "Cargo.toml"
+      ]
+    },
+    {
+      "id": "github:WerWolv/ImHex",
+      "name": "GitHub: WerWolv/ImHex",
+      "kind": "github",
+      "repo": "WerWolv/ImHex",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "resources",
+        "plugins"
+      ]
+    }
+  ]
+}
