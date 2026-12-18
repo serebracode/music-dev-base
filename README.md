@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [ПО](#каталог-по) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 <!-- BEGIN GENERATED STATUS -->
-> **Обновлено 9 декабря 2026.** Добавлен Jammr: PortMaster-инструмент, лупер, лицензия MIT и квартальный мониторинг. Квартально отслеживаются **193 внешних источников**.
+> **Обновлено 9 декабря 2026.** Добавлен Jammr: PortMaster-инструмент, лупер, лицензия MIT и квартальный мониторинг. Квартально отслеживаются **195 внешних источников**.
 <!-- END GENERATED STATUS -->
 
 ## Карта знаний
@@ -196,6 +196,15 @@ visual audio-plugin UI designer<br>
 <strong><a href="sources/devices/elektron/drive--tracker-16-beta.md">Tracker 16 beta</a></strong><br>
 Note Grid tracker/sequencer (справочный закрытый beta-проект)<br>
 <img src="https://img.shields.io/badge/desktop--ui-2563eb?style=flat" alt="Desktop, mobile, web и embedded UI"> <img src="https://img.shields.io/badge/%D0%A2%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%B7%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-555555?style=flat" alt="Только для изучения"> <img src="https://img.shields.io/badge/macOS%20Apple%20Silicon%20%2F%20Bitwig%20Studio%206.1%E2%80%936.1.5-64748b?style=flat" alt="macOS Apple Silicon / Bitwig Studio 6.1–6.1.5">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://www.8bitcn.com/"><img src="https://raw.githubusercontent.com/TheOrcDev/8bitcn-ui/main/public/og.png" width="160" alt="Ретро-компоненты 8bitcn/ui"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/theorcdev--8bitcn-ui.md">8bitcn/ui</a></strong><br>
+Copy-paste компоненты и blocks: pixel typography, buttons, panels, tabs, sliders, charts, bars, menus и agent guide. Код рассчитан на web/React; для TrimUI переносится как визуальная грамматика и отдельная native-реализация, не как React runtime.<br>
+<img src="https://img.shields.io/badge/desktop--ui-2563eb?style=flat" alt="Desktop, mobile, web и embedded UI"> <img src="https://img.shields.io/badge/%D0%A0%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-555555?style=flat" alt="Разрешительная лицензия"> <img src="https://img.shields.io/badge/Web%2FReact%2Fshadcn%3B%20%D0%B0%D0%B4%D0%B0%D0%BF%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%B4%D0%BB%D1%8F%20SDL%2FLVGL%2F%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE%20native%20UI%20%D0%BD%D0%B0%20TrimUI-64748b?style=flat" alt="Web/React/shadcn; адаптация возможна для SDL/LVGL/другого native UI на TrimUI">
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
 
@@ -1116,13 +1125,4 @@ Progress: **Open · Needs validation · Confirmed · Rejected · Closed · Ongoi
 
 <details>
 <summary><strong>Квартальный мониторинг</strong></summary>
-
-Софт и документация проверяются 17 февраля, мая, августа и ноября: repositories, releases/tags, LICENSE, README, CHANGELOG, manuals, firmware/download pages и сайты проектов.
-
-Мониторинг сообщает об изменениях, но не устанавливает софт и не обновляет знания автоматически.
-
-[Описание мониторинга](maintenance/README.md)
-
-</details>
-
 
