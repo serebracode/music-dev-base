@@ -259,6 +259,7 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [Rackears — каталог устройств и пользовательского кода](ui/rackears-catalog.md) | web-page | secondary | 2026-12-03 | D |
 | [SP4T manual](ui/nun4tak--sp4t-manual.md) | documentation | secondary | 2026-11-18 | ? |
 | [Spatial Audio Framework](ui/spatial-audio-framework--repo.md) | repository | primary | 2026-11-18 | C |
+| [TheOrcDev/8bitcn-ui](ui/theorcdev--8bitcn-ui.md) | repository | primary | 2026-12-18 | A |
 | [VCV Community: GUI libraries](ui/vcv-community--gui-libraries.md) | web-page | secondary | 2026-11-18 | ? |
 | [VCV Library: Nun4tak SP4T](ui/vcv-library--sp4t.md) | web-page | secondary | 2026-11-18 | B |
 | [VCV Rack Component Library](ui/vcvrack--component-library.md) | source-code | primary | 2026-11-18 | D |
@@ -290,4 +291,3 @@ Generated from YAML frontmatter. Community reports are separated from other evid
 | [RG353V PCB microphone discussion](platforms/handheld-linux/reddit--rg353v-pcb-mic.md) | 2026-11-17 | rg353v |
 | [SP4T author announcement on Reddit](ui/nun4tak--sp4t-reddit.md) | 2026-11-18 | — |
 | [TruePOD USB DAC report on Brick Pro](platforms/handheld-linux/reddit--truepod-brick-pro-usb-dac.md) | 2026-11-18 | trimui-brick |
-| [TurboRelic Yocto distro for RG353V](platforms/handheld-linux/reddit--turborelic-yocto.md) | 2026-11-18 | rg353v |
