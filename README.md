@@ -1126,3 +1126,12 @@ Progress: **Open · Needs validation · Confirmed · Rejected · Closed · Ongoi
 <details>
 <summary><strong>Квартальный мониторинг</strong></summary>
 
+Софт и документация проверяются 17 февраля, мая, августа и ноября: repositories, releases/tags, LICENSE, README, CHANGELOG, manuals, firmware/download pages и сайты проектов.
+
+Мониторинг сообщает об изменениях, но не устанавливает софт и не обновляет знания автоматически.
+
+[Описание мониторинга](maintenance/README.md)
+
+</details>
+
+
