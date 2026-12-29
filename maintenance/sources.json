@@ -194,6 +194,24 @@
       ]
     },
     {
+      "id": "github:opengamehq/game-ui-database",
+      "name": "GitHub: opengamehq/game-ui-database",
+      "kind": "github",
+      "repo": "opengamehq/game-ui-database",
+      "files": [
+        "README.md",
+        "LICENSE.md",
+        "docs",
+        "data"
+      ]
+    },
+    {
+      "id": "http:opengame-gui",
+      "name": "OpenGame GUI database and API",
+      "kind": "http",
+      "url": "https://opengame.io/gui"
+    },
+    {
       "id": "github:d-huck/libdigitone",
       "name": "GitHub: d-huck/libdigitone",
       "kind": "github",
