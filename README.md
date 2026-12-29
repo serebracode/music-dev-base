@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [ПО](#каталог-по) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 <!-- BEGIN GENERATED STATUS -->
-> **Обновлено 9 декабря 2026.** Добавлен Jammr: PortMaster-инструмент, лупер, лицензия MIT и квартальный мониторинг. Квартально отслеживаются **195 внешних источников**.
+> **Обновлено 9 декабря 2026.** Добавлен Jammr: PortMaster-инструмент, лупер, лицензия MIT и квартальный мониторинг. Квартально отслеживаются **197 внешних источников**.
 <!-- END GENERATED STATUS -->
 
 ## Карта знаний
@@ -205,6 +205,15 @@ Note Grid tracker/sequencer (справочный закрытый beta-прое
 <strong><a href="sources/ui/theorcdev--8bitcn-ui.md">8bitcn/ui</a></strong><br>
 Copy-paste компоненты и blocks: pixel typography, buttons, panels, tabs, sliders, charts, bars, menus и agent guide. Код рассчитан на web/React; для TrimUI переносится как визуальная грамматика и отдельная native-реализация, не как React runtime.<br>
 <img src="https://img.shields.io/badge/desktop--ui-2563eb?style=flat" alt="Desktop, mobile, web и embedded UI"> <img src="https://img.shields.io/badge/%D0%A0%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-555555?style=flat" alt="Разрешительная лицензия"> <img src="https://img.shields.io/badge/Web%2FReact%2Fshadcn%3B%20%D0%B0%D0%B4%D0%B0%D0%BF%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%B4%D0%BB%D1%8F%20SDL%2FLVGL%2F%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE%20native%20UI%20%D0%BD%D0%B0%20TrimUI-64748b?style=flat" alt="Web/React/shadcn; адаптация возможна для SDL/LVGL/другого native UI на TrimUI">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://opengame.io/gui"><img src="https://opengame.io/gui" width="160" alt="OpenGame Game UI Database"></a></td>
+<td valign="top">
+<strong><a href="sources/ui/opengamehq--game-ui-database.md">OpenGame Game UI Database</a></strong><br>
+15 112 экранов в 1 574 полных наборах, 29 типов экранов, фильтры по стилю, жанру, платформе и эпохе; есть MCP-сервер, CLI и read-only API. Полезно для анализа HUD, меню, инвентаря, карт и экранных композиций музыкального ПО.<br>
+<img src="https://img.shields.io/badge/desktop--ui-2563eb?style=flat" alt="Desktop, mobile, web и embedded UI"> <img src="https://img.shields.io/badge/%D0%A1%D0%BC%D0%B5%D1%88%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%B8%D0%BB%D0%B8%20%D0%BE%D1%81%D0%BE%D0%B1%D1%8B%D0%B5%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F-555555?style=flat" alt="Смешанные или особые условия"> <img src="https://img.shields.io/badge/Web%2FAPI%2FMCP%3B%20%D0%B0%D0%B4%D0%B0%D0%BF%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D0%B0%D1%82%D1%82%D0%B5%D1%80%D0%BD%D0%BE%D0%B2%20%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%B4%D0%BB%D1%8F%20SDL%2FLVGL%2Fnative%20UI%20%D0%BD%D0%B0%20TrimUI-64748b?style=flat" alt="Web/API/MCP; адаптация паттернов возможна для SDL/LVGL/native UI на TrimUI">
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
 

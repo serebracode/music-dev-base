@@ -255,6 +255,7 @@
 | [monome norns UI library](ui/monome--norns-ui.md) | documentation | official | 2026-11-17 | ? |
 | [Nuklear](ui/immediate-mode-ui--nuklear.md) | repository | primary | 2026-11-17 | A |
 | [Nun4tak SP4T repository](ui/nun4tak--sp4t-repo.md) | repository | primary | 2026-11-18 | B |
+| [OpenGame Game UI Database](ui/opengamehq--game-ui-database.md) | repository | primary | 2026-12-23 | C |
 | [Qt for MCUs](ui/qt--qt-for-mcus.md) | web-page | official | 2026-11-17 | C |
 | [Rackears — каталог устройств и пользовательского кода](ui/rackears-catalog.md) | web-page | secondary | 2026-12-03 | D |
 | [SP4T manual](ui/nun4tak--sp4t-manual.md) | documentation | secondary | 2026-11-18 | ? |
