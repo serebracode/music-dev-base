@@ -8,7 +8,7 @@
 [Знания](#карта-знаний) · [Устройства](#устройства-и-среды) · [ПО](#каталог-по) · [Доноры](#открытые-компоненты-и-доноры) · [Исследования](#очередь-исследований) · [Источники](sources/README.md) · [Мониторинг](maintenance/README.md)
 
 <!-- BEGIN GENERATED STATUS -->
-> **Обновлено 9 декабря 2026.** Добавлен Jammr: PortMaster-инструмент, лупер, лицензия MIT и квартальный мониторинг. Квартально отслеживаются **197 внешних источников**.
+> **Обновлено 31 декабря 2026.** Добавлены UI-референсы MPC: Skin Studio, экранная графика и Q-Links. Квартально отслеживаются **198 внешних источников**.
 <!-- END GENERATED STATUS -->
 
 ## Карта знаний
@@ -694,6 +694,15 @@ CLI and Kaitai format tools<br>
 <strong><a href="sources/devices/akai/akai-preservation-society--open-akai-research.md">open-akai-research</a></strong><br>
 ROM/storage/format research tools<br>
 <img src="https://img.shields.io/badge/akai-2563eb?style=flat" alt="Akai MPC"> <img src="https://img.shields.io/badge/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%BD%D0%B5%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B-555555?style=flat" alt="Условия не классифицированы"> <img src="https://img.shields.io/badge/vintage%20MPC%2FS--series-64748b?style=flat" alt="vintage MPC/S-series">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://github.com/open-mpc/mpc-vst-plugins/blob/main/docs/SKIN_STUDIO.md"><img src="assets/previews/preview-pending.svg" width="160" height="120" alt="Тизер пока не найден"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/open-mpc--mpc-vst-plugins.md">Open MPC Skin Studio</a></strong><br>
+редактор нативных экранных скинов, SVG и Q-Links<br>
+<img src="https://img.shields.io/badge/akai-2563eb?style=flat" alt="Akai MPC"> <img src="https://img.shields.io/badge/%D0%A1%D0%BC%D0%B5%D1%88%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%B8%D0%BB%D0%B8%20%D0%BE%D1%81%D0%BE%D0%B1%D1%8B%D0%B5%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F-555555?style=flat" alt="Смешанные или особые условия"> <img src="https://img.shields.io/badge/MPC%20touchscreen%20%2F%20desktop%20design%20editor-64748b?style=flat" alt="MPC touchscreen / desktop design editor">
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
 

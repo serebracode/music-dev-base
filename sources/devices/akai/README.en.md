@@ -4,6 +4,7 @@
 
 [Official documentation](../../../docs/devices/mpc-one-g2/README.en.md)
 
+- [Open MPC — Skin Studio](open-mpc--mpc-vst-plugins.md) — UI, Q-Links, SVG and screen skins.
 - [jazzyrhythmer/mpc-sample-rhythmer-os](jazzyrhythmer--mpc-sample-rhythmer-os.md) — MPC Sample beta groovebox layer, GEN/Break and engine-specific sound visualization; a separate device, not MPC One G2.
 - [inmusic-software/mpc-plugin-builder-sdk](inmusic-software--mpc-plugin-builder-sdk.md) — Plugin Builder SDK: C++/DSP, ARM32/ARM64 builds, host simulator, UI/Q-Links, and packaging. It requires OS 3.10.1+ and External Plugin Support; One G2 is not explicitly named, so hardware verification is required.
 - [keremimo/melodee-sample](keremimo--melodee-sample.md) — AGPL-3.0 16-track MPC Sample groovebox with plug-in hosting, sampling, song/looper, mixer, extensive UI/docs and tests.

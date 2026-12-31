@@ -40,6 +40,7 @@
 | [keremimo/melodee-sample](devices/akai/keremimo--melodee-sample.md) | repository | primary | 2026-11-18 | B |
 | [kurtjcu/MPC-project-file-definitions](devices/akai/kurtjcu--mpc-project-file-definitions.md) | repository | primary | 2026-11-17 | ? |
 | [liotier/AkaiMPC](devices/akai/liotier--akaimpc.md) | repository | primary | 2026-11-17 | ? |
+| [Open MPC — Skin Studio](devices/akai/open-mpc--mpc-vst-plugins.md) | repository | primary | 2026-12-31 | C |
 | [p3r7/mpc-tools](devices/akai/p3r7--mpc-tools.md) | repository | primary | 2026-11-17 | ? |
 | [snarebes/SampQOL-OS](devices/akai/snarebes--sampqol-os.md) | repository | primary | 2026-11-18 | D |
 | [TheKikGen/MPC-LiveXplore](devices/akai/thekikgen--mpc-livexplore.md) | repository | primary | 2026-11-17 | ? |

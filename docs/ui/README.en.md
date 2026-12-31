@@ -12,6 +12,7 @@ This section classifies interfaces by their **interaction environment**, not vis
 
 ## Map
 
+- [MPC touchscreen UI: Skin Studio and screen references](mpc-touchscreen-patterns.md)
 - [Sound visualization: measurement, semantics and state](../research/sound-visualization.en.md)
 - [Environment model and architecture choice](interaction-model.md)
 - [Firmware UI patterns](firmware-patterns.md)

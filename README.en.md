@@ -8,7 +8,7 @@ A technical knowledge base for DSP, MIDI, plug-ins, interfaces and programmable 
 [Knowledge](#knowledge-map) · [Hardware](#hardware-and-runtimes) · [Software](#software-catalogue) · [Donors](#open-components-and-donors) · [Research](#research-queue) · [Sources](sources/README.en.md) · [Monitoring](maintenance/README.en.md)
 
 <!-- BEGIN GENERATED STATUS -->
-> **Updated 9 December 2026.** Added Jammr: PortMaster instrument, looper, MIT licence and quarterly monitoring. Quarterly monitoring covers **197 external sources**.
+> **Updated 31 December 2026.** Added MPC UI references: Skin Studio, screen artwork and Q-Links. Quarterly monitoring covers **198 external sources**.
 <!-- END GENERATED STATUS -->
 
 ## Knowledge map
@@ -694,6 +694,15 @@ CLI and Kaitai format tools<br>
 <strong><a href="sources/devices/akai/akai-preservation-society--open-akai-research.md">open-akai-research</a></strong><br>
 ROM/storage/format research tools<br>
 <img src="https://img.shields.io/badge/akai-2563eb?style=flat" alt="Akai MPC"> <img src="https://img.shields.io/badge/Terms%20not%20classified-555555?style=flat" alt="Terms not classified"> <img src="https://img.shields.io/badge/vintage%20MPC%2FS--series-64748b?style=flat" alt="vintage MPC/S-series">
+<img src="assets/spacer.svg" width="2000" height="1" alt="">
+</td></tr></table>
+
+<table width="100%"><tr>
+<td width="176" align="center" valign="middle"><a href="https://github.com/open-mpc/mpc-vst-plugins/blob/main/docs/SKIN_STUDIO.md"><img src="assets/previews/preview-pending.svg" width="160" height="120" alt="Preview not available"></a></td>
+<td valign="top">
+<strong><a href="sources/devices/akai/open-mpc--mpc-vst-plugins.md">Open MPC Skin Studio</a></strong><br>
+native screen skin editor, SVG and Q-Links<br>
+<img src="https://img.shields.io/badge/akai-2563eb?style=flat" alt="Akai MPC"> <img src="https://img.shields.io/badge/Mixed%20or%20conditional%20terms-555555?style=flat" alt="Mixed or conditional terms"> <img src="https://img.shields.io/badge/MPC%20touchscreen%20%2F%20desktop%20design%20editor-64748b?style=flat" alt="MPC touchscreen / desktop design editor">
 <img src="assets/spacer.svg" width="2000" height="1" alt="">
 </td></tr></table>
 

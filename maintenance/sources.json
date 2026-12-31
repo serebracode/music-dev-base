@@ -346,6 +346,19 @@
       ]
     },
     {
+      "id": "github:open-mpc/mpc-vst-plugins",
+      "name": "GitHub: Open MPC Skin Studio",
+      "kind": "github",
+      "repo": "open-mpc/mpc-vst-plugins",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "docs/SKIN_STUDIO.md",
+        "docs/SKIN_3D.md",
+        "docs/COMMUNITY_SKINS.md"
+      ]
+    },
+    {
       "id": "github:littletools404/404busdriver",
       "name": "GitHub: littletools404/404busdriver",
       "kind": "github",

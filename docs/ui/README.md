@@ -12,6 +12,7 @@
 
 ## Карта
 
+- [MPC touchscreen UI: Skin Studio и экранные референсы](mpc-touchscreen-patterns.md)
 - [Визуализация звучания: измерение, семантика и состояние](../research/sound-visualization.md)
 - [Модель сред и выбор архитектуры](interaction-model.md)
 - [Паттерны firmware-интерфейсов](firmware-patterns.md)

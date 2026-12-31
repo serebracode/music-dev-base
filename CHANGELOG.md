@@ -1,10 +1,14 @@
 ---
-latest_date: "2026-12-09"
-latest_ru: "Добавлен Jammr: PortMaster-инструмент, лупер, лицензия MIT и квартальный мониторинг."
-latest_en: "Added Jammr: PortMaster instrument, looper, MIT licence and quarterly monitoring."
+latest_date: "2026-12-31"
+latest_ru: "Добавлены UI-референсы MPC: Skin Studio, экранная графика и Q-Links."
+latest_en: "Added MPC UI references: Skin Studio, screen artwork and Q-Links."
 ---
 
 # Changelog
+
+## 2026-12-31
+
+- Added Open MPC Skin Studio and a UI-only research note on touchscreen layouts, typography, control states, Q-Links and original asset rights; registered source monitoring. No plugin binaries or hardware changes.
 
 ## 2026-12-09
 
